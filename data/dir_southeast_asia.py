@@ -102,7 +102,7 @@ SCHOOLS = [
     {"name": "싱가포르 국제학교 하노이 (SIS)", "name_en": "Singapore International School Hanoi", "country": "베트남", "city": "하노이", "curricula": ["igcse"], "note": "킨더월드 계열, 케임브리지 커리큘럼"},
     {"name": "호치민 국제학교 (ISHCMC)", "name_en": "International School Ho Chi Minh City", "country": "베트남", "city": "호치민", "curricula": ["ibdp"], "note": "IB 커리큘럼"},
     {"name": "ISHCMC 아메리칸 아카데미", "name_en": "ISHCMC - American Academy", "country": "베트남", "city": "호치민", "curricula": ["ap"], "note": "미국식 커리큘럼, 중·고등부"},
-    {"name": "사이공 사우스 국제학교 (SSIS)", "name_en": "Saigon South International School", "country": "베트남", "city": "호치민", "curricula": ["ap"], "note": "미국식 커리큘럼, 푸미흥 7군"},
+    {"name": "사이공 사우스 국제학교 (SSIS)", "name_en": "Saigon South International School", "country": "베트남", "city": "호치민", "curricula": ["ap", "ibdp"], "note": "미국식 커리큘럼, 푸미흥 7군"},
     {"name": "브리티시 국제학교 호치민 (BIS HCMC)", "name_en": "British International School Ho Chi Minh City", "country": "베트남", "city": "호치민", "curricula": ["ibdp", "igcse"], "note": "영국식 커리큘럼, 노드앵글리아 계열"},
     {"name": "호주 국제학교 사이공 (AIS)", "name_en": "Australian International School Saigon", "country": "베트남", "city": "호치민", "curricula": ["ibdp", "igcse"], "note": "IGCSE 후 IB"},
     {"name": "르네상스 국제학교 사이공", "name_en": "Renaissance International School Saigon", "country": "베트남", "city": "호치민", "curricula": ["ibdp", "igcse"], "note": "영국식 커리큘럼, 고등부 IB"},

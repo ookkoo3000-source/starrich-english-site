@@ -9,6 +9,7 @@ import os, sys, re, html, glob, datetime, importlib
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, "data"))
 from subjects import SUBJECTS, CURRICULA
+from course_guides import GUIDES
 import verified
 
 BRAND = "인터튜터"            # 가칭
@@ -316,6 +317,10 @@ def build_index(schools, countries, by_country, posts=()):
     kr_items = "".join(f'<a href="region/korea.html#{ascii_slug(str(i))}">{c}<span>학교 {sum(1 for s in kr if s["city"]==c)}곳</span></a>' for i, c in enumerate(kr_cities))
     ov_items = "".join(f'<a href="region/{cs}.html">{c}<span>학교 {len(by_country[c])}곳</span></a>' for c, cs in countries if c != "대한민국")
     featured = [s for s in schools if s["verified"] and s["curricula"]][:6]
+    course_links = "".join(
+        f'<a href="school/{slug}.html">{esc(guide["title"])}</a>'
+        for slug, guide in GUIDES.items()
+    )
     feat_cards = "".join(school_card(s, "") for s in featured)
     subj_cards = "".join(f'<a class="card subj" href="#contact"><i>{esc(x["icon"])}</i><div><h3 style="margin:0;font-size:16px">{x["name"]}</h3><p style="font-size:13px">{x["desc"]}</p></div></a>' for x in SUBJECTS)
     curr_cards = "".join(f'<div class="card"><h3>{c["name"]}</h3><p>{c["full"]}</p></div>' for c in CURRICULA.values())
@@ -356,6 +361,7 @@ def build_index(schools, countries, by_country, posts=()):
   <div class="region-list">{kr_items}</div>
   <div class="sec-head" style="margin-top:36px"><h2 style="font-size:22px">해외 국제학교</h2><p>한인 가정이 많은 도시의 국제학교를 국가별로 정리했습니다.</p></div>
   <div class="region-list">{ov_items}</div>
+  <h3>학교별 수학·과학 수업 안내</h3><div class="region-list">{course_links}</div>
   <p style="margin-top:16px"><a class="btn btn-d" href="schools.html">전체 학교 {len(schools):,}곳 보기</a> <a class="btn btn-o" style="border-color:var(--navy);color:var(--navy)" href="regions.html">국가·도시별 보기</a></p>
 </div></section>
 
@@ -552,16 +558,34 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     facts = "".join(f"<span>{f}</span>" for f in [s["country"] + " · " + s["city"], curr_names] + ([s["note"]] if s["note"] else []))
     title = f"{s['name']} 과외 | {curr_names if s['curricula'] else s['city'] + ' 국제학교'} 1:1 화상과외 {BRAND}"
     desc = f"{s['city']} {s['name']}({s['name_en']}) 학생을 위한 1:1 화상과외 안내. {curr_names} 기준 수학·영어·과학·입학 준비, 현지 시간대 맞춤, 무료 상담 신청."
+    guide = GUIDES.get(s["slug"])
+    heading = f"{s['name']} 과외"
+    course_html = ""
+    if guide:
+        heading = guide["title"]
+        title = f"{heading} | {BRAND}"
+        desc = guide["intro"]
+        sections = "".join(
+            f"<h3>{esc(question)}</h3><p>{esc(answer)}</p>"
+            for question, answer in guide["sections"]
+        )
+        course_html = (
+            f'<section><div class="wrap"><h2>학교 과목과 상담 준비</h2><p>{esc(desc)}</p>'
+            f'{sections}<p><a href="{esc(guide["source"])}">{esc(guide["label"])}</a></p>'
+            f'<a class="btn btn-d" href="#contact">학년·과목 상담 신청</a></div></section>'
+        )
+        if not s["sources"]:
+            src = '<div class="src">현재 수강 과목과 평가 범위는 학생이 받은 시간표와 학교 안내로 확인합니다.</div>'
     body = head(title, desc, f"school/{s['slug']}.html", rel, og=og_image_url(s))
     body += header(rel)
     body += f"""
 <section class="page-hero"><div class="wrap">
   <div class="crumb"><a href="{rel}index.html">홈</a> › <a href="{rel}region/{cslug}.html">{s['country']}</a>{'' if s['city']==s['country'] else ' › <a href="' + rel + 'city/' + city_slug_ + '.html">' + s['city'] + '</a>'} › {s['name']}</div>
-  <h1>{s['name']} 과외</h1>
+  <h1>{esc(heading)}</h1>
   <p>{s['name_en']} · {s['city']} · 1:1 화상과외</p>
   <div class="facts">{facts}</div>
   <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
-</div></section>
+</div></section>{course_html}
 
 <section><div class="wrap">
   {figure_html(s, rel)}
