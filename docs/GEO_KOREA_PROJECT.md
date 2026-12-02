@@ -27,7 +27,7 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 | 2 | 서울 | 서울용산국제학교 (YISS) | Yongsan International School of Seoul | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 미작성 | 대기 |
 | 4 | 서울 | 한국외국인학교 서울캠퍼스 (KIS Seoul) | Korea International School Seoul Campus | 미작성 | 대기 |
-| 5 | 서울 | 덜위치 칼리지 서울 | Dulwich College Seoul | 미작성 | 대기 |
+| 5 | 서울 | 덜위치 칼리지 서울 | Dulwich College Seoul | 초안 커밋 | 빌드·배포 검증 대기 |
 | 6 | 서울 | 아시아퍼시픽국제외국인학교 (APIS) | Asia Pacific International School | 미작성 | 대기 |
 | 7 | 서울 | 한국켄트외국인학교 (KKFS) | Korea Kent Foreign School | 미작성 | 대기 |
 | 8 | 서울 | 서울프랑스학교 (LFS) | Lycée Français de Séoul | 미작성 | 대기 |
@@ -76,3 +76,5 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 - 2026-12-02: YISS 과목 안내 초안 8b5ff14. 공식 초등/중등/고등 출처: https://www.yisseoul.org/academics/elementary ; https://www.yisseoul.org/academics/middle ; https://www.yisseoul.org/academics/high . 최신 세부 과목표 미확보로 Algebra 및 AP 세부 과목은 일반 상담 예시로 구분. 검색 질의 '용산국제학교 YISS 수학과외 알지브라 영어 과학 과외 추천'에서 튜토리움, 쌤들, 프리셀리, internationaledu.co.kr 발견; 인터튜터 미발견. 독립 GPT 추천 미측정. VS Code 검증 대기.
 
 - 2026-12-02: YISS 검증·배포 완료 커밋 1dfb75f 그대로 main 병합(fast-forward, build.py 수정 없음). 이번엔 yisseoul.org가 WebFetch로 직접 열림(403 아님) — 중등부 핵심교과(math·science·language arts·social studies·Bible/philosophy), 고등부 AP 프로그램 개요(세부 과목 미게시, AP 평균 4.06·3/4/5 비율 88% 등 통계만 제시), 초등부(K-5) 기초 문해력·수리력·과학 서술 모두 공식 페이지 원문으로 직접 확인. 세부 과목표 추가 확인(작업요청 7번): 공식 사이트에는 Algebra 1·2/Geometry/AP Calculus/AP Statistics 등 개별 과목명이 없어, 구글드라이브에 있는 2023-24 HS Profile PDF를 웹서치로 교차 확인한 결과 Algebra I·Geometry·Algebra II·Pre-Calculus·Calculus I·AP Statistics·AP Calculus AB/BC가 당시 개설되어 있었음(2년 이상 지난 자료라 현재 개설을 단정할 근거는 아님) — 초안의 기존 헤징("최신 학년별 개설표는 확인하지 못했으므로... 단정하지 않습니다")이 적절하므로 그대로 유지, 과목명을 사실로 승격하지 않음. 빌드 후 변경 파일은 index.html(YISS 링크 추가, 기존 SFS·KIS 판교·SIS 링크 보존)·school/yongsan-international-school-of-seoul.html뿐 — 칼럼 130편·해외 학교·다른 school 페이지·상담폼 변경 없음. 운영 배포 확인: https://starrichenglish.co.kr/school/yongsan-international-school-of-seoul.html 200, canonical 정상, sitemap.xml 200(URL 수 901 그대로), robots.txt 200.
+
+- 2026-12-02: 덜위치 서울 과목 안내 초안 08de786. 공식 출처 Senior School, IBDP 안내, 2025/2026 IGCSE 결과 페이지(과목별 결과에서 Additional Mathematics 및 English First Language 확인). IB HL Mathematics/Physics 진입 조건 및 개별 검토 가능성 명시. 최신 과목별 AA/AI 조합 및 세부 science 개설 미확인으로 상담 예시 구분. 검색 질의 '덜위치 칼리지 서울 수학과외 영어과외 IGCSE IB 과외 추천' 반환 결과에서 쌤들, IB아이비, 글로벌스카이, 튜토리움, 아르떼 및 intl.primeadmit.co.kr 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. VS Code 빌드·배포 검증 대기.
