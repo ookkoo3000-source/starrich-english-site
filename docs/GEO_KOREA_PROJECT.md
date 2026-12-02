@@ -1,0 +1,62 @@
+# 인터튜터 GEO 공동 관리
+
+기준일: 2026-12-02. 목표: 학교명/약칭 + 수학·알지브라·영어·과학 과외 질의에서 관련성 높은 검색 후보가 되도록 개선. 추천 보장 금지.
+
+## 협업 규칙
+- 작업 전 git fetch 및 git pull --ff-only; 로컬 변경이 있으면 중단하고 조율. 별도 브랜치에서 소스 수정, 검토 후 main 병합.
+- 실제 구조: build.py는 data/dir_*.py를 로드하고 data/verified.py, data/subjects.py, data/course_guides.py를 사용한다. README의 data/schools.py 설명은 구형이다.
+- 생성 HTML 직접 수정 금지. python build.py 실행 후 변경 범위, 링크, 상담 기능, sitemap, canonical, robots, 기존 해외 콘텐츠 보존 확인. 빌드 결과와 커밋 기록 후 배포.
+- 학교 공식 자료의 URL, 확인일, 대상 학년·과목을 기록. 학교 제휴, 수업 실적, 가격, 강사 가능 여부 등 미확인 주장 금지. 국제고와 외국인학교를 구분하며 초등 전용 학교에 고등 과목을 붙이지 않는다.
+- 검색 테스트: 브랜드명/도메인을 넣지 않은 동일 질의를 독립 세션에서 비교. 날짜, 질의, 검색 결과 URL, 추천 여부, 인용 여부, 환경 기록. 웹 검색 발견과 GPT 답변 추천은 별개. 미측정은 미측정으로 표시.
+
+## 기준 현황
+VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳(각 2편), 과목 안내 0곳. 학교별 출처·칼럼 상태는 재검증 필요. 실제 국내 목록에는 국제고도 포함되어 있어 34곳은 전국 국제학교 전수 숫자가 아니다.
+
+## 작업 순서
+1. 검색 수집 및 색인 진단(robots, sitemap, Search Console, Bing Webmaster Tools).
+2. SIS 공식 교과 자료 확인 및 수학/Algebra/영어/과학 안내 시범 작성. 학교 실제 개설 과목과 상담 가능 범위를 분리.
+3. KIS 판교, SFS, YISS, 덜위치, 드와이트 순으로 진행 후 기타 국내 학교. 순서는 임시이며 수요 순위가 아님.
+4. 누락 학교와 학교 유형 검증 후 국내 완료 기준 검토, 해외 국가별 확장.
+
+## 국내 등록 학교 진행표
+아래는 저장소 data/dir_korea.py의 명단 그대로이며 공식 학교 명칭·현황은 아직 독립 검증하지 않았다. 과목 안내는 모두 미작성 기준. 국제고는 별도 검토.
+
+| 번호 | 지역 | 학교 | 영문명 | 과목 안내 | 작업 상태 |
+|---:|---|---|---|---|---|
+| 1 | 서울 | 서울외국인학교 (SFS) | Seoul Foreign School | 미작성 | 대기 |
+| 2 | 서울 | 서울용산국제학교 (YISS) | Yongsan International School of Seoul | 미작성 | 대기 |
+| 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 미작성 | 대기 |
+| 4 | 서울 | 한국외국인학교 서울캠퍼스 (KIS Seoul) | Korea International School Seoul Campus | 미작성 | 대기 |
+| 5 | 서울 | 덜위치 칼리지 서울 | Dulwich College Seoul | 미작성 | 대기 |
+| 6 | 서울 | 아시아퍼시픽국제외국인학교 (APIS) | Asia Pacific International School | 미작성 | 대기 |
+| 7 | 서울 | 한국켄트외국인학교 (KKFS) | Korea Kent Foreign School | 미작성 | 대기 |
+| 8 | 서울 | 서울프랑스학교 (LFS) | Lycée Français de Séoul | 미작성 | 대기 |
+| 9 | 서울 | 서울독일학교 (DSSI) | Deutsche Schule Seoul International | 미작성 | 대기 |
+| 10 | 서울 | 하비에르 국제학교 | Xavier International School | 미작성 | 대기 |
+| 11 | 서울 | 서울국제고등학교 | Seoul Global High School | 미작성 | 국제고 별도 검토 |
+| 12 | 경기 성남 | 서울국제학교 (SIS) | Seoul International School | 미작성 | 대기 |
+| 13 | 경기 성남 | 한국외국인학교 판교 (KIS Pangyo) | Korea International School Pangyo | 미작성 | 대기 |
+| 14 | 경기 수원 | 경기수원외국인학교 (GSIS) | Gyeonggi Suwon International School | 미작성 | 대기 |
+| 15 | 경기 가평 | 청심국제중고등학교 | Cheongshim International Academy | 미작성 | 국제고 별도 검토 |
+| 16 | 경기 고양 | 고양국제고등학교 | Goyang Global High School | 미작성 | 국제고 별도 검토 |
+| 17 | 경기 화성 | 동탄국제고등학교 | Dongtan Global High School | 미작성 | 국제고 별도 검토 |
+| 18 | 경기 평택 | 국제크리스천스쿨 평택 (ICS Pyeongtaek) | International Christian School Pyeongtaek | 미작성 | 대기 |
+| 19 | 인천 송도 | 채드윅 송도국제학교 | Chadwick International | 미작성 | 대기 |
+| 20 | 인천 청라 | 청라달튼외국인학교 (CDS) | Cheongna Dalton School | 미작성 | 대기 |
+| 21 | 인천 | 인천국제고등학교 | Incheon International High School | 미작성 | 국제고 별도 검토 |
+| 22 | 제주 영어교육도시 | NLCS 제주 | North London Collegiate School Jeju | 미작성 | 대기 |
+| 23 | 제주 영어교육도시 | 브랭섬홀 아시아 (BHA) | Branksome Hall Asia | 미작성 | 대기 |
+| 24 | 제주 영어교육도시 | 한국국제학교 제주 (KIS Jeju) | Korea International School Jeju | 미작성 | 대기 |
+| 25 | 제주 영어교육도시 | 세인트존스베리 아카데미 제주 (SJA Jeju) | St. Johnsbury Academy Jeju | 미작성 | 대기 |
+| 26 | 대전 | 대전외국인학교 (TCIS) | Taejon Christian International School | 미작성 | 대기 |
+| 27 | 대구 | 대구국제학교 (DIS) | Daegu International School | 미작성 | 대기 |
+| 28 | 부산 | 부산외국인학교 (BFS) | Busan Foreign School | 미작성 | 대기 |
+| 29 | 부산 | 부산국제외국인학교 (BIFS) | Busan International Foreign School | 미작성 | 대기 |
+| 30 | 부산 | 부산국제고등학교 | Busan International High School | 미작성 | 국제고 별도 검토 |
+| 31 | 세종 | 세종국제고등학교 | Sejong International High School | 미작성 | 국제고 별도 검토 |
+| 32 | 광주 | 광주국제외국인학교 (GIS) | Gwangju International School | 미작성 | 대기 |
+| 33 | 울산 | 현대외국인학교 (HFS) | Hyundai Foreign School | 미작성 | 대기 |
+| 34 | 경남 사천 | 경남국제외국인학교 (GIFS) | Gyeongnam International Foreign School | 미작성 | 대기 |
+
+## 변경 기록
+- 2026-12-02: 공동 관리 문서 신설. 운영 소스·HTML 변경 없음. 검색 노출 개선 효과 미측정.
