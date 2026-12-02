@@ -34,7 +34,7 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 | 9 | 서울 | 서울독일학교 (DSSI) | Deutsche Schule Seoul International | 미작성 | 대기 |
 | 10 | 서울 | 하비에르 국제학교 | Xavier International School | 미작성 | 대기 |
 | 11 | 서울 | 서울국제고등학교 | Seoul Global High School | 미작성 | 국제고 별도 검토 |
-| 12 | 경기 성남 | 서울국제학교 (SIS) | Seoul International School | 미작성 | 대기 |
+| 12 | 경기 성남 | 서울국제학교 (SIS) | Seoul International School | 초안 커밋 | 빌드·배포 검증 대기 |
 | 13 | 경기 성남 | 한국외국인학교 판교 (KIS Pangyo) | Korea International School Pangyo | 미작성 | 대기 |
 | 14 | 경기 수원 | 경기수원외국인학교 (GSIS) | Gyeonggi Suwon International School | 미작성 | 대기 |
 | 15 | 경기 가평 | 청심국제중고등학교 | Cheongshim International Academy | 미작성 | 국제고 별도 검토 |
@@ -60,3 +60,5 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 
 ## 변경 기록
 - 2026-12-02: 공동 관리 문서 신설. 운영 소스·HTML 변경 없음. 검색 노출 개선 효과 미측정.
+
+- 2026-12-02: SIS 과목 안내 초안 커밋 df07538. 공식 중등 출처: https://www.siskorea.org/our-schools/middle-school/middle-school-academics ; 고등 출처: https://www.siskorea.org/our-schools/high-school/high-school-academics (확인일 동일). Algebra 1 개설 학년 미확인. 웹 검색에서 경쟁 사이트 발견, 자사 운영 SIS URL 및 robots.txt 직접 열기는 도구에서 실패(실제 HTTP 상태 미확인). 독립 GPT 추천 및 색인 미측정. VS Code 빌드와 배포 검증 대기.
