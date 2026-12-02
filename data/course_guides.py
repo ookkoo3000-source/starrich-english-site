@@ -33,8 +33,10 @@ GUIDES = {
                 "학교에서 받은 과제 지시문, 단원명, 시험 범위, 최근 답안 중 가능한 자료를 준비해 주세요. 개인정보가 포함된 부분은 가려도 됩니다. 시험 일정과 수업 목표를 확인한 뒤 상담을 진행합니다."
             ]
         ],
-        "source": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
-        "label": "SIS 공식 고등부 교육과정 (2026-12-02 확인)"
+        "sources": [
+            {"url": "https://www.siskorea.org/our-schools/middle-school/middle-school-academics", "label": "SIS 공식 중등부 교육과정 (2026-12-02 확인)"},
+            {"url": "https://www.siskorea.org/our-schools/high-school/high-school-academics", "label": "SIS 공식 고등부 교육과정 (2026-12-02 확인)"},
+        ],
     },
     "saigon-south-international-school": {
         "title": "호치민 SSIS 수학 과외 · 알지브라 1·2",

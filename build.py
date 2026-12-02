@@ -569,9 +569,14 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
             f"<h3>{esc(question)}</h3><p>{esc(answer)}</p>"
             for question, answer in guide["sections"]
         )
+        guide_sources = guide.get("sources") or [{"url": guide["source"], "label": guide["label"]}]
+        source_links = "".join(
+            f'<p><a href="{esc(gs["url"])}" target="_blank" rel="noopener">{esc(gs["label"])}</a></p>'
+            for gs in guide_sources
+        )
         course_html = (
             f'<section><div class="wrap"><h2>학교 과목과 상담 준비</h2><p>{esc(desc)}</p>'
-            f'{sections}<p><a href="{esc(guide["source"])}">{esc(guide["label"])}</a></p>'
+            f'{sections}{source_links}'
             f'<a class="btn btn-d" href="#contact">학년·과목 상담 신청</a></div></section>'
         )
         if not s["sources"]:
