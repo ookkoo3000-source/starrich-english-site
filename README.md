@@ -4,8 +4,10 @@ tutornet.co.kr의 "학교 먼저 → 과목" 구조를 참고해 만든 새 브�
 (폴더명은 초기 작업명. 브랜드 확정 시 함께 변경)
 
 - `build.py` : index.html + school/<slug>.html + sitemap.xml 생성. 브랜드·도메인·연락처는 상단 상수
-- `data/schools.py` : 학교 목록. 공식 홈페이지에서 확인한 사실 + 출처 URL + 확인일만. curricula로 과목 탭 내용 결정
+- `data/dir_*.py` (dir_korea.py·dir_northeast_asia.py·dir_southeast_asia.py·dir_rest_of_world.py) : 지역별 학교 디렉토리. build.py가 glob으로 전부 불러와 합친다. curricula로 과목 탭 내용 결정
+- `data/verified.py` : 학교별 공식 출처 URL + 확인일(find(name_en, country)로 build.py가 조회)
 - `data/subjects.py` : 과목 4영역(수학·영어·과학·입학 준비) × 교육과정(IB DP·IGCSE·AP·A-Level) 포인트
+- `data/course_guides.py` : 학교별 실제 개설 과목·교육과정 안내(GUIDES)
 - `css/style.css` : 딥그린·크림·브라스 팔레트, 제목 Noto Serif KR
 
 ## 규칙
@@ -13,7 +15,7 @@ tutornet.co.kr의 "학교 먼저 → 과목" 구조를 참고해 만든 새 브�
 - 선생님 수·후기·합격 실적·가격 등 미확인 수치 없음 (히어로 수치는 데이터 개수만)
 - 입학 준비는 공식 전형 기준 "상담"으로만. 합격 보장·내부 기출·제휴 표현 금지
 - 사업자정보 비공개
-- 학교 추가: 공식 홈페이지 확인 → `data/schools.py`에 추가 → `python build.py`
+- 학교 추가: 공식 홈페이지 확인 → 해당 지역 `data/dir_*.py`에 추가, 출처는 `data/verified.py` → `python build.py`
 - 브랜드·도메인 확정 시 `build.py` BRAND / DOMAIN 수정 후 재빌드
 
 ## 명령
