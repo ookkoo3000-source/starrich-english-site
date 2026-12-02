@@ -34,7 +34,7 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 | 9 | 서울 | 서울독일학교 (DSSI) | Deutsche Schule Seoul International | 미작성 | 대기 |
 | 10 | 서울 | 하비에르 국제학교 | Xavier International School | 미작성 | 대기 |
 | 11 | 서울 | 서울국제고등학교 | Seoul Global High School | 미작성 | 국제고 별도 검토 |
-| 12 | 경기 성남 | 서울국제학교 (SIS) | Seoul International School | 초안 커밋 | 빌드·배포 검증 대기 |
+| 12 | 경기 성남 | 서울국제학교 (SIS) | Seoul International School | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 13 | 경기 성남 | 한국외국인학교 판교 (KIS Pangyo) | Korea International School Pangyo | 미작성 | 대기 |
 | 14 | 경기 수원 | 경기수원외국인학교 (GSIS) | Gyeonggi Suwon International School | 미작성 | 대기 |
 | 15 | 경기 가평 | 청심국제중고등학교 | Cheongshim International Academy | 미작성 | 국제고 별도 검토 |
@@ -62,3 +62,5 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 - 2026-12-02: 공동 관리 문서 신설. 운영 소스·HTML 변경 없음. 검색 노출 개선 효과 미측정.
 
 - 2026-12-02: SIS 과목 안내 초안 커밋 df07538. 공식 중등 출처: https://www.siskorea.org/our-schools/middle-school/middle-school-academics ; 고등 출처: https://www.siskorea.org/our-schools/high-school/high-school-academics (확인일 동일). Algebra 1 개설 학년 미확인. 웹 검색에서 경쟁 사이트 발견, 자사 운영 SIS URL 및 robots.txt 직접 열기는 도구에서 실패(실제 HTTP 상태 미확인). 독립 GPT 추천 및 색인 미측정. VS Code 빌드와 배포 검증 대기.
+
+- 2026-12-02: SIS 검증·배포 완료 커밋 84d6f8d(main 병합 f8b6f2f..84d6f8d). GUIDES의 source/label 단일 키를 sources 리스트로 확장해 SIS 페이지에 중등부·고등부 공식 출처를 모두 노출(기존 4개 학교는 레거시 포맷 그대로, 동작 동일, 링크에 target=_blank rel=noopener만 일관 추가). WebFetch는 siskorea.org에서 여전히 403으로 막혀 WebSearch(extended)로 중등부 페이지의 Common Core 서술을 교차 확인(인터튜터 자체 직접 fetch는 실패, HTTP 상태는 운영 사이트 curl로만 확인). 빌드 후 변경 파일은 build.py·course_guides.py·index.html(SIS 링크 추가)·SIS/SSIS/BISS 푸시/UNIS 하노이/FIS 5개 school 페이지뿐 — 칼럼 130편·해외 학교·상담폼 변경 없음. 기존 AP 전용 학교(SIS·SSIS·FIS) 페이지에 사이트 공통 템플릿의 IB 전용 문구("내부평가(IA)", "HL/SL" 예시, placeholder의 "IB Math AA HL")가 그대로 노출되는 것을 확인 — 이번 PR이 만든 문제가 아니라 build.py의 전학교 공통 템플릿(교육과정 무관하게 동일 문구)이며, 다른 학교 범위를 건드리지 않기 위해 이번 회차에서는 수정하지 않음(다음 회차 별도 검토 필요). 운영 배포 확인: https://starrichenglish.co.kr/school/seoul-international-school.html 200, canonical 정상, sitemap.xml 200(901 URL, SIS 포함), robots.txt 200.
