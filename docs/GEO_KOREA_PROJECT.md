@@ -23,7 +23,7 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 
 | 번호 | 지역 | 학교 | 영문명 | 과목 안내 | 작업 상태 |
 |---:|---|---|---|---|---|
-| 1 | 서울 | 서울외국인학교 (SFS) | Seoul Foreign School | 초안 커밋 | 빌드·배포 검증 대기 |
+| 1 | 서울 | 서울외국인학교 (SFS) | Seoul Foreign School | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 2 | 서울 | 서울용산국제학교 (YISS) | Yongsan International School of Seoul | 미작성 | 대기 |
 | 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 미작성 | 대기 |
 | 4 | 서울 | 한국외국인학교 서울캠퍼스 (KIS Seoul) | Korea International School Seoul Campus | 미작성 | 대기 |
@@ -70,3 +70,5 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 - 2026-12-02: KIS 판교 검증·배포 완료 커밋 06dcf7a 그대로 main 병합(fast-forward, build.py 수정 없이 PR #2에서 추가한 sources 리스트 포맷을 그대로 사용). WebFetch는 kis.or.kr에서도 403으로 막혀 WebSearch(extended)로 교차 확인: 중등부 핵심 교과(English language arts·math·science·social studies) 일치, Applied Learning은 kis.or.kr/academics/applied-learning 전용 페이지로 확인된 학교 전체의 실제 교육 특징(design thinking 기반 프로젝트 학습)임을 확인. isi.go.kr 정부 등록 페이지는 WebFetch로 직접 열려 한국외국인학교(판교)/Korea International School - Pangyo로 일치 확인(200). 빌드 후 변경 파일은 index.html(링크 추가)·school/korea-international-school-pangyo.html뿐 — 칼럼 130편·해외 학교·상담폼·다른 school 페이지 변경 없음. 운영 배포 확인: https://starrichenglish.co.kr/school/korea-international-school-pangyo.html 200, canonical 정상, sitemap.xml 200(이미 등록된 학교 페이지라 URL 수는 901 그대로, 과목 안내만 추가), robots.txt 200.
 
 - 2026-12-02: SFS 과목 안내 초안 1d915c2. 공식 출처: https://www.seoulforeign.org/academics/high-school/myp ; https://www.seoulforeign.org/academics/high-school/ibdp ; https://www.seoulforeign.org/academics/british-school . DP AA/AI와 영어·과학 SL/HL 확인. British School Years 1~6과 IB 구분. Algebra 1·2 독립 개설 미확인. 일반 웹 검색에서 쌤들·IB아이비·글로벌스카이 등 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. 공통 템플릿 수정은 별도 작업으로 유지.
+
+- 2026-12-02: SFS 검증·배포 완료 커밋 06f41b1 그대로 main 병합(fast-forward, build.py 수정 없음). WebFetch는 seoulforeign.org에서도 403으로 막혀 WebSearch(extended)로 교차 확인 — Math AA/AI 각 SL·HL, Group 4 과학(Biology·Chemistry·Physics 각 SL·HL)은 학교 자체 IBDP 페이지 캐시 텍스트로 직접 확인. 영어 A Literature/Language and Literature 제공은 IBO 공식 학교 등록 페이지(ibo.org/school/000166)로 교차 확인(SL/HL은 IB 전 과목 공통 구조라 별도 확인 불요). British School Years 1~6의 English/Math=English National Curriculum, 기타(과학 등)=International Primary Curriculum 서술은 학교 자체 페이지 캐시 텍스트로 확인. 빌드 후 변경 파일은 index.html(SFS 링크 추가, 기존 SIS·KIS 판교 링크 보존)·school/seoul-foreign-school.html뿐 — 칼럼 130편·해외 학교·다른 school 페이지·상담폼 변경 없음. 운영 배포 확인: https://starrichenglish.co.kr/school/seoul-foreign-school.html 200, canonical 정상, sitemap.xml 200(이미 등록된 학교 페이지라 URL 수는 901 그대로), robots.txt 200.
