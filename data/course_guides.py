@@ -1,5 +1,57 @@
 """학교 공식 과목 안내와 학부모 상담에서 확인할 내용."""
 GUIDES = {
+    "dulwich-college-seoul": {
+        "title": "덜위치 칼리지 서울 수학과외 · IGCSE · IB 영어과외 · 과학과외",
+        "intro": "덜위치칼리지서울영국학교(Dulwich College Seoul, DCSL) 학생의 1:1 화상과외 상담 안내입니다. 영국식 Year별 수학·영어·과학부터 IGCSE와 IB DP까지 현재 과목명과 평가 범위를 확인해 상담합니다.",
+        "sections": [
+            [
+                "덜위치 서울 중등 수학과외 · Year 7~9",
+                "Senior School의 초기 학년에서 수학을 공부하는 학생은 최근 단원과 답안을 알려주세요. 비례, 방정식, 함수 그래프는 일반적인 상담 예시이며 학교의 특정 학년 진도를 뜻하지 않습니다. 영어 문제 해석과 계산·개념 이해를 구분합니다."
+            ],
+            [
+                "덜위치 알지브라 과외 · Algebra와 Geometry",
+                "영국식 수학에서 대수와 기하 개념을 공부할 때 식의 변형, 그래프, 도형의 근거 설명 등을 상담할 수 있습니다. 미국식 Algebra 1·2가 독립 과목으로 개설된다는 의미는 아닙니다. 실제 교재와 과목명을 기준으로 상담합니다."
+            ],
+            [
+                "덜위치 IGCSE 수학과외 · Additional Mathematics",
+                "학교는 IGCSE 과정을 운영하며 2025년 공식 성적 발표에서 Additional Mathematics를 확인할 수 있습니다. 현재 수강 과목, 시험기관과 syllabus 코드, 최근 답안을 알려주세요. 시험기관별 문제 형식과 평가 범위는 학생 자료로 확인합니다."
+            ],
+            [
+                "덜위치 IB 수학과외 · Year 12~13",
+                "학교 공식 IB 안내는 HL·SL 선택과 내부·외부 평가를 설명합니다. HL Mathematics 및 HL Physics 진입에는 IGCSE Mathematics A 성적이 요구된다고 안내하며 개별 상황에 대한 검토도 명시합니다. Math AA 또는 AI, HL 또는 SL 여부는 현재 과목표에서 확인해 주세요. 세부 조합의 최신 개설 여부는 별도 확인이 필요합니다."
+            ],
+            [
+                "덜위치 영어과외 · IGCSE English와 IB 에세이",
+                "학교의 2026년 IGCSE 결과 안내에는 English First Language가 포함됩니다. 문학 분석이나 영어 에세이 상담 시 작품명, 과제 질문, 평가 기준, 초안을 준비해 주세요. 학생 스스로 주장과 근거를 연결하도록 돕는 학습 방향을 상담합니다."
+            ],
+            [
+                "덜위치 과학과외 · IGCSE Science와 IB 과학",
+                "IB Physics HL 진입 조건은 학교 공식 IB 안내에서 확인됩니다. Biology, Chemistry, Physics 등은 실제 수강 여부를 확인한 뒤 상담합니다. 실험 결과 해석, 과학 용어, 그래프 설명은 일반적인 학습 예시입니다."
+            ],
+            [
+                "IGCSE에서 IB로 넘어갈 때 및 영어 수업 상담",
+                "현재 Year, 과목명, 평가 범위와 희망 수업 언어를 알려주세요. IB IA·EE는 학생의 독립적인 연구와 작성 능력을 기르는 방향으로 상담하며 대필은 하지 않습니다. 교사 배정 가능 여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+            ]
+        ],
+        "sources": [
+            {
+                "url": "https://seoul.dulwich.org/learning/core-curriculum/senior-school",
+                "label": "덜위치 서울 Senior School 공식 안내 (2026-12-02 확인)"
+            },
+            {
+                "url": "https://seoul.dulwich.org/learning/core-curriculum/international-baccalaureate",
+                "label": "덜위치 서울 IB 공식 안내 및 진입 조건 (2026-12-02 확인)"
+            },
+            {
+                "url": "https://seoul.dulwich.org/dulwich-life/igcse-results-2025",
+                "label": "학교 공식 2025 IGCSE 과목 결과 (2026-12-02 확인)"
+            },
+            {
+                "url": "https://seoul.dulwich.org/dulwich-life/2026-igcse-results",
+                "label": "학교 공식 2026 IGCSE 과목 결과 (2026-12-02 확인)"
+            }
+        ]
+    },
     "yongsan-international-school-of-seoul": {
         "title": "서울용산국제학교(YISS) 수학과외 · 알지브라 · 영어과외 · 과학과외",
         "intro": "서울 용산국제학교(Yongsan International School of Seoul, YISS) 학생을 위한 미국식 교육과정 1:1 화상과외 상담 안내입니다. 중등 수학·Language Arts·Science와 고등 AP 학습은 현재 과목명, 학년, 평가 범위를 확인해 상담합니다.",
