@@ -1,5 +1,41 @@
 """학교 공식 과목 안내와 학부모 상담에서 확인할 내용."""
 GUIDES = {
+    "seoul-international-school": {
+        "title": "서울국제학교(SIS) 수학과외 · 알지브라 · 영어과외 · 과학과외",
+        "intro": "성남 서울국제학교(Seoul International School, SIS) 학생의 Grade 6~12 수학·영어·과학 1:1 화상과외 상담 안내입니다. 중등 Math와 Language Arts부터 고등 Geometry, Algebra II, AP 과목까지 현재 시간표와 과제에 맞춰 수업 가능 여부를 확인합니다.",
+        "sections": [
+            [
+                "SIS 중학교 수학과외 (Grade 6~8)",
+                "학교 중등부 수학은 Common Core 기준을 활용합니다. 분수, 비례, 방정식, 그래프 등은 상담할 수 있는 일반적인 수학 주제입니다. 최근 과제와 학생 풀이를 통해 계산, 개념, 영어 문제 해석 중 어디에서 어려움을 겪는지 확인합니다."
+            ],
+            [
+                "SIS 알지브라 과외 · Algebra 1과 Algebra 2",
+                "공식 고등부 과목표에는 Grade 9 Geometry와 Grade 10 Algebra II가 안내되어 있습니다. Algebra 1이라는 이름으로 상담하는 경우 현재 시간표나 교재를 먼저 확인합니다. Algebra 1의 별도 개설 학년은 이번 공개 자료에서 확인하지 않았습니다. 방정식, 함수, 그래프 등 현재 학습 주제를 중심으로 상담합니다."
+            ],
+            [
+                "SIS 고등 수학과외 · Geometry와 AP 수학",
+                "공식 안내에는 Grade 11 Pre-Calculus와 College Algebra & Trigonometry, 상급 학년의 AP Calculus 및 AP Statistics 등이 나옵니다. 도형 증명, 함수 해석, 통계 문제 등 학생이 제출한 답안을 기준으로 필요한 개념과 풀이 설명을 구분합니다."
+            ],
+            [
+                "SIS 영어과외 · Language Arts와 영어 에세이",
+                "중등 Language Arts와 고등 English 9~12, AP Language 및 AP Literature 과정에 맞춰 상담할 수 있습니다. 문학 분석 에세이가 어렵다면 작품명, 과제 질문, 평가 기준, 초안을 준비해 주세요. 주장과 근거의 연결, 인용 설명, 문장 구성 등 학생 스스로 작성하는 능력을 기르는 방향으로 상담합니다."
+            ],
+            [
+                "SIS 과학과외 · Biology, Chemistry, Physics",
+                "고등부 공식 안내에는 Grade 9 Biology & Ecology와 이후 Chemistry & Physics, AP 과학 선택 과목이 나옵니다. 과학 용어의 이해, 그래프 해석, 실험 결과 설명 중 도움이 필요한 부분을 확인합니다. 중등 과학은 현재 단원과 학교 활동지 기준으로 상담합니다."
+            ],
+            [
+                "영어로 수학·과학 수업이 필요한 경우",
+                "영어 문제 해석과 한국어 개념 설명이 필요한지, 영어 중심 수업이 필요한지 알려주세요. 학생의 학년, 과목명, 희망 언어, 가능 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+            ],
+            [
+                "교재가 없거나 시험을 앞두고 있다면",
+                "학교에서 받은 과제 지시문, 단원명, 시험 범위, 최근 답안 중 가능한 자료를 준비해 주세요. 개인정보가 포함된 부분은 가려도 됩니다. 시험 일정과 수업 목표를 확인한 뒤 상담을 진행합니다."
+            ]
+        ],
+        "source": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+        "label": "SIS 공식 고등부 교육과정 (2026-12-02 확인)"
+    },
     "saigon-south-international-school": {
         "title": "호치민 SSIS 수학 과외 · 알지브라 1·2",
         "intro": "사이공 사우스 국제학교에서 미국수학을 듣는 학생은 시간표의 Algebra 1 또는 Algebra 2 과목명으로 상담을 신청할 수 있습니다.",
