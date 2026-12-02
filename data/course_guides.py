@@ -1,5 +1,53 @@
 """학교 공식 과목 안내와 학부모 상담에서 확인할 내용."""
 GUIDES = {
+    "seoul-foreign-school": {
+        "title": "서울외국인학교(SFS) 수학과외 · IB 영어과외 · 과학과외",
+        "intro": "서울 서대문구 서울외국인학교(Seoul Foreign School, SFS) 학생의 1:1 화상과외 상담 안내입니다. IB MYP 수학·영어·과학과 Grade 11~12 IB DP Math AA·AI, 영어 문학 및 과학 과목은 현재 수강 과목과 수준을 확인해 상담합니다.",
+        "sections": [
+            [
+                "SFS 중등 수학과외 · MYP Mathematics",
+                "학교의 MYP 안내에 수학이 포함됩니다. 예를 들어 방정식이나 함수 문제의 답은 구했지만 풀이 설명이 어렵다면 과제 지시문과 학생 답안을 함께 살펴봅니다. 실제 평가 기준과 단원은 담당 교사의 자료를 확인합니다."
+            ],
+            [
+                "SFS 알지브라 과외 · Algebra와 Geometry 기초",
+                "알지브라와 기하 개념이 어려운 학생은 현재 수학 단원과 문제를 알려주세요. 일차방정식, 함수 그래프, 도형의 성질은 일반적인 상담 예시입니다. SFS가 미국식 Algebra 1·2를 독립 과목으로 개설한다는 뜻은 아닙니다."
+            ],
+            [
+                "SFS IB 수학과외 · Math AA HL/SL 및 AI HL/SL",
+                "학교의 Grade 11~12 DP 공식 안내에는 Mathematics: Analysis and Approaches와 Applications and Interpretation이 각각 SL과 HL로 제시됩니다. 현재 과목명과 수준, 계산기 사용 조건, 시험 범위를 알려주시면 개념과 문제 해결 중 필요한 부분을 확인합니다."
+            ],
+            [
+                "SFS 영어과외 · English A와 문학 에세이",
+                "MYP에는 Language & Literature가 있고 DP에는 English Language and Literature 및 English Literature의 SL·HL 과정이 안내됩니다. 작품명, 과제 질문, 평가 기준, 학생 초안으로 논지와 근거 연결을 점검하는 상담을 진행합니다."
+            ],
+            [
+                "SFS 과학과외 · IB Biology, Chemistry, Physics",
+                "학교 DP 안내에는 생물·화학·물리가 각각 SL과 HL로 제시됩니다. 중등 Science 또는 DP 과학 상담 시 개념 문제, 실험 데이터, 그래프 해석 등 필요한 학습 목표를 확인합니다."
+            ],
+            [
+                "SFS British School 초등 수학·영어·과학",
+                "학교는 British School의 Years 1~6에서 영어와 수학에 English National Curriculum, 과학 등에 International Primary Curriculum을 활용한다고 안내합니다. 학생의 Year와 최근 학습 자료를 알려주세요. 영국식 초등 과정과 IB 과정을 혼동하지 않도록 상담합니다."
+            ],
+            [
+                "IB IA·EE 및 영어 수업 상담",
+                "DP 과제의 연구 질문이나 평가 기준을 이해하고 학생 스스로 자료를 분석하도록 돕는 방향으로 상담합니다. 과제 대필은 하지 않습니다. 영어 중심 수업 또는 한국어 보충 설명은 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+            ]
+        ],
+        "sources": [
+            {
+                "url": "https://www.seoulforeign.org/academics/high-school/myp",
+                "label": "SFS 공식 MYP 안내 (2026-12-02 확인)"
+            },
+            {
+                "url": "https://www.seoulforeign.org/academics/high-school/ibdp",
+                "label": "SFS 공식 DP 과목 안내 (2026-12-02 확인)"
+            },
+            {
+                "url": "https://www.seoulforeign.org/academics/british-school",
+                "label": "SFS 공식 British School 안내 (2026-12-02 확인)"
+            }
+        ]
+    },
     "korea-international-school-pangyo": {
         "title": "한국외국인학교 KIS 판교 수학과외 · 알지브라 · 영어과외 · 과학과외",
         "intro": "성남 한국외국인학교 판교(Korea International School, KIS Pangyo) 학생의 미국식 교육과정에 맞춘 1:1 화상과외 상담 안내입니다. 중등 수학·영어·과학부터 알지브라, 지오메트리, AP 과목까지 현재 수강 과목과 학습 목표를 확인합니다.",
