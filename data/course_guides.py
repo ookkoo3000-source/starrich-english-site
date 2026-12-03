@@ -10,27 +10,27 @@ GUIDES = {
             ],
             [
                 "채드윅 MYP 수학과외 · Grade 6~10",
-                "Middle School은 Grade 6~8이며 Upper School의 Grade 9~10도 MYP에 해당합니다. 학교는 수학 개념의 실제 적용과 논리적 설명을 강조합니다. 예를 들어 비례 관계를 식으로 나타낸 뒤 왜 그 식이 적절한지 설명하는 활동을 상담할 수 있습니다. 실제 평가 기준은 학교 자료를 확인합니다."
+                "Middle School은 Grade 6~8이며 Upper School의 Grade 9~10도 MYP에 해당합니다. 학교는 수학 개념의 실제 적용과 논리적 설명을 강조합니다. 예를 들어 비례 관계를 식으로 나타낸 뒤 왜 그 식이 적절한지 설명하는 활동을 상담할 수 있습니다. 실제 평가 기준은 학교 자료를 확인합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)의 과목표에는 Grade 9~10 수학이 Math 9, 10과 Math Extended 9, 10 두 경로로 나뉘고, Standard 경로는 Common Core 표준, Extended 경로는 Accelerated Common Core를 기반으로 한다고 적혀 있습니다."
             ],
             [
                 "채드윅 알지브라 과외 · Algebra와 Geometry",
-                "방정식, 함수 그래프, 도형의 성질 등 대수와 기하 개념은 일반적인 수학 상담 주제입니다. 미국식 Algebra 1·2가 현재 독립 과목으로 개설되어 있다는 뜻은 아닙니다. 학생의 시간표와 교재에서 현재 과목명을 확인합니다."
+                "방정식, 함수 그래프, 도형의 성질 등 대수와 기하 개념은 일반적인 수학 상담 주제입니다. 미국식 Algebra 1·2가 현재 독립 과목으로 개설되어 있다는 뜻은 아닙니다. 학생의 시간표와 교재에서 현재 과목명을 확인합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)는 "MYP Math curriculum integrates Algebra I & II, Geometry, and Trigonometry"라고 밝혀, 알지브라·지오메트리·삼각법이 별도 과목이 아니라 Grade 9~10 MYP 수학 안에 통합되어 있음을 확인했습니다."
             ],
             [
                 "채드윅 IB 수학과외 · Math AA·AI 상담",
-                "Grade 11~12에는 Chadwick Diploma와 IB DP라는 두 졸업 경로가 있고 두 경로 모두 수학을 학습합니다. Math AA·AI 또는 HL·SL 과목 상담은 실제 수강 과목에 따라 진행합니다. 최신 세부 개설 조합은 학교의 과목표를 확인해야 합니다."
+                "Grade 11~12에는 Chadwick Diploma와 IB DP라는 두 졸업 경로가 있고 두 경로 모두 수학을 학습합니다. Math AA·AI 또는 HL·SL 과목 상담은 실제 수강 과목에 따라 진행합니다. 최신 세부 개설 조합은 학교의 과목표를 확인해야 합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)의 Class of 2025 과목표에는 Math Analysis & Approaches SL/HL, Math Applications & Interpretations SL/HL과 비IB 과목인 CI Math가 있고, IB 디플로마 학생의 HL은 최대 3과목으로 제한된다고 적혀 있습니다."
             ],
             [
                 "채드윅 영어과외 · 문학 분석과 영어 에세이",
-                "학교의 MYP 안내에는 Language and Literature와 Language Acquisition이 구분되어 있습니다. 고등부에는 별도의 Chadwick 영어 과목도 안내됩니다. 작품 분석과 영어 표현 중 필요한 부분을 구분하고 과제 질문, 학생 초안, 평가 기준으로 상담합니다."
+                "학교의 MYP 안내에는 Language and Literature와 Language Acquisition이 구분되어 있습니다. 고등부에는 별도의 Chadwick 영어 과목도 안내됩니다. 작품 분석과 영어 표현 중 필요한 부분을 구분하고 과제 질문, 학생 초안, 평가 기준으로 상담합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인) 과목표 기준 영어는 Grade 9~10의 English Acquisition과 English Language & Literature, DP의 English Language & Literature SL/HL과 English Literature SL/HL, 비IB 과목인 CI English Language Acquisition I/II와 CI English Literature I/II로 나뉩니다."
             ],
             [
                 "채드윅 과학과외 · MYP Science와 IB 과학",
-                "공식 Upper School 교육과정에는 MYP 과학 주제로 원자 구조와 결합, 세포, 힘, 파동 등이 소개됩니다. 실험 결과나 그래프를 설명하기 어려운 학생은 해당 단원과 활동지를 준비해 주세요. 고등부는 Chadwick 자체 과학 과목도 있으므로 IB 과학과 구분하여 상담합니다. Biology·Chemistry·Physics 등의 최신 세부 개설 및 수준은 실제 과목표로 확인합니다."
+                "공식 Upper School 교육과정에는 MYP 과학 주제로 원자 구조와 결합, 세포, 힘, 파동 등이 소개됩니다. 실험 결과나 그래프를 설명하기 어려운 학생은 해당 단원과 활동지를 준비해 주세요. 고등부는 Chadwick 자체 과학 과목도 있으므로 IB 과학과 구분하여 상담합니다. Biology·Chemistry·Physics 등의 최신 세부 개설 및 수준은 실제 과목표로 확인합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인) 기준 Grade 9~10 과학은 Biology·Chemistry·Physics를 통합한 Science 9, 10(매년 실험 과목)이고, DP 과학은 Biology, Chemistry, Physics, Design Technology, Environmental Systems and Societies 각 SL/HL, 비IB 과목으로 CI Science가 있습니다."
             ],
             [
                 "Grade 10 이후 진로와 IA·EE 학습 상담",
-                "학교는 Grade 10 말 이전에 졸업 경로를 선택하는 것을 권장하며 IB DP의 EE와 Chadwick Diploma의 Senior Project를 구분합니다. 현재 졸업 경로, 과목명, 연구 과제 기준을 확인해 학생이 스스로 자료를 분석하고 작성하도록 돕는 학습 상담을 진행합니다. 과제 대필은 하지 않습니다. 희망 수업 언어와 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+                "학교는 Grade 10 말 이전에 졸업 경로를 선택하는 것을 권장하며 IB DP의 EE와 Chadwick Diploma의 Senior Project를 구분합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)에는 Grade 11~12 학생이 IB 디플로마, IB Career-related Programme(IBCP), 또는 IB 과목과 비IB 과목 조합 중에서 선택하고 모두 미국 고교 졸업장으로 이어진다고 적혀 있으며, 과목표에 IBCP 핵심 과목인 Personal & Professional Skills가 포함되어 있어 IBCP는 인가에 그치지 않고 실제 운영 중인 경로로 보입니다(이수 인원은 비공개). 현재 졸업 경로, 과목명, 연구 과제 기준을 확인해 학생이 스스로 자료를 분석하고 작성하도록 돕는 학습 상담을 진행합니다. 과제 대필은 하지 않습니다. 희망 수업 언어와 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
             ]
         ],
         "sources": [
@@ -49,6 +49,10 @@ GUIDES = {
             {
                 "url": "https://www.chadwickinternational.org/",
                 "label": "채드윅 공식 학교 홈페이지 · 학년 구분 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://resources.finalsite.net/images/v1757997476/chadwickis/geiekqkvaga3b9d1muff/2025-2026CollegeCounselingProfile.pdf",
+                "label": "채드윅 공식 2025–2026 College Counseling Profile · Class of 2025 과목표, MYP 수학·과학 편성, 졸업 경로 (2026-12-03 확인)"
             }
         ]
     },
