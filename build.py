@@ -763,7 +763,8 @@ def build_sitemap(schools, countries, city_pages, posts):
     urls += [f"{DOMAIN}/school/{s['slug']}.html" for s in schools]
     urls += [f"{DOMAIN}/column.html"] + [f"{DOMAIN}/column/{p['slug']}.html" for p in posts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += "".join(f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    # lastmod is optional; omit until reliable per-page significant-change dates exist.
+    xml += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", xml)
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
     return len(urls)
