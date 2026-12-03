@@ -1,5 +1,45 @@
 """학교 공식 과목 안내와 학부모 상담에서 확인할 내용."""
 GUIDES = {
+    "cheongna-dalton-school": {
+        "title": "청라달튼외국인학교(CDS) 수학과외 · 알지브라 · AP 영어·과학과외",
+        "intro": "인천 청라달튼외국인학교(Cheongna Dalton School, CDS) 학생을 위한 1:1 화상과외 상담 안내입니다. 2026–27 공식 고등부 과목표의 알지브라, 지오메트리, AP 수학·영어·과학에 맞춰 현재 과목과 학습 목표를 확인합니다.",
+        "sections": [
+            [
+                "CDS 중등 수학과외 · Algebra 1 준비",
+                "2026–27 고등부 과목 안내서는 Geometry의 선수 과목으로 Algebra I(M2040)을 명시합니다. 중등부의 정확한 배정 학년은 이번 자료로 확인하지 못했습니다. 현재 단원과 답안을 확인해 방정식, 함수, 영어 문제 해석 등 필요한 학습을 상담합니다."
+            ],
+            [
+                "청라달튼 알지브라 2 과외와 Geometry",
+                "공식 과목표 17쪽에서 Geometry는 Grade 9, Algebra II는 Grade 9~10 권장으로 안내됩니다. Algebra II의 선수 과목은 Geometry입니다. 함수의 그래프나 도형 증명에서 어려운 부분을 최근 답안으로 확인합니다. 권장 학년은 학생별 배정과 다를 수 있습니다."
+            ],
+            [
+                "CDS 고등 수학과외 · Pre-Calculus와 AP Calculus",
+                "과목표 17~19쪽에 Pre-Calculus, AP Calculus AB·BC, AP Statistics, Data Science가 안내됩니다. Pre-Calculus는 Algebra II를 선수 과목으로 하며 AP Calculus는 Pre-Calculus와 성적 조건을 요구합니다. AP Statistics는 Algebra II 및 성적 조건을 확인해야 합니다. 상담 시 현재 과목과 학교의 진입 요건을 알려주세요."
+            ],
+            [
+                "청라달튼 영어과외 · Literature and Composition",
+                "과목표 15~16쪽에는 Literature and Composition I~IV와 AP English Language 및 AP English Literature가 안내됩니다. 문학 분석, 논증 글쓰기, 비문학 수사 분석 중 필요한 부분을 구분하고 학생의 초안과 평가 기준을 바탕으로 상담합니다."
+            ],
+            [
+                "CDS 과학과외 · Biology, Chemistry, Physics 및 AP",
+                "공식 과목표의 과목 계획과 과학 설명에는 생물, 화학, 물리 및 AP Biology, AP Chemistry, AP Physics C: Mechanics가 포함됩니다. 실제 수강 과목과 선수 과목, 실험 활동지 또는 평가 범위를 확인해 개념과 자료 해석을 상담합니다."
+            ],
+            [
+                "Grade 9~12 과목 선택과 시험 대비",
+                "공식 과목 안내서에는 고등부 졸업 요건으로 영어 4학점, 수학 및 과학 각각 3학점이 제시됩니다. 과목 선택은 선수 과목과 학교 상담 기준을 따릅니다. 과외 상담에서는 학생의 현재 과목과 다음 평가를 중심으로 필요한 학습을 확인합니다."
+            ],
+            [
+                "영어로 수학·과학 수업 또는 교재 없는 경우",
+                "현재 학년, 시간표 과목명, 희망 언어와 가능 시간을 알려주세요. 교재가 없으면 과제 지시문이나 최근 답안으로 상담할 수 있습니다. 교사 배정 가능 여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+            ]
+        ],
+        "sources": [
+            {
+                "url": "https://www.daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+                "label": "CDS 공식 2026–27 고등부 과목 안내서 pp.6–8, 15–23 (2026-12-03 확인)"
+            }
+        ]
+    },
     "chadwick-international": {
         "title": "채드윅 송도국제학교 수학과외 · 알지브라 · IB 영어·과학과외",
         "intro": "인천 송도 채드윅국제학교(Chadwick International) 학생을 위한 1:1 화상과외 상담 안내입니다. PYP 초등, MYP 중등·고등, Grade 11~12의 Chadwick Diploma 및 IB DP 경로에 따라 현재 과목과 평가 범위를 확인합니다.",
