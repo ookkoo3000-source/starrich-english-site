@@ -14,7 +14,7 @@ GUIDES = {
             ],
             [
                 "채드윅 알지브라 과외 · Algebra와 Geometry",
-                "방정식, 함수 그래프, 도형의 성질 등 대수와 기하 개념은 일반적인 수학 상담 주제입니다. 미국식 Algebra 1·2가 현재 독립 과목으로 개설되어 있다는 뜻은 아닙니다. 학생의 시간표와 교재에서 현재 과목명을 확인합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)는 "MYP Math curriculum integrates Algebra I & II, Geometry, and Trigonometry"라고 밝혀, 알지브라·지오메트리·삼각법이 별도 과목이 아니라 Grade 9~10 MYP 수학 안에 통합되어 있음을 확인했습니다."
+                "방정식, 함수 그래프, 도형의 성질 등 대수와 기하 개념은 일반적인 수학 상담 주제입니다. 미국식 Algebra 1·2가 현재 독립 과목으로 개설되어 있다는 뜻은 아닙니다. 학생의 시간표와 교재에서 현재 과목명을 확인합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)는 'MYP Math curriculum integrates Algebra I & II, Geometry, and Trigonometry'라고 밝혀, 알지브라·지오메트리·삼각법이 별도 과목이 아니라 Grade 9~10 MYP 수학 안에 통합되어 있음을 확인했습니다."
             ],
             [
                 "채드윅 IB 수학과외 · Math AA·AI 상담",
