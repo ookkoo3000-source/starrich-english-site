@@ -69,5 +69,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-03 | ChatGPT → Claude Code 검증 | accf934, da65441, ddeacd0 | 평택 ICSP 과목 안내(PR #11) 병합·검증·배포. 중등 Math Foundations/Pre-Algebra/Algebra 1(색인 발췌)·isi.go.kr 등록명 확인, 2021–22 Course Catalog로 과목 순서·선수 조건·25학점 확인(당시 기준 명시), 출처 1개 추가. 과목 안내 총 14곳. 국내 10곳 완료 |
 | 2026-12-03 | Claude Code | b76de83 | GEO 2단계 진단 보고서 docs/GEO_DIAGNOSIS_2026-12-03.md 작성(진단만). P1: posts/·data/·tools/·docs/ 공개 서빙 차단, Bing Webmaster 등록, GSC 확인. P2: 구조화 데이터, sitemap lastmod, AP 학교 IB 문구 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | a956755, b1c7bc9 | PR #12 `_config.yml` Jekyll exclude(posts/·data/·tools/·docs/·build.py·README.md) 병합·배포. 배포 후 원고 140개·소스·문서 전부 404, sitemap 911 URL 전부 200, 학교 542·칼럼 140·과목 안내 14 유지, 저장소 파일 보존 |
+| 2026-12-03 | ChatGPT → Claude Code 검증 | 60e9e6e, b111d02, __HASH__ | PR #13 sitemap lastmod 제거(build.py 2줄) 병합·재빌드·배포. URL 911 목록·순서 동일, lastmod 0, 재빌드 바이트 동일, 다른 HTML·robots 변경 없음, 운영 sitemap 200 |
 
-다음 단계: GEO 진단 보고서의 P1(Bing Webmaster·GSC 확인)·P2(구조화 데이터, sitemap lastmod, AP 학교 IB 문구) 수정 PR을 ChatGPT가 순차 생성. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: GEO 진단 보고서의 P1(Bing Webmaster·GSC 확인)·P2(구조화 데이터, AP 학교 IB 문구) 수정 PR을 ChatGPT가 순차 생성. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
