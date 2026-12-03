@@ -46,4 +46,4 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 |---|---|---|---|
 | 2026-11-30 | Claude Code | 7a1d430 | 학교별 과목 안내(course_guides) 패치 적용, SSIS 교육과정 ap+ibdp |
 | 2026-12-02 | Claude Code | 7f067de | 칼럼 10편(2차 주제) 발행, 총 130편 |
-| 2026-12-03 | Claude Code | (아래) | 관리 문서 신설, 칼럼 10편(2차 주제) 발행, 총 140편 |
+| 2026-12-03 | Claude Code | 5fae124 | 관리 문서 신설, 칼럼 10편(2차 주제) 발행, 총 140편 |
