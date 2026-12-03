@@ -6,27 +6,27 @@ GUIDES = {
         "sections": [
             [
                 "CDS 중등 수학과외 · Algebra 1 준비",
-                "2026–27 고등부 과목 안내서는 Geometry의 선수 과목으로 Algebra I(M2040)을 명시합니다. 중등부의 정확한 배정 학년은 이번 자료로 확인하지 못했습니다. 현재 단원과 답안을 확인해 방정식, 함수, 영어 문제 해석 등 필요한 학습을 상담합니다."
+                "2026–27 고등부 과목 안내서는 Geometry의 선수 과목으로 Algebra I(M2040)을 명시합니다. 중등부의 정확한 배정 학년은 이번 자료로 확인하지 못했습니다. 현재 단원과 답안을 확인해 방정식, 함수, 영어 문제 해석 등 필요한 학습을 상담합니다. 학교 중등부 교육과정 안내(2026-12-03 확인)에는 수학이 Grade 6 → Pre-Algebra → Algebra I → Geometry → Algebra 2 순서로 소개되어 있을 뿐 Pre-Algebra와 Algebra I의 학년은 적혀 있지 않습니다. 2025–26 과목 안내서에서 Geometry 권장 학년이 Grade 8~9였으므로 Algebra I을 중학교에서 마치는 경로가 있다는 점까지만 확인됩니다."
             ],
             [
                 "청라달튼 알지브라 2 과외와 Geometry",
-                "공식 과목표 17쪽에서 Geometry는 Grade 9, Algebra II는 Grade 9~10 권장으로 안내됩니다. Algebra II의 선수 과목은 Geometry입니다. 함수의 그래프나 도형 증명에서 어려운 부분을 최근 답안으로 확인합니다. 권장 학년은 학생별 배정과 다를 수 있습니다."
+                "공식 과목표 17쪽에서 Geometry는 Grade 9, Algebra II는 Grade 9~10 권장으로 안내됩니다. Algebra II의 선수 과목은 Geometry입니다. 함수의 그래프나 도형 증명에서 어려운 부분을 최근 답안으로 확인합니다. 권장 학년은 학생별 배정과 다를 수 있습니다. 2026–27 과목 안내서(2026-12-03 확인) 원문 기준 Geometry(H2010)는 권장 Grade 9·선수 Algebra I(M2040), Algebra II(H2020)는 권장 Grade 9~10·선수 Geometry입니다."
             ],
             [
                 "CDS 고등 수학과외 · Pre-Calculus와 AP Calculus",
-                "과목표 17~19쪽에 Pre-Calculus, AP Calculus AB·BC, AP Statistics, Data Science가 안내됩니다. Pre-Calculus는 Algebra II를 선수 과목으로 하며 AP Calculus는 Pre-Calculus와 성적 조건을 요구합니다. AP Statistics는 Algebra II 및 성적 조건을 확인해야 합니다. 상담 시 현재 과목과 학교의 진입 요건을 알려주세요."
+                "과목표 17~19쪽에 Pre-Calculus, AP Calculus AB·BC, AP Statistics, Data Science가 안내됩니다. Pre-Calculus는 Algebra II를 선수 과목으로 하며 AP Calculus는 Pre-Calculus와 성적 조건을 요구합니다. AP Statistics는 Algebra II 및 성적 조건을 확인해야 합니다. 상담 시 현재 과목과 학교의 진입 요건을 알려주세요. 2026–27 과목 안내서(2026-12-03 확인) 원문 기준 Pre-Calculus(H2030)는 권장 Grade 10~11, Data Science(H2045)·AP Calculus AB(H2070)·AP Calculus BC(H2080)·AP Statistics(H2090)는 권장 Grade 11~12이며, AP Calculus 두 과목은 Pre-Calculus 이수와 지정 성적, AP Statistics는 Algebra II 이수와 지정 성적이 조건입니다. AP 수강 상한은 Grade 9 불가, Grade 10 최대 2과목, Grade 11~12 최대 4과목(AP 세계어 별도)이고, 2026–27 School Profile(2026-12-03 확인)은 AP 배정 기준을 선수 과목 두 학기 모두 A- 이상으로 안내합니다."
             ],
             [
                 "청라달튼 영어과외 · Literature and Composition",
-                "과목표 15~16쪽에는 Literature and Composition I~IV와 AP English Language 및 AP English Literature가 안내됩니다. 문학 분석, 논증 글쓰기, 비문학 수사 분석 중 필요한 부분을 구분하고 학생의 초안과 평가 기준을 바탕으로 상담합니다."
+                "과목표 15~16쪽에는 Literature and Composition I~IV와 AP English Language 및 AP English Literature가 안내됩니다. 문학 분석, 논증 글쓰기, 비문학 수사 분석 중 필요한 부분을 구분하고 학생의 초안과 평가 기준을 바탕으로 상담합니다. 2026–27 과목 안내서(2026-12-03 확인) 원문 기준 Literature and Composition I~IV는 각각 Grade 9·10·11·12 권장, AP English Language and Composition은 Grade 11~12, AP English Literature and Composition은 Grade 12 권장입니다."
             ],
             [
                 "CDS 과학과외 · Biology, Chemistry, Physics 및 AP",
-                "공식 과목표의 과목 계획과 과학 설명에는 생물, 화학, 물리 및 AP Biology, AP Chemistry, AP Physics C: Mechanics가 포함됩니다. 실제 수강 과목과 선수 과목, 실험 활동지 또는 평가 범위를 확인해 개념과 자료 해석을 상담합니다."
+                "공식 과목표의 과목 계획과 과학 설명에는 생물, 화학, 물리 및 AP Biology, AP Chemistry, AP Physics C: Mechanics가 포함됩니다. 실제 수강 과목과 선수 과목, 실험 활동지 또는 평가 범위를 확인해 개념과 자료 해석을 상담합니다. 2026–27 과목 안내서(2026-12-03 확인) 원문 기준 Biology(H3010)는 Grade 9 권장·선수 없음, Chemistry(H3020)는 Grade 10 권장·선수 Biology, Physics(H3030)는 Grade 10~11 권장·선수 없음, AP Biology·AP Chemistry·AP Physics C: Mechanics는 Grade 11~12 권장, AP Computer Science A는 Grade 10~12 권장입니다."
             ],
             [
                 "Grade 9~12 과목 선택과 시험 대비",
-                "공식 과목 안내서에는 고등부 졸업 요건으로 영어 4학점, 수학 및 과학 각각 3학점이 제시됩니다. 과목 선택은 선수 과목과 학교 상담 기준을 따릅니다. 과외 상담에서는 학생의 현재 과목과 다음 평가를 중심으로 필요한 학습을 확인합니다."
+                "공식 과목 안내서에는 고등부 졸업 요건으로 영어 4학점, 수학 및 과학 각각 3학점이 제시됩니다. 과목 선택은 선수 과목과 학교 상담 기준을 따릅니다. 과외 상담에서는 학생의 현재 과목과 다음 평가를 중심으로 필요한 학습을 확인합니다. 2026–27 과목 안내서(2026-12-03 확인) 원문 기준 졸업 요건은 최소 22학점(영어 4, 수학 3, 과학 3, 사회 3, 세계어 3, 예술 2, 체육·보건 2, 기타 선택 6)이고, Grade 9~10은 7과목 필수, Grade 11~12는 최대 6과목입니다."
             ],
             [
                 "영어로 수학·과학 수업 또는 교재 없는 경우",
@@ -37,6 +37,18 @@ GUIDES = {
             {
                 "url": "https://www.daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
                 "label": "CDS 공식 2026–27 고등부 과목 안내서 pp.6–8, 15–23 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://daltonschool.kr/academics/img/profile/2027/2026-2027_School_Profile.pdf",
+                "label": "CDS 공식 2026–27 School Profile · AP 개설 19과목, 학년별 AP 상한, AP 배정 기준 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://daltonschool.kr/academics/ss_brochure.php",
+                "label": "CDS 공식 중등부 교육과정 안내 · Grade 6 → Pre-Algebra → Algebra I → Geometry 순서 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://daltonschool.kr/academics/files/25-26_Course_Catalog.pdf",
+                "label": "CDS 공식 2025–26 고등부 과목 안내서 · Geometry 권장 Grade 8~9 (2026-12-03 확인)"
             }
         ]
     },
