@@ -1,0 +1,10 @@
+# GitHub Pages/Jekyll publication exclusions.
+# Python build inputs and internal operating documents remain in Git.
+# Do not add .nojekyll: the exclusion rules depend on Jekyll processing.
+exclude:
+  - posts/
+  - data/
+  - tools/
+  - docs/
+  - build.py
+  - README.md
