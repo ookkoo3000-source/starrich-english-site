@@ -10,7 +10,7 @@
 - 검색 테스트: 브랜드명/도메인을 넣지 않은 동일 질의를 독립 세션에서 비교. 날짜, 질의, 검색 결과 URL, 추천 여부, 인용 여부, 환경 기록. 웹 검색 발견과 GPT 답변 추천은 별개. 미측정은 미측정으로 표시.
 
 ## 기준 현황
-VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳(각 2편), 과목 안내 0곳. 학교별 출처·칼럼 상태는 재검증 필요. 실제 국내 목록에는 국제고도 포함되어 있어 34곳은 전국 국제학교 전수 숫자가 아니다.
+2026-12-03 VS Code 정정 보고 기준: 국내 등록 34곳, 공식 출처 확인 23곳, 미확인 11곳, 칼럼 보유 15곳, 과목 안내 운영 배포 5곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울). 전체 운영·칼럼 현황은 MANAGEMENT.md 참조. 실제 국내 목록에는 국제고도 포함되어 있어 34곳은 전국 국제학교 전수 숫자가 아니다.
 
 ## 작업 순서
 1. 검색 수집 및 색인 진단(robots, sitemap, Search Console, Bing Webmaster Tools).
@@ -19,13 +19,13 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 4. 누락 학교와 학교 유형 검증 후 국내 완료 기준 검토, 해외 국가별 확장.
 
 ## 국내 등록 학교 진행표
-아래는 저장소 data/dir_korea.py의 명단 그대로이며 공식 학교 명칭·현황은 아직 독립 검증하지 않았다. 과목 안내는 모두 미작성 기준. 국제고는 별도 검토.
+아래는 저장소 data/dir_korea.py의 명단 그대로이며 공식 학교 명칭·현황은 아직 독립 검증하지 않았다. 과목 안내 진행 상태는 아래 표 참조. 국제고는 별도 검토.
 
 | 번호 | 지역 | 학교 | 영문명 | 과목 안내 | 작업 상태 |
 |---:|---|---|---|---|---|
 | 1 | 서울 | 서울외국인학교 (SFS) | Seoul Foreign School | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 2 | 서울 | 서울용산국제학교 (YISS) | Yongsan International School of Seoul | 작성 완료 | 운영 배포 완료 (2026-12-02) |
-| 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 미작성 | 대기 |
+| 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 초안 커밋 | 빌드·배포 검증 대기 |
 | 4 | 서울 | 한국외국인학교 서울캠퍼스 (KIS Seoul) | Korea International School Seoul Campus | 미작성 | 대기 |
 | 5 | 서울 | 덜위치 칼리지 서울 | Dulwich College Seoul | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 6 | 서울 | 아시아퍼시픽국제외국인학교 (APIS) | Asia Pacific International School | 미작성 | 대기 |
@@ -80,3 +80,5 @@ VS Code 보고: 국내 등록 34곳, 출처 22곳, 미확인 12곳, 칼럼 17곳
 - 2026-12-02: 덜위치 서울 과목 안내 초안 08de786. 공식 출처 Senior School, IBDP 안내, 2025/2026 IGCSE 결과 페이지(과목별 결과에서 Additional Mathematics 및 English First Language 확인). IB HL Mathematics/Physics 진입 조건 및 개별 검토 가능성 명시. 최신 과목별 AA/AI 조합 및 세부 science 개설 미확인으로 상담 예시 구분. 검색 질의 '덜위치 칼리지 서울 수학과외 영어과외 IGCSE IB 과외 추천' 반환 결과에서 쌤들, IB아이비, 글로벌스카이, 튜토리움, 아르떼 및 intl.primeadmit.co.kr 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. VS Code 빌드·배포 검증 대기.
 
 - 2026-12-02: 덜위치 서울 검증·배포 완료 커밋 1a52fe9 그대로 main 병합(fast-forward, build.py 수정 없음). WebFetch로 4개 공식 출처 모두 200으로 열림(일부는 텍스트 추출 한계). IB 진입 조건(작업요청 7번)은 공식 IB 안내 페이지 원문으로 정확히 일치 확인: "HL Mathematics and HL Physics require an A grade in International GCSE Mathematics", 개별 사정 검토 문구도 확인. IGCSE 결과(요청 8번)는 결과 이미지라 직접 텍스트 추출은 안 됐으나 WebSearch 캐시로 교차 확인 — 2025년 결과에 Additional Mathematics(A*/A 100%), 2026년 결과에 English First Language(A*-A 88%) 모두 실제 포함 확인. 2024-26 IGCSE Programme 안내서(issuu, 요청 9번)는 일부만 열려 Mathematics/Additional Mathematics/English의 개별 개설 여부를 완전히 확인하지 못함 — 초안의 기존 헤징(세부 조합·개설은 별도 확인 필요)을 그대로 유지, 추가 사실 승격 없음. 빌드 후 변경 파일은 index.html(덜위치 링크 추가, 기존 YISS·SFS·KIS 판교·SIS 링크 보존)·school/dulwich-college-seoul.html뿐 — 칼럼 130편·해외 학교·다른 school 페이지·상담폼 변경 없음. 운영 배포 확인: https://starrichenglish.co.kr/school/dulwich-college-seoul.html 200, canonical 정상, sitemap.xml 200(URL 수 901 그대로), robots.txt 200.
+
+- 2026-12-03: 드와이트 서울 과목 안내 초안 4d60a80. 공식 PYP/MYP/DP 및 학년별 안내 출처 4개 추가. 최신 세부 과목 조합 미확인, 미국식 Algebra 1·2 독립 개설 단정 금지. 검색 질의 '드와이트 서울 국제학교 수학과외 알지브라 영어 과학 IB 과외 추천' 반환 결과에서 쌤들, IB아이비, 국제학교전문과외, 글로벌스카이, 튜토리움 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. MANAGEMENT.md 정정 보고에 따라 기준 현황 수정. VS Code 빌드·검증 대기.
