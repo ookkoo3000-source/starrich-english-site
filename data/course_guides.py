@@ -1,5 +1,53 @@
 """학교 공식 과목 안내와 학부모 상담에서 확인할 내용."""
 GUIDES = {
+    "gyeonggi-suwon-international-school": {
+        "title": "경기수원외국인학교(GSIS) 수학과외 · 알지브라 · IB 영어·과학과외",
+        "intro": "수원 영통 경기수원외국인학교(Gyeonggi Suwon International School, GSIS) 학생의 1:1 화상과외 상담 안내입니다. IB PYP와 MYP 수학·영어·과학, 2026–27 Grade 11 과목 선택표에 나온 IB Math AA HL·SL 및 AI SL 등을 기준으로 현재 학습 목표를 확인합니다.",
+        "sections": [
+            [
+                "GSIS 초등 수학·영어 과외",
+                "학교는 PYP부터 DP까지 연결되는 IB 교육과정을 안내합니다. 초등 학생의 수학 개념과 영어 독해 상담에는 현재 학년, 활동지, 최근 답안을 활용합니다. 측정 단위나 읽기 자료는 일반적인 상담 예시입니다."
+            ],
+            [
+                "GSIS MYP 수학과외 · Grade 6~10",
+                "학교 공식 MYP 안내에서는 Grade 6~10의 교과 간 연결 학습을 설명합니다. 수학 상담에서는 답을 구하는 과정과 근거를 영어로 설명하는 부분을 구분해 확인합니다. 현재 단원과 평가 기준을 준비해 주세요."
+            ],
+            [
+                "경기수원외국인학교 알지브라 과외 · Algebra와 Geometry",
+                "방정식, 함수, 그래프, 기하 개념은 일반적인 상담 주제입니다. 미국식 Algebra I·II의 독립 개설을 의미하지 않습니다. 학교의 실제 MYP 수학 과목명과 학생 자료를 기준으로 상담합니다."
+            ],
+            [
+                "GSIS IB 수학과외 · Math AA HL·SL과 AI SL",
+                "2026–27 Grade 11 공식 과목 선택표의 수학 선택지는 AA HL·SL 및 AI SL입니다. AI HL은 해당 표에 기재되어 있지 않습니다. 학생의 수강 수준과 함수, 미적분, 통계 등 현재 단원에 따라 상담하며 실제 배정은 학교에 확인합니다."
+            ],
+            [
+                "GSIS 영어과외 · English A와 영어 에세이",
+                "같은 선택표에는 English A Language and Literature HL·SL과 별도의 DP 영어 언어 습득 과정이 안내됩니다. 문학 분석, 비문학 독해, 영어 표현 중 필요한 학습 목표를 구분하고 학생의 초안과 평가 기준을 활용합니다."
+            ],
+            [
+                "GSIS 과학과외 · Biology, Chemistry, Physics",
+                "2026–27 Grade 11 과목 선택표에는 생물·화학·물리 및 컴퓨터과학·디자인 기술의 HL·SL과 ESS SL이 포함됩니다. 현재 수강 과목과 실험 자료, 그래프 해석 및 시험 범위를 확인하여 상담합니다."
+            ],
+            [
+                "IB DP 과목 선택과 IA·EE 상담",
+                "공식 선택표에는 Full Diploma Candidate와 Course Candidate 구분이 있습니다. 학생의 졸업 경로와 과목 수준을 먼저 확인합니다. 연구 과제는 학생 스스로 작성하고 분석하는 방향으로 상담하며 대필하지 않습니다. 희망 언어와 가능 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+            ]
+        ],
+        "sources": [
+            {
+                "url": "https://www.gsis.sc.kr/programs",
+                "label": "GSIS 공식 IB 연계 교육과정 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://www.gsis.sc.kr/programs/ib-myp",
+                "label": "GSIS 공식 MYP 안내 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://resources.finalsite.net/images/v1787030713/gsissckr/y4jkg0jahximozti9gln/26-27SYGrade11SubjectSelectionForm.pdf",
+                "label": "GSIS 2026–27 Grade 11 공식 과목 선택표 p.1 (2026-12-03 확인)"
+            }
+        ]
+    },
     "cheongna-dalton-school": {
         "title": "청라달튼외국인학교(CDS) 수학과외 · 알지브라 · AP 영어·과학과외",
         "intro": "인천 청라달튼외국인학교(Cheongna Dalton School, CDS) 학생을 위한 1:1 화상과외 상담 안내입니다. 2026–27 공식 고등부 과목표의 알지브라, 지오메트리, AP 수학·영어·과학에 맞춰 현재 과목과 학습 목표를 확인합니다.",
