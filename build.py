@@ -165,6 +165,23 @@ def head(title, desc, path, rel, og=None):
 <body>"""
 
 
+def add_jsonld(body, data):
+    payload = _json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return body.replace("</head>", f'<script type="application/ld+json">{payload}</script>\n</head>', 1)
+
+
+def add_breadcrumb(body, trail):
+    return add_jsonld(body, {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name,
+             "item": DOMAIN + "/" + path}
+            for i, (name, path) in enumerate(trail, 1)
+        ]
+    })
+
+
 def header(rel):
     return f"""
 <header class="top"><div class="wrap">
@@ -444,6 +461,7 @@ def build_schools_index(schools, countries, by_country):
 """
     body += contact_form(rel)
     body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), ("학교 찾기", "schools.html")])
     write("schools.html", body)
 
 
@@ -476,6 +494,7 @@ def build_regions(schools, countries, by_country, city_pages):
 """
     body += contact_form(rel)
     body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), ("국가·도시별", "regions.html")])
     write("regions.html", body)
 
 
@@ -512,6 +531,7 @@ def build_country(country, cslug, rows, countries, city_pages):
 """
     body += contact_form(rel)
     body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), ("국가·도시별", "regions.html"), (country, f"region/{cslug}.html")])
     write(f"region/{cslug}.html", body)
 
 
@@ -540,6 +560,7 @@ def build_city(country, city, slug, rows, countries, cslug):
 """
     body += contact_form(rel)
     body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), ("국가·도시별", "regions.html"), (country, f"region/{cslug}.html"), (city, f"city/{slug}.html")])
     write(f"city/{slug}.html", body)
 
 
@@ -654,6 +675,11 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
 """
     body += contact_form(rel, default_school=s["name"])
     body += footer(rel, countries)
+    trail = [("홈", ""), (s["country"], f"region/{cslug}.html")]
+    if s["city"] != s["country"]:
+        trail.append((s["city"], f"city/{city_slug_}.html"))
+    trail.append((s["name"], f"school/{s['slug']}.html"))
+    body = add_breadcrumb(body, trail)
     write(f"school/{s['slug']}.html", body)
 
 
@@ -714,6 +740,7 @@ def build_column_index(posts, countries):
 """
     body += contact_form(rel)
     body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), ("칼럼", "column.html")])
     write("column.html", body)
 
 
@@ -734,7 +761,14 @@ def build_post(p, posts, countries, city_pages):
           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": f"{DOMAIN}/column/{p['slug']}.html"}
     import json as _json
     body = head(f"{p['title']} | {BRAND}", p["summary"], f"column/{p['slug']}.html", rel, og=og_image_url(s))
-    body = body.replace("</head>", f'<script type="application/ld+json">{_json.dumps(ld, ensure_ascii=False)}</script>\n</head>')
+    article_image = og_image_url(s)
+    if article_image:
+        ld["image"] = article_image
+    ld["author"]["@id"] = DOMAIN + "/#organization"
+    ld["publisher"]["@id"] = DOMAIN + "/#organization"
+    # No reliable article modification date is tracked separately.
+    ld.pop("dateModified", None)
+    body = add_jsonld(body, ld)
     body += header(rel)
     body += f"""
 <section class="page-hero"><div class="wrap">
@@ -758,6 +792,7 @@ def build_post(p, posts, countries, city_pages):
 """
     body += contact_form(rel, default_school=s["name"] if s else "")
     body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), ("칼럼", "column.html"), (p["title"], f"column/{p['slug']}.html")])
     write(f"column/{p['slug']}.html", body)
 
 
