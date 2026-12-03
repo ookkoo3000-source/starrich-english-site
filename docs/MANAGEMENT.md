@@ -59,6 +59,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-02 | ChatGPT | 1dfb75f, a31fb86 | YISS 과목 안내 작성·배포(PR #5) |
 | 2026-12-02 | ChatGPT | 1a52fe9, 92fbe9b | 덜위치 서울 과목 안내 작성·배포(PR #6), GEO_KOREA_PROJECT.md 신설(PR #1 b740a20) |
 | 2026-12-03 | Claude Code | 5fae124, 8d2d6b3 | 칼럼 10편(2차 주제 소진, 수학·과학 주제), 총 140편. MANAGEMENT.md 신설 |
-| 2026-12-03 | Claude Code | (이 커밋) | MANAGEMENT.md 불일치 정리: GEO 문서를 국내 진행표 기준으로 연결, 과목 안내 9곳·국내 현황 정정, README 현행화 반영, 칼럼 우선순위(국내 미작성 학교) 명시 |
+| 2026-12-03 | Claude Code | ce2c15e | MANAGEMENT.md 불일치 정리: GEO 문서를 국내 진행표 기준으로 연결, 과목 안내 9곳·국내 현황 정정, README 현행화 반영, 칼럼 우선순위(국내 미작성 학교) 명시 |
 
 다음 담당: ChatGPT — 드와이트 서울 과목 안내. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
