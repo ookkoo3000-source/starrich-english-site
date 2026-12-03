@@ -6,7 +6,7 @@ GUIDES = {
         "sections": [
             [
                 "ICSP 중등 수학과외 · Grade 6~8",
-                "학교 공식 중등부 교과 목록에는 Grade 6 Math Foundations, Grade 7 Pre-Algebra, Grade 8 Algebra 1이 명시되어 있습니다. 현재 학년과 시간표를 확인하고 분수, 비례, 식의 변형 등 학생이 어려워하는 내용을 상담합니다."
+                "학교 공식 중등부 교과 목록에는 Grade 6 Math Foundations, Grade 7 Pre-Algebra, Grade 8 Algebra 1이 명시되어 있습니다. 현재 학년과 시간표를 확인하고 분수, 비례, 식의 변형 등 학생이 어려워하는 내용을 상담합니다. 공식 중등부 페이지 색인 발췌(2026-12-03 확인)에서도 6th Grade Core Classes에 Math Foundations, 7th Grade Core Classes에 Pre-Algebra·English Language Arts 7·Science 7, 8th Grade Core Classes에 Algebra 1이 확인됩니다."
             ],
             [
                 "평택 ICS 알지브라 과외 · Pre-Algebra와 Algebra 1",
@@ -14,19 +14,19 @@ GUIDES = {
             ],
             [
                 "ICSP 고등 수학과외 · Algebra 2, Geometry, AP 상담",
-                "학교 고등부는 Grade 9~12이며 일반 졸업 과정에 수학 3학점, Honors Diploma에 4학점을 요구합니다. AP는 선수 과목을 이수한 Grade 10~12 학생이 선택할 수 있습니다. Algebra 2, Geometry, AP Calculus 등은 현재 시간표에서 실제 수강 여부를 확인하며 최신 세부 개설표는 별도 확인이 필요합니다."
+                "학교 고등부는 Grade 9~12이며 일반 졸업 과정에 수학 3학점, Honors Diploma에 4학점을 요구합니다. AP는 선수 과목을 이수한 Grade 10~12 학생이 선택할 수 있습니다. Algebra 2, Geometry, AP Calculus 등은 현재 시간표에서 실제 수강 여부를 확인하며 최신 세부 개설표는 별도 확인이 필요합니다. 참고로 학교 공식 2021–22 High School Course Catalog(2026-12-03 확인, 당시 기준이라 현재 개설과 다를 수 있음)에는 Algebra 1 → Geometry(선수 Algebra 1 이수) → Algebra 2(선수 Geometry 이수 또는 동시 수강) → Pre-Calculus(선수 Algebra 2) → AP Calculus AB(선수 Pre-Calculus 이수 또는 Algebra 2 B 이상) → AP Calculus BC(Pre-Calculus B 이상 또는 AP Calculus AB 이수, 격년 개설 표시) 순서가 적혀 있었습니다. 최신 과목표는 학교에 확인합니다."
             ],
             [
                 "평택크리스천외국인학교 영어과외 · Language Arts와 에세이",
-                "학교는 영어와 수학에 Common Core 기준을 적용한다고 안내합니다. 중등 English Language Arts 6~8과 고등 영어 학습에서 독해, 문학 분석, 논증 글쓰기를 구분해 상담합니다. 작품명과 과제 질문, 평가 기준, 학생 초안을 준비해 주세요."
+                "학교는 영어와 수학에 Common Core 기준을 적용한다고 안내합니다. 중등 English Language Arts 6~8과 고등 영어 학습에서 독해, 문학 분석, 논증 글쓰기를 구분해 상담합니다. 작품명과 과제 질문, 평가 기준, 학생 초안을 준비해 주세요. 학교 공식 2021–22 High School Course Catalog(2026-12-03 확인, 당시 기준이라 현재 개설과 다를 수 있음)에는 9th·10th Grade Language Arts, Global Literature(11~12학년), AP English Literature와 AP English Language & Composition(11~12학년, 영어 B 평균 이상 조건)이 있었습니다."
             ],
             [
                 "ICSP 과학과외 · NGSS와 실험 자료",
-                "학교는 과학에 NGSS 기준을 적용하며 중등 Science 6~8을 안내합니다. 생물, 화학, 물리 및 AP 과학 상담은 실제 고등부 수강 과목을 먼저 확인합니다. 실험 변수, 그래프, 관찰 결과 설명 등은 일반적인 학습 상담 예시입니다."
+                "학교는 과학에 NGSS 기준을 적용하며 중등 Science 6~8을 안내합니다. 생물, 화학, 물리 및 AP 과학 상담은 실제 고등부 수강 과목을 먼저 확인합니다. 실험 변수, 그래프, 관찰 결과 설명 등은 일반적인 학습 상담 예시입니다. 학교 공식 2021–22 High School Course Catalog(2026-12-03 확인, 당시 기준이라 현재 개설과 다를 수 있음)에는 Biology(필수) → Chemistry(필수, Biology C 이상) → Physics(선택, 선행 과학 C+ 이상) 순서와 AP Biology·AP Chemistry·AP Physics(각 선행 과학 C+ 이상), Honors Chemistry가 적혀 있었습니다."
             ],
             [
                 "ICSP 초등 영어·수학 및 고등 학점 상담",
-                "정부 외국인학교 등록 자료에는 유치원부터 고등부까지 운영하며 수업 언어가 영어라고 명시되어 있습니다. 학교 고등부 안내의 최소 졸업 학점은 25학점입니다. 초등학생은 현재 학습 자료, 고등학생은 수강 과목과 평가 범위를 중심으로 상담합니다."
+                "정부 외국인학교 등록 자료에는 유치원부터 고등부까지 운영하며 수업 언어가 영어라고 명시되어 있습니다. 학교 고등부 안내의 최소 졸업 학점은 25학점입니다. 초등학생은 현재 학습 자료, 고등학생은 수강 과목과 평가 범위를 중심으로 상담합니다. 정부 외국교육기관 종합안내(2026-12-03 확인)의 등록명은 평택크리스천외국인학교, 운영 과정은 Kindergarten·Primary·Middle·High, 수업 언어는 English입니다. 학교 공식 2021–22 High School Course Catalog(2026-12-03 확인, 당시 기준이라 현재 개설과 다를 수 있음)도 College Preparatory Diploma 25학점(영어 4·수학 3·과학 3·사회 3·성경 4 등)을 요구했고, 8학년에 Algebra 1을 들은 학생은 Algebra 1을 포함해 수학 4학점이 필요하다고 적혀 있었습니다."
             ],
             [
                 "영어로 수학·과학 수업 또는 교재 없는 경우",
@@ -49,6 +49,10 @@ GUIDES = {
             {
                 "url": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=57&schoolType=ST01",
                 "label": "외국교육기관 종합안내 평택크리스천외국인학교 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://uploads-ssl.webflow.com/5c75d71959fa953613c581d3/6143dc9c18931a7d665134d4_2021-22%20ICSP%20High%20School%20Course%20Catalog.pdf",
+                "label": "ICSP 공식 2021–22 High School Course Catalog · 수학·영어·과학 과목 순서와 선수 조건, 졸업 학점 (2026-12-03 확인, 당시 기준)"
             }
         ]
     },
