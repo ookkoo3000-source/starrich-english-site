@@ -14,11 +14,11 @@ GUIDES = {
             ],
             [
                 "드와이트 알지브라 과외 · Algebra와 Geometry",
-                "방정식, 함수, 그래프, 기하 개념을 어려워하는 학생의 현재 단원을 확인합니다. 이는 IB 수학 안에서 공부할 수 있는 일반적인 주제이며 미국식 Algebra 1·2 독립 과목 개설을 뜻하지 않습니다."
+                "방정식, 함수, 그래프, 기하 개념을 어려워하는 학생의 현재 단원을 확인합니다. 이는 IB 수학 안에서 공부할 수 있는 일반적인 주제이며 미국식 Algebra 1·2 독립 과목 개설을 뜻하지 않습니다. 학교 공식 홈페이지와 School Profile 2025–2026(2026-12-03 확인)에도 Algebra 1·2, Geometry 같은 미국식 과목명은 없습니다."
             ],
             [
                 "드와이트 IB DP 수학과외 · Math AA·AI 및 HL·SL",
-                "학교 DP는 수학을 교과군에 포함합니다. Math AA 또는 AI를 수강하는 학생은 실제 시간표의 과목명과 HL·SL 수준을 알려주세요. 최신 세부 개설 조합은 별도로 확인해야 합니다. 함수 해석이나 통계적 모델링 등 학생이 어려워하는 부분에 맞춰 상담합니다."
+                "학교 DP는 수학을 교과군에 포함합니다. Math AA 또는 AI를 수강하는 학생은 실제 시간표의 과목명과 HL·SL 수준을 알려주세요. 최신 세부 개설 조합은 별도로 확인해야 합니다. 함수 해석이나 통계적 모델링 등 학생이 어려워하는 부분에 맞춰 상담합니다. 학교 공식 School Profile 2025–2026(2026-12-03 확인)의 DP 개설 과목표에는 Mathematics: Analysis & Approaches HL/SL과 Mathematics: Applications & Interpretation HL/SL이 모두 있고, MYP Grade 9~10 수학은 Standard/Extended로 수준별 편성한다고 적혀 있습니다. 학생별 배정 수준은 시간표로 확인합니다."
             ],
             [
                 "드와이트 영어과외 · Language and Literature 및 에세이",
@@ -26,7 +26,7 @@ GUIDES = {
             ],
             [
                 "드와이트 과학과외 · MYP Sciences와 IB 과학",
-                "학교 MYP와 DP 안내에 과학 교과군이 포함됩니다. Biology, Chemistry, Physics를 공부하는 경우 실제 과목명과 평가 범위를 알려주세요. 실험 결과를 표로 정리하거나 변수를 구분하는 것은 일반적인 상담 예시입니다. 최신 세부 개설 과목은 학교 자료를 확인합니다."
+                "학교 MYP와 DP 안내에 과학 교과군이 포함됩니다. Biology, Chemistry, Physics를 공부하는 경우 실제 과목명과 평가 범위를 알려주세요. 실험 결과를 표로 정리하거나 변수를 구분하는 것은 일반적인 상담 예시입니다. 최신 세부 개설 과목은 학교 자료를 확인합니다. 학교 공식 School Profile 2025–2026(2026-12-03 확인) 기준으로 MYP Grade 9~10 과학은 Biology·Chemistry·Physics를 함께 다루고, DP Group 4 개설 과목은 Biology HL/SL, Chemistry HL/SL, Physics HL/SL, Design Technology HL/SL입니다."
             ],
             [
                 "IB IA·EE 및 영어 수업 상담",
@@ -49,6 +49,10 @@ GUIDES = {
             {
                 "url": "https://dwight.or.kr/high-school-in-seoul-south-korea/",
                 "label": "드와이트 공식 학년별 IB 과정 안내 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://dwight.or.kr/wp-content/uploads/2025/11/School-Profile-2025_2026-FINAL2.pdf",
+                "label": "드와이트 공식 School Profile 2025–2026, DP 개설 과목표·MYP 편성 (2026-12-03 확인)"
             }
         ]
     },

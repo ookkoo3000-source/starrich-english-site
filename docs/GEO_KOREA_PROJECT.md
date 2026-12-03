@@ -10,7 +10,7 @@
 - 검색 테스트: 브랜드명/도메인을 넣지 않은 동일 질의를 독립 세션에서 비교. 날짜, 질의, 검색 결과 URL, 추천 여부, 인용 여부, 환경 기록. 웹 검색 발견과 GPT 답변 추천은 별개. 미측정은 미측정으로 표시.
 
 ## 기준 현황
-2026-12-03 VS Code 정정 보고 기준: 국내 등록 34곳, 공식 출처 확인 23곳, 미확인 11곳, 칼럼 보유 15곳, 과목 안내 운영 배포 5곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울). 전체 운영·칼럼 현황은 MANAGEMENT.md 참조. 실제 국내 목록에는 국제고도 포함되어 있어 34곳은 전국 국제학교 전수 숫자가 아니다.
+2026-12-03 VS Code 정정 보고 기준: 국내 등록 34곳, 공식 출처 확인 23곳, 미확인 11곳, 칼럼 보유 15곳, 과목 안내 운영 배포 6곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울, 드와이트 서울). 전체 운영·칼럼 현황은 MANAGEMENT.md 참조. 실제 국내 목록에는 국제고도 포함되어 있어 34곳은 전국 국제학교 전수 숫자가 아니다.
 
 ## 작업 순서
 1. 검색 수집 및 색인 진단(robots, sitemap, Search Console, Bing Webmaster Tools).
@@ -25,7 +25,7 @@
 |---:|---|---|---|---|---|
 | 1 | 서울 | 서울외국인학교 (SFS) | Seoul Foreign School | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 2 | 서울 | 서울용산국제학교 (YISS) | Yongsan International School of Seoul | 작성 완료 | 운영 배포 완료 (2026-12-02) |
-| 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 초안 커밋 | 빌드·배포 검증 대기 |
+| 3 | 서울 | 드와이트 외국인학교 서울 | Dwight School Seoul | 작성 완료 | 운영 배포 완료 (2026-12-03) |
 | 4 | 서울 | 한국외국인학교 서울캠퍼스 (KIS Seoul) | Korea International School Seoul Campus | 미작성 | 대기 |
 | 5 | 서울 | 덜위치 칼리지 서울 | Dulwich College Seoul | 작성 완료 | 운영 배포 완료 (2026-12-02) |
 | 6 | 서울 | 아시아퍼시픽국제외국인학교 (APIS) | Asia Pacific International School | 미작성 | 대기 |
@@ -82,3 +82,5 @@
 - 2026-12-02: 덜위치 서울 검증·배포 완료 커밋 1a52fe9 그대로 main 병합(fast-forward, build.py 수정 없음). WebFetch로 4개 공식 출처 모두 200으로 열림(일부는 텍스트 추출 한계). IB 진입 조건(작업요청 7번)은 공식 IB 안내 페이지 원문으로 정확히 일치 확인: "HL Mathematics and HL Physics require an A grade in International GCSE Mathematics", 개별 사정 검토 문구도 확인. IGCSE 결과(요청 8번)는 결과 이미지라 직접 텍스트 추출은 안 됐으나 WebSearch 캐시로 교차 확인 — 2025년 결과에 Additional Mathematics(A*/A 100%), 2026년 결과에 English First Language(A*-A 88%) 모두 실제 포함 확인. 2024-26 IGCSE Programme 안내서(issuu, 요청 9번)는 일부만 열려 Mathematics/Additional Mathematics/English의 개별 개설 여부를 완전히 확인하지 못함 — 초안의 기존 헤징(세부 조합·개설은 별도 확인 필요)을 그대로 유지, 추가 사실 승격 없음. 빌드 후 변경 파일은 index.html(덜위치 링크 추가, 기존 YISS·SFS·KIS 판교·SIS 링크 보존)·school/dulwich-college-seoul.html뿐 — 칼럼 130편·해외 학교·다른 school 페이지·상담폼 변경 없음. 운영 배포 확인: https://starrichenglish.co.kr/school/dulwich-college-seoul.html 200, canonical 정상, sitemap.xml 200(URL 수 901 그대로), robots.txt 200.
 
 - 2026-12-03: 드와이트 서울 과목 안내 초안 4d60a80. 공식 PYP/MYP/DP 및 학년별 안내 출처 4개 추가. 최신 세부 과목 조합 미확인, 미국식 Algebra 1·2 독립 개설 단정 금지. 검색 질의 '드와이트 서울 국제학교 수학과외 알지브라 영어 과학 IB 과외 추천' 반환 결과에서 쌤들, IB아이비, 국제학교전문과외, 글로벌스카이, 튜토리움 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. MANAGEMENT.md 정정 보고에 따라 기준 현황 수정. VS Code 빌드·검증 대기.
+
+- 2026-12-03: 드와이트 서울 검증·배포 완료. PR #7(geo/korea-dwight, 4d60a80·0b80aae)을 main에 fast-forward 병합한 뒤 검증 커밋 1건 추가(build.py 수정 없음, 충돌 없음). 공식 4개 페이지는 WebFetch로 모두 200 — PYP Grade 1~5(Early Years 선행), MYP grades 6~10, DP Grades 11~12 확인(학년별 안내 페이지는 "Upper School MYP grades 9-10"과 "MYP grades 6-10"이 혼재하나 Upper School 구분일 뿐 모순 아님). MYP 8개 교과군(Language and Literature, Language Acquisition, Individuals and Societies, Sciences, Mathematics, Arts, PHE, Design)과 DP 6개 그룹, DP Group 5에 "Applications and Interpretation as well as Analysis and Approaches" 문구 확인. 작업요청 7번(School Profile): 공식 School Profile 2025–2026 PDF(dwight.or.kr/wp-content/uploads/2025/11/School-Profile-2025_2026-FINAL2.pdf, 4쪽)를 내려받아 텍스트 추출 — DP 개설 과목표에 Mathematics: Analysis & Approaches HL/SL과 Applications & Interpretation HL/SL 모두 명시, Group 4는 Biology·Chemistry·Physics·Design Technology 각 HL/SL, MYP Grade 9~10 수학은 Standard/Extended 수준별 편성, 과학은 Biology·Chemistry·Physics 통합 과목, IB Diploma Courses+Dwight Diploma 대안 경로 명시. 작업요청 8번(Algebra): 공식 4개 페이지와 School Profile 어디에도 Algebra 1·2, Geometry, Pre-Calculus 과목명 없음 → 초안의 "미국식 Algebra 1·2 독립 과목 개설을 뜻하지 않음" 문구가 정확. 초안 문장은 그대로 두고 위 확인 사실을 DP 수학·과학·알지브라 섹션 끝에 확인일과 함께 덧붙이고 School Profile을 5번째 출처로 추가. 빌드 후 변경 파일은 data/course_guides.py·index.html(드와이트 링크 추가, 기존 5곳+해외 4곳 링크 보존)·school/dwight-school-seoul.html뿐 — 칼럼 140편·다른 school 페이지·column.html·rss·sitemap(URL 911 그대로) 변경 없음, 페이지 내 채널톡·상담폼 유지. 운영 배포 확인: https://starrichenglish.co.kr/school/dwight-school-seoul.html 200, canonical 정상, sitemap.xml 200(드와이트 URL 포함), robots.txt 200, 메인 "학교별 수학·과학 수업 안내"에 드와이트 링크 노출. 독립 GPT 추천 미측정.
