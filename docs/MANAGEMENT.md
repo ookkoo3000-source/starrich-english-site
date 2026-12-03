@@ -31,6 +31,7 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `posts/YYYY-MM-DD-<slug>.html` | 칼럼 원고(front matter + 본문). `column/`은 생성물 |
 | `tools/` | check_post·topics·fetch_images·make_cards·face_check·make_og·make_favicon |
 | `docs/GEO_KOREA_PROJECT.md` | 국내 학교 최적화 진행표·협업 규칙·변경 기록(기준 문서) |
+| `docs/GEO_DIAGNOSIS_2026-12-03.md` | GEO 2단계 검색 노출·기술 진단 보고서(정상/문제/확인 불가, 우선순위) |
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
 ## 4. 현재 상태 (2026-12-03)
@@ -65,5 +66,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 25315da, 163949b, 47449ea, ec564db(확인 사실 실제 반영) | 청라달튼 CDS 과목 안내(PR #9) 병합·검증·배포. 2026–27 Course Catalog로 수학·영어·과학 권장 학년·선수 과목 전부 일치 확인, School Profile·중등부 안내·2025–26 Catalog 출처 3개 추가. 과목 안내 총 12곳 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 13b1ad0, caaea20, 56c1300 | 경기수원 GSIS 과목 안내(PR #10) 병합·검증·배포. 2026–27 Grade 11 선택표·2025–26 School Profile로 Math AA HL/SL·AI SL(HL 없음), MYP 4·5 Math/Extended, 과학·영어 과목, Full/Course Candidate 확인, 출처 1개 추가. 과목 안내 총 13곳 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | accf934, da65441, ddeacd0 | 평택 ICSP 과목 안내(PR #11) 병합·검증·배포. 중등 Math Foundations/Pre-Algebra/Algebra 1(색인 발췌)·isi.go.kr 등록명 확인, 2021–22 Course Catalog로 과목 순서·선수 조건·25학점 확인(당시 기준 명시), 출처 1개 추가. 과목 안내 총 14곳. 국내 10곳 완료 |
+| 2026-12-03 | Claude Code | __HASH__ | GEO 2단계 진단 보고서 docs/GEO_DIAGNOSIS_2026-12-03.md 작성(진단만). P1: posts/·data/·tools/·docs/ 공개 서빙 차단, Bing Webmaster 등록, GSC 확인. P2: 구조화 데이터, sitemap lastmod, AP 학교 IB 문구 |
 
-다음 단계: 신규 학교 추가 일시 중단. ChatGPT가 검색 노출·기술 진단 진행. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: ChatGPT가 진단 보고서 검토 후 별도 수정 PR 생성. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
