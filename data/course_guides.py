@@ -1,5 +1,57 @@
 """학교 공식 과목 안내와 학부모 상담에서 확인할 내용."""
 GUIDES = {
+    "international-christian-school-pyeongtaek": {
+        "title": "평택크리스천외국인학교(ICSP) 수학과외 · 알지브라 · 영어·과학과외",
+        "intro": "국제크리스천스쿨 평택(International Christian School Pyeongtaek, ICS/ICSP) 학생의 1:1 화상과외 상담 안내입니다. Grade 6 Math Foundations, Grade 7 Pre-Algebra, Grade 8 Algebra 1과 고등부 수학·영어·과학 및 AP 학습 상담을 현재 수강 과목에 맞춰 진행합니다.",
+        "sections": [
+            [
+                "ICSP 중등 수학과외 · Grade 6~8",
+                "학교 공식 중등부 교과 목록에는 Grade 6 Math Foundations, Grade 7 Pre-Algebra, Grade 8 Algebra 1이 명시되어 있습니다. 현재 학년과 시간표를 확인하고 분수, 비례, 식의 변형 등 학생이 어려워하는 내용을 상담합니다."
+            ],
+            [
+                "평택 ICS 알지브라 과외 · Pre-Algebra와 Algebra 1",
+                "Grade 7과 8의 수학 과정이 공식 안내에서 구분됩니다. 방정식을 세우거나 함수 그래프를 읽는 활동은 일반적인 상담 예시입니다. 계산 오류인지 영어 문제 조건을 이해하기 어려운지 학생의 최근 풀이를 통해 확인합니다."
+            ],
+            [
+                "ICSP 고등 수학과외 · Algebra 2, Geometry, AP 상담",
+                "학교 고등부는 Grade 9~12이며 일반 졸업 과정에 수학 3학점, Honors Diploma에 4학점을 요구합니다. AP는 선수 과목을 이수한 Grade 10~12 학생이 선택할 수 있습니다. Algebra 2, Geometry, AP Calculus 등은 현재 시간표에서 실제 수강 여부를 확인하며 최신 세부 개설표는 별도 확인이 필요합니다."
+            ],
+            [
+                "평택크리스천외국인학교 영어과외 · Language Arts와 에세이",
+                "학교는 영어와 수학에 Common Core 기준을 적용한다고 안내합니다. 중등 English Language Arts 6~8과 고등 영어 학습에서 독해, 문학 분석, 논증 글쓰기를 구분해 상담합니다. 작품명과 과제 질문, 평가 기준, 학생 초안을 준비해 주세요."
+            ],
+            [
+                "ICSP 과학과외 · NGSS와 실험 자료",
+                "학교는 과학에 NGSS 기준을 적용하며 중등 Science 6~8을 안내합니다. 생물, 화학, 물리 및 AP 과학 상담은 실제 고등부 수강 과목을 먼저 확인합니다. 실험 변수, 그래프, 관찰 결과 설명 등은 일반적인 학습 상담 예시입니다."
+            ],
+            [
+                "ICSP 초등 영어·수학 및 고등 학점 상담",
+                "정부 외국인학교 등록 자료에는 유치원부터 고등부까지 운영하며 수업 언어가 영어라고 명시되어 있습니다. 학교 고등부 안내의 최소 졸업 학점은 25학점입니다. 초등학생은 현재 학습 자료, 고등학생은 수강 과목과 평가 범위를 중심으로 상담합니다."
+            ],
+            [
+                "영어로 수학·과학 수업 또는 교재 없는 경우",
+                "희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 교사 배정 가능 여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+            ]
+        ],
+        "sources": [
+            {
+                "url": "https://www.icsptk.org/learning/middle-school",
+                "label": "ICSP 공식 중등부 학년별 과목 안내 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://www.icsptk.org/learning/high-school",
+                "label": "ICSP 공식 고등부 졸업 요건 및 AP 안내 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://www.icsptk.org/learning",
+                "label": "ICSP 공식 교과 기준 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=57&schoolType=ST01",
+                "label": "외국교육기관 종합안내 평택크리스천외국인학교 (2026-12-03 확인)"
+            }
+        ]
+    },
     "gyeonggi-suwon-international-school": {
         "title": "경기수원외국인학교(GSIS) 수학과외 · 알지브라 · IB 영어·과학과외",
         "intro": "수원 영통 경기수원외국인학교(Gyeonggi Suwon International School, GSIS) 학생의 1:1 화상과외 상담 안내입니다. IB PYP와 MYP 수학·영어·과학, 2026–27 Grade 11 과목 선택표에 나온 IB Math AA HL·SL 및 AI SL 등을 기준으로 현재 학습 목표를 확인합니다.",
