@@ -35,8 +35,8 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 
 ## 4. 현재 상태 (2026-12-03)
 - 학교 542곳(공식 출처 확인 100곳), 칼럼 140편(학교 70곳, 각 2편).
-- 학교별 과목 안내 **12곳**: 국내 8곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
-- 국내 학교 34곳(국제고 포함): 공식 출처 확인 23곳, 칼럼 보유 15곳(각 2편), 과목 안내 8곳. 공식 출처는 있으나 칼럼 0편인 국내 학교 8곳: YISS, APIS, KIS 서울캠퍼스(초등 전용), BIFS, BFS, KKFS, DSSI, LFS.
+- 학교별 과목 안내 **13곳**: 국내 9곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS·경기수원 GSIS — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
+- 국내 학교 34곳(국제고 포함): 공식 출처 확인 23곳, 칼럼 보유 15곳(각 2편), 과목 안내 9곳. 공식 출처는 있으나 칼럼 0편인 국내 학교 8곳: YISS, APIS, KIS 서울캠퍼스(초등 전용), BIFS, BFS, KKFS, DSSI, LFS.
   - 정정: 2026-12-03 첫 보고의 "칼럼 보유 17곳, 과목 안내 0곳"은 집계 오류였다. 실제는 15곳·5곳.
 - 브랜드명 "인터튜터"는 가칭(`build.py` BRAND).
 - 열린 과제: 학교 페이지 공통 템플릿의 IB 전용 문구(IA, HL/SL 예시)가 AP 전용 학교에도 노출됨(GEO 문서 12-02 기록). 별도 회차에서 build.py 수정 검토.
@@ -63,5 +63,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 4d60a80, 0b80aae, 93b03e3 | 드와이트 서울 과목 안내(PR #7) 병합·검증·배포. School Profile 2025–2026으로 Math AA·AI HL/SL, 생물·화학·물리·DT HL/SL 확인, 5번째 출처 추가. 과목 안내 총 10곳 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | e37e587, 150be49, 7100a3f, b8fc673(문법 오류 수정·재빌드) | 채드윅 송도 과목 안내(PR #8) 병합·검증·배포. 2025–26 College Counseling Profile로 Math AA·AI SL/HL, MYP 수학에 Algebra I·II·Geometry 통합, 과학 5과목 SL/HL, IBCP 실제 운영 확인, 5번째 출처 추가. 과목 안내 총 11곳 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 25315da, 163949b, 47449ea, ec564db(확인 사실 실제 반영) | 청라달튼 CDS 과목 안내(PR #9) 병합·검증·배포. 2026–27 Course Catalog로 수학·영어·과학 권장 학년·선수 과목 전부 일치 확인, School Profile·중등부 안내·2025–26 Catalog 출처 3개 추가. 과목 안내 총 12곳 |
+| 2026-12-03 | ChatGPT → Claude Code 검증 | 13b1ad0, caaea20, __HASH__ | 경기수원 GSIS 과목 안내(PR #10) 병합·검증·배포. 2026–27 Grade 11 선택표·2025–26 School Profile로 Math AA HL/SL·AI SL(HL 없음), MYP 4·5 Math/Extended, 과학·영어 과목, Full/Course Candidate 확인, 출처 1개 추가. 과목 안내 총 13곳 |
 
-다음 담당: ChatGPT — 국내 9번째 학교 과목 안내(GEO 문서 순서 기준). 별도 과제: CDS verified 출처 데이터 추가, 채드윅 IBCP 표현 검토. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 담당: ChatGPT — 국내 10번째 학교 과목 안내(GEO 문서 순서 기준). 별도 과제: CDS verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.

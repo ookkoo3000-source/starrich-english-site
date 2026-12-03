@@ -10,27 +10,27 @@ GUIDES = {
             ],
             [
                 "GSIS MYP 수학과외 · Grade 6~10",
-                "학교 공식 MYP 안내에서는 Grade 6~10의 교과 간 연결 학습을 설명합니다. 수학 상담에서는 답을 구하는 과정과 근거를 영어로 설명하는 부분을 구분해 확인합니다. 현재 단원과 평가 기준을 준비해 주세요."
+                "학교 공식 MYP 안내에서는 Grade 6~10의 교과 간 연결 학습을 설명합니다. 수학 상담에서는 답을 구하는 과정과 근거를 영어로 설명하는 부분을 구분해 확인합니다. 현재 단원과 평가 기준을 준비해 주세요. 학교 공식 2025–2026 Secondary School Profile(2026-12-03 확인)의 고등부 과목표에는 Grade 9~10 수학이 IB MYP 4·IB MYP 4 Extended·IB MYP 5 Math·IB MYP 5 Extended로 나뉘어 있어 표준 경로와 확장(Extended) 경로가 함께 운영됨을 확인했습니다. 학생의 배정 경로는 시간표로 확인합니다."
             ],
             [
                 "경기수원외국인학교 알지브라 과외 · Algebra와 Geometry",
-                "방정식, 함수, 그래프, 기하 개념은 일반적인 상담 주제입니다. 미국식 Algebra I·II의 독립 개설을 의미하지 않습니다. 학교의 실제 MYP 수학 과목명과 학생 자료를 기준으로 상담합니다."
+                "방정식, 함수, 그래프, 기하 개념은 일반적인 상담 주제입니다. 미국식 Algebra I·II의 독립 개설을 의미하지 않습니다. 학교의 실제 MYP 수학 과목명과 학생 자료를 기준으로 상담합니다. 학교 공식 2025–2026 Secondary School Profile(2026-12-03 확인) 과목표와 2026–27 Grade 11 과목 선택표 어디에도 Algebra·Geometry 같은 미국식 과목명은 없고 수학 과목은 모두 IB MYP·DP 명칭으로만 표기되어 있습니다."
             ],
             [
                 "GSIS IB 수학과외 · Math AA HL·SL과 AI SL",
-                "2026–27 Grade 11 공식 과목 선택표의 수학 선택지는 AA HL·SL 및 AI SL입니다. AI HL은 해당 표에 기재되어 있지 않습니다. 학생의 수강 수준과 함수, 미적분, 통계 등 현재 단원에 따라 상담하며 실제 배정은 학교에 확인합니다."
+                "2026–27 Grade 11 공식 과목 선택표의 수학 선택지는 AA HL·SL 및 AI SL입니다. AI HL은 해당 표에 기재되어 있지 않습니다. 학생의 수강 수준과 함수, 미적분, 통계 등 현재 단원에 따라 상담하며 실제 배정은 학교에 확인합니다. 학교 공식 2025–2026 Secondary School Profile(2026-12-03 확인) 과목표도 같은 구성으로, DP 수학은 IB DP Math Analysis SL/HL(1·2년차)과 IB DP Math Interpretations SL(1·2년차)만 있고 Interpretations HL은 없습니다. 같은 자료는 DP HL 과목에 GPA 가중 0.5, MYP·SL 과목에 0.25를 적용한다고 안내합니다."
             ],
             [
                 "GSIS 영어과외 · English A와 영어 에세이",
-                "같은 선택표에는 English A Language and Literature HL·SL과 별도의 DP 영어 언어 습득 과정이 안내됩니다. 문학 분석, 비문학 독해, 영어 표현 중 필요한 학습 목표를 구분하고 학생의 초안과 평가 기준을 활용합니다."
+                "같은 선택표에는 English A Language and Literature HL·SL과 별도의 DP 영어 언어 습득 과정이 안내됩니다. 문학 분석, 비문학 독해, 영어 표현 중 필요한 학습 목표를 구분하고 학생의 초안과 평가 기준을 활용합니다. 학교 공식 2025–2026 Secondary School Profile(2026-12-03 확인) 과목표 기준 Grade 9~10 영어는 IB MYP English 3A/3B HS·4A/4B HS와 IB MYP English Lang & Lit 4·5로 나뉘고, DP는 IB DP English LangLit SL/HL과 IB DP English B SL/HL(언어 습득)입니다."
             ],
             [
                 "GSIS 과학과외 · Biology, Chemistry, Physics",
-                "2026–27 Grade 11 과목 선택표에는 생물·화학·물리 및 컴퓨터과학·디자인 기술의 HL·SL과 ESS SL이 포함됩니다. 현재 수강 과목과 실험 자료, 그래프 해석 및 시험 범위를 확인하여 상담합니다."
+                "2026–27 Grade 11 과목 선택표에는 생물·화학·물리 및 컴퓨터과학·디자인 기술의 HL·SL과 ESS SL이 포함됩니다. 현재 수강 과목과 실험 자료, 그래프 해석 및 시험 범위를 확인하여 상담합니다. 학교 공식 2025–2026 Secondary School Profile(2026-12-03 확인) 과목표 기준 Grade 9는 IB MYP Science 4 통합 과학, Grade 10은 IB MYP Science 5가 Biology·Chemistry·Physics로 나뉘며, DP는 Biology·Chemistry·Computer Science·Design Technology·Physics 각 SL/HL과 Environmental Systems and Societies SL로 선택표와 일치합니다."
             ],
             [
                 "IB DP 과목 선택과 IA·EE 상담",
-                "공식 선택표에는 Full Diploma Candidate와 Course Candidate 구분이 있습니다. 학생의 졸업 경로와 과목 수준을 먼저 확인합니다. 연구 과제는 학생 스스로 작성하고 분석하는 방향으로 상담하며 대필하지 않습니다. 희망 언어와 가능 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+                "공식 선택표에는 Full Diploma Candidate와 Course Candidate 구분이 있습니다. 학생의 졸업 경로와 과목 수준을 먼저 확인합니다. 선택표(2026-12-03 확인)에서 Full Diploma는 Theory of Knowledge 1을, Course Candidate(partial Diploma)는 Bible 11을 핵심·선택 과목으로 고르게 되어 있고, 학교 공식 2025–2026 Secondary School Profile(2026-12-03 확인)는 졸업 요건으로 Grade 9~12 동안 27학점 이수와 CAS 완료를 들고 있습니다. 연구 과제는 학생 스스로 작성하고 분석하는 방향으로 상담하며 대필하지 않습니다. 희망 언어와 가능 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
             ]
         ],
         "sources": [
@@ -45,6 +45,10 @@ GUIDES = {
             {
                 "url": "https://resources.finalsite.net/images/v1787030713/gsissckr/y4jkg0jahximozti9gln/26-27SYGrade11SubjectSelectionForm.pdf",
                 "label": "GSIS 2026–27 Grade 11 공식 과목 선택표 p.1 (2026-12-03 확인)"
+            },
+            {
+                "url": "https://resources.finalsite.net/images/v1758255518/gsissckr/mzxxxuaawoekgzx67yvu/SchoolProfile2025-2026.pdf",
+                "label": "GSIS 공식 2025–2026 Secondary School Profile · 고등부 과목표(MYP 4·5 Math/Extended, DP Math Analysis SL/HL·Interpretations SL), GPA 가중, 졸업 요건 (2026-12-03 확인)"
             }
         ]
     },
