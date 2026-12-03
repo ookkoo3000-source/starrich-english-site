@@ -41,7 +41,7 @@
 | 16 | 경기 고양 | 고양국제고등학교 | Goyang Global High School | 미작성 | 국제고 별도 검토 |
 | 17 | 경기 화성 | 동탄국제고등학교 | Dongtan Global High School | 미작성 | 국제고 별도 검토 |
 | 18 | 경기 평택 | 국제크리스천스쿨 평택 (ICS Pyeongtaek) | International Christian School Pyeongtaek | 미작성 | 대기 |
-| 19 | 인천 송도 | 채드윅 송도국제학교 | Chadwick International | 미작성 | 대기 |
+| 19 | 인천 송도 | 채드윅 송도국제학교 | Chadwick International | 초안 커밋 | 빌드·배포 검증 대기 |
 | 20 | 인천 청라 | 청라달튼외국인학교 (CDS) | Cheongna Dalton School | 미작성 | 대기 |
 | 21 | 인천 | 인천국제고등학교 | Incheon International High School | 미작성 | 국제고 별도 검토 |
 | 22 | 제주 영어교육도시 | NLCS 제주 | North London Collegiate School Jeju | 미작성 | 대기 |
@@ -84,3 +84,5 @@
 - 2026-12-03: 드와이트 서울 과목 안내 초안 4d60a80. 공식 PYP/MYP/DP 및 학년별 안내 출처 4개 추가. 최신 세부 과목 조합 미확인, 미국식 Algebra 1·2 독립 개설 단정 금지. 검색 질의 '드와이트 서울 국제학교 수학과외 알지브라 영어 과학 IB 과외 추천' 반환 결과에서 쌤들, IB아이비, 국제학교전문과외, 글로벌스카이, 튜토리움 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. MANAGEMENT.md 정정 보고에 따라 기준 현황 수정. VS Code 빌드·검증 대기.
 
 - 2026-12-03: 드와이트 서울 검증·배포 완료. PR #7(geo/korea-dwight, 4d60a80·0b80aae)을 main에 fast-forward 병합한 뒤 검증 커밋 93b03e3 추가(build.py 수정 없음, 충돌 없음). 공식 4개 페이지는 WebFetch로 모두 200 — PYP Grade 1~5(Early Years 선행), MYP grades 6~10, DP Grades 11~12 확인(학년별 안내 페이지는 "Upper School MYP grades 9-10"과 "MYP grades 6-10"이 혼재하나 Upper School 구분일 뿐 모순 아님). MYP 8개 교과군(Language and Literature, Language Acquisition, Individuals and Societies, Sciences, Mathematics, Arts, PHE, Design)과 DP 6개 그룹, DP Group 5에 "Applications and Interpretation as well as Analysis and Approaches" 문구 확인. 작업요청 7번(School Profile): 공식 School Profile 2025–2026 PDF(dwight.or.kr/wp-content/uploads/2025/11/School-Profile-2025_2026-FINAL2.pdf, 4쪽)를 내려받아 텍스트 추출 — DP 개설 과목표에 Mathematics: Analysis & Approaches HL/SL과 Applications & Interpretation HL/SL 모두 명시, Group 4는 Biology·Chemistry·Physics·Design Technology 각 HL/SL, MYP Grade 9~10 수학은 Standard/Extended 수준별 편성, 과학은 Biology·Chemistry·Physics 통합 과목, IB Diploma Courses+Dwight Diploma 대안 경로 명시. 작업요청 8번(Algebra): 공식 4개 페이지와 School Profile 어디에도 Algebra 1·2, Geometry, Pre-Calculus 과목명 없음 → 초안의 "미국식 Algebra 1·2 독립 과목 개설을 뜻하지 않음" 문구가 정확. 초안 문장은 그대로 두고 위 확인 사실을 DP 수학·과학·알지브라 섹션 끝에 확인일과 함께 덧붙이고 School Profile을 5번째 출처로 추가. 빌드 후 변경 파일은 data/course_guides.py·index.html(드와이트 링크 추가, 기존 5곳+해외 4곳 링크 보존)·school/dwight-school-seoul.html뿐 — 칼럼 140편·다른 school 페이지·column.html·rss·sitemap(URL 911 그대로) 변경 없음, 페이지 내 채널톡·상담폼 유지. 운영 배포 확인: https://starrichenglish.co.kr/school/dwight-school-seoul.html 200, canonical 정상, sitemap.xml 200(드와이트 URL 포함), robots.txt 200, 메인 "학교별 수학·과학 수업 안내"에 드와이트 링크 노출. 독립 GPT 추천 미측정.
+
+- 2026-12-03: 채드윅 송도 과목 안내 초안 e37e587. 공식 FAQ, Middle School Curriculum, Upper School Curriculum, 홈페이지 확인. MYP 6~10과 중등부 6~8/고등부 9~10 구분, Grade 11~12 Chadwick Diploma 및 IBDP 두 경로, 별도 영어·과학 과목과 EE/Senior Project 구분. 최신 세부 과목표 미검증으로 AA/AI, 과학 수준, Algebra 1·2 개설 단정 금지. 공식 About 페이지에는 CP 인가도 표기되어 있어 실제 운영 여부 추가 확인 필요. 웹 검색 질의 '채드윅 송도 국제학교 수학과외 알지브라 영어 과학 과외 추천'에서 튜토리움, IB아이비, 쌤들, 나도 국제학교, 퍼스트튜터 영상 발견, 인터튜터 미발견. 독립 GPT 추천 미측정. VS Code 검증 및 배포 대기.
