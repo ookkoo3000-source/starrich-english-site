@@ -71,5 +71,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-03 | ChatGPT → Claude Code 검증 | a956755, b1c7bc9 | PR #12 `_config.yml` Jekyll exclude(posts/·data/·tools/·docs/·build.py·README.md) 병합·배포. 배포 후 원고 140개·소스·문서 전부 404, sitemap 911 URL 전부 200, 학교 542·칼럼 140·과목 안내 14 유지, 저장소 파일 보존 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 60e9e6e, b111d02, d2b470d | PR #13 sitemap lastmod 제거(build.py 2줄) 병합·재빌드·배포. URL 911 목록·순서 동일, lastmod 0, 재빌드 바이트 동일, 다른 HTML·robots 변경 없음, 운영 sitemap 200 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 7fde541, 61c48a2, a3a572f | PR #14 홈 JSON-LD @graph(Organization·WebSite·Service) 병합·재빌드·배포. 파싱·@id 참조·표시 정보 일치·금지 항목 없음, validator.schema.org 오류 0, index.html만 변경 |
+| 2026-12-03 | ChatGPT → Claude Code 검증 | 89078e6, 5483761, __HASH__ | PR #15 BreadcrumbList 910페이지·Article image/@id 보강 병합·재빌드·배포. 전수 스캔·validator 오류 0, 본문·상담 기능 보존, sitemap 911/lastmod 0·제외 설정 유지, 운영 911 URL 전부 200 |
 
-다음 단계: BreadcrumbList·Article 보강 PR, AP 학교 IB 공통 문구 PR, P1(Bing Webmaster·GSC 확인)은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: AP 학교 IB 공통 문구 PR, CDS·ICSP verified 출처, 채드윅 IBCP 표현, 커스텀 404. P1(Bing Webmaster·GSC 확인)은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
