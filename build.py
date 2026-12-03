@@ -398,6 +398,26 @@ def build_index(schools, countries, by_country, posts=()):
 """
     body += contact_form("")
     body += footer("", countries)
+    # Describe only the brand and service actually shown on the homepage.
+    home_url = DOMAIN + "/"
+    organization_id = home_url + "#organization"
+    schema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "Organization", "@id": organization_id,
+             "name": BRAND, "url": home_url},
+            {"@type": "WebSite", "@id": home_url + "#website",
+             "name": BRAND, "url": home_url, "inLanguage": "ko",
+             "publisher": {"@id": organization_id}},
+            {"@type": "Service", "@id": home_url + "#tutoring-service",
+             "name": "국제학교 학교별 1:1 화상과외 상담",
+             "serviceType": "국제학교 수학·영어·과학 화상과외 상담",
+             "description": "국내·해외 국제학교 학생의 학교와 교육과정, 과목에 맞춘 1:1 화상과외 상담.",
+             "url": home_url, "provider": {"@id": organization_id}}
+        ]
+    }
+    schema_json = _json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
+    body = body.replace("</head>", f'<script type="application/ld+json">{schema_json}</script>\n</head>', 1)
     write("index.html", body)
 
 
