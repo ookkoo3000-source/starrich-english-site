@@ -101,6 +101,10 @@ MAP = {
 
 # 직접 확인한 추가 사실 (저널 외)
 EXTRA = [
+    {"match": ("Cheongna Dalton School", "대한민국"), "source": "https://www.daltonschool.kr/academics/files/26-27_Course_Catalog.pdf", "checked": "2026-12-03",
+     "quote": "AP Course Offerings for 2026-2027"},
+    {"match": ("International Christian School Pyeongtaek", "대한민국"), "source": "https://www.icsptk.org/learning/high-school", "checked": "2026-12-03",
+     "quote": "At ICSP, an Advanced Placement (AP) program is available"},
     {"match": ("Chadwick International", "대한민국"), "source": "https://www.chadwickinternational.org/", "checked": "2026-11-04",
      "quote": "4 IB Accredited Programs / PRE-KINDERGARTEN - GRADE 5 VILLAGE SCHOOL / GRADES 6 - 8 MIDDLE SCHOOL / GRADES 9 - 12 UPPER SCHOOL"},
     {"match": ("Korea International School Pangyo", "대한민국"), "source": "https://www.kis.or.kr/", "checked": "2026-11-04",

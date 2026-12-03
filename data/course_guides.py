@@ -162,7 +162,7 @@ GUIDES = {
     },
     "chadwick-international": {
         "title": "채드윅 송도국제학교 수학과외 · 알지브라 · IB 영어·과학과외",
-        "intro": "인천 송도 채드윅국제학교(Chadwick International) 학생을 위한 1:1 화상과외 상담 안내입니다. PYP 초등, MYP 중등·고등, Grade 11~12의 Chadwick Diploma 및 IB DP 경로에 따라 현재 과목과 평가 범위를 확인합니다.",
+        "intro": "인천 송도 채드윅국제학교(Chadwick International) 학생을 위한 1:1 화상과외 상담 안내입니다. PYP 초등, MYP 중등·고등, Grade 11~12의 Chadwick Diploma, IB DP 및 IBCP 등 학교가 안내하는 학습 경로에 따라 현재 과목과 평가 범위를 확인합니다.",
         "sections": [
             [
                 "채드윅 송도 초등 수학·영어 과외",
@@ -178,7 +178,7 @@ GUIDES = {
             ],
             [
                 "채드윅 IB 수학과외 · Math AA·AI 상담",
-                "Grade 11~12에는 Chadwick Diploma와 IB DP라는 두 졸업 경로가 있고 두 경로 모두 수학을 학습합니다. Math AA·AI 또는 HL·SL 과목 상담은 실제 수강 과목에 따라 진행합니다. 최신 세부 개설 조합은 학교의 과목표를 확인해야 합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)의 Class of 2025 과목표에는 Math Analysis & Approaches SL/HL, Math Applications & Interpretations SL/HL과 비IB 과목인 CI Math가 있고, IB 디플로마 학생의 HL은 최대 3과목으로 제한된다고 적혀 있습니다."
+                "Grade 11~12의 학습 경로에는 Chadwick Diploma, IB DP 및 IBCP가 안내됩니다. 학생의 실제 수강 과목과 졸업 요건에 따라 수학 상담을 진행합니다. Math AA·AI 또는 HL·SL 과목 상담은 실제 수강 과목에 따라 진행합니다. 최신 세부 개설 조합은 학교의 과목표를 확인해야 합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)의 Class of 2025 과목표에는 Math Analysis & Approaches SL/HL, Math Applications & Interpretations SL/HL과 비IB 과목인 CI Math가 있고, IB 디플로마 학생의 HL은 최대 3과목으로 제한된다고 적혀 있습니다."
             ],
             [
                 "채드윅 영어과외 · 문학 분석과 영어 에세이",
@@ -190,7 +190,7 @@ GUIDES = {
             ],
             [
                 "Grade 10 이후 진로와 IA·EE 학습 상담",
-                "학교는 Grade 10 말 이전에 졸업 경로를 선택하는 것을 권장하며 IB DP의 EE와 Chadwick Diploma의 Senior Project를 구분합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)에는 Grade 11~12 학생이 IB 디플로마, IB Career-related Programme(IBCP), 또는 IB 과목과 비IB 과목 조합 중에서 선택하고 모두 미국 고교 졸업장으로 이어진다고 적혀 있으며, 과목표에 IBCP 핵심 과목인 Personal & Professional Skills가 포함되어 있어 IBCP는 인가에 그치지 않고 실제 운영 중인 경로로 보입니다(이수 인원은 비공개). 현재 졸업 경로, 과목명, 연구 과제 기준을 확인해 학생이 스스로 자료를 분석하고 작성하도록 돕는 학습 상담을 진행합니다. 과제 대필은 하지 않습니다. 희망 수업 언어와 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
+                "학교는 Grade 10 말 이전에 졸업 경로를 선택하는 것을 권장하며 IB DP의 EE와 Chadwick Diploma의 Senior Project를 구분합니다. 학교 공식 2025–2026 College Counseling Profile(2026-12-03 확인)에는 Grade 11~12 학생이 IB 디플로마, IB Career-related Programme(IBCP), 또는 IB 과목과 비IB 과목 조합 중에서 선택하고 모두 미국 고교 졸업장으로 이어진다고 적혀 있으며, 과목표에 IBCP 핵심 과목인 Personal & Professional Skills가 포함되어 있습니다. 해당 학년의 실제 선택 가능 과목과 이수 요건은 학교에 확인해야 하며, 현재 이수 인원은 확인하지 못했습니다. 현재 졸업 경로, 과목명, 연구 과제 기준을 확인해 학생이 스스로 자료를 분석하고 작성하도록 돕는 학습 상담을 진행합니다. 과제 대필은 하지 않습니다. 희망 수업 언어와 시간에 따라 교사 배정 가능 여부를 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스입니다."
             ]
         ],
         "sources": [

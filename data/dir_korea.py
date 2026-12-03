@@ -20,7 +20,7 @@ SCHOOLS = [
     {"name": "청심국제중고등학교", "name_en": "Cheongshim International Academy", "country": "대한민국", "city": "경기 가평", "curricula": [], "note": "사립 국제중·고"},
     {"name": "고양국제고등학교", "name_en": "Goyang Global High School", "country": "대한민국", "city": "경기 고양", "curricula": [], "note": "공립 국제고"},
     {"name": "동탄국제고등학교", "name_en": "Dongtan Global High School", "country": "대한민국", "city": "경기 화성", "curricula": [], "note": "공립 국제고"},
-    {"name": "국제크리스천스쿨 평택 (ICS Pyeongtaek)", "name_en": "International Christian School Pyeongtaek", "country": "대한민국", "city": "경기 평택", "curricula": [], "note": "미국식 커리큘럼"},
+    {"name": "국제크리스천스쿨 평택 (ICS Pyeongtaek)", "name_en": "International Christian School Pyeongtaek", "country": "대한민국", "city": "경기 평택", "curricula": ["ap"], "note": "미국식 커리큘럼"},
     # 인천
     {"name": "채드윅 송도국제학교", "name_en": "Chadwick International", "country": "대한민국", "city": "인천 송도", "curricula": ["ibdp"], "note": "PK~G12, IB 인가 프로그램 운영(학교 공식 안내)"},
     {"name": "청라달튼외국인학교 (CDS)", "name_en": "Cheongna Dalton School", "country": "대한민국", "city": "인천 청라", "curricula": ["ap"], "note": "미국식 커리큘럼"},
