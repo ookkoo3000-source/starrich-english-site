@@ -1,49 +1,64 @@
-# 인터튜터(starrich-english-site) 관리 문서
+# 인터튜터(starrich-english-site) 운영·칼럼 관리 문서
 
-ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로젝트의 운영 기준과 작업 기록.
+ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로젝트의 **전체 홈페이지 운영 및 칼럼 관리 기준 문서**.
 운영 사이트: https://starrichenglish.co.kr (GitHub Pages, main 브랜치 루트, CNAME)
 
+- 국내 학교 최적화(GEO) 진행표의 기준 문서는 **[docs/GEO_KOREA_PROJECT.md](GEO_KOREA_PROJECT.md)** 이다. 학교별 과목 안내 진행 상태·출처·검색 테스트 기록은 그 문서에만 적고, 이 문서에서는 요약과 링크만 둔다.
+
 ## 1. 목표
-- 최종 목표: "국제학교명 + 수학과외 / 영어과외 / 과학과외 / 알지브라 과외" 등으로 ChatGPT에서 검색했을 때 인터튜터가 추천 후보로 발견되도록 사이트를 개선한다.
+- 최종 목표: "국제학교명 + 수학과외 / 영어과외 / 과학과외 / 알지브라 과외" 등으로 ChatGPT에서 검색했을 때 인터튜터가 관련성 높은 후보로 발견되도록 개선한다. 추천 보장 표현 금지.
 - 개선 순서: 국내 국제학교부터 학교별로 순차 개선 → 해외 학교.
-- 유지: 기존 해외 학교 페이지, 칼럼(매일 10편), 상담 기능(채널톡·폼)은 그대로 유지한다.
+- 유지: 기존 해외 학교 페이지, 칼럼, 상담 기능(채널톡·폼)은 그대로 유지한다.
 
 ## 2. 공동 작업 규칙
-1. 작업 시작 전 `git fetch` 후 origin/main 최신 커밋과 로컬 상태(ahead/behind, 미커밋 변경)를 확인한다.
+1. 작업 시작 전 `git fetch` → `git pull --ff-only`. 로컬에 미커밋 변경이 있으면 중단하고 조율한다. origin/main 최신 커밋과 ahead/behind를 확인한다.
 2. 상대(ChatGPT 또는 Claude Code)가 반영한 커밋·파일을 임의로 삭제하거나 덮어쓰지 않는다. 충돌 시 기존 내용을 보존하는 쪽으로 병합한다.
-3. 생성물(HTML·sitemap·rss)은 직접 고치지 않는다. 소스(`build.py`, `data/*.py`, `posts/*.html`, `css/`)만 수정하고 `python build.py`로 재생성한다.
-4. 커밋 전 검증: 칼럼은 `tools/check_post.py` PASS, 빌드 성공, 금지어 없음. 푸시 후 운영 사이트에서 200 확인.
-5. 작업 내역은 이 문서의 "작업 기록"에 날짜·담당·커밋·내용으로 남긴다.
-6. 학교 사실은 공식 출처 URL + 확인일이 있는 것만 쓴다. 가격·실적·선생님 수·후기 등 미확인 수치 금지. 합격 보장·기출 보유·제휴 표현 금지. 사업자정보 비공개.
+3. 소스 수정은 별도 브랜치(예: `geo/korea-<school>`)에서 하고 검토 후 main에 병합한다. 매일 칼럼 발행처럼 추가만 하는 작업은 main 직접 커밋을 허용한다.
+4. 생성물(HTML·sitemap·rss)은 직접 고치지 않는다. 소스(`build.py`, `data/*.py`, `posts/*.html`, `css/`)만 수정하고 `python build.py`로 재생성한다.
+5. 커밋 전 검증: 칼럼은 `tools/check_post.py` PASS, 빌드 성공, 금지어 없음, 변경 파일 범위 확인(다른 학교·칼럼·상담폼이 바뀌지 않았는지). 푸시 후 운영 사이트에서 해당 URL 200 확인.
+6. 작업 내역은 이 문서의 "작업 기록"에 날짜·담당·커밋·내용으로 남긴다. 국내 학교 과목 안내의 상세 기록은 GEO 문서 "변경 기록"에 남긴다.
+7. 학교 사실은 공식 출처 URL + 확인일 + 대상 학년·과목이 있는 것만 쓴다. 가격·실적·선생님 수·후기·제휴 등 미확인 주장 금지. 국제고와 외국인학교를 구분하고, 초등 전용 학교(예: KIS 서울캠퍼스)에 고등 AP·IB 과목을 붙이지 않는다. 사업자정보 비공개.
 
 ## 3. 저장소 구조 (2026-12-03 기준)
 | 경로 | 역할 |
 |---|---|
 | `build.py` | 정적 생성기. index·schools·regions·column·rss·sitemap·robots, `school/` `city/` `region/` `column/` 생성. BRAND·DOMAIN·CHANNEL_KEY 상수 |
-| `data/dir_korea.py` 외 `dir_*.py` 4개 | 학교 데이터 542곳(국내 34곳). slug·name·country·city·curricula·note·sources(URL·확인일·인용) |
+| `data/dir_korea.py` · `dir_northeast_asia.py` · `dir_southeast_asia.py` · `dir_rest_of_world.py` | 지역별 학교 디렉토리 542곳(국내 34곳). build.py가 glob으로 전부 합친다 |
+| `data/verified.py` | 학교별 공식 출처 URL + 확인일 + 인용. build.py가 `find(name_en, country)`로 조회 |
 | `data/subjects.py` | 과목 4영역 × 교육과정(IB DP·IGCSE·AP·A-Level) 공통 포인트 |
-| `data/course_guides.py` | 학교별 과목 안내(h1·설명·Q&A). 있으면 학교 페이지 제목·설명이 안내 제목으로 바뀌고 메인에 링크 노출 |
+| `data/course_guides.py` | 학교별 과목 안내 `GUIDES`(title·intro·sections·sources 리스트 또는 레거시 source/label). 있으면 학교 페이지 h1·title·description이 안내 제목으로 바뀌고 메인 "학교별 수학·과학 수업 안내"에 링크 노출 |
 | `data/images.json`, `img/schools/`, `img/cards/` | Wikimedia Commons CC 사진 200장, 브랜드 카드 342장 |
 | `posts/YYYY-MM-DD-<slug>.html` | 칼럼 원고(front matter + 본문). `column/`은 생성물 |
 | `tools/` | check_post·topics·fetch_images·make_cards·face_check·make_og·make_favicon |
-| `README.md` | 기본 안내. 주의: `data/schools.py` 표기는 옛 구조이며 실제는 `data/dir_*.py` |
+| `docs/GEO_KOREA_PROJECT.md` | 국내 학교 최적화 진행표·협업 규칙·변경 기록(기준 문서) |
+| `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
-## 4. 현재 상태
-- 학교 542곳(출처 확인 100곳), 칼럼 140편(학교 70곳), 학교별 과목 안내 4곳(SSIS 호치민·BISS 푸시·UNIS 하노이·프랑크푸르트).
-- 국내 학교 34곳: 출처 확인 22곳, 미확인 12곳. 칼럼 2편 보유 17곳, 출처 있으나 칼럼 0편 5곳(BIFS·BFS·YISS·APIS·KIS 서울 등). 국내 학교 과목 안내(course_guides) 0곳.
+## 4. 현재 상태 (2026-12-03)
+- 학교 542곳(공식 출처 확인 100곳), 칼럼 140편(학교 70곳, 각 2편).
+- 학교별 과목 안내 **9곳**: 국내 5곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02 ChatGPT 작성·배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
+- 국내 학교 34곳(국제고 포함): 공식 출처 확인 23곳, 칼럼 보유 15곳(각 2편), 과목 안내 5곳. 공식 출처는 있으나 칼럼 0편인 국내 학교 8곳: YISS, APIS, KIS 서울캠퍼스(초등 전용), BIFS, BFS, KKFS, DSSI, LFS.
+  - 정정: 2026-12-03 첫 보고의 "칼럼 보유 17곳, 과목 안내 0곳"은 집계 오류였다. 실제는 15곳·5곳.
 - 브랜드명 "인터튜터"는 가칭(`build.py` BRAND).
+- 열린 과제: 학교 페이지 공통 템플릿의 IB 전용 문구(IA, HL/SL 예시)가 AP 전용 학교에도 노출됨(GEO 문서 12-02 기록). 별도 회차에서 build.py 수정 검토.
 
-## 5. 국내 학교 순차 개선 (예정)
-- 대상 순서와 각 학교의 개선 항목(제목·과목 안내·칼럼·출처 확인일)은 여기에 표로 기록한다.
-- 과목 안내를 추가할 때는 `data/course_guides.py`에 항목을 넣고 출처 URL과 확인일을 함께 적는다.
-
-| 순번 | 학교 | 출처 확인 | 칼럼 | 과목 안내 | 상태 |
-|---|---|---|---|---|---|
-| (미정) | | | | | |
+## 5. 칼럼 발행 기준 (매 회차 10편)
+- 우선순위: ① 공식 출처가 확보된 **국내** 학교 중 칼럼 미작성 학교(위 8곳) → ② 국내 학교 3차 주제 또는 해외 출처 확보 학교 중 칼럼 0편(약 22곳) → ③ 새 학교 공식 홈페이지 확인 후 추가.
+- 주제는 그 학교의 **실제 학년·교육과정**에 맞춘다. 초등 전용 학교에는 초등 영어·수학 기초 주제만, AP 학교에 IB 주제 금지, 교육과정 미확인 학교(curricula 비어 있음)는 출처 인용 범위 안에서만 쓴다.
+- 제목: 학교명 + 학부모 검색 의도에 맞는 키워드(수학·영어·과학·알지브라·IB·AP·IGCSE 등)를 자연스럽게 넣는다. 40자 이내.
+- 본문 기준: `tools/check_post.py`(서론 300자+, h2 6개+ 각 700자+, FAQ 3개+, 본문 4,000자+, 금지어). 학교 사실은 출처 인용분만, 나머지는 "일반적으로". 이미지는 빌드가 Commons 사진 또는 카드로 자동 삽입.
+- 발행 후: 운영 URL 200 확인 → 이 문서 작업 기록에 한 줄 추가.
 
 ## 6. 작업 기록
 | 날짜 | 담당 | 커밋 | 내용 |
 |---|---|---|---|
-| 2026-11-30 | Claude Code | 7a1d430 | 학교별 과목 안내(course_guides) 패치 적용, SSIS 교육과정 ap+ibdp |
-| 2026-12-02 | Claude Code | 7f067de | 칼럼 10편(2차 주제) 발행, 총 130편 |
-| 2026-12-03 | Claude Code | 5fae124 | 관리 문서 신설, 칼럼 10편(2차 주제) 발행, 총 140편 |
+| 2026-11-30 | Claude Code | 7a1d430, 7ff63e6 | 해외 4곳 과목 안내(course_guides) 패치 적용·빌드, SSIS 교육과정 ap+ibdp, 칼럼 10편(총 120편) |
+| 2026-12-02 | Claude Code | 7f067de | 칼럼 10편(2차 주제), 총 130편 |
+| 2026-12-02 | ChatGPT | 84d6f8d | SIS 과목 안내 작성·배포. GUIDES에 sources 리스트 포맷 도입(PR #2) |
+| 2026-12-02 | ChatGPT | 06dcf7a | KIS 판교 과목 안내 작성·배포(PR #3) |
+| 2026-12-02 | ChatGPT | 06f41b1 | SFS 과목 안내 작성·배포(PR #4) |
+| 2026-12-02 | ChatGPT | 1dfb75f, a31fb86 | YISS 과목 안내 작성·배포(PR #5) |
+| 2026-12-02 | ChatGPT | 1a52fe9, 92fbe9b | 덜위치 서울 과목 안내 작성·배포(PR #6), GEO_KOREA_PROJECT.md 신설(PR #1 b740a20) |
+| 2026-12-03 | Claude Code | 5fae124, 8d2d6b3 | 칼럼 10편(2차 주제 소진, 수학·과학 주제), 총 140편. MANAGEMENT.md 신설 |
+| 2026-12-03 | Claude Code | (이 커밋) | MANAGEMENT.md 불일치 정리: GEO 문서를 국내 진행표 기준으로 연결, 과목 안내 9곳·국내 현황 정정, README 현행화 반영, 칼럼 우선순위(국내 미작성 학교) 명시 |
+
+다음 담당: ChatGPT — 드와이트 서울 과목 안내. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
