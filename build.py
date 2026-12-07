@@ -300,6 +300,11 @@ def contact_form(rel, default_school="", ap_only=False, generic=False, example="
 </div></section>"""
 
 
+def _exact_examples(s):
+    """IGCSE·A-Level만 확인된 학교(또는 exact_examples 지정 학교)는 확인되지 않은 IB·AP 예시 문구를 쓰지 않는다."""
+    return bool(s.get("exact_examples")) or (bool(s["curricula"]) and set(s["curricula"]) <= {"igcse", "alevel"})
+
+
 def _generic_curr(s):
     """공식 확인된 교육과정이 IB DP·IGCSE·AP·A-Level 어디에도 해당하지 않는 학교(other_curriculum 지정).
     이 모드에서는 4개 과정 일반 안내를 노출하지 않는다."""
@@ -327,7 +332,7 @@ def school_card(s, rel):
 def steps_html(school=None):
     nm = school["name"] if school else "학교"
     assessment = ("학교 시험·과제·AP 평가(해당 시)" if school and set(school["curricula"]) == {"ap"} else
-                  "학교 시험·과제·외부시험(해당 시)" if school and school.get("exact_examples") else
+                  "학교 시험·과제·외부시험(해당 시)" if school and _exact_examples(school) else
                   "학교 시험·과제·평가" if school and _generic_curr(school) else "IA·시험·과제")
     return f"""<div class="steps">
     <div class="step"><h3>상담 신청</h3><p>학교·학년·과목·현재 코스를 남겨 주세요.</p></div>
@@ -640,11 +645,13 @@ GENERIC_POINTS = {
 def build_school(s, all_rows, countries, city_pages, posts=()):
     rel = "../"
     generic = _generic_curr(s)
+    exact = _exact_examples(s)
     has_curr = bool(s["curricula"]) or generic
     currs = s["curricula"] if s["curricula"] else ([] if generic else list(CURRICULA.keys()))
     curr_names = curr_text(s)
     ap_only = set(s["curricula"]) == {"ap"}
-    course_example = s.get("course_example") or ("학교 시간표의 과목명" if generic else
+    course_example = s.get("course_example") or ((" · ".join(CURRICULA[c]["name"] for c in s["curricula"]) + " 과목") if exact else
+                      "학교 시간표의 과목명" if generic else
                       "Algebra II, AP Calculus AB 등" if ap_only else "HL/SL, AP 과목")
     tabs = "".join(f'<button data-k="{x["key"]}"{" class=on" if i == 0 else ""}>{x["name"]}</button>' for i, x in enumerate(SUBJECTS))
     panels = ""
@@ -652,7 +659,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
         blocks = ""
         subject_desc = ("현재 수학 코스와 학교 시험, AP 시험(해당 시)에 맞춰 1:1 학습을 안내합니다."
                         if ap_only and x["key"] == "math" else x["desc"])
-        if s.get("exact_examples") and not ap_only and x["key"] == "math":
+        if exact and not ap_only and x["key"] == "math":
             subject_desc = "현재 수학 코스와 학교 시험, 외부시험(해당 시)에 맞춰 1:1 학습을 안내합니다."
         if generic:
             subject_desc = GENERIC_DESC.get(x["key"], x["desc"])
@@ -766,7 +773,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <div class="grid g3">{others if others else '<p style="color:var(--mute)">같은 도시에 등록된 다른 학교가 아직 없습니다.</p>'}</div>
 </div></section>
 """
-    body += contact_form(rel, default_school=s["name"], ap_only=ap_only, generic=generic, example=s.get("course_example", ""))
+    body += contact_form(rel, default_school=s["name"], ap_only=ap_only, generic=generic, example=(s.get("course_example", "") or (course_example if exact else "")))
     body += footer(rel, countries)
     trail = [("홈", ""), (s["country"], f"region/{cslug}.html")]
     if s["city"] != s["country"]:
