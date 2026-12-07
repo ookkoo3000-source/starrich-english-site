@@ -54,6 +54,8 @@ def meaningful(data):
     s = data.decode("utf-8")
     s = re.sub(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>.*?</script>', "", s, flags=re.S | re.I)
     s = re.sub(r"<header\b.*?</header>|<footer\b.*?</footer>", "", s, flags=re.S | re.I)
+    # External script tags (analytics/visit reporting) are not page content.
+    s = re.sub(r"<script [^>]*src=[^>]*>\s*</script>", "", s, flags=re.S | re.I)
     s = re.sub(r'<div class="sec-head" style="margin-top:26px"><h3>과목별 학습·상담 안내</h3>.*?</div>\s*<div class="region-list" aria-label="과목별 학습 안내">.*?</div>', "", s, flags=re.S)
     return re.sub(r"\s+", " ", s).strip()
 
