@@ -732,7 +732,10 @@ BASE = [{'slug': 'seoul-foreign-school',
  {'slug': 'korea-christian-international-school', 'name_ko': '한국기독글로벌학교(KCIS)', 'name_en': 'Korea Christian International School', 'abbr': 'KCIS', 'sido': '경기', 'area': '경기', 'curricula': ['ap'], 'note': '초등 1~5학년·중등·고등 과정, AP 중심 학년별 과목표(학교 공식 안내)', 'kind': '국제형 교육기관(등록 형태 공식 미확인)', 'isi_name': '', 'site': 'https://kcis.ac/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://kcis.ac/curriculum/high-school/', 'https://kcis.ac/school/history/'], 'atlas_ref': True, 'grades': '초등 1~5, 중등·고등(고등 과목표 10~12학년)', 'status': '운영(공식 사이트 2026 게시 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 2}, 'wave': 4},
  {'slug': 'gyeonggi-global-school', 'name_ko': '경기글로벌스쿨(GGS)', 'name_en': 'Gyeonggi Global School', 'abbr': 'GGS', 'sido': '경기', 'area': '경기', 'curricula': ['ap'], 'note': '초·중·고 과정, 미국 Common Core 기반, 고등 9~12학년 과목표(학교 공식 안내)', 'kind': '국제형 교육기관(등록 형태 공식 미확인)', 'isi_name': '', 'site': 'https://ggs.or.kr/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://ggs.or.kr/en/edu-info/high-school', 'https://ggs.or.kr/en/introduce/accreditation'], 'atlas_ref': True, 'grades': '초·중·고(고등 9~12학년 표)', 'status': '운영(공식 사이트 2026-12 게시 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 2}, 'wave': 4},
  {'slug': 'fayston-preparatory-of-suji', 'name_ko': '페이스튼 프렙 수지', 'name_en': 'Fayston Preparatory of Suji', 'abbr': 'Fayston Suji', 'sido': '경기', 'area': '경기', 'curricula': [], 'note': '1~12학년(초 1~5·중 6~8·고 9~12), 기독교 기반 미국식 대학진학 과정(학교 공식 안내)', 'kind': '학원 등록 국제형 교육기관', 'isi_name': '', 'site': 'https://fayston.org/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://fayston.org/sub/sub02_01.php'], 'atlas_ref': True, 'grades': '1~12학년', 'status': '운영(공식 사이트 2026-11 공지 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 1}, 'wave': 4},
- {'slug': 'amerasian-christian-academy', 'name_ko': '아메라시안 크리스천 아카데미', 'name_en': 'Amerasian Christian Academy', 'abbr': 'ACA', 'sido': '경기', 'area': '경기', 'curricula': [], 'note': '1~12학년, 모든 과목 영어 수업, 초등·중등 과목 안내(학교 공식 안내)', 'kind': '국제형 교육기관(등록 형태 공식 미확인)', 'isi_name': '', 'site': 'https://www.acaddc.org/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://www.acaddc.org/', 'https://www.acaddc.org/academics'], 'atlas_ref': True, 'grades': '1~12학년', 'status': '운영(공식 사이트 학사 일정 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 2}, 'wave': 4}]
+ {'slug': 'amerasian-christian-academy', 'name_ko': '아메라시안 크리스천 아카데미', 'name_en': 'Amerasian Christian Academy', 'abbr': 'ACA', 'sido': '경기', 'area': '경기', 'curricula': [], 'note': '1~12학년, 모든 과목 영어 수업, 초등·중등 과목 안내(학교 공식 안내)', 'kind': '국제형 교육기관(등록 형태 공식 미확인)', 'isi_name': '', 'site': 'https://www.acaddc.org/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://www.acaddc.org/', 'https://www.acaddc.org/academics'], 'atlas_ref': True, 'grades': '1~12학년', 'status': '운영(공식 사이트 학사 일정 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 2}, 'wave': 4},
+ {'slug': 'handong-international-school', 'name_ko': '한동글로벌학교(HIS)', 'name_en': 'Handong International School', 'abbr': 'HIS', 'sido': '경북', 'area': '경북', 'curricula': ['ap'], 'note': '초 1~6·중고 국내·국제 계열 병행, 국제 계열 영어 수업·AP 과목(학교 공식 안내)', 'kind': '대안학교(학교 자체 표기)', 'isi_name': '', 'site': 'https://his.sc.kr/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://his.sc.kr/academics/curriculum-of-middle-and-high-school/', 'https://his.sc.kr/about-his/our-identity/', 'https://his.sc.kr/academics/curriculum-of-elementary-school/'], 'atlas_ref': True, 'grades': '초 1~6, 중 7~9, 고 10~12', 'status': '운영(공식 사이트 2026-07 공고 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 3}, 'wave': 5},
+ {'slug': 'global-prodigy-academy', 'name_ko': '국제영재아카데미(GPA)', 'name_en': 'Global Prodigy Academy', 'abbr': 'GPA', 'sido': '전북', 'area': '전북', 'curricula': ['ap'], 'note': '중등 7~8·고등 9~12학년, 모든 과목 영어 수업, 북미식·AP 과목(학교 공식 안내)', 'kind': '국제형 교육기관(등록 형태 공식 미확인)', 'isi_name': '', 'site': 'https://gpa.ac.kr/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://gpa.ac.kr/high-school', 'https://gpa.ac.kr/middle-school', 'https://gpa.ac.kr/'], 'atlas_ref': True, 'grades': '중 7~8, 고 9~12', 'status': '운영(공식 사이트 2026 소식지 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 3}, 'wave': 5},
+ {'slug': 'geochang-international-school', 'name_ko': '거창국제학교(GIS)', 'name_en': 'Geochang International School', 'abbr': 'GIS', 'sido': '경남', 'area': '경남', 'curricula': ['igcse', 'alevel'], 'note': '중학 IGCSE·고등 Cambridge AS & A Level(학교 공식 안내, 과목 개설표 비공개)', 'kind': '평생교육시설(학교 자체 표기)', 'isi_name': '', 'site': 'https://www.gis.or.kr/', 'site_check': 'HTTP 200(공식 사이트 내용 확인, 2026-12-08)', 'sources': ['https://www.gis.or.kr/%ea%b5%90%ec%9c%a1%ea%b3%bc%ec%a0%95/', 'https://www.gis.or.kr/%ed%95%99%ea%b5%90%ec%86%8c%ea%b0%9c/'], 'atlas_ref': True, 'grades': '중학·고등(학년 번호 미표기)', 'status': '운영(공식 사이트 2025-12 입학원서 확인, 교육부 종합안내 목록에는 없음)', 'page': {'school_page': True, 'columns': 0, 'course_guide': True, 'official_sources': 2}, 'wave': 5}]
 
 CANDIDATES = [{'name_ko': '지구촌기독외국인학교',
   'name_en': 'Global Christian Foreign School',
@@ -2793,4 +2796,74 @@ WAVE4 = [
  {"name_ko": "아메라시안 크리스천 아카데미", "tier": "B", "result": "구축 완료", "slug": "amerasian-christian-academy",
   "url": "https://starrichenglish.co.kr/school/amerasian-christian-academy.html", "curricula": "영어 수업 국제·다문화 기독학교 과정(학교 공식 안내)",
   "basis": "공식 홈페이지: 전 과목 영어 수업, 1~12학년, 14개국 70여 명. Academics에 단계별 과목(학년별 아님). 등록 형태·인증 미표기, 교육부 목록에 없음"},
+]
+
+
+# ---- 5차 확장(2026-12-08): 경기·서울 외 후보 39곳. 등급 기준은 4차와 동일. 근거는 학교 공식 사이트·공식 안내·인증기관 표기만 사용.
+TIERS5 = {
+ "Hillside Collegiate Sokcho": _t("C", "조사 보류", "공식 사이트(hcissokcho.org)는 운영 중이고 속초양양교육지원청 제452호 표기가 있으나 학년이 사이트 안에서 서로 다름(Pre-K~8 / 1~12 / K-6). 영어 몰입 학원형으로 수학·과학 과목 정보 없음", "https://www.hcissokcho.org/"),
+ "British International Academy Geoje": _t("C", "조사 보류", "공식 도메인(biakorea.org)이 Wix 연결 오류 404. IB 승인 정보는 IB 사이트가 403이라 직접 확인 못함"),
+ "British International Academy Yulha": _t("C", "조사 보류", "공식 사이트를 찾지 못함. BIA 거제와의 관계 미확인"),
+ "거창국제학교": _t("B", "구축 완료", "학교 페이지 구축(5차 확장). 평생교육시설 자체 표기, 중학 IGCSE·고등 AS & A Level 확인, 과목 개설표 없음 → 지원 범위로만 안내", "https://www.gis.or.kr/"),
+ "베들레헴 TCS국제학교": _t("C", "조사 보류", "공식 사이트를 찾지 못함. TCS는 IM선교회 계열 비인가 시설로 보도되었으나 양산 캠퍼스는 확인 불가"),
+ "온누리 국제크리스천아카데미": _t("C", "조사 보류", "공식 사이트를 찾지 못함"),
+ "힐사이드 컬리지잇 국제학교 (HCIS 거제)": _t("C", "조사 보류", "공식 도메인(hcis.or.kr)이 DNS에서 해석되지 않아 공식 페이지를 읽지 못함"),
+ "Handong International School": _t("A", "구축 완료", "학교 페이지 구축(5차 확장). 초 1~6·중고 국내·국제 계열, 국제 계열 영어 수업, AP 과목 확인. '학력인정 기독교 대안학교'는 학교 자체 표기", "https://his.sc.kr/"),
+ "제자글로벌학교 (구 제자국제크리스천스쿨)": _t("C", "조사 보류", "공식 사이트(dics.co.kr)는 운영 중이나 학년·수업 언어·과목을 공식 페이지에서 직접 확인하지 못함(일부 페이지 403). 등록 형태 미표기", "https://dics.co.kr/"),
+ "(교명 미공개) 광주 봉선동 어학원형 국제학교": _t("C", "조사 보류", "기관을 특정할 수 없음(교명 미공개)"),
+ "Singapore International Korea": _t("C", "조사 보류", "SIS 그룹 사이트에 한국 센터 소개가 있으나 단독 공식 사이트·운영 일자·한국 내 등록 형태가 확인되지 않음", "https://sisschools.org/sis-korea"),
+ "광주 TCS국제학교": _t("D", "제외(무관)", "IM선교회 계열 비인가 선교 시설로 보도된 곳으로 공식 사이트 없음. 2021년 집단감염 보도 외 현재 운영 근거 없음"),
+ "에이스TCS국제학교": _t("D", "제외(무관)", "IM선교회 계열 비인가 선교 시설로 보도된 곳으로 공식 사이트 없음"),
+ "티쿤 TCS국제학교": _t("D", "제외(무관)", "IM선교회 계열 비인가 선교 시설로 보도된 곳으로 공식 사이트 없음"),
+ "아메리칸 스템 프렙 대구": _t("C", "조사 보류", "ASP 공식 사이트에는 용인 캠퍼스만 있고 대구는 제휴 사이트 목록에만 있음. 대구 공식 사이트·등록 형태 없음"),
+ "IEM국제학교": _t("D", "제외(무관)", "IM선교회 계열 비인가 선교사 양성 시설로 보도된 곳으로 공식 사이트 없음"),
+ "늘사랑기독학교": _t("C", "조사 보류", "공식 사이트를 찾지 못함"),
+ "폴앤다니엘 기독학교 (대전 캠퍼스)": _t("C", "조사 보류", "대전 캠퍼스 공식 페이지 없음. 공식 사이트(pdcs.kr)는 아산 학교만 안내"),
+ "SSI 부산캠퍼스": _t("C", "조사 보류", "공식 사이트(ssibusan.org)가 접속 거부되어 내용을 읽지 못함. 검색 요약만 있고 등록 형태 미확인(서울스칼라스 서울 대치와 별개 캠퍼스)"),
+ "나드림국제미션스쿨": _t("C", "조사 보류", "공식 도메인의 TLS 인증서가 다른 호스트용이라 확인하지 않음(우회하지 않음)"),
+ "세계로학원(세계로우남기독아카데미)": _t("C", "조사 보류", "공식 사이트를 찾지 못함"),
+ "세인트폴 부산 인터내셔널": _t("C", "조사 보류", "공식 사이트를 찾지 못함. 부산시 외국인학교 목록에도 없음"),
+ "힐사이드 컬리지잇 명지": _t("C", "조사 보류", "공식 사이트를 찾지 못함. 보도에는 학원 등록(북부교육지원청) 초등 캠퍼스로 안내되고 2026년 운영 미확인"),
+ "글로벌선진학교 세종창의캠퍼스": _t("C", "조사 보류", "공식 사이트를 찾지 못함"),
+ "HCIS 송도": _t("C", "조사 보류", "공식 사이트를 찾지 못함. 인천시 외국인·국제학교 목록(2026-09-01)에도 없음"),
+ "수정비전학교": _t("C", "조사 보류", "공식 사이트를 찾지 못함(동명 도메인은 매물·무관)"),
+ "아메리칸 스템 프렙 송도": _t("C", "조사 보류", "공식 사이트를 찾지 못함. 인천시 목록에도 없음"),
+ "웰테인 크리스천 국제학교(인천)": _t("C", "조사 보류", "공식 사이트를 찾지 못함. 인천시 목록에도 없음"),
+ "코리아 인터내셔널 크리스천 스쿨": _t("C", "조사 보류", "공식 도메인(kicschool.com)이 Coming Soon 상태. 경기 4차 조사의 부천 KICS와 같은 계열로 추정되나 확인되지 않음"),
+ "페이스튼 송도 글로벌 캠퍼스": _t("C", "조사 보류", "공식 사이트(faystonsongdo.org)는 '인천광역시교육청 등록 대안교육기관' 가온누리기독학교로 표기하고 한국어 초·중등부만 안내. 영어 수업·학년·과목 미확인", "https://faystonsongdo.org/"),
+ "스카이샘 국제기독학교": _t("C", "조사 보류", "공식 사이트를 찾지 못함(하늘샘교회 등 무관 도메인만 확인). 명칭 불일치 가능"),
+ "국제영재아카데미": _t("A", "구축 완료", "학교 페이지 구축(5차 확장). 전 과목 영어 수업, 중등 7~8·고등 9~12, AP 포함 고등 과목 목록 확인. 등록 형태 공식 미확인(WASC는 민간 인증)", "https://gpa.ac.kr/"),
+ "드림스쿨": _t("C", "조사 보류", "공식 사이트는 기독교 대안학교(꿈의학교)·중고등 과정만 안내하고 영어 수업·IB 프로그램 내용이 없음. robots가 루트 외 접근을 제한해 우회하지 않음", "https://www.dreamschool.or.kr/"),
+ "벨국제아카데미": _t("C", "조사 보류", "공식 도메인의 TLS 인증서 만료·사본만 표시되어 현재 운영 확인 불가"),
+ "폴앤다니엘 기독학교 (아산 캠퍼스)": _t("C", "조사 보류", "공식 사이트(pdcs.kr)는 '충남교육청 등록 기숙형 대안교육기관' 자체 표기, 한국어 사이트로 영어가 교과 중 하나일 뿐 국제형 성격·수업 언어 미확인", "https://www.pdcs.kr/"),
+ "한국국제크리스천학교 천안캠퍼스": _t("C", "조사 보류", "공식 사이트를 찾지 못함. 천안 캠퍼스 근거는 2011년 보도뿐이고 현재 운영 근거 없음"),
+ "디사이플 인터내셔널 크리스천 스쿨": _t("C", "조사 보류", "공식 사이트를 찾지 못함(동명 도메인은 매물·무관)"),
+ "비욘드 드림 스칼라즈": _t("C", "조사 보류", "임시 호스팅 주소(pages.dev)만 확인되어 소유 미확인, 학년이 G4~G12 / 9~12학년으로 서로 다르고 등록 형태 미표기. 영어 과목명은 확인됨", "https://bdshomepage.pages.dev/"),
+ "폴앤다니엘 기독학교": _t("D", "중복(별칭)", "옥천 캠퍼스는 공식 페이지가 없고 아산 폴앤다니엘 기독학교와 동일 기관 또는 미확인 캠퍼스로 통합"),
+}
+_g5 = [u for u in UNLICENSED if u["sido"] not in ("서울", "경기")]
+assert len(_g5) == 39 and set(u["name"] for u in _g5) == set(TIERS5), set(u["name"] for u in _g5) ^ set(TIERS5)
+for _u in _g5:
+    _u.update(TIERS5[_u["name"]])
+# 서울: 3차 결과에 등급 부여(구축=BCC A·SPPS A·SSI B, 중복=D, 보류=C)
+_S_BUILT = {"BC Collegiate Upper Campus": "A", "Saint Paul Preparatory Seoul": "A", "Seoul Scholars International": "B"}
+for _u in UNLICENSED:
+    if _u["sido"] == "서울" and not _u.get("tier"):
+        if _u.get("state") == "구축 완료":
+            _u["tier"] = _S_BUILT.get(_u["name"], "A")
+        elif _u.get("state") == "중복(별칭)":
+            _u["tier"] = "D"
+        else:
+            _u["tier"] = "C"
+
+WAVE5 = [
+ {"name_ko": "한동글로벌학교(HIS)", "tier": "A", "result": "구축 완료", "slug": "handong-international-school",
+  "url": "https://starrichenglish.co.kr/school/handong-international-school.html", "curricula": "국내·국제 계열 병행, 국제 계열 영어 수업·AP 과목",
+  "basis": "공식 중·고등 교육과정: AP Calculus AB/BC·Statistics·Biology·Chemistry·Physics C/1·Language and Composition, 국제 계열 영어 수업. 초등 1~6학년 영어 수업 과목(수학·과학 포함, 영어 약 65%). 2026-07 신입생 공고로 운영 확인. '학력인정 기독교 대안학교'는 학교 자체 표기이며 교육부 목록에 없음"},
+ {"name_ko": "국제영재아카데미(GPA)", "tier": "A", "result": "구축 완료", "slug": "global-prodigy-academy",
+  "url": "https://starrichenglish.co.kr/school/global-prodigy-academy.html", "curricula": "북미식·AP, 전 과목 영어 수업",
+  "basis": "공식 고등 과목 안내(2025-2026): Algebra I~Calculus·Statistics·AP Calculus/Statistics, 영어·과학 과목과 AP. 중등 7~8·고등 9~12학년. 2026년 소식지로 운영 확인. WASC는 민간 인증, 교육청 등록 형태 미확인, 교육부 목록에 없음"},
+ {"name_ko": "거창국제학교(GIS)", "tier": "B", "result": "구축 완료", "slug": "geochang-international-school",
+  "url": "https://starrichenglish.co.kr/school/geochang-international-school.html", "curricula": "중학 IGCSE · 고등 Cambridge AS & A Level",
+  "basis": "공식 교육과정 안내로 IGCSE·AS & A Level 확인, 운영과목 페이지에 과목명 없음(과목 개설 단정 안 함, 인터튜터 지원 범위로만 안내). '경상남도 교육청 등록 학교형태의 평생교육시설'은 학교 자체 표기, 교육부 목록에 없음. 2025-12 입학원서 게시"},
 ]

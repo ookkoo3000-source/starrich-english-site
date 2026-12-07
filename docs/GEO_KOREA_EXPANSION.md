@@ -5,7 +5,7 @@
 
 ## 0. 목표와 원칙
 - 목표: 대한민국의 국제학교·외국인학교·외국교육기관·국제고·국제형 대안기관 전체를 조사해 학교별 콘텐츠와 GPT 검색 노출 대상으로 확장한다.
-- 진행 방식: 조사 목록과 관리 문서를 먼저 만들고(2026-12-07), 학교 공식 자료로 교육과정을 확인한 학교만 별도 작업으로 학교 페이지에 승격한다. 확장 1차(4곳), 2차(1곳), 3차(서울 국제형 교육기관 3곳)로 구축해 국내 46곳, 전체 학교 554곳이 되었다.
+- 진행 방식: 조사 목록과 관리 문서를 먼저 만들고(2026-12-07), 학교 공식 자료로 교육과정을 확인한 학교만 별도 작업으로 학교 페이지에 승격한다. 확장 1차(4곳), 2차(1곳), 3차(서울 국제형 교육기관 3곳)로 구축해 국내 49곳, 전체 학교 557곳이 되었다.
 - 출처 우선순위: 1) 교육부 외국교육기관·외국인학교 종합안내(isi.go.kr) 2) 학교 공식 홈페이지 3) 시·도교육청·언론 보도. 학교 아틀라스(schoolatlas.kr) 같은 민간 디렉토리는 후보 발굴에만 쓰고, 그 내용(교육과정 요약, 미인가 기관 등)은 학교 공식 확인 전까지 공개 페이지에 쓰지 않는다.
 - 금지: 확인되지 않은 학교의 페이지 대량 생성, 인가 여부·교육과정·학비의 추정 게재, 폐교 여부의 단정.
 - IndexNow 자동 제출과의 관계: 이 문서·데이터·도구는 Pages 제외 폴더라 공개 URL을 바꾸지 않는다. 학교 페이지를 새로 구축하면 배포 뒤 자동 제출이 신규·변경 공개 URL만 보낸다(1차 확장 결과는 GEO_KOREA_PROJECT.md 참고).
@@ -14,15 +14,16 @@
 
 | 구분 | 수 | 비고 |
 |---|---|---|
-| 국내 등록 학교(dir_korea.py) | 46 | 기존 34 + 확장 12(1차 4, 2차 1, 3차 3, 4차 4). ISI 등재 32곳 + ISI 대상 아님 14곳(공립 국제고 6, 사립 국제중고 1, 3차 서울 국제형 3, 4차 경기 국제형 4) |
+| 국내 등록 학교(dir_korea.py) | 49 | 기존 34 + 확장 15(1차 4, 2차 1, 3차 3, 4차 4, 5차 3). ISI 등재 32곳 + ISI 대상 아님 17곳(공립 국제고 6, 사립 국제중고 1, 3차 서울 국제형 3, 4차 경기 국제형 4, 5차 기타 지역 3) |
 | ISI 외국인학교 | 38 | 화면 노출 38행. KIS 서울·판교 별개 2행 포함 |
 | ISI 외국인유치원 | 2 | 남산국제유치원, 프란치스코 외국인 유치원 |
 | ISI 외국교육기관(유초중등) | 3 | 대구국제학교, 채드윅송도, 칼빈매니토바 |
 | ISI 제주국제학교 | 4 | NLCS, KIS, BHA, SJA(ISI 표에 KIS가 2행 중복) |
 | ISI 화면 비공개(HTML 주석) 학교 | 7 | 폐교 여부 미확인 |
 | 신규 후보 중 구축 완료(1·2차 확장) | 5 | 4장 |
-| 서울 국제형 교육기관 구축(3차 확장) | 3 | 4-3장. 서울 후보 56곳 중 중복 정리 후 조사 보류 83 |
+| 서울 국제형 교육기관 구축(3차 확장) | 3 | 4-3장. 서울 후보 56곳 중 중복 정리 후 조사 보류 114 |
 | 경기 국제형 교육기관 구축(4차 확장) | 4 | 4-4장. 경기 후보 40곳: A 2, B 2, C 33, D 3 |
+| 기타 지역 국제형 교육기관 구축(5차 확장) | 3 | 4-5장. 기타 지역 후보 39곳: A 2, B 1, C 31, D 5 |
 | 신규 후보 중 남은 조사 대상 | 13 | 요청 목록 18곳 − 구축 5. 보류 사유는 5장 |
 | 별칭·중복 판정 | 12 | 6장 |
 | 폐교 확정 | 0 | 근거 확인된 폐교 없음 |
@@ -43,22 +44,22 @@ ISI 공식 수치(외국인학교 38 + 외국교육기관 3 + 제주 4 = 45)는 
 | 충남 | 0 | 0 | 1 | 0 | 0 | 1 | 4 |
 | 대전 | 1 | 0 | 0 | 0 | 0 | 1 | 3 |
 | 세종 | 1 | 0 | 0 | 0 | 0 | 1 | 1 |
-| 전북 | 0 | 0 | 1 | 0 | 0 | 1 | 1 |
+| 전북 | 1 | 0 | 1 | 0 | 0 | 2 | 1 |
 | 전남 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | 광주 | 1 | 0 | 0 | 0 | 0 | 1 | 5 |
-| 경북 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 경남 | 2 | 0 | 0 | 0 | 0 | 2 | 6 |
+| 경북 | 1 | 0 | 0 | 0 | 0 | 1 | 2 |
+| 경남 | 3 | 0 | 0 | 0 | 0 | 3 | 6 |
 | 대구 | 1 | 2 | 0 | 0 | 0 | 3 | 1 |
 | 부산 | 3 | 3 | 0 | 0 | 0 | 6 | 5 |
 | 울산 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | 제주 | 4 | 0 | 0 | 0 | 1 | 5 | 0 |
-| **합계** | 46 | 13 | 7 | 2 | 1 | 69 | 135 |
+| **합계** | 49 | 13 | 7 | 2 | 1 | 72 | 135 |
 
 비공개 7곳과 유치원 2곳의 지역은 ISI 전화 지역번호·학교명 기준 추정을 포함한다. 소계는 서로 겹치지 않는 분류의 단순 합이며 ISI 등재 학교 수가 아니다.
 
-## 3. 국내 등록 학교 46곳 — 조사 기준 목록
+## 3. 국내 등록 학교 49곳 — 조사 기준 목록
 
-`data/dir_korea.py`의 46곳(기존 34곳 + 확장 12곳)을 기준 목록으로 두고 ISI와 대조했다. ISI 등재 32곳, ISI 대상이 아닌 곳 14곳(공립 국제고 6, 청심국제중고). 확장으로 구축된 학교는 4장에서 별도로 다룬다.
+`data/dir_korea.py`의 49곳(기존 34곳 + 확장 15곳)을 기준 목록으로 두고 ISI와 대조했다. ISI 등재 32곳, ISI 대상이 아닌 곳 17곳(공립 국제고 6, 청심국제중고). 확장으로 구축된 학교는 4장에서 별도로 다룬다.
 
 | 한글명 | 영문명 | 약칭 | 지역 | 공식 홈페이지(ISI 기재) | 인가·등록 형태 | 교육과정(기존 데이터) | 운영 여부 | 학년(아틀라스 참고) | 출처 | 조사일 | 페이지 구축 상태 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -108,6 +109,9 @@ ISI 공식 수치(외국인학교 38 + 외국교육기관 3 + 제주 4 = 45)는 
 | 경기글로벌스쿨(GGS) | Gyeonggi Global School | GGS | 경기 | https://ggs.or.kr/ (HTTP 200(공식 사이트 내용 확인, 2026-12-08)) | 국제형 교육기관(등록 형태 공식 미확인) | ap | 운영(공식 사이트 2026-12 게시 확인, 교육부 종합안내 목록에는 없음) | 초·중·고(고등 9~12학년 표) | [ISI](https://ggs.or.kr/en/edu-info/high-school), [ISI](https://ggs.or.kr/en/introduce/accreditation) | 2026-12-07 | 학교 페이지 있음 / 칼럼 0편 / 과목 안내 있음 / 공식 출처 2건 |
 | 페이스튼 프렙 수지 | Fayston Preparatory of Suji | Fayston Suji | 경기 | https://fayston.org/ (HTTP 200(공식 사이트 내용 확인, 2026-12-08)) | 학원 등록 국제형 교육기관 | 미확인 | 운영(공식 사이트 2026-11 공지 확인, 교육부 종합안내 목록에는 없음) | 1~12학년 | [ISI](https://fayston.org/sub/sub02_01.php) | 2026-12-07 | 학교 페이지 있음 / 칼럼 0편 / 과목 안내 있음 / 공식 출처 1건 |
 | 아메라시안 크리스천 아카데미 | Amerasian Christian Academy | ACA | 경기 | https://www.acaddc.org/ (HTTP 200(공식 사이트 내용 확인, 2026-12-08)) | 국제형 교육기관(등록 형태 공식 미확인) | 미확인 | 운영(공식 사이트 학사 일정 확인, 교육부 종합안내 목록에는 없음) | 1~12학년 | [ISI](https://www.acaddc.org/), [ISI](https://www.acaddc.org/academics) | 2026-12-07 | 학교 페이지 있음 / 칼럼 0편 / 과목 안내 있음 / 공식 출처 2건 |
+| 한동글로벌학교(HIS) | Handong International School | HIS | 경북 | https://his.sc.kr/ (HTTP 200(공식 사이트 내용 확인, 2026-12-08)) | 대안학교(학교 자체 표기) | ap | 운영(공식 사이트 2026-07 공고 확인, 교육부 종합안내 목록에는 없음) | 초 1~6, 중 7~9, 고 10~12 | [ISI](https://his.sc.kr/academics/curriculum-of-middle-and-high-school/), [ISI](https://his.sc.kr/about-his/our-identity/), [ISI](https://his.sc.kr/academics/curriculum-of-elementary-school/) | 2026-12-07 | 학교 페이지 있음 / 칼럼 0편 / 과목 안내 있음 / 공식 출처 3건 |
+| 국제영재아카데미(GPA) | Global Prodigy Academy | GPA | 전북 | https://gpa.ac.kr/ (HTTP 200(공식 사이트 내용 확인, 2026-12-08)) | 국제형 교육기관(등록 형태 공식 미확인) | ap | 운영(공식 사이트 2026 소식지 확인, 교육부 종합안내 목록에는 없음) | 중 7~8, 고 9~12 | [ISI](https://gpa.ac.kr/high-school), [ISI](https://gpa.ac.kr/middle-school), [ISI](https://gpa.ac.kr/) | 2026-12-07 | 학교 페이지 있음 / 칼럼 0편 / 과목 안내 있음 / 공식 출처 3건 |
+| 거창국제학교(GIS) | Geochang International School | GIS | 경남 | https://www.gis.or.kr/ (HTTP 200(공식 사이트 내용 확인, 2026-12-08)) | 평생교육시설(학교 자체 표기) | igcse, alevel | 운영(공식 사이트 2025-12 입학원서 확인, 교육부 종합안내 목록에는 없음) | 중학·고등(학년 번호 미표기) | [ISI](https://www.gis.or.kr/%ea%b5%90%ec%9c%a1%ea%b3%bc%ec%a0%95/), [ISI](https://www.gis.or.kr/%ed%95%99%ea%b5%90%ec%86%8c%ea%b0%9c/) | 2026-12-07 | 학교 페이지 있음 / 칼럼 0편 / 과목 안내 있음 / 공식 출처 2건 |
 
 교육과정이 '미확인'인 학교는 `dir_korea.py`에 확신 있는 값이 없는 곳이다. 학교별 공식 확인은 GEO_KOREA_PROJECT.md의 절차를 따른다.
 
@@ -175,6 +179,18 @@ ISI 공식 수치(외국인학교 38 + 외국교육기관 3 + 제주 4 = 45)는 
 | 아메라시안 크리스천 아카데미 | B | 구축 완료 | 영어 수업 국제·다문화 기독학교 과정(학교 공식 안내) | https://starrichenglish.co.kr/school/amerasian-christian-academy.html | 공식 홈페이지: 전 과목 영어 수업, 1~12학년, 14개국 70여 명. Academics에 단계별 과목(학년별 아님). 등록 형태·인증 미표기, 교육부 목록에 없음 |
 
 경기 후보 40곳의 등급: A 2, B 2, C 33, D 3. C·D 사유는 9장 표의 '조사 결과' 열에 있다. 서울 보류 3곳(코너스톤·SICA·BEK)을 같은 기준으로 재평가한 결과는 모두 C이다.
+
+### 4-5. 5차 확장 (경기·서울 외 지역)
+
+대상: 인천 6, 경남 6, 부산 5, 광주 5, 충남 4, 대전 3, 충북 3, 경북 2, 강원·대구·세종·전남·전북 각 1, 합계 39곳. 등급 기준은 4차와 같다. robots.txt 제한이나 TLS 인증서 오류는 우회하지 않았고, 이 경우 공식 페이지를 읽지 못한 것으로 기록했다.
+
+| 학교 | 등급 | 결과 | 교육과정(공식 확인) | 운영 URL | 근거 |
+|---|---|---|---|---|---|
+| 한동글로벌학교(HIS) | A | 구축 완료 | 국내·국제 계열 병행, 국제 계열 영어 수업·AP 과목 | https://starrichenglish.co.kr/school/handong-international-school.html | 공식 중·고등 교육과정: AP Calculus AB/BC·Statistics·Biology·Chemistry·Physics C/1·Language and Composition, 국제 계열 영어 수업. 초등 1~6학년 영어 수업 과목(수학·과학 포함, 영어 약 65%). 2026-07 신입생 공고로 운영 확인. '학력인정 기독교 대안학교'는 학교 자체 표기이며 교육부 목록에 없음 |
+| 국제영재아카데미(GPA) | A | 구축 완료 | 북미식·AP, 전 과목 영어 수업 | https://starrichenglish.co.kr/school/global-prodigy-academy.html | 공식 고등 과목 안내(2025-2026): Algebra I~Calculus·Statistics·AP Calculus/Statistics, 영어·과학 과목과 AP. 중등 7~8·고등 9~12학년. 2026년 소식지로 운영 확인. WASC는 민간 인증, 교육청 등록 형태 미확인, 교육부 목록에 없음 |
+| 거창국제학교(GIS) | B | 구축 완료 | 중학 IGCSE · 고등 Cambridge AS & A Level | https://starrichenglish.co.kr/school/geochang-international-school.html | 공식 교육과정 안내로 IGCSE·AS & A Level 확인, 운영과목 페이지에 과목명 없음(과목 개설 단정 안 함, 인터튜터 지원 범위로만 안내). '경상남도 교육청 등록 학교형태의 평생교육시설'은 학교 자체 표기, 교육부 목록에 없음. 2025-12 입학원서 게시 |
+
+기타 지역 후보 39곳의 등급: A 2, B 1, C 31, D 5. 지역별: 인천 6곳(구축 0), 강원 1곳(구축 0), 충북 3곳(구축 0), 충남 4곳(구축 0), 대전 3곳(구축 0), 세종 1곳(구축 0), 전북 1곳(구축 1), 전남 1곳(구축 0), 광주 5곳(구축 0), 경북 2곳(구축 1), 경남 6곳(구축 1), 대구 1곳(구축 0), 부산 5곳(구축 0). C·D 사유는 9장 표에 있다.
 
 ## 5. 남은 신규 후보 13곳(조사 보류)
 
@@ -252,7 +268,7 @@ ISI 표에서 HTML 주석으로 숨겨진 7곳은 화면에 보이지 않는 상
 
 | 기관 | 지역 | 학교급(참고) | 교육과정(참고) | 운영 상태 | 홈페이지 | 출처 | 조사 결과(서울 3차·경기 4차, 등급) |
 |---|---|---|---|---|---|---|---|
-| Hillside Collegiate Sokcho | 강원 속초시 | 유치원·초등 | 캐나다 BC(표방 이력)·북미식 | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
+| Hillside Collegiate Sokcho | 강원 속초시 | 유치원·초등 | 캐나다 BC(표방 이력)·북미식 | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트(hcissokcho.org)는 운영 중이고 속초양양교육지원청 제452호 표기가 있으나 학년이 사이트 안에서 서로 다름(Pre-K~8 / 1~12 / K-6). 영어 몰입 학원형으로 수학·과학 과목 정보 없음 |
 | American STEM Prep | 경기 용인시 수지구 | 유치원·초등 | 미국 Common Core·STEM | 미확인(민간 디렉토리 후보) | https://www.teachaway.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함(동명 도메인은 무관). 채용 게시판 정보뿐 |
 | FIS 인터내셔널 | 경기 성남시 분당구 | 유치원·초등·중등 | 미국식 영어몰입(유아~초등) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함(fis.kr은 별개). 캠퍼스 명칭 중복 위험 |
 | Hillside Collegiate International School | 경기 | 유치원·초등·중등·고등 | 호주식 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 경기 캠퍼스를 공식 자료로 확인하지 못함(도메인 주차·Coming Soon) |
@@ -293,100 +309,100 @@ ISI 표에서 HTML 주석으로 숨겨진 7곳은 화면에 보이지 않는 상
 | 한국국제예술학교 | 경기 이천시 | 초등·중등·고등 | 음악 전공 중심 초·중·고 통합 | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [D] 제외(무관): 음악 전공 중심 대안학교로 영어 기반 수학·영어·과학 지원 대상과 무관 |
 | 한국기독글로벌스쿨 (Korea Christian International School) | 경기 고양시 일산동구 | 초등·중등·고등 | 미국·AP·SAT | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | [A] 구축 완료: 학교 페이지 구축(4차 확장). 공식 명칭은 한국기독글로벌학교(KCIS). 고등 학년별 과목표 확인, 등록 형태 공식 미확인 |
 | 한국외대 HIFS | 경기 용인시 처인구 | 유치원·초등 | 자체 이중언어 과정(어학원 기반) | 미확인(민간 디렉토리 후보) | https://namu.moe/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함(hifs.org는 매물 도메인). 비인가 여부는 민간 정보뿐 |
-| British International Academy Geoje | 경남 거제시 | 유치원·초등·중등·고등 | IB(PYP·MYP)·IB DP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| British International Academy Yulha | 경남 김해시 | 유치원·초등 | 영국식 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| 거창국제학교 | 경남 거창군 | 유치원·초등·중등·고등 | 영국(Cambridge IGCSE)·A-Level | 미확인(민간 디렉토리 후보) | https://view.asiae.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 베들레헴 TCS국제학교 | 경남 양산시 | 유치원·초등·중등·고등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 온누리 국제크리스천아카데미 | 경남 양산시 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| 힐사이드 컬리지잇 국제학교 (HCIS 거제) | 경남 거제시 | 유치원·초등·중등·고등 | 호주 남호주(SACE) | 미확인(민간 디렉토리 후보) | https://sace.sa.edu.au/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| Handong International School | 경북 포항시 | 초등·중등·고등 | 국제·한국 병행 기독교육 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| 제자글로벌학교 (구 제자국제크리스천스쿨) | 경북 경산시 | 초등·중등·고등 | 영어 중심 자체 기독 과정(원어민) | 미확인(민간 디렉토리 후보) | https://dics.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| (교명 미공개) 광주 봉선동 어학원형 국제학교 | 광주 남구 | 초등·중등 | 미상 — 싱가포르 과정 가능 (추정) | 미확인(민간 디렉토리 후보) | https://view.asiae.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| Singapore International Korea | 광주 | 유치원·초등·중등·고등 | 싱가포르식·영국식 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| 광주 TCS국제학교 | 광주 광산구 | 초등·중등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 에이스TCS국제학교 | 광주 북구 | 초등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://mobile.newsis.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 티쿤 TCS국제학교 | 광주 남구 | 유치원·초등·중등·고등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 아메리칸 스템 프렙 대구 | 대구 | 유치원·초등 | 미국 Common Core·STEM | 미확인(민간 디렉토리 후보) | https://www.teachaway.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| IEM국제학교 | 대전 중구 | 중등·고등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://mobile.newsis.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 늘사랑기독학교 | 대전 유성구 | 초등·중등·고등 | 미국 기독교 A.C.E. (추정) | 미확인(민간 디렉토리 후보) | https://www.alter-edu.re.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 폴앤다니엘 기독학교 (대전 캠퍼스) | 대전 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.acsikorea.org/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| SSI 부산캠퍼스 | 부산 해운대구 | 유치원·초등·중등·고등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| 나드림국제미션스쿨 | 부산 부산진구 | 초등·중등·고등 | 미국 기독교 A Beka | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 세계로학원(세계로우남기독아카데미) | 부산 강서구 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://news.knn.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 세인트폴 부산 인터내셔널 | 부산 해운대구 | 유치원·초등·중등·고등 | 미국·Common Core·AP(고교 운영 시) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 힐사이드 컬리지잇 명지 | 부산 강서구 | 유치원·초등·중등 | 미국식 영어몰입(유아~초등) (추정) | 미확인(민간 디렉토리 후보) | https://msa-cess.org/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| ACA 인터내셔널(앤도버 콜리지에잇 아카데미) | 서울 서초구 | 유치원·초등·중등 | 미국 CCSS·NGSS | 미확인(민간 디렉토리 후보) | https://theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| BC Collegiate Seocho | 서울 서초구 | 유치원·초등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 캠퍼스 공식 정보 부족: 공식 사이트 usbccollegiate.org는 어퍼캠퍼스 기준이고 서초 캠퍼스(초등) 공식 사이트를 찾지 못함. BC 콜리지에잇 서초와 같은 캠퍼스로 보임 |
-| BC Collegiate Upper Campus | 서울 | 중등·고등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 구축 완료: 학교 페이지 구축(3차 확장) |
-| BC 콜리지에잇 서초 | 서울 서초구 | 3~11세 | 확인불가 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 위 BC Collegiate Seocho와 같은 캠퍼스로 보임. 캠퍼스 공식 정보 부족 |
-| BC 콜리지에잇 어퍼캠퍼스 | 서울 강남구(삼성역 인근) | 11~18세 | 확인불가 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 중복(별칭): 중복(별칭): BC Collegiate Upper Campus와 같은 기관(공식 사이트 주소 서울 강남구 역삼로 556) |
-| Big Heart Christian School | 서울 | 초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| British Education Korea | 서울 | 유치원·초등·중등·고등 | 영국(EYFS·Cambridge·IGCSE)·A-Level | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 교육과정 공식 확인 불가: 공식 사이트(bek.co.kr)는 Secondary·Prep·Lodge·Bundang·Dongtan 캠퍼스 메뉴만 확인되고 하위 페이지가 접근 제한(403)이며 일부 캠퍼스는 서울 밖 |
-| Christian Sprout Intercultural School | 서울 | 유치원·초등·중등·고등 | 미국·AP(약 12과목) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| Cornerstone Collegiate Academy of Seoul | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 교육과정·학년 공식 정보 부족: 공식 사이트(cornerstonecollegiate.org)에서 MSA-CESS·Accreditation International·NCPSA 인증 표기와 서초 초등·중등 캠퍼스 주소, CEEB 코드는 확인했으나 학년·교육과정·과목이 공개되어 있지 않음 |
-| FPD 국제학교 잠실 글로벌 캠퍼스 | 서울 송파구 | 유치원·초등·중등·고등 | 미국식(조지아주 FPD 본교 과정)·AP(20과목)·미국 디플로마 | 미확인(민간 디렉토리 후보) | http://v.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| GIA 마이크로 | 서울 강남구(논현동) | 3~18세 | 미국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 서비스 적합성 미확인: 공식 사이트(giamicro.com)는 AI·프로젝트 기반(PBL) 교육기관으로 소개하며 수학·영어·과학 과목 단위 정보가 없음 |
-| GIS 강남국제학교 | 서울 서초구 | 6~18세 | 미국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 공식 사이트 확인 불가. Gangnam International School과 같은 기관의 한글 표기일 가능성 있음 |
-| Gangnam International School | 서울 강남권 | 초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가. GIS 강남국제학교와 같은 기관일 가능성 있음 |
-| Haven Christian School | 서울 | 초등·중등·고등 | 미국식(영어 위주+일부 한국어 핵심과목) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| Jones International Christian School | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| King's International Christian School | 서울 | 유치원·초등·중등·고등 | 미국식 기독교 교육과정 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| MICA International Scholars | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| SALT International | 서울 | 초등·중등·고등 | 미국 Common Core·AP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: saltinternational.org는 Systematic Asian Leadership Training이라는 다른 성격의 기관으로 보여 이 후보의 공식 사이트로 인정하지 않음 |
-| SIE 센트럴 | 서울 | 유치원·초등 | 미국·Common Core (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| Saint Paul Academy Daechi | 서울 강남구 | 고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 관계 확인 필요: SPPS 공식 Facts & Stats가 Saint Paul Preparatory Seoul·Saint Paul Seoul·Saint Paul Seocho·SPPS 4개 학원 등록 표기를 함께 안내해 같은 운영 주체의 별칭 또는 별도 등록일 수 있으나 공식 근거 부족 |
-| Saint Paul American Scholars | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 관계 확인 필요: SPPS와의 관계(Saint Paul Seocho 등록 표기) 공식 근거 부족 |
-| Saint Paul Preparatory Seoul | 서울 | 중등·고등 | 미국·AP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 구축 완료: 학교 페이지 구축(3차 확장) |
-| Seoul Christian School | 서울 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| Seoul Scholars International | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 구축 완료: 학교 페이지 구축(3차 확장) |
-| Shepherd International Education | 서울 | 초등·중등·고등 | 미국·AP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| US 인터내셔널 스쿨 | 서울 서초구 | 초등·중등·고등 | 미국식(기독교)·AP | 미확인(민간 디렉토리 후보) | https://getwherenext.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| VCA 서울 (Veritas Collegiate Academy 서울 캠퍼스) | 서울 강남구 | 유치원·초등·중등·고등 | 미국 고전교육(Classical/Trivium) | 미확인(민간 디렉토리 후보) | https://dhnews.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| VIA 국제학교(바인 인터내셔널 아카데미) | 서울 강남구 | 유치원·초등·중등·고등 | 미국 대입준비(college prep)·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 그레이스 인터내셔널 아카데미 | 서울 강남구 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.hankyung.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 베네뎀 | 서울 수도권 | 확인불가 | 확인불가 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 브리티시 에듀케이션 코리아 | 서울 강남구(역삼동·도곡동) | 18개월~18세(Pre-Nursery~Y13) | 영국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 위 British Education Korea와 같은 기관의 한글 표기로 보임. 교육과정 공식 확인 불가 |
-| 비비안앤스탠리 강남국제학교 | 서울 강남구 | 유치원·초등·중등·고등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.hankyung.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 서울 스칼라스 인터내셔널 아트&디자인 | 서울 서초구 | 중등 | 미국식·예체능 특화·AP (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 관계 확인 필요: SSI 계열 캠퍼스일 수 있으나 공식 사이트에서 확인되지 않음 |
-| 서울 프로비던스 스쿨 | 서울 용산구 | 초등·중등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| British International Academy Geoje | 경남 거제시 | 유치원·초등·중등·고등 | IB(PYP·MYP)·IB DP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 도메인(biakorea.org)이 Wix 연결 오류 404. IB 승인 정보는 IB 사이트가 403이라 직접 확인 못함 |
+| British International Academy Yulha | 경남 김해시 | 유치원·초등 | 영국식 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. BIA 거제와의 관계 미확인 |
+| 거창국제학교 | 경남 거창군 | 유치원·초등·중등·고등 | 영국(Cambridge IGCSE)·A-Level | 미확인(민간 디렉토리 후보) | https://view.asiae.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [B] 구축 완료: 학교 페이지 구축(5차 확장). 평생교육시설 자체 표기, 중학 IGCSE·고등 AS & A Level 확인, 과목 개설표 없음 → 지원 범위로만 안내 |
+| 베들레헴 TCS국제학교 | 경남 양산시 | 유치원·초등·중등·고등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. TCS는 IM선교회 계열 비인가 시설로 보도되었으나 양산 캠퍼스는 확인 불가 |
+| 온누리 국제크리스천아카데미 | 경남 양산시 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함 |
+| 힐사이드 컬리지잇 국제학교 (HCIS 거제) | 경남 거제시 | 유치원·초등·중등·고등 | 호주 남호주(SACE) | 미확인(민간 디렉토리 후보) | https://sace.sa.edu.au/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 도메인(hcis.or.kr)이 DNS에서 해석되지 않아 공식 페이지를 읽지 못함 |
+| Handong International School | 경북 포항시 | 초등·중등·고등 | 국제·한국 병행 기독교육 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [A] 구축 완료: 학교 페이지 구축(5차 확장). 초 1~6·중고 국내·국제 계열, 국제 계열 영어 수업, AP 과목 확인. '학력인정 기독교 대안학교'는 학교 자체 표기 |
+| 제자글로벌학교 (구 제자국제크리스천스쿨) | 경북 경산시 | 초등·중등·고등 | 영어 중심 자체 기독 과정(원어민) | 미확인(민간 디렉토리 후보) | https://dics.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트(dics.co.kr)는 운영 중이나 학년·수업 언어·과목을 공식 페이지에서 직접 확인하지 못함(일부 페이지 403). 등록 형태 미표기 |
+| (교명 미공개) 광주 봉선동 어학원형 국제학교 | 광주 남구 | 초등·중등 | 미상 — 싱가포르 과정 가능 (추정) | 미확인(민간 디렉토리 후보) | https://view.asiae.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 기관을 특정할 수 없음(교명 미공개) |
+| Singapore International Korea | 광주 | 유치원·초등·중등·고등 | 싱가포르식·영국식 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: SIS 그룹 사이트에 한국 센터 소개가 있으나 단독 공식 사이트·운영 일자·한국 내 등록 형태가 확인되지 않음 |
+| 광주 TCS국제학교 | 광주 광산구 | 초등·중등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [D] 제외(무관): IM선교회 계열 비인가 선교 시설로 보도된 곳으로 공식 사이트 없음. 2021년 집단감염 보도 외 현재 운영 근거 없음 |
+| 에이스TCS국제학교 | 광주 북구 | 초등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://mobile.newsis.com/ | schoolatlas.kr 상세(공개 sitemap) | [D] 제외(무관): IM선교회 계열 비인가 선교 시설로 보도된 곳으로 공식 사이트 없음 |
+| 티쿤 TCS국제학교 | 광주 남구 | 유치원·초등·중등·고등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [D] 제외(무관): IM선교회 계열 비인가 선교 시설로 보도된 곳으로 공식 사이트 없음 |
+| 아메리칸 스템 프렙 대구 | 대구 | 유치원·초등 | 미국 Common Core·STEM | 미확인(민간 디렉토리 후보) | https://www.teachaway.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: ASP 공식 사이트에는 용인 캠퍼스만 있고 대구는 제휴 사이트 목록에만 있음. 대구 공식 사이트·등록 형태 없음 |
+| IEM국제학교 | 대전 중구 | 중등·고등 | 선교단체 자체 과정(영어·성경 중심) (추정) | 미확인(민간 디렉토리 후보) | https://mobile.newsis.com/ | schoolatlas.kr 상세(공개 sitemap) | [D] 제외(무관): IM선교회 계열 비인가 선교사 양성 시설로 보도된 곳으로 공식 사이트 없음 |
+| 늘사랑기독학교 | 대전 유성구 | 초등·중등·고등 | 미국 기독교 A.C.E. (추정) | 미확인(민간 디렉토리 후보) | https://www.alter-edu.re.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함 |
+| 폴앤다니엘 기독학교 (대전 캠퍼스) | 대전 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.acsikorea.org/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 대전 캠퍼스 공식 페이지 없음. 공식 사이트(pdcs.kr)는 아산 학교만 안내 |
+| SSI 부산캠퍼스 | 부산 해운대구 | 유치원·초등·중등·고등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트(ssibusan.org)가 접속 거부되어 내용을 읽지 못함. 검색 요약만 있고 등록 형태 미확인(서울스칼라스 서울 대치와 별개 캠퍼스) |
+| 나드림국제미션스쿨 | 부산 부산진구 | 초등·중등·고등 | 미국 기독교 A Beka | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 도메인의 TLS 인증서가 다른 호스트용이라 확인하지 않음(우회하지 않음) |
+| 세계로학원(세계로우남기독아카데미) | 부산 강서구 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://news.knn.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함 |
+| 세인트폴 부산 인터내셔널 | 부산 해운대구 | 유치원·초등·중등·고등 | 미국·Common Core·AP(고교 운영 시) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. 부산시 외국인학교 목록에도 없음 |
+| 힐사이드 컬리지잇 명지 | 부산 강서구 | 유치원·초등·중등 | 미국식 영어몰입(유아~초등) (추정) | 미확인(민간 디렉토리 후보) | https://msa-cess.org/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. 보도에는 학원 등록(북부교육지원청) 초등 캠퍼스로 안내되고 2026년 운영 미확인 |
+| ACA 인터내셔널(앤도버 콜리지에잇 아카데미) | 서울 서초구 | 유치원·초등·중등 | 미국 CCSS·NGSS | 미확인(민간 디렉토리 후보) | https://theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| BC Collegiate Seocho | 서울 서초구 | 유치원·초등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 캠퍼스 공식 정보 부족: 공식 사이트 usbccollegiate.org는 어퍼캠퍼스 기준이고 서초 캠퍼스(초등) 공식 사이트를 찾지 못함. BC 콜리지에잇 서초와 같은 캠퍼스로 보임 |
+| BC Collegiate Upper Campus | 서울 | 중등·고등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [A] 구축 완료: 학교 페이지 구축(3차 확장) |
+| BC 콜리지에잇 서초 | 서울 서초구 | 3~11세 | 확인불가 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 위 BC Collegiate Seocho와 같은 캠퍼스로 보임. 캠퍼스 공식 정보 부족 |
+| BC 콜리지에잇 어퍼캠퍼스 | 서울 강남구(삼성역 인근) | 11~18세 | 확인불가 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [D] 중복(별칭): 중복(별칭): BC Collegiate Upper Campus와 같은 기관(공식 사이트 주소 서울 강남구 역삼로 556) |
+| Big Heart Christian School | 서울 | 초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| British Education Korea | 서울 | 유치원·초등·중등·고등 | 영국(EYFS·Cambridge·IGCSE)·A-Level | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 교육과정 공식 확인 불가: 공식 사이트(bek.co.kr)는 Secondary·Prep·Lodge·Bundang·Dongtan 캠퍼스 메뉴만 확인되고 하위 페이지가 접근 제한(403)이며 일부 캠퍼스는 서울 밖 |
+| Christian Sprout Intercultural School | 서울 | 유치원·초등·중등·고등 | 미국·AP(약 12과목) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| Cornerstone Collegiate Academy of Seoul | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 교육과정·학년 공식 정보 부족: 공식 사이트(cornerstonecollegiate.org)에서 MSA-CESS·Accreditation International·NCPSA 인증 표기와 서초 초등·중등 캠퍼스 주소, CEEB 코드는 확인했으나 학년·교육과정·과목이 공개되어 있지 않음 |
+| FPD 국제학교 잠실 글로벌 캠퍼스 | 서울 송파구 | 유치원·초등·중등·고등 | 미국식(조지아주 FPD 본교 과정)·AP(20과목)·미국 디플로마 | 미확인(민간 디렉토리 후보) | http://v.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| GIA 마이크로 | 서울 강남구(논현동) | 3~18세 | 미국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 서비스 적합성 미확인: 공식 사이트(giamicro.com)는 AI·프로젝트 기반(PBL) 교육기관으로 소개하며 수학·영어·과학 과목 단위 정보가 없음 |
+| GIS 강남국제학교 | 서울 서초구 | 6~18세 | 미국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 공식 사이트 확인 불가. Gangnam International School과 같은 기관의 한글 표기일 가능성 있음 |
+| Gangnam International School | 서울 강남권 | 초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가. GIS 강남국제학교와 같은 기관일 가능성 있음 |
+| Haven Christian School | 서울 | 초등·중등·고등 | 미국식(영어 위주+일부 한국어 핵심과목) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| Jones International Christian School | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| King's International Christian School | 서울 | 유치원·초등·중등·고등 | 미국식 기독교 교육과정 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| MICA International Scholars | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| SALT International | 서울 | 초등·중등·고등 | 미국 Common Core·AP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: saltinternational.org는 Systematic Asian Leadership Training이라는 다른 성격의 기관으로 보여 이 후보의 공식 사이트로 인정하지 않음 |
+| SIE 센트럴 | 서울 | 유치원·초등 | 미국·Common Core (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| Saint Paul Academy Daechi | 서울 강남구 | 고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 관계 확인 필요: SPPS 공식 Facts & Stats가 Saint Paul Preparatory Seoul·Saint Paul Seoul·Saint Paul Seocho·SPPS 4개 학원 등록 표기를 함께 안내해 같은 운영 주체의 별칭 또는 별도 등록일 수 있으나 공식 근거 부족 |
+| Saint Paul American Scholars | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 관계 확인 필요: SPPS와의 관계(Saint Paul Seocho 등록 표기) 공식 근거 부족 |
+| Saint Paul Preparatory Seoul | 서울 | 중등·고등 | 미국·AP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [A] 구축 완료: 학교 페이지 구축(3차 확장) |
+| Seoul Christian School | 서울 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| Seoul Scholars International | 서울 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [B] 구축 완료: 학교 페이지 구축(3차 확장) |
+| Shepherd International Education | 서울 | 초등·중등·고등 | 미국·AP | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| US 인터내셔널 스쿨 | 서울 서초구 | 초등·중등·고등 | 미국식(기독교)·AP | 미확인(민간 디렉토리 후보) | https://getwherenext.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| VCA 서울 (Veritas Collegiate Academy 서울 캠퍼스) | 서울 강남구 | 유치원·초등·중등·고등 | 미국 고전교육(Classical/Trivium) | 미확인(민간 디렉토리 후보) | https://dhnews.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| VIA 국제학교(바인 인터내셔널 아카데미) | 서울 강남구 | 유치원·초등·중등·고등 | 미국 대입준비(college prep)·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 그레이스 인터내셔널 아카데미 | 서울 강남구 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.hankyung.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 베네뎀 | 서울 수도권 | 확인불가 | 확인불가 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 브리티시 에듀케이션 코리아 | 서울 강남구(역삼동·도곡동) | 18개월~18세(Pre-Nursery~Y13) | 영국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 위 British Education Korea와 같은 기관의 한글 표기로 보임. 교육과정 공식 확인 불가 |
+| 비비안앤스탠리 강남국제학교 | 서울 강남구 | 유치원·초등·중등·고등 | 미국식·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.hankyung.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 서울 스칼라스 인터내셔널 아트&디자인 | 서울 서초구 | 중등 | 미국식·예체능 특화·AP (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 관계 확인 필요: SSI 계열 캠퍼스일 수 있으나 공식 사이트에서 확인되지 않음 |
+| 서울 프로비던스 스쿨 | 서울 용산구 | 초등·중등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
 | 서울국제크리스천아카데미 | 서울 서초구 | 초등·중등·고등 | 미국 고전기독교육(Classical) | 미확인(민간 디렉토리 후보) | http://sicakorea.org/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 학년·과목 공식 정보 부족: 공식 사이트(sicakorea.org)에서 서초교육지원청 등록 제10497호 표기와 고전 기독교 교육(Trivium) 소개는 확인했으나 학년·과목 정보가 없음(교육비 안내 페이지는 미확인) / 재평가 C: 공식 사이트(sicakorea.org)는 '서초교육지원청 등록 제10497호'(NEIS 학원 목록과 일치)와 ACCS 회원 표기만 있고 학년·과목 미기재. 학교급 분류 불가 |
-| 서울스칼라스인터내셔널 | 서울 강남구(도곡로99길) | 9~12학년(13~18세) | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 중복(별칭): 중복(별칭): Seoul Scholars International과 같은 기관(공식 주소 도곡로99길 27 일치) |
-| 서울아카데미 | 서울 강남구 | 유치원·초등 | 미국·Common Core (추정) | 미확인(민간 디렉토리 후보) | https://www.mt.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 교육부 종합안내(과거 목록)에 기재된 도메인 seoulacademy.net이 현재 PRINCE2 자격증 안내 페이지를 표시해 학교 공식 사이트로 볼 수 없음 |
-| 서울크리스천스쿨 | 서울 관악구(은천로) | 확인불가 | 확인불가 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 세인트폴 아메리칸 스칼라즈 서초 | 서울 서초구 | 3~18세 | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 위 Saint Paul American Scholars와 같은 항목으로 보임. 관계 확인 필요 |
-| 세인트폴 아카데미 대치 | 서울 강남구(대치동) | 14~18세 | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 위 Saint Paul Academy Daechi와 같은 항목으로 보임. 관계 확인 필요 |
-| 세인트폴 프렙 서울 | 서울 서초구 | 12~18세 | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 중복(별칭): 중복(별칭): SPPS(Saint Paul Preparatory Seoul)와 같은 기관으로 확인(공식 사이트 stpaulseoul.com, 서초구 서초중앙로31길 14-8) |
-| 센테니얼 크리스천 스쿨 | 서울 용산구 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://schoozy.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 셰퍼드 인터내셔널 에듀케이션(암사) | 서울 강동구(암사동) | 6~18세 | 미국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 씽킹 크리스천 인터내셔널 스쿨 | 서울 용산구 | 유치원·초등 | 미국식 영어몰입(유아~초등) (추정) | 미확인(민간 디렉토리 후보) | https://teachbeyond.org/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 월든 아카데미 | 서울 서초구 | 초등 | 미국 Common Core | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 웰테인 크리스천 국제학교 | 서울 서초구 | 중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 윌버포스 크리스천 스쿨 | 서울 서초구 | 초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: wilberforceschool.org는 같은 이름의 다른 학교 사이트로 보여 서울 학교의 공식 사이트로 인정하지 않음 |
-| 젠지 글로벌 아카데미 | 서울 강남구 | 중등·고등 | 미국식·AP·e스포츠 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 서비스 적합성 낮음: 공식 사이트(ggacademy.gg)는 이스포츠·AI 코딩 아카데미로 소개(인증서 오류로 일부 확인 제한) |
-| 조이크리스천센터학원 | 서울 마포구 | 유치원·초등·중등·고등 | 미국 기독교 A.C.E.(SOT) | 미확인(민간 디렉토리 후보) | https://www.christiantoday.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 카일룸프렙 국제학교 | 서울 강남구 | 유치원·초등·중등·고등 | 미국·Common Core·AP(고교 운영 시) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 퀸즈칼리지 서울 | 서울 서초구 | 중등·고등 | 영국(IGCSE)·A-Level | 미확인(민간 디렉토리 후보) | https://getwherenext.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 교육과정·학년 공식 확인 불가: 학교 발행 Issuu 안내서(2024–25 Official Student Prospectus)가 영국식 11~19세 교육으로 소개된다는 설명 외 본문을 읽지 못했고 공식 홈페이지는 찾지 못함 |
-| 크리스천 글로벌 스쿨 서울 | 서울 동작구 | 유치원·초등·중등·고등 | 미국 기독교 A.C.E.(PACE) | 미확인(민간 디렉토리 후보) | https://expatschoolskorea.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 프로비던스 크리스천 아카데미 코리아 | 서울 강남구 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.providencechristianacademy.org/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교 아틀라스 외부 링크가 미국 조지아주 학교 사이트로 확인되어 서울 학교의 공식 사이트가 아님 |
-| 플리머스 인터내셔널 크리스천 스쿨 | 서울 영등포구 | 유치원·초등·중등 | 미국 기독교(BJU Press) | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 한국국제크리스천스쿨 서초캠퍼스 | 서울 서초구 | 중등 | 미국 기독교(BJU 계열 추정)·AP·SAT·TOEFL 지도 | 미확인(민간 디렉토리 후보) | https://teast.co/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 홀가 크리스천 아카데미 | 서울 서초구 | 유치원·초등·중등·고등 | 미국 기독교(BJU Press) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
-| 글로벌선진학교 세종창의캠퍼스 | 세종 세종시 | 초등·중등·고등 | 미국식 학년제(7~12)·ELA+성경·STEAM·AP·Honors | 미확인(민간 디렉토리 후보) | https://www.alter-edu.re.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| HCIS 송도 | 인천 연수구 | 유치원·초등·중등·고등 | 미국 Common Core+레지오 에밀리아·AP | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 수정비전학교 | 인천 서구 | 초등·중등·고등 | 미국 Common Core 정렬 McGraw-Hill·BJU 교재+교육부 교과서 병행 | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
-| 아메리칸 스템 프렙 송도 | 인천 | 유치원·초등 | 미국 Common Core·STEM(계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.teachaway.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 웰테인 크리스천 국제학교(인천) | 인천 서구 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 코리아 인터내셔널 크리스천 스쿨 | 인천 미추홀구 | 초등·중등·고등 | 미국 기독교(BJU) | 미확인(민간 디렉토리 후보) | https://10mag.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 페이스튼 송도 글로벌 캠퍼스 | 인천 연수구 | 유치원·초등·중등·고등 | 미국식(페이스튼 계열)·AP (추정) | 미확인(민간 디렉토리 후보) | https://dhnews.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 스카이샘 국제기독학교 | 전남 순천시 | 중등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 국제영재아카데미 | 전북 전주시 완산구 | 중등·고등 | 북미식(전 과목 영어, PBL)·AP | 미확인(민간 디렉토리 후보) | http://gpa.ac.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 드림스쿨 | 충남 서산시 | 유치원·초등·중등·고등 | 국내 대안과정+영어·IB DP(표방) | 미확인(민간 디렉토리 후보) | https://www.internationalschoolsearch.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 벨국제아카데미 | 충남 논산시 | 유치원·초등·중등·고등 | 미국식·AP (추정) | 미확인(민간 디렉토리 후보) | https://dhnews.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 폴앤다니엘 기독학교 (아산 캠퍼스) | 충남 아산시 | 유치원·초등·중등·고등 | 미국식·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.acsikorea.org/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 한국국제크리스천학교 천안캠퍼스 | 충남 천안시 서북구 | 초등·중등 | 미국 기독교(밥존스 교재) | 미확인(민간 디렉토리 후보) | http://v.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 디사이플 인터내셔널 크리스천 스쿨 | 충북 청주시 흥덕구 | 유치원·초등 | 미국 기독교(BJU Press) | 미확인(민간 디렉토리 후보) | https://teast.co/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 비욘드 드림 스칼라즈 | 충북 충주시 | 초등·중등·고등 | 자체 커리큘럼(영어) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | - |
-| 폴앤다니엘 기독학교 | 충북 옥천군 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | - |
+| 서울스칼라스인터내셔널 | 서울 강남구(도곡로99길) | 9~12학년(13~18세) | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [D] 중복(별칭): 중복(별칭): Seoul Scholars International과 같은 기관(공식 주소 도곡로99길 27 일치) |
+| 서울아카데미 | 서울 강남구 | 유치원·초등 | 미국·Common Core (추정) | 미확인(민간 디렉토리 후보) | https://www.mt.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 교육부 종합안내(과거 목록)에 기재된 도메인 seoulacademy.net이 현재 PRINCE2 자격증 안내 페이지를 표시해 학교 공식 사이트로 볼 수 없음 |
+| 서울크리스천스쿨 | 서울 관악구(은천로) | 확인불가 | 확인불가 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 세인트폴 아메리칸 스칼라즈 서초 | 서울 서초구 | 3~18세 | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 위 Saint Paul American Scholars와 같은 항목으로 보임. 관계 확인 필요 |
+| 세인트폴 아카데미 대치 | 서울 강남구(대치동) | 14~18세 | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 위 Saint Paul Academy Daechi와 같은 항목으로 보임. 관계 확인 필요 |
+| 세인트폴 프렙 서울 | 서울 서초구 | 12~18세 | 미국 | 조사 자료상 운영 상태: 확인불가(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [D] 중복(별칭): 중복(별칭): SPPS(Saint Paul Preparatory Seoul)와 같은 기관으로 확인(공식 사이트 stpaulseoul.com, 서초구 서초중앙로31길 14-8) |
+| 센테니얼 크리스천 스쿨 | 서울 용산구 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://schoozy.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 셰퍼드 인터내셔널 에듀케이션(암사) | 서울 강동구(암사동) | 6~18세 | 미국 | 조사 자료상 운영 상태: 운영(미확인) | - | schoolatlas.kr/alternative-schools 첫 페이지 | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 씽킹 크리스천 인터내셔널 스쿨 | 서울 용산구 | 유치원·초등 | 미국식 영어몰입(유아~초등) (추정) | 미확인(민간 디렉토리 후보) | https://teachbeyond.org/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 월든 아카데미 | 서울 서초구 | 초등 | 미국 Common Core | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 웰테인 크리스천 국제학교 | 서울 서초구 | 중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 윌버포스 크리스천 스쿨 | 서울 서초구 | 초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: wilberforceschool.org는 같은 이름의 다른 학교 사이트로 보여 서울 학교의 공식 사이트로 인정하지 않음 |
+| 젠지 글로벌 아카데미 | 서울 강남구 | 중등·고등 | 미국식·AP·e스포츠 (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 서비스 적합성 낮음: 공식 사이트(ggacademy.gg)는 이스포츠·AI 코딩 아카데미로 소개(인증서 오류로 일부 확인 제한) |
+| 조이크리스천센터학원 | 서울 마포구 | 유치원·초등·중등·고등 | 미국 기독교 A.C.E.(SOT) | 미확인(민간 디렉토리 후보) | https://www.christiantoday.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 카일룸프렙 국제학교 | 서울 강남구 | 유치원·초등·중등·고등 | 미국·Common Core·AP(고교 운영 시) (추정) | 미확인(민간 디렉토리 후보) | https://search.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 퀸즈칼리지 서울 | 서울 서초구 | 중등·고등 | 영국(IGCSE)·A-Level | 미확인(민간 디렉토리 후보) | https://getwherenext.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 교육과정·학년 공식 확인 불가: 학교 발행 Issuu 안내서(2024–25 Official Student Prospectus)가 영국식 11~19세 교육으로 소개된다는 설명 외 본문을 읽지 못했고 공식 홈페이지는 찾지 못함 |
+| 크리스천 글로벌 스쿨 서울 | 서울 동작구 | 유치원·초등·중등·고등 | 미국 기독교 A.C.E.(PACE) | 미확인(민간 디렉토리 후보) | https://expatschoolskorea.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 프로비던스 크리스천 아카데미 코리아 | 서울 강남구 | 유치원·초등·중등·고등 | 미국·Common Core·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.providencechristianacademy.org/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교 아틀라스 외부 링크가 미국 조지아주 학교 사이트로 확인되어 서울 학교의 공식 사이트가 아님 |
+| 플리머스 인터내셔널 크리스천 스쿨 | 서울 영등포구 | 유치원·초등·중등 | 미국 기독교(BJU Press) | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 한국국제크리스천스쿨 서초캠퍼스 | 서울 서초구 | 중등 | 미국 기독교(BJU 계열 추정)·AP·SAT·TOEFL 지도 | 미확인(민간 디렉토리 후보) | https://teast.co/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 홀가 크리스천 아카데미 | 서울 서초구 | 유치원·초등·중등·고등 | 미국 기독교(BJU Press) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트 확인 불가: 학교명 기반 도메인 확인과 웹 검색에서 공식 사이트를 찾지 못했고 민간 디렉토리 정보만 있음(아틀라스 외부 링크는 언론·디렉토리·타 기관 주소로 확인됨) |
+| 글로벌선진학교 세종창의캠퍼스 | 세종 세종시 | 초등·중등·고등 | 미국식 학년제(7~12)·ELA+성경·STEAM·AP·Honors | 미확인(민간 디렉토리 후보) | https://www.alter-edu.re.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함 |
+| HCIS 송도 | 인천 연수구 | 유치원·초등·중등·고등 | 미국 Common Core+레지오 에밀리아·AP | 미확인(민간 디렉토리 후보) | https://www.doris.school/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. 인천시 외국인·국제학교 목록(2026-09-01)에도 없음 |
+| 수정비전학교 | 인천 서구 | 초등·중등·고등 | 미국 Common Core 정렬 McGraw-Hill·BJU 교재+교육부 교과서 병행 | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함(동명 도메인은 매물·무관) |
+| 아메리칸 스템 프렙 송도 | 인천 | 유치원·초등 | 미국 Common Core·STEM(계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.teachaway.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. 인천시 목록에도 없음 |
+| 웰테인 크리스천 국제학교(인천) | 인천 서구 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. 인천시 목록에도 없음 |
+| 코리아 인터내셔널 크리스천 스쿨 | 인천 미추홀구 | 초등·중등·고등 | 미국 기독교(BJU) | 미확인(민간 디렉토리 후보) | https://10mag.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 도메인(kicschool.com)이 Coming Soon 상태. 경기 4차 조사의 부천 KICS와 같은 계열로 추정되나 확인되지 않음 |
+| 페이스튼 송도 글로벌 캠퍼스 | 인천 연수구 | 유치원·초등·중등·고등 | 미국식(페이스튼 계열)·AP (추정) | 미확인(민간 디렉토리 후보) | https://dhnews.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트(faystonsongdo.org)는 '인천광역시교육청 등록 대안교육기관' 가온누리기독학교로 표기하고 한국어 초·중등부만 안내. 영어 수업·학년·과목 미확인 |
+| 스카이샘 국제기독학교 | 전남 순천시 | 중등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함(하늘샘교회 등 무관 도메인만 확인). 명칭 불일치 가능 |
+| 국제영재아카데미 | 전북 전주시 완산구 | 중등·고등 | 북미식(전 과목 영어, PBL)·AP | 미확인(민간 디렉토리 후보) | http://gpa.ac.kr/ | schoolatlas.kr 상세(공개 sitemap) | [A] 구축 완료: 학교 페이지 구축(5차 확장). 전 과목 영어 수업, 중등 7~8·고등 9~12, AP 포함 고등 과목 목록 확인. 등록 형태 공식 미확인(WASC는 민간 인증) |
+| 드림스쿨 | 충남 서산시 | 유치원·초등·중등·고등 | 국내 대안과정+영어·IB DP(표방) | 미확인(민간 디렉토리 후보) | https://www.internationalschoolsearch.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트는 기독교 대안학교(꿈의학교)·중고등 과정만 안내하고 영어 수업·IB 프로그램 내용이 없음. robots가 루트 외 접근을 제한해 우회하지 않음 |
+| 벨국제아카데미 | 충남 논산시 | 유치원·초등·중등·고등 | 미국식·AP (추정) | 미확인(민간 디렉토리 후보) | https://dhnews.co.kr/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 도메인의 TLS 인증서 만료·사본만 표시되어 현재 운영 확인 불가 |
+| 폴앤다니엘 기독학교 (아산 캠퍼스) | 충남 아산시 | 유치원·초등·중등·고등 | 미국식·AP (추정) | 미확인(민간 디렉토리 후보) | https://www.acsikorea.org/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트(pdcs.kr)는 '충남교육청 등록 기숙형 대안교육기관' 자체 표기, 한국어 사이트로 영어가 교과 중 하나일 뿐 국제형 성격·수업 언어 미확인 |
+| 한국국제크리스천학교 천안캠퍼스 | 충남 천안시 서북구 | 초등·중등 | 미국 기독교(밥존스 교재) | 미확인(민간 디렉토리 후보) | http://v.daum.net/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함. 천안 캠퍼스 근거는 2011년 보도뿐이고 현재 운영 근거 없음 |
+| 디사이플 인터내셔널 크리스천 스쿨 | 충북 청주시 흥덕구 | 유치원·초등 | 미국 기독교(BJU Press) | 미확인(민간 디렉토리 후보) | https://teast.co/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 공식 사이트를 찾지 못함(동명 도메인은 매물·무관) |
+| 비욘드 드림 스칼라즈 | 충북 충주시 | 초등·중등·고등 | 자체 커리큘럼(영어) | 미확인(민간 디렉토리 후보) | https://www.theworknplay.com/ | schoolatlas.kr 상세(공개 sitemap) | [C] 조사 보류: 임시 호스팅 주소(pages.dev)만 확인되어 소유 미확인, 학년이 G4~G12 / 9~12학년으로 서로 다르고 등록 형태 미표기. 영어 과목명은 확인됨 |
+| 폴앤다니엘 기독학교 | 충북 옥천군 | 유치원·초등·중등·고등 | 미국 기독교 교재(BJU·ACE 계열) (추정) | 미확인(민간 디렉토리 후보) | - | schoolatlas.kr 상세(공개 sitemap) | [D] 중복(별칭): 옥천 캠퍼스는 공식 페이지가 없고 아산 폴앤다니엘 기독학교와 동일 기관 또는 미확인 캠퍼스로 통합 |
 
 ## 10. 범위 밖으로 분류한 항목
 
@@ -406,6 +422,47 @@ ISI 표에서 HTML 주석으로 숨겨진 7곳은 화면에 보이지 않는 상
 | 부산국제중학교 | 국제중학교(공립) | 부산 | 언론 보도(2025-11 전자신문: 부산국제중은 공립·무상) | 누락 후보: 공식 확인 필요 | 2026-12-07 |
 | 선인국제중학교 | 국제중학교 | 경남(보도 기준) | 언론 보도(한국교육신문 목록: 선인 경남, 2025-11 전자신문 5곳 목록). 소재지·설립 주체는 공식 확인 필요 | 누락 후보: 공식 확인 필요 | 2026-12-07 |
 | 청심국제중·고등학교(경기 가평) | 사립 국제중·고 | 경기 가평 | 이미 등록(청심국제중고등학교, 1건으로 중·고 통합 표기). 청심국제고는 2006년 개교 기사와 위키 설명에서 유일한 사립 국제고로 소개 | 등록됨(중·고 별도 항목 분리 여부 확인 필요) | 2026-12-07 |
+
+## 13. 국내 1차 전수조사 최종 집계 (2026-12-08)
+
+- 조사한 국내 후보: 비인가·국제형 교육기관 135곳(서울 56, 경기 40, 기타 39) + ISI 등재 신규 후보 13곳(현재 모두 보류, 5장) + ISI 비공개 7곳 + 외국인유치원 2곳.
+- 등록 학교 49곳 중 신규 구축 누적 15곳(1차 4, 2차 1, 3차 3, 4차 4, 5차 3).
+- 비인가·국제형 후보 135곳의 등급: A 6, B 4, C 114, D 11 (구축 완료가 A·B에 해당).
+
+### 지역별 등록 학교 수
+
+| 지역 | 등록 학교 | 그중 확장 구축 | 비인가·국제형 후보 | 후보 중 C(보류) | D(제외·중복) |
+|---|---|---|---|---|---|
+| 서울 | 16 | 5 | 56 | 50 | 3 |
+| 경기 | 12 | 5 | 40 | 33 | 3 |
+| 인천 | 4 | 1 | 6 | 6 | 0 |
+| 강원 | 0 | 0 | 1 | 1 | 0 |
+| 충북 | 0 | 0 | 3 | 2 | 1 |
+| 충남 | 0 | 0 | 4 | 4 | 0 |
+| 대전 | 1 | 0 | 3 | 2 | 1 |
+| 세종 | 1 | 0 | 1 | 1 | 0 |
+| 전북 | 1 | 1 | 1 | 0 | 0 |
+| 전남 | 0 | 0 | 1 | 1 | 0 |
+| 광주 | 1 | 0 | 5 | 2 | 3 |
+| 경북 | 1 | 1 | 2 | 1 | 0 |
+| 경남 | 3 | 2 | 6 | 5 | 0 |
+| 대구 | 1 | 0 | 1 | 1 | 0 |
+| 부산 | 3 | 0 | 5 | 5 | 0 |
+| 울산 | 1 | 0 | 0 | 0 | 0 |
+| 제주 | 4 | 0 | 0 | 0 | 0 |
+
+### 추가 공식 자료 확보 시 우선 구축 후보
+
+- 캠퍼스별 학년 확인이 남은 곳: GCIS 광교·동탄(학원 등록 표기·영어 수업은 확인), SPAS 광교·분당, 서울 센트럴 인터내셔널(1~12학년·영어 수업 미확인).
+- 운영·학년이 공식 확인되나 과목·수업 언어가 부족한 곳: 제자글로벌학교(경산), 비욘드 드림 스칼라즈(충주, 임시 호스팅 주소 확인 필요), 드림스쿨(서산, IB 프로그램 내용 확인 필요), 폴앤다니엘 아산(영어 수업 여부).
+- 공식 사이트 접속 문제로 읽지 못한 곳: SSI 부산(접속 거부), BEK(403), 나드림(인증서 불일치), BIA 거제(도메인 연결 오류), HCIS 거제(DNS 미해석). 시간을 두고 재시도하거나 학교 공식 SNS·입학 안내서를 확보한다.
+
+### 아직 목록에 없는 학교를 발굴하는 방법
+
+- 교육부 종합안내(ISI)의 분기별 재점검과 시·도교육청 외국인학교·국제학교 공개 목록(예: 인천시 2026-09-01 기준 목록) 대조.
+- 대안교육기관 등록 목록(시·도교육청), 학원 등록 정보(NEIS 학원·교습소 통합 정보), 인증기관 공개 디렉토리(Cognia, WASC, MSA-CESS, ACSI, NCPSA 등)의 한국 회원 목록.
+- 학교 공식 사이트의 캠퍼스·자매 학교 안내(HCIS·SPAS·GCIS·Paul & Daniel 등 다캠퍼스 계열)를 따라 확장. 민간 디렉토리와 채용 게시판은 후보 발굴에만 쓰고 근거로 쓰지 않는다.
+- 제주·세종·울산 등 후보가 적은 지역은 지역 교육청 공개 자료로 별도 확인.
 
 ## 12. 다음 단계
 

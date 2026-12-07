@@ -287,6 +287,20 @@ EXTRA = [
      "quote": "At ACA, all subjects are taught in English. ... We offer education for grades 1~12. (학교 공식 홈페이지)"},
     {"match": ("Amerasian Christian Academy", "대한민국"), "source": "https://www.acaddc.org/academics", "checked": "2026-12-08",
      "quote": "Secondary Math: Pre-Algebra, Algebra 1, Geometry, Algebra 2, Precalculus, Calculus / Science: Life Science, Earth Science, Physical Science, Biology, Chemistry / English: Writing and Grammar, Literature (학교 공식 과목 안내, 학년별 배정 표기 없음)"},
+    {"match": ("Handong International School", "대한민국"), "source": "https://his.sc.kr/academics/curriculum-of-middle-and-high-school/", "checked": "2026-12-08",
+     "quote": "국내계열 과목은 한국어로, 국제계열 과목은 영어로 가르칩니다. / AP Language and Composition, AP Calculus AB, AP Calculus BC, AP Statistics, AP Biology, AP Chemistry, AP Physics C: Mechanics, AP Physics 1 (학교 공식 안내)"},
+    {"match": ("Handong International School", "대한민국"), "source": "https://his.sc.kr/about-his/our-identity/", "checked": "2026-12-08",
+     "quote": "초ㆍ중ㆍ고 통합 학력인정 기독교 대안학교 (학교 자체 표기)"},
+    {"match": ("Handong International School", "대한민국"), "source": "https://his.sc.kr/academics/curriculum-of-elementary-school/", "checked": "2026-12-08",
+     "quote": "1~6 Grades / 영어교과목(Taught in English): 성경 영어 수학 과학 체육 (1~4학년), 65% English Teaching (학교 공식 초등 안내)"},
+    {"match": ("Global Prodigy Academy", "대한민국"), "source": "https://gpa.ac.kr/high-school", "checked": "2026-12-08",
+     "quote": "Mathematics: Pre-Algebra, Algebra I, Algebra II, Geometry, Pre-Calculus, Calculus, Statistics, AP Calculus, AP Statistics / Science: ... AP Biology, AP Chemistry, AP Environmental Science (학교 공식 고등 과목 안내, 학년별 배정 표기 없음)"},
+    {"match": ("Global Prodigy Academy", "대한민국"), "source": "https://gpa.ac.kr/", "checked": "2026-12-08",
+     "quote": "All our courses are taught in English. Founded in 2006 and located in Jeonju. / middle school spans grades 7 through 8 (학교 공식 홈페이지)"},
+    {"match": ("Geochang International School", "대한민국"), "source": "https://www.gis.or.kr/%ea%b5%90%ec%9c%a1%ea%b3%bc%ec%a0%95/", "checked": "2026-12-08",
+     "quote": "중학교 과정 IGCSE과정 / 고등학교 Cambridge International AS & A(Advanced Subsidiary & Advanced) Level 과정 (학교 공식 교육과정 안내)"},
+    {"match": ("Geochang International School", "대한민국"), "source": "https://www.gis.or.kr/%ed%95%99%ea%b5%90%ec%86%8c%ea%b0%9c/", "checked": "2026-12-08",
+     "quote": "평생교육법 제31조에 근거 2007년 12월 '경상남도 교육청 등록 학교형태의 평생교육시설 거창국제학교'를 개교 (학교 자체 표기)"},
 ]
 
 

@@ -904,3 +904,42 @@ GUIDES.update({
   'sources': [{'url': 'https://www.acaddc.org/', 'label': 'ACA 공식 홈페이지 · 1~12학년, 영어 수업 (2026-12-08 확인)'},
               {'url': 'https://www.acaddc.org/academics', 'label': 'ACA 공식 Academics · 단계별 과목 (2026-12-08 확인)'}, _ISI4]},
 })
+
+
+# GEO_KOREA_EXPANSION_5 (2026-12-08): 국내 확장 5차(경기·서울 외 지역). 공식 사이트에서 확인한 사실만 담는다.
+_ISI5 = {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do', 'label': '교육부 종합안내 외국인학교 목록(해당 기관 미등재, 2026-12-08 확인)'}
+GUIDES.update({
+ 'handong-international-school': {'title': '한동글로벌학교(HIS) 수학과외 · 알지브라 · 영어·과학과외',
+  'intro': '경북 포항 한동글로벌학교(Handong International School, HIS) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 안내의 국제 계열(영어 수업) AP 과목과 초등 영어 수업 과목에 맞춰 상담합니다. 학교는 스스로를 학력인정 기독교 대안학교로 소개하며, 이는 학교 자체 표기입니다.',
+  'sections': [
+   ['HIS 수학과외 · AP 미적분과 AP 통계', '학교 공식 중·고등 교육과정 안내(2026-12-08 확인)에는 AP Calculus AB, AP Calculus BC, AP Statistics가 있습니다. 학교는 국내 계열 과목은 한국어로, 국제 계열 과목은 영어로 가르친다고 밝히므로 학생이 국제 계열을 택했는지 먼저 확인합니다.'],
+   ['HIS 영어과외 · AP 영어', '공식 안내에는 AP Language and Composition 등 AP 영어 과목이 있습니다. 독해와 에세이 구성 중 필요한 부분을 학생의 과제로 상담합니다.'],
+   ['HIS 과학과외 · AP 생물·화학·물리', '공식 안내에는 AP Biology, AP Chemistry, AP Physics C: Mechanics, AP Physics 1이 있습니다. 실험 보고서와 시험 범위를 먼저 확인합니다.'],
+   ['HIS 초등 과정', '공식 초등 안내는 1~6학년이며 1~4학년의 영어 수업 과목으로 성경, 영어, 수학, 과학, 체육을 안내하고 영어 수업 비율을 약 65%로 표기합니다. 국어, 사회 등은 한국어 수업입니다. 학년별 상세 과목은 학교 자료로 확인합니다.'],
+   ['HIS 등록 형태', '학교 공식 사이트는 초·중·고 통합 학력인정 기독교 대안학교로 자신을 소개합니다. 이 사이트가 학력 인정이나 인가를 확인해 주는 것은 아니며 교육부 종합안내의 외국인학교 목록에는 없습니다. 학력 인정과 입학 자격은 학교와 교육청에 확인하세요.'],
+   ['학교 교재가 영어인 경우', _SUP4]],
+  'sources': [{'url': 'https://his.sc.kr/academics/curriculum-of-middle-and-high-school/', 'label': 'HIS 공식 중·고등 교육과정 · AP 과목 (2026-12-08 확인)'},
+              {'url': 'https://his.sc.kr/academics/curriculum-of-elementary-school/', 'label': 'HIS 공식 초등 교육과정 (2026-12-08 확인)'},
+              {'url': 'https://his.sc.kr/about-his/our-identity/', 'label': 'HIS 공식 학교 정체성 · 자체 표기 (2026-12-08 확인)'}, _ISI5]},
+ 'global-prodigy-academy': {'title': '국제영재아카데미(GPA) 수학과외 · 알지브라 · 영어·과학과외',
+  'intro': '전북 전주 국제영재아카데미(Global Prodigy Academy, GPA) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 안내의 영어 수업 고등 과목에 맞춰 상담하며, 교육청 등록 형태는 공식 사이트에서 확인되지 않았습니다.',
+  'sections': [
+   ['GPA 수학과외 · Algebra에서 AP Calculus까지', '학교 공식 고등 과목 안내(2026-12-08 확인, 2025-2026 표기)에는 Pre-Algebra, Algebra I, Algebra II, Geometry, Pre-Calculus, Calculus, Statistics, AP Calculus, AP Statistics가 있습니다. 학년별 배정은 표기되어 있지 않으므로 학생의 시간표를 먼저 확인합니다.'],
+   ['GPA 영어과외 · 문학과 에세이', '공식 안내에는 Introduction to Literature, World Literature, American Literature, British Literature, Creative Writing, AP English Literature, High School Literacy가 있습니다. 읽기·쓰기 단원은 학생의 과제로 상담합니다.'],
+   ['GPA 과학과외 · 통합과학에서 AP까지', '공식 안내에는 MS Physical Science, MS Earth Science, Chemistry in the Earth System, Physics of the Universe, Environmental Science, Human Anatomy & Physiology와 AP Biology, AP Chemistry, AP Environmental Science, AP Physics가 있습니다.'],
+   ['GPA 학년 구성', '공식 사이트는 중등 7~8학년, 고등 9~12학년이며 모든 과목을 영어로 가르친다고 안내합니다. 중등 과정은 과목 영역만 공개되고 과목 목록은 없습니다.'],
+   ['GPA 인증과 등록 형태', '학교는 WASC 인증을 안내합니다. 민간 인증기관 표기이며 한국 교육청의 인가·등록과는 별개입니다. 교육부 종합안내의 외국인학교 목록에는 없어 인가 국제학교로 소개하지 않습니다.'],
+   ['학교 교재가 영어인 경우', _SUP4]],
+  'sources': [{'url': 'https://gpa.ac.kr/high-school', 'label': 'GPA 공식 고등 과목 안내 (2026-12-08 확인)'},
+              {'url': 'https://gpa.ac.kr/middle-school', 'label': 'GPA 공식 중등 안내 (2026-12-08 확인)'},
+              {'url': 'https://gpa.ac.kr/', 'label': 'GPA 공식 홈페이지 · 영어 수업·WASC 표기 (2026-12-08 확인)'}, _ISI5]},
+ 'geochang-international-school': {'title': '거창국제학교(GIS) IGCSE · A-Level 수학과외 · 영어·과학과외 상담',
+  'intro': '경남 거창 거창국제학교(Geochang International School, GIS) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 안내의 Cambridge IGCSE(중등)와 AS & A Level(고등) 과정에 맞춰 상담하며, 학교의 개설 과목을 공식 자료로 확인하지 못해 과목 개설을 단정하지 않습니다.',
+  'sections': [
+   ['GIS 교육과정', '학교 공식 교육과정 안내(2026-12-08 확인)는 중학교 과정을 IGCSE, 고등학교 과정을 Cambridge International AS & A Level로 소개합니다. 공식 운영과목 페이지는 과목명 없이 일반 설명만 있어 학년별 개설 과목은 학교 자료로 확인합니다.'],
+   ['인터튜터 지원 범위', 'IGCSE·AS & A Level 형식의 수학, 영어, 과학 학습을 학생이 받은 현재 시간표와 교재, 시험 범위를 기준으로 상담합니다. 이는 학교 개설 과목 목록이 아니라 인터튜터의 지원 범위 안내입니다.'],
+   ['GIS 등록 형태', "학교 공식 사이트는 '평생교육법 제31조에 근거 2007년 12월 경상남도 교육청 등록 학교형태의 평생교육시설'로 개교했다고 밝힙니다. 학교 자체 표기이며 정규 학교나 외국인학교와는 다른 형태입니다. 교육부 종합안내 외국인학교 목록에는 없습니다. 국내 학력 인정 여부는 학교와 교육청에 확인하세요."],
+   ['상담 방법', _SUP4]],
+  'sources': [{'url': 'https://www.gis.or.kr/%ea%b5%90%ec%9c%a1%ea%b3%bc%ec%a0%95/', 'label': 'GIS 공식 교육과정 안내 · IGCSE, AS & A Level (2026-12-08 확인)'},
+              {'url': 'https://www.gis.or.kr/%ed%95%99%ea%b5%90%ec%86%8c%ea%b0%9c/', 'label': 'GIS 공식 학교소개 · 등록 형태 자체 표기 (2026-12-08 확인)'}, _ISI5]},
+})
