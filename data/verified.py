@@ -273,6 +273,20 @@ EXTRA = [
      "quote": "Students equivalent to Grade 7 to Grade 12 are eligible to attend SSI Daechi. / SSI Daechi is accredited by the Cognia(previous Advanced ED) and the National Independent Private Schools Association(NIPSA)."},
     {"match": ("Seoul Scholars International", "대한민국"), "source": "https://seoulscholars.org/registration/", "checked": "2026-12-07",
      "quote": "SSI is a STEM-focused international program that fosters creative thinking and global competencies."},
+    {"match": ("Korea Christian International School", "대한민국"), "source": "https://kcis.ac/curriculum/high-school/", "checked": "2026-12-08",
+     "quote": "수학: 우수반 대수학 II(10학년) · 미적분학 준비 / AP 미적분학 AB(11) · AP 미적분학 BC / 다변수 미적분학(12) / 과학: AP 생물학 · AP 화학 · AP 물리학 C / 영어: AP 영어 언어와 작문, AP 영어 문학과 작문 (학교 공식 과목표)"},
+    {"match": ("Korea Christian International School", "대한민국"), "source": "https://kcis.ac/school/history/", "checked": "2026-12-08",
+     "quote": "2015년 6월 국제학교(AI) 인가 · 미국사립학교연합(NCPSA) 인가 (학교연혁 표기, 민간 인증기관)"},
+    {"match": ("Gyeonggi Global School", "대한민국"), "source": "https://ggs.or.kr/en/edu-info/high-school", "checked": "2026-12-08",
+     "quote": "G9 Geometry · G10 Algebra II · G11 Precalculus · G12 Calculus / English & Lab 9~12 / Biology, Chemistry, Physics, AP Env. Science (학교 공식 고등 과목표)"},
+    {"match": ("Gyeonggi Global School", "대한민국"), "source": "https://ggs.or.kr/en/introduce/accreditation", "checked": "2026-12-08",
+     "quote": "Gyeonggi Global School (GGS) is fully accredited by the Middle States Association (MSA-CESS) (학교 공식 인증 안내, 민간 인증기관)"},
+    {"match": ("Fayston Preparatory of Suji", "대한민국"), "source": "https://fayston.org/sub/sub02_01.php", "checked": "2026-12-08",
+     "quote": "Grades 1-12: Elementary 1-5, Middle 6-8, High 9-12 (학교 공식 입학 안내) / 하단 표기: 페이스튼 국제학원 학원설립·운영등록 번호 제4013호"},
+    {"match": ("Amerasian Christian Academy", "대한민국"), "source": "https://www.acaddc.org/", "checked": "2026-12-08",
+     "quote": "At ACA, all subjects are taught in English. ... We offer education for grades 1~12. (학교 공식 홈페이지)"},
+    {"match": ("Amerasian Christian Academy", "대한민국"), "source": "https://www.acaddc.org/academics", "checked": "2026-12-08",
+     "quote": "Secondary Math: Pre-Algebra, Algebra 1, Geometry, Algebra 2, Precalculus, Calculus / Science: Life Science, Earth Science, Physical Science, Biology, Chemistry / English: Writing and Grammar, Literature (학교 공식 과목 안내, 학년별 배정 표기 없음)"},
 ]
 
 
