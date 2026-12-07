@@ -31,8 +31,9 @@ concurrency:
 jobs:
   submit:
     if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event.workflow_run.conclusion == 'success' &&
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
        github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -42,11 +43,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha || inputs.after || 'main' }}
+          # Default ref = current main head. The code that runs is always main's;
+          # AFTER is only a revision to compare, and the script refuses it unless
+          # it is in origin/main history.
           fetch-depth: 0   # needs full history and the indexnow-last branch
 
       - name: Submit changed public URLs
         id: run
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           flags=""
           if [ "$SUBMIT" = "true" ]; then flags="--submit"; fi
