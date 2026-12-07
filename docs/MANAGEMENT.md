@@ -35,8 +35,8 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `_config.yml` | GitHub Pages(Jekyll) 배포 제외 목록: posts/·data/·tools/·docs/·build.py·README.md. .nojekyll 추가 금지(제외가 Jekyll 처리에 의존) |
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
-## 4. 현재 상태 (2026-12-03)
-- 학교 542곳(공식 출처 확인 100곳), 칼럼 140편(학교 70곳, 각 2편).
+## 4. 현재 상태 (2026-12-07)
+- 학교 542곳(공식 출처 확인 102곳, PR #17에서 CDS·ICSP 2곳 추가), 칼럼 140편(학교 70곳, 각 2편).
 - 학교별 과목 안내 **14곳**: 국내 10곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS·경기수원 GSIS·평택 ICSP — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
 - 국내 학교 34곳(국제고 포함): 공식 출처 확인 23곳, 칼럼 보유 15곳(각 2편), 과목 안내 10곳. 공식 출처는 있으나 칼럼 0편인 국내 학교 8곳: YISS, APIS, KIS 서울캠퍼스(초등 전용), BIFS, BFS, KKFS, DSSI, LFS.
   - 정정: 2026-12-03 첫 보고의 "칼럼 보유 17곳, 과목 안내 0곳"은 집계 오류였다. 실제는 15곳·5곳.
@@ -73,5 +73,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 7fde541, 61c48a2, a3a572f | PR #14 홈 JSON-LD @graph(Organization·WebSite·Service) 병합·재빌드·배포. 파싱·@id 참조·표시 정보 일치·금지 항목 없음, validator.schema.org 오류 0, index.html만 변경 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | 89078e6, 5483761, f02a77e | PR #15 BreadcrumbList 910페이지·Article image/@id 보강 병합·재빌드·배포. 전수 스캔·validator 오류 0, 본문·상담 기능 보존, sitemap 911/lastmod 0·제외 설정 유지, 운영 911 URL 전부 200 |
 | 2026-12-03 | ChatGPT → Claude Code 검증 | e38c880, b41b2a2, 444e497 | PR #16 AP 전용 54곳 IB 공통 문구 4곳 분기 병합·재빌드·배포. 변경 집합 = AP 전용 54곳 정확히 일치, 잔존 IB 문구 0, 488곳·홈·칼럼 바이트 불변, 폼·채널톡·구조화 데이터·sitemap·제외 설정 유지 |
+| 2026-12-07 | ChatGPT → Claude Code 검증 | a4f9b11, 50c41b2 | PR #17 CDS·ICSP verified 출처 2건 추가 + ICSP curricula ap 분류 수정 + 채드윅 IBCP 표현 정정(추론성 문구 삭제, 헤징 강화) 병합·재빌드·배포. WebSearch로 ICSP AP 운영·CDS AP 다수 과목 개설 교차 확인. 변경 파일 7개(ICSP·CDS·채드윅 school 페이지, city/korea-7·9, region/korea, schools.html)뿐, 다른 539곳·칼럼 140편·상담폼 불변. 공식출처 확인 100→102, 교육과정 표기 443→444, 학교·칼럼·URL 수 불변 |
 
-다음 단계: CDS·ICSP verified 출처, 채드윅 IBCP 표현, 커스텀 404, 학교 breadcrumb 깊이 통일 여부. P1(Bing Webmaster·GSC 확인)은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. 별도 과제: CDS·ICSP verified 출처 데이터 추가, 채드윅 IBCP 표현 검토, AP 학교의 IB 공통 문구. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. P1(Bing Webmaster·GSC 확인)은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
