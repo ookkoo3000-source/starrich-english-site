@@ -252,6 +252,7 @@ document.querySelectorAll('.tabs button').forEach(function(b){{
   var m=location.hash.match(/q=([^&]+)/); if(m){{box.value=decodeURIComponent(m[1]); }} run();
 }})();
 </script>
+<script src="{rel}js/vr.js" defer></script>
 </body></html>"""
 
 
