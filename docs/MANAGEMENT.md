@@ -36,7 +36,7 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `_config.yml` | GitHub Pages(Jekyll) 배포 제외 목록: posts/·data/·tools/·docs/·build.py·README.md. .nojekyll 추가 금지(제외가 Jekyll 처리에 의존) |
 | `51bf07571d954de9a53732cd6aea9b06.txt` | IndexNow(Bing) 소유권 인증 키 파일. 내용은 파일명과 같은 키. 삭제·이동 금지, sitemap 미포함(PR #20, 2026-12-07) |
 | `tools/indexnow_submit.py` | IndexNow 제출 도구. `python tools/indexnow_submit.py --before <마지막 제출 커밋> --after HEAD`로 dry-run 확인 후 `--submit`. Pages 배포 완료 후에만 실행(운영 본문=커밋 검사). 마지막 제출 커밋은 GEO 문서 변경 기록에 적음(현재 fa7fdf6) |
-| `tools/indexnow_auto.py` + `.github/workflows/indexnow.yml` | IndexNow 자동 제출(미병합 PR 단계). 트리거는 "pages build and deployment" 워크플로가 success로 끝났을 때(`workflow_run`)와 수동 `workflow_dispatch`(기본 dry-run). 마지막 제출 커밋은 원격 브랜치 `indexnow-last`에 기록(앞으로만 이동). 제출 성공 또는 후보 0건일 때만 갱신, 오류 시 유지. 병합·첫 실행 전에는 수동 제출 기준(fa7fdf6)을 쓴다 |
+| `tools/indexnow_auto.py` + `.github/workflows/indexnow.yml` | IndexNow 자동 제출(2026-12-07 병합·가동, 첫 자동 실행 success). 트리거는 Pages 배포 워크플로(등록 이름 `pages-build-deployment`, 표시 이름 "pages build and deployment" — 둘 다 지정해야 발동)가 success로 끝났을 때(`workflow_run`)와 수동 `workflow_dispatch`(기본 dry-run). 마지막 제출 커밋은 원격 브랜치 `indexnow-last`에 기록(앞으로만 이동). 제출 성공 또는 후보 0건일 때만 갱신, 오류 시 유지. 대상은 main 이력 커밋만, 기준 갱신 전 해당 SHA의 Pages 배포 실행 success를 API로 확인. 상태 브랜치는 `indexnow-last`(현재 6f6f935) |
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
 ## 4. 현재 상태 (2026-12-07)
@@ -83,5 +83,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-07 | ChatGPT → Claude Code 검증 | e1dc00b, c015f18 | PR #19 학교 상세 542곳 → 과목별 전문 페이지 4개 내부 링크(build_school 6줄). 신규 링크 2,168개(4×542), 전부 정적 `<a>`·대상 실재, '일반 과목 안내' 안내문으로 개설 과목 단정 안 함. 보존: 삽입 2줄 제거 시 병합 전과 바이트 동일 542/542, AP 전용 55곳 문구·과목 안내 14곳·폼·채널톡 유지. 그 외 HTML·sitemap 915·css·_config 불변 |
 | 2026-12-07 | ChatGPT → Claude Code 검증 | 9361331 | PR #20 IndexNow 인증 파일 루트 배포(`51bf07571d954de9a53732cd6aea9b06.txt`, 내용=키). Bing Webmaster 등록·sitemap 제출은 사용자가 완료. 빌드 무변경·sitemap 915 유지. URL 제출·자동화는 다음 단계 |
 | 2026-12-07 | ChatGPT → Claude Code 검증 | fa7fdf6 | PR #21 `tools/indexnow_submit.py`(변경 URL 추출·dry-run 기본·상한 100·운영 일치 검증 후 POST). 모의 HTTP·과거 PR 범위로 검증 후 첫 실제 제출: 홈+과목 4 = 5 URL → HTTP 202(접수, 색인 확인 아님). 다음 `--before` 기준 fa7fdf6. 자동 연동(page_build 워크플로+태그)은 방안만 기록 |
+| 2026-12-07 | ChatGPT → Claude Code 검증 | 6098f59, d86cb95, 6f6f935 | PR #22 IndexNow 자동 제출. 보완(main 이력 제한·임의 ref 실행 방지·배포 성공 검증) 후 테스트 32/32, 병합. 실가동에서 workflow_run 이름 불일치 발견·수정(6f6f935), 첫 자동 실행 success·`indexnow-last` 생성. 수동 dispatch dry-run은 사용자 확인 필요 |
 
-다음 단계: IndexNow 자동 제출 연동 구현 여부 결정(page_build 워크플로+태그 방안, 수동 제출은 12-07 1회 완료·202), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: IndexNow 첫 실제 제출 사례(URL이 있는 배포) 결과 확인과 Actions에서 수동 dry-run 확인(자동 연동은 12-07 가동), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
