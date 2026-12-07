@@ -321,10 +321,11 @@ def curr_text(s):
 def school_card(s, rel):
     badge = f'<span class="badge curr">{curr_text(s)}</span>' if (s["curricula"] or _generic_curr(s)) else '<span class="badge">교육과정 상담 때 확인</span>'
     v = ' <span class="badge region">공식 출처 확인</span>' if s["verified"] else ""
+    inst_b = f' <span class="badge">{esc(s["inst_type"])}</span>' if s.get("inst_type") else ""
     v_img = school_image(s)
     thumb = f'<img class="card-thumb" src="{rel}{v_img["file"]}" alt="" loading="lazy">' if v_img else ""
     return f"""<a class="card school-card{' has-thumb' if v_img else ''}" href="{rel}school/{s['slug']}.html">
-  {thumb}{badge}<span class="badge region">{s['city']}</span>{v}
+  {thumb}{badge}<span class="badge region">{s['city']}</span>{v}{inst_b}
   <h3 style="margin-top:10px">{s['name']} 과외</h3>
   <p>{s['name_en']}{(' · ' + s['note']) if s['note'] else ''}<br>수학·영어·과학 1:1 화상과외 안내 →</p>
 </a>"""
@@ -692,7 +693,13 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     others = "".join(school_card(o, rel) for o in same_city)
     cslug = s["cslug"]
     city_slug_ = city_pages[(s["country"], s["city"])][0]
-    facts = "".join(f"<span>{f}</span>" for f in [s["country"] + " · " + s["city"], curr_names] + ([s["note"]] if s["note"] else []))
+    inst = s.get("inst_type", "")
+    legal = s.get("legal_note", "")
+    legal_html = (f'<section><div class="wrap"><div class="src"><b>등록 형태 안내 · {esc(inst)}</b>{esc(legal)}</div></div></section>'
+                  if legal else "")
+    legal_faq = (f"<details><summary>{s['name']}은(는) 교육부 인가 학교인가요?</summary><p>{esc(legal)}</p></details>\n  "
+                 if legal else "")
+    facts = "".join(f"<span>{f}</span>" for f in [s["country"] + " · " + s["city"], curr_names] + ([inst] if inst else []) + ([s["note"]] if s["note"] else []))
     title = f"{s['name']} 과외 | {curr_names if has_curr else s['city'] + ' 국제학교'} 1:1 화상과외 {BRAND}"
     desc = f"{s['city']} {s['name']}({s['name_en']}) 학생을 위한 1:1 화상과외 안내. {curr_names} 기준 수학·영어·과학·입학 준비, 현지 시간대 맞춤, 무료 상담 신청."
     guide = GUIDES.get(s["slug"])
@@ -731,7 +738,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <p>{s['name_en']} · {s['city']} · 1:1 화상과외</p>
   <div class="facts">{facts}</div>
   <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
-</div></section>{course_html}
+</div></section>{legal_html}{course_html}
 
 <section><div class="wrap">
   {figure_html(s, rel)}
@@ -764,7 +771,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
 <section id="faq" style="background:#fff"><div class="wrap faq">
   <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{s['name']} 과외 자주 묻는 질문</h2></div>
   <details open><summary>{s['name']} 교육과정을 알고 수업하나요?</summary><p>{"이 학교의 교육과정(" + curr_names + ")을 기준으로 안내하고," if has_curr else "학교 교육과정은 상담 때 학교 공식 안내로 함께 확인하고,"} 학생의 실제 코스(예: {course_example})는 학교 자료로 확인합니다.</p></details>
-  <details><summary>{s['name']} 학생이 아니어도 신청할 수 있나요?</summary><p>네. {s['city']}의 다른 학교 학생이나 입학 준비 중인 학생도 같은 방법으로 신청하실 수 있습니다.</p></details>
+  {legal_faq}<details><summary>{s['name']} 학생이 아니어도 신청할 수 있나요?</summary><p>네. {s['city']}의 다른 학교 학생이나 입학 준비 중인 학생도 같은 방법으로 신청하실 수 있습니다.</p></details>
   <details><summary>수업료는 얼마인가요?</summary><p>학년·과목·교육과정·주당 횟수에 따라 달라서 상담 때 안내합니다. 상담 신청은 무료입니다.</p></details>
   <details><summary>입학 준비도 도와주나요?</summary><p>학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향을 상담합니다. 내부 기출이나 학교와의 제휴는 없으며 합격을 보장하지 않습니다.</p></details>
 </div></section>

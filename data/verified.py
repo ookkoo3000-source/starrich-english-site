@@ -259,6 +259,20 @@ EXTRA = [
      "quote": "Chinese Immersion Program: All subjects are taught in Chinese. / Global English Program: Classes are conducted entirely in English by native English-speaking teachers. / Korean Academic Program: Based on the Korean elementary school curriculum and textbooks, all classes are taught in Korean."},
     {"match": ("Seoul Chinese Primary School", "대한민국"), "source": "https://isi.go.kr/schl/info/SinfoView.do?schoolId=15&schoolType=ST01", "checked": "2026-12-07",
      "quote": "한국한성화교소학교(SEOUL CHINESE PRIMARY SCHOOL), 외국인학교, 서울특별시 중구 명동2길 35, 개교일 1909-10-05, 개설과정 유치원·초등학교, 교수언어 중국어 (교육부 외국교육기관·외국인학교 종합안내)"},
+    {"match": ("BC Collegiate Upper Campus", "대한민국"), "source": "https://www.usbccollegiate.org/academic-courses", "checked": "2026-12-07",
+     "quote": "Junior Level Course Sequence: Pre-Algebra, Algebra I, Geometry, Pre-AP Geometry with Statistics, Pre-AP Algebra II / High Level: Geometry, Algebra II, Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics"},
+    {"match": ("BC Collegiate Upper Campus", "대한민국"), "source": "https://www.usbccollegiate.org/about-bcc", "checked": "2026-12-07",
+     "quote": "556, Yeoksam-ro, Gangnam-gu, Seoul City, 06187 / 비씨씨서울어학원 | 제13612호 (학교 공식 사이트 하단 표기)"},
+    {"match": ("Saint Paul Preparatory Seoul", "대한민국"), "source": "http://stpaulseoul.com/en/academy/department.php", "checked": "2026-12-07",
+     "quote": "Regular Level / AP Level: Algebra II, Geometry, Business Math, Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Pre-Calculus / AP English Language & Composition, AP English Literature & Composition / AP Biology, AP Chemistry, AP Physics I"},
+    {"match": ("Saint Paul Preparatory Seoul", "대한민국"), "source": "http://stpaulseoul.com/en/company/fact.php", "checked": "2026-12-07",
+     "quote": "Saint Paul Preparatory Seoul hagwon(11367) is registered and authorized. (학교 공식 사이트 표기)"},
+    {"match": ("Saint Paul Preparatory Seoul", "대한민국"), "source": "http://stpaulseoul.com/en/company/head.php", "checked": "2026-12-07",
+     "quote": "All SPPS US-based curriculum subjects are taught in English by highly qualified, native English speaking teachers."},
+    {"match": ("Seoul Scholars International", "대한민국"), "source": "https://seoulscholars.org/faq-2/", "checked": "2026-12-07",
+     "quote": "Students equivalent to Grade 7 to Grade 12 are eligible to attend SSI Daechi. / SSI Daechi is accredited by the Cognia(previous Advanced ED) and the National Independent Private Schools Association(NIPSA)."},
+    {"match": ("Seoul Scholars International", "대한민국"), "source": "https://seoulscholars.org/registration/", "checked": "2026-12-07",
+     "quote": "SSI is a STEM-focused international program that fosters creative thinking and global competencies."},
 ]
 
 

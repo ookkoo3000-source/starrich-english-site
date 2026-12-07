@@ -17,8 +17,8 @@ def check():
     base_names = {s["name"] for s in dir_korea.SCHOOLS}
     if len(K.BASE) != len(dir_korea.SCHOOLS):
         errs.append("BASE 수가 dir_korea(%d)와 다름: %d" % (len(dir_korea.SCHOOLS), len(K.BASE)))
-    built = sum(1 for b in K.BASE if b.get("wave"))
-    if built != sum(1 for w in K.WAVE1 + K.WAVE2 if w["result"] == "구축 완료"):
+    built = sum(1 for b in K.BASE if b.get("wave") in (1, 2))
+    if sum(1 for b in K.BASE if b.get("wave")) != sum(1 for w in K.WAVE1 + K.WAVE2 + K.WAVE3 if w["result"] == "구축 완료"):
         errs.append("1차 확장 구축 수가 BASE의 wave 표시와 다름")
     for b in K.BASE:
         if b.get("wave") and not os.path.exists(os.path.join(ROOT, "school", b["slug"] + ".html")):
@@ -67,7 +67,7 @@ def build():
     A("")
     A("## 0. 목표와 원칙")
     A("- 목표: 대한민국의 국제학교·외국인학교·외국교육기관·국제고·국제형 대안기관 전체를 조사해 학교별 콘텐츠와 GPT 검색 노출 대상으로 확장한다.")
-    A("- 진행 방식: 조사 목록과 관리 문서를 먼저 만들고(2026-12-07), 학교 공식 자료로 교육과정을 확인한 학교만 별도 작업으로 학교 페이지에 승격한다. 확장 1차(4곳)와 2차(1곳)로 구축해 국내 %d곳, 전체 학교 %d곳이 되었다." % (len(K.BASE), 542 + sum(1 for b in K.BASE if b.get("wave"))))
+    A("- 진행 방식: 조사 목록과 관리 문서를 먼저 만들고(2026-12-07), 학교 공식 자료로 교육과정을 확인한 학교만 별도 작업으로 학교 페이지에 승격한다. 확장 1차(4곳), 2차(1곳), 3차(서울 국제형 교육기관 3곳)로 구축해 국내 %d곳, 전체 학교 %d곳이 되었다." % (len(K.BASE), 542 + sum(1 for b in K.BASE if b.get("wave"))))
     A("- 출처 우선순위: 1) 교육부 외국교육기관·외국인학교 종합안내(isi.go.kr) 2) 학교 공식 홈페이지 3) 시·도교육청·언론 보도. 학교 아틀라스(schoolatlas.kr) 같은 민간 디렉토리는 후보 발굴에만 쓰고, 그 내용(교육과정 요약, 미인가 기관 등)은 학교 공식 확인 전까지 공개 페이지에 쓰지 않는다.")
     A("- 금지: 확인되지 않은 학교의 페이지 대량 생성, 인가 여부·교육과정·학비의 추정 게재, 폐교 여부의 단정.")
     A("- IndexNow 자동 제출과의 관계: 이 문서·데이터·도구는 Pages 제외 폴더라 공개 URL을 바꾸지 않는다. 학교 페이지를 새로 구축하면 배포 뒤 자동 제출이 신규·변경 공개 URL만 보낸다(1차 확장 결과는 GEO_KOREA_PROJECT.md 참고).")
@@ -80,14 +80,16 @@ def build():
     n_w1 = sum(1 for b in K.BASE if b.get("wave"))
     n_w1a = sum(1 for b in K.BASE if b.get("wave") == 1)
     n_w1b = sum(1 for b in K.BASE if b.get("wave") == 2)
-    A("| 국내 등록 학교(dir_korea.py) | %d | 기존 %d + 확장 %d(1차 %d, 2차 %d). ISI 등재 %d곳 + ISI 대상 아님 %d곳(공립 국제고 6, 사립 국제중고 1) |" % (len(K.BASE), len(K.BASE) - n_w1, n_w1, n_w1a, n_w1b, n_isi, len(K.BASE) - n_isi))
+    n_w3 = sum(1 for b in K.BASE if b.get("wave") == 3)
+    A("| 국내 등록 학교(dir_korea.py) | %d | 기존 %d + 확장 %d(1차 %d, 2차 %d, 3차 %d). ISI 등재 %d곳 + ISI 대상 아님 %d곳(공립 국제고 6, 사립 국제중고 1, 3차 서울 국제형 교육기관 3) |" % (len(K.BASE), len(K.BASE) - n_w1, n_w1, n_w1a, n_w1b, n_w3, n_isi, len(K.BASE) - n_isi))
     A("| ISI 외국인학교 | %d | 화면 노출 38행. KIS 서울·판교 별개 2행 포함 |" % cnt["isi_foreign_schools"])
     A("| ISI 외국인유치원 | %d | 남산국제유치원, 프란치스코 외국인 유치원 |" % cnt["isi_kindergartens"])
     A("| ISI 외국교육기관(유초중등) | %d | 대구국제학교, 채드윅송도, 칼빈매니토바 |" % cnt["isi_foreign_edu_k12"])
     A("| ISI 제주국제학교 | %d | NLCS, KIS, BHA, SJA(ISI 표에 KIS가 2행 중복) |" % cnt["isi_jeju"])
     A("| ISI 화면 비공개(HTML 주석) 학교 | %d | 폐교 여부 미확인 |" % cnt["isi_hidden"])
-    A("| 신규 후보 중 구축 완료(1·2차 확장) | %d | 4장 |" % n_w1)
-    A("| 신규 후보 중 남은 조사 대상 | %d | 요청 목록 18곳 − 구축 %d. 보류 사유는 5장 |" % (len(K.CANDIDATES), n_w1))
+    A("| 신규 후보 중 구축 완료(1·2차 확장) | %d | 4장 |" % (n_w1a + n_w1b))
+    A("| 서울 국제형 교육기관 구축(3차 확장) | %d | 4-3장. 서울 후보 %d곳 중 중복 정리 후 조사 보류 %d |" % (n_w3, sum(1 for u in K.UNLICENSED if u["sido"] == "서울"), sum(1 for u in K.UNLICENSED if u.get("state") == "조사 보류")))
+    A("| 신규 후보 중 남은 조사 대상 | %d | 요청 목록 18곳 − 구축 %d. 보류 사유는 5장 |" % (len(K.CANDIDATES), n_w1a + n_w1b))
     A("| 별칭·중복 판정 | %d | 6장 |" % len(K.ALIASES))
     A("| 폐교 확정 | %d | 근거 확인된 폐교 없음 |" % len(K.CLOSED))
     A("| 개교 예정 | %d | 제주 FSAA |" % len(K.UPCOMING))
@@ -148,6 +150,18 @@ def build():
     for w in K.WAVE2:
         A("| %s | %s | %s | %s | %s |" % tuple(esc(x or "-") for x in (w["name_ko"], w["result"], w["curricula"], w["url"], w["basis"])))
     A("")
+    A("### 4-3. 3차 확장 (서울 국제형 교육기관)")
+    A("")
+    A("대상: 학교 아틀라스(민간)의 서울 후보 %d곳. 민간 디렉토리는 후보 발굴에만 쓰고, 학교 공식 홈페이지로 확인된 사실만 사용했다. 구축 기준은 2차와 같고, 추가로 (3) 등록 형태는 학교 자체 표기만 인용하며 인가·학력 인정 여부를 단정하지 않는다. 구축한 3곳은 모두 교육부 종합안내(ISI)의 외국인학교 목록에 없다." % sum(1 for u in K.UNLICENSED if u["sido"] == "서울"))
+    A("")
+    A("| 학교 | 결과 | 교육과정(공식 확인) | 운영 URL | 근거·보류 사유 |")
+    A("|---|---|---|---|---|")
+    for w in K.WAVE3:
+        A("| %s | %s | %s | %s | %s |" % tuple(esc(x or "-") for x in (w["name_ko"], w["result"], w["curricula"], w["url"], w["basis"])))
+    A("")
+    cs = collections.Counter(u.get("state") for u in K.UNLICENSED if u["sido"] == "서울")
+    A("서울 후보 %d곳의 분류: 구축 완료 %d, 중복(별칭) %d, 조사 보류 %d. 보류 50곳 전체의 사유는 9장 표의 '3차 조사 결과' 열에 있다." % (sum(cs.values()), cs["구축 완료"], cs["중복(별칭)"], cs["조사 보류"]))
+    A("")
     A("## 5. 남은 신규 후보 %d곳(조사 보류)" % len(K.CANDIDATES))
     A("")
     A("요청된 18곳 전부가 ISI 현재 목록에 등재되어 있고 기존 등록 학교와 겹치지 않았다(구축된 4곳은 4장). 교육과정·학년은 학교 아틀라스 요약(민간)이라 학교 공식 확인 전에는 사용하지 않는다. 학교 페이지는 만들지 않았다.")
@@ -199,10 +213,11 @@ def build():
     A("")
     A("시도별: " + ", ".join("%s %d" % (sd, n) for sd, n in sorted(collections.Counter(u["sido"] for u in K.UNLICENSED).items(), key=lambda x: -x[1])))
     A("")
-    A("| 기관 | 지역 | 학교급(참고) | 교육과정(참고) | 운영 상태 | 홈페이지 | 출처 |")
-    A("|---|---|---|---|---|---|---|")
+    A("| 기관 | 지역 | 학교급(참고) | 교육과정(참고) | 운영 상태 | 홈페이지 | 출처 | 3차 조사 결과(서울) |")
+    A("|---|---|---|---|---|---|---|---|")
     for u in K.UNLICENSED:
-        A("| %s |" % " | ".join(esc(x or "-") for x in (u["name"], u["area"], u["levels"], u["curricula_ref"], u["status"], u["site"], u["source"])))
+        res = ("%s: %s" % (u["state"], u["reason"])) if u.get("state") else "-"
+        A("| %s |" % " | ".join(esc(x or "-") for x in (u["name"], u["area"], u["levels"], u["curricula_ref"], u["status"], u["site"], u["source"], res)))
     A("")
     A("## 10. 범위 밖으로 분류한 항목")
     A("")
@@ -223,10 +238,10 @@ def build():
     A("")
     A("1. 보류 13곳은 사유별로 재조사한다: 교육과정 공식 문서가 없는 곳(지구촌기독, 대구화교중고, 한성화교중고 등)은 학교 연락 또는 시·도교육청 자료, 영어·한국어 교과 병행이 일부 확인된 곳(수원화교중정, 대구화교초)은 학년별 세부 자료가 생길 때 재검토한다. 확인된 학교만 `data/dir_korea.py`로 승격한다.")
     A("2. 화교학교·일본인학교·몽골학교는 중국어·일본어·몽골어 중심 교육과정이라 영어·한국어 기반 인터튜터의 지원 범위와 겹치는 교과가 공식 자료로 확인될 때만 구축한다(한성화교소학교가 첫 사례).")
-    A("3. ISI 비공개 7곳(특히 서울아카데미, 레인보우, 의정부화교소)과 유치원 2곳의 운영 여부를 시·도교육청 자료나 학교 연락으로 확인한다.")
+    A("3. ISI 비공개 7곳(특히 레인보우, 의정부화교소, 서울아카데미 — 기재 도메인이 현재 무관한 페이지)과 유치원 2곳의 운영 여부를 시·도교육청 자료나 학교 연락으로 확인한다.")
     A("4. 인천화교학교의 기관 수(1 또는 2), 코리아외국인학교와 레인보우의 관계를 확인한다.")
     A("5. 등록 학교 중 공식 대조가 안 된 7곳(국제고 6, 청심)은 학교알리미 공시와 학교 홈페이지로 확인한다.")
-    A("6. 비인가 대안기관은 학교 페이지 대상이 아니다. 필요하면 별도 '국제형 대안기관 안내' 성격의 콘텐츠를 설계하되 법적 지위를 단정하지 않는다.")
+    A("6. 비인가·국제형 교육기관 중 공식 사이트로 과목·학년이 확인된 곳만 학교 페이지로 만들고(3차: 서울 3곳), 등록 형태는 학교 자체 표기만 인용한다. 다음 대상은 경기 후보 40곳이며, 서울 보류 중 공식 사이트가 확인됐으나 정보가 부족한 코너스톤·SICA·BEK는 학교 연락이나 추가 공개 자료가 생길 때 재검토한다.")
     A("7. ISI 목록 재점검은 분기 1회 권장(ISI 표는 주석으로 항목이 숨겨지는 등 변경이 조용히 일어남).")
     A("")
     return "\n".join(L) + "\n"

@@ -23,7 +23,7 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 경로 | 역할 |
 |---|---|
 | `build.py` | 정적 생성기. index·schools·regions·column·rss·sitemap·robots, `school/` `city/` `region/` `column/` 생성. BRAND·DOMAIN·CHANNEL_KEY 상수 |
-| `data/dir_korea.py` · `dir_northeast_asia.py` · `dir_southeast_asia.py` · `dir_rest_of_world.py` | 지역별 학교 디렉토리 547곳(국내 39곳). build.py가 glob으로 전부 합친다 |
+| `data/dir_korea.py` · `dir_northeast_asia.py` · `dir_southeast_asia.py` · `dir_rest_of_world.py` | 지역별 학교 디렉토리 550곳(국내 42곳). build.py가 glob으로 전부 합친다 |
 | `data/verified.py` | 학교별 공식 출처 URL + 확인일 + 인용. build.py가 `find(name_en, country)`로 조회 |
 | `data/subjects.py` | 과목 4영역 × 교육과정(IB DP·IGCSE·AP·A-Level) 공통 포인트 |
 | `data/course_guides.py` | 학교별 과목 안내 `GUIDES`(title·intro·sections·sources 리스트 또는 레거시 source/label). 있으면 학교 페이지 h1·title·description이 안내 제목으로 바뀌고 메인 "학교별 수학·과학 수업 안내"에 링크 노출 |
@@ -41,10 +41,10 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
 ## 4. 현재 상태 (2026-12-07)
-- 학교 547곳(공식 출처 확인 107곳, PR #17에서 CDS·ICSP 2곳, 국내 확장 1차에서 KFS·ICSU·CMIS·AIS 4곳, 2차에서 한국한성화교소학교 1곳 추가), 칼럼 140편(학교 70곳, 각 2편).
+- 학교 550곳(공식 출처 확인 110곳, PR #17에서 CDS·ICSP 2곳, 국내 확장 1차에서 KFS·ICSU·CMIS·AIS 4곳, 2차에서 한국한성화교소학교 1곳, 3차에서 서울 국제형 교육기관 BCC·SPPS·SSI 3곳 추가), 칼럼 140편(학교 70곳, 각 2편).
 - 과목별 전문 페이지 4곳 신규(`subject/math·algebra·english·science.html`, PR #18) — 학교 단위가 아닌 과목 단위 검색 노출용, 각 페이지가 연계 학교 5곳의 과목 안내로 링크. PR #19부터 학교 상세 542곳 전부가 이 4곳으로 역링크(학교 페이지 공식 출처 블록 아래 '과목별 학습·상담 안내').
-- 학교별 과목 안내 **19곳**: 국내 15곳(한국한성화교소학교는 2026-12-07 국내 확장 2차, KFS·ICSU·CMIS·AIS는 2026-12-07 국내 확장 1차, Claude Code 직접 작성, SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS·경기수원 GSIS·평택 ICSP — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
-- 국내 학교 39곳(국제고 포함): 공식 출처 확인 30곳, 칼럼 보유 15곳(각 2편), 과목 안내 15곳. 국내 전수조사와 보류 학교 13곳의 사유는 [GEO_KOREA_EXPANSION.md](GEO_KOREA_EXPANSION.md) 참고.
+- 학교별 과목 안내 **22곳**: 국내 18곳(BCC·SPPS·SSI는 2026-12-08 국내 확장 3차, 등록 형태 안내 포함, 한국한성화교소학교는 2026-12-07 국내 확장 2차, KFS·ICSU·CMIS·AIS는 2026-12-07 국내 확장 1차, Claude Code 직접 작성, SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS·경기수원 GSIS·평택 ICSP — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
+- 국내 학교 42곳(국제고·국제형 교육기관 포함): 공식 출처 확인 33곳, 칼럼 보유 15곳(각 2편), 과목 안내 18곳. 3차 확장 3곳은 교육부 종합안내(ISI) 목록에 없는 학원·국제형 교육기관이며 페이지에 등록 형태 안내를 표시한다. 전수조사와 보류 사유는 [GEO_KOREA_EXPANSION.md](GEO_KOREA_EXPANSION.md) 참고.
   - 정정: 2026-12-03 첫 보고의 "칼럼 보유 17곳, 과목 안내 0곳"은 집계 오류였다. 실제는 15곳·5곳.
 - 브랜드명 "인터튜터"는 가칭(`build.py` BRAND).
 - 열린 과제: 학교 페이지 공통 템플릿의 IB 전용 문구(IA, HL/SL 예시)가 AP 전용 학교에도 노출됨(GEO 문서 12-02 기록). 별도 회차에서 build.py 수정 검토.
@@ -88,5 +88,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-07 | 사용자 요청 → Claude Code | (이 커밋) | 국내 국제학교 전수조사 시작: GEO_KOREA_EXPANSION.md 신설, 기존 34곳 ISI 대조(27곳 등재·7곳 ISI 대상 아님), 신규 후보 18곳 등록(애서튼=거제국제외국인학교 동일 확인), ISI 비공개 7곳·유치원 2곳·개교 예정 1곳 분류, 비인가 대안기관 후보 135곳(아틀라스 표시 391건 중 수집분). 학교 페이지·sitemap 불변 |
 | 2026-12-07 | 사용자 요청 → Claude Code | 1610d58 | 국내 확장 1차: 신규 후보 5곳 중 4곳 구축(KFS·ICSU·CMIS·AIS), 지구촌기독외국인학교는 현재 공식 홈페이지에서 교육과정을 확인하지 못해 조사 상태 유지. 국내 38곳·전체 546곳, 도시 페이지 2개(의정부·거제) 추가로 sitemap 915→921. build.py에 기타 교육과정 모드(`other_curriculum`)와 학교별 `exact_examples`·`course_example` 선택 필드 추가(기존 542곳 바이트 불변, 채드윅은 같은 도시 목록에 CMIS 추가). 애서튼=ISI 거제국제외국인학교로 중복 등록 없음 |
 | 2026-12-07 | 사용자 요청 → Claude Code | 7f4d963, 8cb97ac | 국내 확장 2차: 대상 14곳을 교육부 종합안내(ISI 개요 122건 수집)와 학교 공식 홈페이지로 조사. 한국한성화교소학교 1곳 구축(공식 교육과정 페이지가 중국어 몰입·영어(원어민)·한국어(국내 교과서) 3과정과 학년별 수학·영어·과학을 안내, 기타 교육과정 모드 재사용). 보류 13곳은 사유 기록(교육과정 공식 확인 불가 4·중국어/일본어/몽골어 중심으로 지원 범위 불일치 또는 미확인 9). 별도 배포 7f4d963: IGCSE·A-Level 전용 학교 83곳의 확인되지 않은 IB·AP 예시 문구(내부평가 IA, HL/SL·AP 과목 등)를 템플릿 공통 규칙으로 제거(페이지당 4줄, 그 외 학교 불변). 국제중·국제고 대조에서 누락 후보 5곳(대구국제고, 대원·영훈·부산·선인 국제중) 기록. 학교 547곳, sitemap 921→922 |
+| 2026-12-08 | 사용자 요청 → Claude Code | c867ef1, c250deb, __H__ | 국내 확장 3차(서울 국제형 교육기관): 서울 후보 56곳을 공식 홈페이지로 조사해 BC 콜리지에잇 어퍼캠퍼스(어학원 등록 표기)·세인트폴 프렙 서울(학원 등록 표기)·서울스칼라스인터내셔널 대치(등록 형태 공식 미확인) 3곳 구축, 별칭 중복 3곳, 조사 보류 50곳(사유 기록). 템플릿에 등록 형태 안내(`inst_type`·`legal_note`)를 추가해 인가 학교로 오인되지 않게 표시. 별도 배포 c250deb: IB 전용 학교 201곳 FAQ의 AP 예시 제거(페이지당 1줄). c867ef1: 방문 추적 스크립트(js/vr.js, 8daab39)가 IndexNow 후보를 922개로 집계해 자동 제출이 막히던 문제를 변경 감지 제외로 수정. 서울아카데미 도메인 오해석 정정. 학교 550곳, sitemap 922→925 |
 
-다음 단계: 보류 13곳의 사유별 재조사, 국제중·국제고 누락 후보 5곳의 공식 확인(학교알리미), IB 전용 학교 페이지의 FAQ 예시 "AP 과목" 문구 검토, IndexNow 첫 실제 제출 사례(URL이 있는 배포) 결과 확인과 Actions에서 수동 dry-run 확인(자동 연동은 12-07 가동), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: 국내 확장 4차(경기 국제형 교육기관 후보 40곳, 서울 보류 중 코너스톤·SICA·BEK 재검토), 보류 13곳(공식 학교)의 사유별 재조사, 국제중·국제고 누락 후보 5곳의 공식 확인(학교알리미), IB와 IGCSE가 섞인 학교 페이지의 FAQ 예시 "AP 과목" 문구 검토(85곳), IndexNow 첫 실제 제출 사례(URL이 있는 배포) 결과 확인과 Actions에서 수동 dry-run 확인(자동 연동은 12-07 가동), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.

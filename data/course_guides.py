@@ -729,3 +729,129 @@ GUIDES.update({'seoul-chinese-primary-school': {'title': '한국한성화교소�
                                                'label': '한성화교소학교 공식 입학 안내 (2026-12-07 확인)'},
                                               {'url': 'https://isi.go.kr/schl/info/SinfoView.do?schoolId=15&schoolType=ST01',
                                                'label': '외국교육기관 종합안내 한국한성화교소학교 학교개요 · 위치, 개교일, 개설과정, 교수언어 (2026-12-07 확인)'}]}})
+
+
+# GEO_KOREA_EXPANSION_3 (2026-12-07): 국내 확장 3차(서울 국제형 교육기관). 공식 사이트에서 확인한 사실만 담는다.
+GUIDES.update({'bc-collegiate-upper-campus': {'title': 'BC 콜리지에잇 어퍼캠퍼스(BCC) 수학과외 · 알지브라 · 영어·과학과외',
+                                'intro': '서울 강남구 BC 콜리지에잇 어퍼캠퍼스(BC Collegiate Upper Campus, BCC) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 안내의 미국식 '
+                                         '과목(Pre-Algebra부터 AP Calculus, Integrated Science부터 AP 과학, English부터 AP 영어)에 맞춰 수학·영어·과학 학습을 '
+                                         '상담합니다. 이 기관은 어학원으로 등록되어 있으며 교육부 인가 외국인학교 목록에는 없습니다.',
+                                'sections': [['BCC 수학과외 · Pre-Algebra에서 AP Calculus까지',
+                                              '학교 공식 과목 안내(2026-12-07 확인)에는 Junior Level 수학 순서로 Pre-Algebra, Algebra I, Geometry, Pre-AP '
+                                              'Geometry with Statistics, Pre-AP Algebra II가, High Level에는 Geometry, Algebra II, '
+                                              'Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics가 있습니다. 학년별로 어떤 과목을 배정하는지는 공식 '
+                                              '페이지에 적혀 있지 않으므로 학생이 받은 시간표와 교재를 먼저 확인합니다. 학교는 영어로 진행하는 수학 과정이라고 밝힙니다.'],
+                                             ['BCC 알지브라 과외 · Algebra I과 Algebra II',
+                                              '공식 과목 순서에 Pre-Algebra, Algebra I, Algebra II, Pre-AP Algebra II가 독립 과목으로 있습니다. 식의 변형, 함수, '
+                                              '연립방정식처럼 학생이 어려워하는 단원을 최근 풀이로 확인하며 과목별 진도와 시험 범위는 학교 자료를 기준으로 합니다.'],
+                                             ['BCC 영어과외 · English와 AP 영어',
+                                              'Junior Level에는 English 6, 7, 8, English Composition I·II, Pre-AP English가, High Level에는 '
+                                              'English 9, World Literature, American Literature, British Literature, English Composition과 '
+                                              'AP Language & Composition, AP Literature & Composition이 있습니다. 독해, 문학 분석, 에세이 구성 중 필요한 부분을 '
+                                              '학생의 과제로 상담합니다.'],
+                                             ['BCC 과학과외 · Integrated Science에서 AP 과학까지',
+                                              'Junior Level에는 Integrated Science, Life Science, Physical Science, Pre-AP Chemistry, Pre-AP '
+                                              'Biology가, High Level에는 Environmental Science, Biology, Chemistry, Physics와 AP Biology, AP '
+                                              'Chemistry, AP Physics I, AP Physics C, AP Environmental Science가 있습니다. 실험 보고서와 그래프 해석, 시험 '
+                                              '범위를 먼저 확인합니다.'],
+                                             ['BCC 학년 구성과 MAP Test',
+                                              '학교 공식 학업 안내는 중등 과정(Intermediate Program)과 Grade 9~12 상급 과정(Senior Program)을 구분합니다. 공식 MAP '
+                                              'Test 안내는 영어와 수학 학력 수준을 파악해 교육과정에 반영하는 시험이며 시험 범위가 정해져 있지 않아 미리 준비하는 시험이 아니라고 설명합니다. 대학 진학 '
+                                              '상담(College Counseling)도 학교 공식 안내에 있습니다.'],
+                                             ['BCC 등록 형태와 캠퍼스',
+                                              "공식 사이트 하단에는 '비씨씨서울어학원 제13612호'가 표기되어 학원(어학원)으로 등록된 기관입니다. 교육부 종합안내의 외국인학교·외국교육기관 목록에는 없으며 이 "
+                                              '기관을 인가 국제학교로 소개하지 않습니다. 공식 사이트는 서울 강남구 역삼로 556의 어퍼캠퍼스 기준이며 서초 캠퍼스(초등) 정보는 이 사이트에서 확인되지 '
+                                              '않았습니다.'],
+                                             ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                              '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 교사 배정 가능 '
+                                              '여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 아닙니다.']],
+                                'sources': [{'url': 'https://www.usbccollegiate.org/academic-courses',
+                                             'label': 'BCC 공식 과목 안내 · Junior·High Level 수학·영어·과학 과목 순서 (2026-12-07 확인)'},
+                                            {'url': 'https://www.usbccollegiate.org/academics',
+                                             'label': 'BCC 공식 학업 안내 · Intermediate·Senior Program (2026-12-07 확인)'},
+                                            {'url': 'https://www.usbccollegiate.org/map-test',
+                                             'label': 'BCC 공식 MAP Test 안내 (2026-12-07 확인)'},
+                                            {'url': 'https://www.usbccollegiate.org/about-bcc',
+                                             'label': 'BCC 공식 소개·연락처, 하단 어학원 등록 표기 (2026-12-07 확인)'},
+                                            {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do',
+                                             'label': '교육부 종합안내 외국인학교 목록(해당 기관 미등재, 2026-12-07 확인)'}]},
+ 'saint-paul-preparatory-seoul': {'title': '세인트폴 프렙 서울(SPPS) 수학과외 · 알지브라 · 영어·과학과외',
+                                  'intro': '서울 서초구 세인트폴 프렙 서울(Saint Paul Preparatory Seoul, SPPS) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 학과 안내의 미국식 '
+                                           '과목과 AP 과목(Algebra II, AP Calculus, AP 영어, AP 과학 등)에 맞춰 수학·영어·과학 학습을 상담합니다. 이 기관은 학원으로 등록 표기되어 '
+                                           '있으며 교육부 인가 외국인학교 목록에는 없습니다.',
+                                  'sections': [['SPPS 수학과외 · Algebra II에서 AP Calculus까지',
+                                                '학교 공식 학과 안내(2026-12-07 확인)의 수학 과목은 Regular Level의 Algebra II, Geometry, Business Math, '
+                                                'Pre-Calculus와 AP Level의 AP Calculus AB, AP Calculus BC, AP Pre-Calculus, SUPA Math 397: '
+                                                'Calculus III입니다. 졸업 이수 요건에는 수학 4년이 필수로 적혀 있습니다. Algebra I 같은 중등 수학 과목과 학년별 배정은 공식 페이지에서 '
+                                                '확인되지 않아 현재 시간표로 확인합니다.'],
+                                               ['SPPS 알지브라 과외 · Algebra II와 Pre-Calculus 준비',
+                                                '공식 과목 목록에 Algebra II가 있고 Algebra I은 이 목록에서 확인되지 않았습니다. 함수, 지수·로그, 방정식처럼 학생이 어려워하는 단원을 현재 '
+                                                '교재와 시험 범위에 맞춰 상담합니다.'],
+                                               ['SPPS 영어과외 · Writing Workshop과 AP 영어',
+                                                'Regular Level에는 Intensive Writing Workshop A·B, Literary Analysis and Composition A·B, '
+                                                'American Literature, British Literature가, AP Level에는 AP English Language & Composition, '
+                                                'AP English Literature & Composition, AP Seminar(English 10)가 있습니다. 영어 4년이 필수이고, 학교 FAQ는 '
+                                                '영어 학습이 어려운 학생을 위한 ESL 과정도 안내합니다. 에세이 초안과 독해 과제를 기준으로 상담합니다.'],
+                                               ['SPPS 과학과외 · Biology, Chemistry, Physics와 AP 과학',
+                                                'Regular Level에는 Biology, Chemistry, Physics, Forensic Science and Biotechnology, Organic '
+                                                'Chemistry가, AP Level에는 AP Biology, AP Chemistry, AP Physics I, AP Physics C: Mechanics, '
+                                                'AP Physics C: Electricity & Magnetism, AP Environmental Science가 있습니다. 과학은 3년이 필수이고 4년을 '
+                                                '권장한다고 안내됩니다.'],
+                                               ['SPPS 학년 구성과 수업 언어',
+                                                '학교 공식 FAQ는 Middle Academy와 High Academy(Middle & High Preparatory)를 안내하고 학급 인원이 20명 이하로 '
+                                                '제한된다고 합니다. 디렉터 인사말에 따르면 미국식 교육과정 과목은 영어로 원어민 교사가 가르치고, 외국어는 중국어와 스페인어를 제공합니다. 학생 수와 '
+                                                'SAT·AP 점수 분포는 공식 Facts & Stats(2024–2025)에 있습니다. 과목 상세 목록(Course Catalogue)은 재학생에게만 공개된다고 '
+                                                '안내되어 있어 이 안내는 학과 소개 페이지 기준입니다.'],
+                                               ['SPPS 등록 형태와 교내 학습 지원',
+                                                "공식 사이트의 Facts & Stats는 학원(hagwon) 등록 표기를 'registered and authorized'로 안내합니다. 교육부 종합안내의 "
+                                                '외국인학교·외국교육기관 목록에는 없으며 이 기관을 인가 국제학교로 소개하지 않습니다. 교내 학습 지원(Writing Center, Learning Lab)은 '
+                                                '학교 자체 제도이며 인터튜터와 별개입니다.'],
+                                               ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                                '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 교사 배정 가능 '
+                                                '여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 아닙니다.']],
+                                  'sources': [{'url': 'http://stpaulseoul.com/en/academy/department.php',
+                                               'label': 'SPPS 공식 학과 안내 · 수학·영어·과학·AP 과목 (2026-12-07 확인)'},
+                                              {'url': 'http://stpaulseoul.com/en/academy/require.php',
+                                               'label': 'SPPS 공식 이수 요건 (2026-12-07 확인)'},
+                                              {'url': 'http://stpaulseoul.com/en/company/head.php',
+                                               'label': 'SPPS 공식 디렉터 인사말 · 영어 수업 (2026-12-07 확인)'},
+                                              {'url': 'http://stpaulseoul.com/en/admission/faq.php',
+                                               'label': 'SPPS 공식 입학 FAQ · 학급 규모, ESL, 외국어 (2026-12-07 확인)'},
+                                              {'url': 'http://stpaulseoul.com/en/company/fact.php',
+                                               'label': 'SPPS 공식 Facts & Stats · 학원 등록 표기 (2026-12-07 확인)'},
+                                              {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do',
+                                               'label': '교육부 종합안내 외국인학교 목록(해당 기관 미등재, 2026-12-07 확인)'}]},
+ 'seoul-scholars-international': {'title': '서울스칼라스인터내셔널 대치(SSI) 수학과외 · 알지브라 · 영어·과학과외',
+                                  'intro': '서울 강남구 대치동 서울스칼라스인터내셔널(Seoul Scholars International, SSI Daechi) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 '
+                                           '안내는 STEM 중심의 국제 프로그램이며 7~12학년 상당 학생이 지원할 수 있다고 합니다. 과목 개설표가 공개되어 있지 않아 학생의 실제 수강 과목을 기준으로 '
+                                           '수학·영어·과학을 상담합니다.',
+                                  'sections': [['SSI 수학과외 · 레벨테스트와 수학 상담',
+                                                '학교 공식 FAQ(2026-12-07 확인)에 따르면 입학 과정에서 영어 20문항과 에세이 1개, 수학 45문항으로 구성된 레벨테스트로 학생이 들을 과목을 '
+                                                '정합니다. 수학 과목명과 순서는 공식 사이트에 공개되어 있지 않아 학생이 받은 시간표와 교재를 먼저 확인합니다.'],
+                                               ['SSI 알지브라 과외',
+                                                'Algebra I·II 같은 과목이 개설된다는 안내는 공식 사이트에서 확인되지 않았습니다. 학생의 현재 수학 과목에서 방정식, 함수, 식의 변형처럼 어려운 '
+                                                '단원을 최근 풀이로 확인합니다.'],
+                                               ['SSI 영어과외 · 영어 수업 적응과 학업 어휘',
+                                                '공식 학업·대학 상담 로드맵에는 영어 수업으로의 전환과 학업 어휘 지원, 필요한 경우 1~2개 입문 AP 과목 노출이 적혀 있습니다. 구체적인 영어 과목명은 '
+                                                '공개되어 있지 않습니다. 읽기 자료와 에세이 초안을 기준으로 상담합니다.'],
+                                               ['SSI 과학과외 · STEM 중심 프로그램',
+                                                '학교는 STEM을 중심에 둔 국제 프로그램이라고 소개하지만 과학 과목명과 개설표는 공개되어 있지 않습니다. 학생의 현재 수강 과목과 평가 범위를 확인해 '
+                                                '상담합니다.'],
+                                               ['SSI 학년, 입학 절차와 인증 표기',
+                                                '공식 FAQ는 7학년~12학년에 해당하는 학생이 지원할 수 있고 상담, 학생 인터뷰, 레벨테스트 순으로 수시 입학이 진행된다고 안내합니다. 학교는 Cognia와 '
+                                                'NIPSA 인증을 안내하지만 두 기관은 민간 인증기관이며 한국 교육청의 인가와는 별개입니다. 위치는 서울 강남구 도곡로99길 27(대치동)입니다.'],
+                                               ['SSI 등록 형태와 인터튜터 지원 범위',
+                                                '공식 사이트는 운영 주체를 회사명으로 표기할 뿐 학원이나 학교 등 등록 형태를 밝히지 않으며, 교육부 종합안내의 외국인학교·외국교육기관 목록에도 없습니다. 이 '
+                                                '기관을 인가 국제학교로 소개하지 않습니다. 교육과정이 공개되지 않은 만큼 인터튜터는 학생이 실제로 듣는 과목을 기준으로 상담합니다.'],
+                                               ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                                '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 교사 배정 가능 '
+                                                '여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 아닙니다.']],
+                                  'sources': [{'url': 'https://seoulscholars.org/faq-2/',
+                                               'label': 'SSI 공식 FAQ · 학년, 입학 절차, 레벨테스트, 인증 표기 (2026-12-07 확인)'},
+                                              {'url': 'https://seoulscholars.org/registration/',
+                                               'label': 'SSI 공식 등록 안내 · STEM 중심 국제 프로그램 (2026-12-07 확인)'},
+                                              {'url': 'https://seoulscholars.org/academics-v2/',
+                                               'label': 'SSI 공식 학업·대학 상담 안내 (2026-12-07 확인)'},
+                                              {'url': 'https://seoulscholars.org/about/contact/', 'label': 'SSI 공식 연락처·위치 (2026-12-07 확인)'},
+                                              {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do',
+                                               'label': '교육부 종합안내 외국인학교 목록(해당 기관 미등재, 2026-12-07 확인)'}]}})
