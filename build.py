@@ -674,6 +674,10 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
         )
         if not s["sources"]:
             src = '<div class="src">현재 수강 과목과 평가 범위는 학생이 받은 시간표와 학교 안내로 확인합니다.</div>'
+    subject_links = "".join(
+        f'<a href="{rel}subject/{h["slug"]}.html">{esc(h["title"])} 안내</a>'
+        for h in HUBS
+    )
     body = head(title, desc, f"school/{s['slug']}.html", rel, og=og_image_url(s))
     body += header(rel)
     body += f"""
@@ -691,6 +695,8 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <div class="tabs">{tabs}</div>
   {panels}
   <div style="margin-top:18px">{src}</div>
+  <div class="sec-head" style="margin-top:26px"><h3>과목별 학습·상담 안내</h3><p>아래 링크는 국제학교 학생을 위한 일반 과목 안내입니다. 학교별 실제 개설 과목과 학년별 배정은 위 학교 자료를 기준으로 확인합니다.</p></div>
+  <div class="region-list" aria-label="과목별 학습 안내">{subject_links}</div>
 </div></section>
 
 <section style="background:#fff"><div class="wrap">
