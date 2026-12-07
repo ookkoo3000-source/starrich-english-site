@@ -655,7 +655,8 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     course_example = s.get("course_example") or ((" · ".join(CURRICULA[c]["name"] for c in s["curricula"]) + " 과목") if exact else
                       "학교 시간표의 과목명" if generic else
                       "HL/SL 과목" if set(s["curricula"]) == {"ibdp"} else
-                      "Algebra II, AP Calculus AB 등" if ap_only else "HL/SL, AP 과목")
+                      "Algebra II, AP Calculus AB 등" if ap_only else
+                      (" · ".join(CURRICULA[c]["name"] for c in s["curricula"]) + " 과목") if (s["curricula"] and "ap" not in s["curricula"]) else "HL/SL, AP 과목")
     tabs = "".join(f'<button data-k="{x["key"]}"{" class=on" if i == 0 else ""}>{x["name"]}</button>' for i, x in enumerate(SUBJECTS))
     panels = ""
     for i, x in enumerate(SUBJECTS):
