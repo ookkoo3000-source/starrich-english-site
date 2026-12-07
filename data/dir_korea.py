@@ -40,4 +40,9 @@ SCHOOLS = [
     {"name": "광주국제외국인학교 (GIS)", "name_en": "Gwangju International School", "country": "대한민국", "city": "광주", "curricula": [], "note": "미국식 커리큘럼, Pre-K~12(학교 공식 안내)"},
     {"name": "현대외국인학교 (HFS)", "name_en": "Hyundai Foreign School", "country": "대한민국", "city": "울산", "curricula": [], "note": ""},
     {"name": "경남국제외국인학교 (GIFS)", "name_en": "Gyeongnam International Foreign School", "country": "대한민국", "city": "경남 사천", "curricula": [], "note": ""},
+    # 국내 확장 1차(2026-12-07): 공식 자료로 교육과정을 확인한 학교만 등록
+    {"name": "코리아외국인학교 (KFS)", "name_en": "Korea Foreign School", "country": "대한민국", "city": "서울", "curricula": ["igcse", "alevel"], "exact_examples": True, "course_example": "IGCSE Mathematics, A Level Mathematics", "note": "Grade 1~5 IB PYP, Grade 6~12 Cambridge(IGCSE·AS/A Level·AICE Diploma, 학교 공식 안내)"},
+    {"name": "의정부 국제크리스쳔학교 (ICSU)", "name_en": "International Christian School Uijeongbu", "country": "대한민국", "city": "경기 의정부", "curricula": ["ap"], "course_example": "AP Calculus AB, AP Statistics", "note": "4~12학년, 북미식 교육과정·AP 과목(학교 공식 안내)"},
+    {"name": "칼빈매니토바국제학교 (CMIS)", "name_en": "Calvin Manitoba International School", "country": "대한민국", "city": "인천 송도", "curricula": [], "other_curriculum": "캐나다 매니토바주 교육과정", "note": "K~12 캐나다 매니토바주 정규 교육과정(학교·교육부 외국교육기관 안내)"},
+    {"name": "애서튼국제외국인학교 (AIS)", "name_en": "Atherton International School", "country": "대한민국", "city": "경남 거제", "curricula": ["igcse", "alevel"], "exact_examples": True, "course_example": "IGCSE Mathematics, A Level Mathematics", "note": "영국 국가교육과정 후 Cambridge IGCSE·A Level(학교 공식 안내). 구 거제국제외국인학교"},
 ]

@@ -255,8 +255,10 @@ document.querySelectorAll('.tabs button').forEach(function(b){{
 </body></html>"""
 
 
-def contact_form(rel, default_school="", ap_only=False):
-    memo_example = "현재 코스(예: Algebra II, AP Calculus AB), 목표, 고민 등" if ap_only else "현재 코스(예: IB Math AA HL), 목표, 고민 등"
+def contact_form(rel, default_school="", ap_only=False, generic=False, example=""):
+    memo_example = (f"현재 코스(예: {example}), 목표, 고민 등" if example else
+                    "현재 과목(학교 시간표의 과목명), 목표, 고민 등" if generic else
+                    "현재 코스(예: Algebra II, AP Calculus AB), 목표, 고민 등" if ap_only else "현재 코스(예: IB Math AA HL), 목표, 고민 등")
     grade_opts = "".join(f"<option>{g}</option>" for g in GRADES)
     subj_opts = "".join(f"<option>{x['name']}</option>" for x in SUBJECTS) + "<option>기타 (메모에 적어 주세요)</option>"
     curr_opts = "".join(f"<option>{c['name']}</option>" for c in CURRICULA.values()) + "<option>모름 / 상담 때 확인</option>"
@@ -298,12 +300,20 @@ def contact_form(rel, default_school="", ap_only=False):
 </div></section>"""
 
 
+def _generic_curr(s):
+    """공식 확인된 교육과정이 IB DP·IGCSE·AP·A-Level 어디에도 해당하지 않는 학교(other_curriculum 지정).
+    이 모드에서는 4개 과정 일반 안내를 노출하지 않는다."""
+    return bool(s.get("other_curriculum")) and not s["curricula"]
+
+
 def curr_text(s):
-    return " · ".join(CURRICULA[c]["name"] for c in s["curricula"]) if s["curricula"] else "교육과정 확인 전"
+    if s["curricula"]:
+        return " · ".join(CURRICULA[c]["name"] for c in s["curricula"])
+    return s.get("other_curriculum") or "교육과정 확인 전"
 
 
 def school_card(s, rel):
-    badge = f'<span class="badge curr">{curr_text(s)}</span>' if s["curricula"] else '<span class="badge">교육과정 상담 때 확인</span>'
+    badge = f'<span class="badge curr">{curr_text(s)}</span>' if (s["curricula"] or _generic_curr(s)) else '<span class="badge">교육과정 상담 때 확인</span>'
     v = ' <span class="badge region">공식 출처 확인</span>' if s["verified"] else ""
     v_img = school_image(s)
     thumb = f'<img class="card-thumb" src="{rel}{v_img["file"]}" alt="" loading="lazy">' if v_img else ""
@@ -316,7 +326,9 @@ def school_card(s, rel):
 
 def steps_html(school=None):
     nm = school["name"] if school else "학교"
-    assessment = "학교 시험·과제·AP 평가(해당 시)" if school and set(school["curricula"]) == {"ap"} else "IA·시험·과제"
+    assessment = ("학교 시험·과제·AP 평가(해당 시)" if school and set(school["curricula"]) == {"ap"} else
+                  "학교 시험·과제·외부시험(해당 시)" if school and school.get("exact_examples") else
+                  "학교 시험·과제·평가" if school and _generic_curr(school) else "IA·시험·과제")
     return f"""<div class="steps">
     <div class="step"><h3>상담 신청</h3><p>학교·학년·과목·현재 코스를 남겨 주세요.</p></div>
     <div class="step"><h3>선생님 안내</h3><p>교육과정과 과목이 맞는 선생님을 찾아 프로필을 안내합니다.</p></div>
@@ -612,23 +624,46 @@ def build_city(country, city, slug, rows, countries, cslug):
     write(f"city/{slug}.html", body)
 
 
+GENERIC_DESC = {
+    "math": "현재 수학 과목과 학교 시험 범위에 맞춰 1:1 학습을 안내합니다.",
+    "english": "교과 영어와 학업용 영어 글쓰기를 학생의 현재 과제에 맞춰 봅니다.",
+    "science": "수강 중인 과학 과목의 개념과 자료 해석을 학교 자료에 맞춰 지도합니다.",
+}
+GENERIC_POINTS = {
+    "math": "학교 시간표의 수학 과목명과 단원 · 최근 시험과 풀이 과정 점검 · 영어로 된 문제 조건 읽기와 서술형 풀이 연습",
+    "english": "수업에서 읽는 글과 과제 질문 확인 · 독해와 글쓰기 초안 점검 · 평가 기준에 맞춘 수정",
+    "science": "수강 과목의 개념과 용어 정리 · 실험 자료와 그래프 해석 · 시험 범위 점검",
+    "admission": "학교 공식 입학 안내에 적힌 전형과 일정 확인 · 지원 서류와 영어 면접 준비 방향 상담",
+}
+
+
 def build_school(s, all_rows, countries, city_pages, posts=()):
     rel = "../"
-    currs = s["curricula"] if s["curricula"] else list(CURRICULA.keys())
+    generic = _generic_curr(s)
+    has_curr = bool(s["curricula"]) or generic
+    currs = s["curricula"] if s["curricula"] else ([] if generic else list(CURRICULA.keys()))
     curr_names = curr_text(s)
     ap_only = set(s["curricula"]) == {"ap"}
-    course_example = "Algebra II, AP Calculus AB 등" if ap_only else "HL/SL, AP 과목"
+    course_example = s.get("course_example") or ("학교 시간표의 과목명" if generic else
+                      "Algebra II, AP Calculus AB 등" if ap_only else "HL/SL, AP 과목")
     tabs = "".join(f'<button data-k="{x["key"]}"{" class=on" if i == 0 else ""}>{x["name"]}</button>' for i, x in enumerate(SUBJECTS))
     panels = ""
     for i, x in enumerate(SUBJECTS):
         blocks = ""
         subject_desc = ("현재 수학 코스와 학교 시험, AP 시험(해당 시)에 맞춰 1:1 학습을 안내합니다."
                         if ap_only and x["key"] == "math" else x["desc"])
+        if s.get("exact_examples") and not ap_only and x["key"] == "math":
+            subject_desc = "현재 수학 코스와 학교 시험, 외부시험(해당 시)에 맞춰 1:1 학습을 안내합니다."
+        if generic:
+            subject_desc = GENERIC_DESC.get(x["key"], x["desc"])
         for ck in currs:
             c = CURRICULA[ck]
             pts = "".join(f"<li>{p}</li>" for p in x["by"][ck])
             blocks += f'<h4 style="margin:14px 0 4px;font-size:15px;color:var(--mint2)">{c["name"]} 기준</h4><ul>{pts}</ul>'
-        if s["curricula"]:
+        if generic:
+            blocks = f'<p style="margin:14px 0 0">{GENERIC_POINTS.get(x["key"], "")}</p>'
+            note = f"{s['name']}의 {x['name']} 실제 과목·진도·평가 일정은 학교 안내와 학생이 받은 자료를 기준으로 상담 때 확인합니다. 학교 교육과정({curr_names})은 위 학교 정보 출처를 참고하세요."
+        elif s["curricula"]:
             note = f"{s['name']}의 {x['name']} 실제 코스·진도·평가 일정은 학교 syllabus와 학생이 받은 자료를 기준으로 상담 때 확인합니다. 위 내용은 {curr_names} 일반 안내입니다."
         else:
             note = f"{s['name']}의 교육과정은 아직 학교 공식 안내로 확인하지 않아 IB DP·IGCSE·AP·A-Level 일반 안내를 모두 보여 드립니다. 상담 때 학생이 실제 듣는 코스를 기준으로 정리합니다."
@@ -649,7 +684,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     cslug = s["cslug"]
     city_slug_ = city_pages[(s["country"], s["city"])][0]
     facts = "".join(f"<span>{f}</span>" for f in [s["country"] + " · " + s["city"], curr_names] + ([s["note"]] if s["note"] else []))
-    title = f"{s['name']} 과외 | {curr_names if s['curricula'] else s['city'] + ' 국제학교'} 1:1 화상과외 {BRAND}"
+    title = f"{s['name']} 과외 | {curr_names if has_curr else s['city'] + ' 국제학교'} 1:1 화상과외 {BRAND}"
     desc = f"{s['city']} {s['name']}({s['name_en']}) 학생을 위한 1:1 화상과외 안내. {curr_names} 기준 수학·영어·과학·입학 준비, 현지 시간대 맞춤, 무료 상담 신청."
     guide = GUIDES.get(s["slug"])
     heading = f"{s['name']} 과외"
@@ -691,7 +726,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
 
 <section><div class="wrap">
   {figure_html(s, rel)}
-  <div class="sec-head"><span class="eyebrow">과목 선택</span><h2>{s['name']} 과목별 1:1 화상과외</h2><p>과목을 누르면 {"이 학교의 교육과정(" + curr_names + ")" if s['curricula'] else "교육과정별"} 수업 포인트가 나옵니다.</p></div>
+  <div class="sec-head"><span class="eyebrow">과목 선택</span><h2>{s['name']} 과목별 1:1 화상과외</h2><p>과목을 누르면 {"이 학교의 교육과정(" + curr_names + ")" if has_curr else "교육과정별"} 수업 포인트가 나옵니다.</p></div>
   <div class="tabs">{tabs}</div>
   {panels}
   <div style="margin-top:18px">{src}</div>
@@ -703,7 +738,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <div class="sec-head"><span class="eyebrow">수업 방식</span><h2>화상 1:1, 학교 자료 기준</h2></div>
   <div class="two">
     <div class="card"><h3>화상 1:1 수업</h3><p>{s['city']}에서도 화면으로 진행합니다. 학생이 받은 syllabus·과제·시험지를 공유하면 그 자료를 기준으로 수업하고, 현지 시간대에 맞춥니다.</p></div>
-    <div class="card"><h3>교육과정에 맞는 선생님</h3><p>{curr_names if s['curricula'] else '해당 교육과정'} 과목 지도 경험이 있는 선생님을 찾아 안내합니다. 조건에 맞는 선생님이 없으면 솔직하게 말씀드립니다.</p></div>
+    <div class="card"><h3>교육과정에 맞는 선생님</h3><p>{curr_names if has_curr else '해당 교육과정'} 과목 지도 경험이 있는 선생님을 찾아 안내합니다. 조건에 맞는 선생님이 없으면 솔직하게 말씀드립니다.</p></div>
   </div>
 </div></section>
 
@@ -719,7 +754,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
 
 <section id="faq" style="background:#fff"><div class="wrap faq">
   <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{s['name']} 과외 자주 묻는 질문</h2></div>
-  <details open><summary>{s['name']} 교육과정을 알고 수업하나요?</summary><p>{"이 학교의 교육과정(" + curr_names + ")을 기준으로 안내하고," if s['curricula'] else "학교 교육과정은 상담 때 학교 공식 안내로 함께 확인하고,"} 학생의 실제 코스(예: {course_example})는 학교 자료로 확인합니다.</p></details>
+  <details open><summary>{s['name']} 교육과정을 알고 수업하나요?</summary><p>{"이 학교의 교육과정(" + curr_names + ")을 기준으로 안내하고," if has_curr else "학교 교육과정은 상담 때 학교 공식 안내로 함께 확인하고,"} 학생의 실제 코스(예: {course_example})는 학교 자료로 확인합니다.</p></details>
   <details><summary>{s['name']} 학생이 아니어도 신청할 수 있나요?</summary><p>네. {s['city']}의 다른 학교 학생이나 입학 준비 중인 학생도 같은 방법으로 신청하실 수 있습니다.</p></details>
   <details><summary>수업료는 얼마인가요?</summary><p>학년·과목·교육과정·주당 횟수에 따라 달라서 상담 때 안내합니다. 상담 신청은 무료입니다.</p></details>
   <details><summary>입학 준비도 도와주나요?</summary><p>학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향을 상담합니다. 내부 기출이나 학교와의 제휴는 없으며 합격을 보장하지 않습니다.</p></details>
@@ -731,7 +766,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <div class="grid g3">{others if others else '<p style="color:var(--mute)">같은 도시에 등록된 다른 학교가 아직 없습니다.</p>'}</div>
 </div></section>
 """
-    body += contact_form(rel, default_school=s["name"], ap_only=ap_only)
+    body += contact_form(rel, default_school=s["name"], ap_only=ap_only, generic=generic, example=s.get("course_example", ""))
     body += footer(rel, countries)
     trail = [("홈", ""), (s["country"], f"region/{cslug}.html")]
     if s["city"] != s["country"]:

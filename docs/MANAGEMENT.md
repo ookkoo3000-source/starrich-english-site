@@ -23,7 +23,7 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 경로 | 역할 |
 |---|---|
 | `build.py` | 정적 생성기. index·schools·regions·column·rss·sitemap·robots, `school/` `city/` `region/` `column/` 생성. BRAND·DOMAIN·CHANNEL_KEY 상수 |
-| `data/dir_korea.py` · `dir_northeast_asia.py` · `dir_southeast_asia.py` · `dir_rest_of_world.py` | 지역별 학교 디렉토리 542곳(국내 34곳). build.py가 glob으로 전부 합친다 |
+| `data/dir_korea.py` · `dir_northeast_asia.py` · `dir_southeast_asia.py` · `dir_rest_of_world.py` | 지역별 학교 디렉토리 546곳(국내 38곳). build.py가 glob으로 전부 합친다 |
 | `data/verified.py` | 학교별 공식 출처 URL + 확인일 + 인용. build.py가 `find(name_en, country)`로 조회 |
 | `data/subjects.py` | 과목 4영역 × 교육과정(IB DP·IGCSE·AP·A-Level) 공통 포인트 |
 | `data/course_guides.py` | 학교별 과목 안내 `GUIDES`(title·intro·sections·sources 리스트 또는 레거시 source/label). 있으면 학교 페이지 h1·title·description이 안내 제목으로 바뀌고 메인 "학교별 수학·과학 수업 안내"에 링크 노출 |
@@ -41,10 +41,10 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
 ## 4. 현재 상태 (2026-12-07)
-- 학교 542곳(공식 출처 확인 102곳, PR #17에서 CDS·ICSP 2곳 추가), 칼럼 140편(학교 70곳, 각 2편).
+- 학교 546곳(공식 출처 확인 106곳, PR #17에서 CDS·ICSP 2곳, 국내 확장 1차에서 KFS·ICSU·CMIS·AIS 4곳 추가), 칼럼 140편(학교 70곳, 각 2편).
 - 과목별 전문 페이지 4곳 신규(`subject/math·algebra·english·science.html`, PR #18) — 학교 단위가 아닌 과목 단위 검색 노출용, 각 페이지가 연계 학교 5곳의 과목 안내로 링크. PR #19부터 학교 상세 542곳 전부가 이 4곳으로 역링크(학교 페이지 공식 출처 블록 아래 '과목별 학습·상담 안내').
-- 학교별 과목 안내 **14곳**: 국내 10곳(SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS·경기수원 GSIS·평택 ICSP — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
-- 국내 학교 34곳(국제고 포함): 공식 출처 확인 23곳, 칼럼 보유 15곳(각 2편), 과목 안내 10곳. 공식 출처는 있으나 칼럼 0편인 국내 학교 8곳: YISS, APIS, KIS 서울캠퍼스(초등 전용), BIFS, BFS, KKFS, DSSI, LFS.
+- 학교별 과목 안내 **18곳**: 국내 14곳(KFS·ICSU·CMIS·AIS는 2026-12-07 국내 확장 1차, Claude Code 직접 작성, SIS, KIS 판교, SFS, YISS, 덜위치 서울 — 2026-12-02, 드와이트 서울·채드윅 송도·청라달튼 CDS·경기수원 GSIS·평택 ICSP — 2026-12-03, ChatGPT 작성·Claude Code 검증 배포) + 해외 4곳(SSIS 호치민, BISS 푸시, UNIS 하노이, 프랑크푸르트 FIS — 2026-11-30 패치).
+- 국내 학교 38곳(국제고 포함): 공식 출처 확인 29곳, 칼럼 보유 15곳(각 2편), 과목 안내 14곳. 공식 출처는 있으나 칼럼 0편인 국내 학교 14곳(YISS, KIS 서울캠퍼스(초등 전용), APIS, KKFS, LFS, DSSI, ICSP, CDS, BFS, BIFS, KFS, ICSU, CMIS, AIS). 국내 전수조사는 [GEO_KOREA_EXPANSION.md](GEO_KOREA_EXPANSION.md) 참고.
   - 정정: 2026-12-03 첫 보고의 "칼럼 보유 17곳, 과목 안내 0곳"은 집계 오류였다. 실제는 15곳·5곳.
 - 브랜드명 "인터튜터"는 가칭(`build.py` BRAND).
 - 열린 과제: 학교 페이지 공통 템플릿의 IB 전용 문구(IA, HL/SL 예시)가 AP 전용 학교에도 노출됨(GEO 문서 12-02 기록). 별도 회차에서 build.py 수정 검토.
@@ -86,5 +86,6 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-07 | ChatGPT → Claude Code 검증 | fa7fdf6 | PR #21 `tools/indexnow_submit.py`(변경 URL 추출·dry-run 기본·상한 100·운영 일치 검증 후 POST). 모의 HTTP·과거 PR 범위로 검증 후 첫 실제 제출: 홈+과목 4 = 5 URL → HTTP 202(접수, 색인 확인 아님). 다음 `--before` 기준 fa7fdf6. 자동 연동(page_build 워크플로+태그)은 방안만 기록 |
 | 2026-12-07 | ChatGPT → Claude Code 검증 | 6098f59, d86cb95, 6f6f935 | PR #22 IndexNow 자동 제출. 보완(main 이력 제한·임의 ref 실행 방지·배포 성공 검증) 후 테스트 32/32, 병합. 실가동에서 workflow_run 이름 불일치 발견·수정(6f6f935), 첫 자동 실행 success·`indexnow-last` 생성. 수동 dispatch dry-run은 사용자 확인 필요 |
 | 2026-12-07 | 사용자 요청 → Claude Code | (이 커밋) | 국내 국제학교 전수조사 시작: GEO_KOREA_EXPANSION.md 신설, 기존 34곳 ISI 대조(27곳 등재·7곳 ISI 대상 아님), 신규 후보 18곳 등록(애서튼=거제국제외국인학교 동일 확인), ISI 비공개 7곳·유치원 2곳·개교 예정 1곳 분류, 비인가 대안기관 후보 135곳(아틀라스 표시 391건 중 수집분). 학교 페이지·sitemap 불변 |
+| 2026-12-07 | 사용자 요청 → Claude Code | __H__ | 국내 확장 1차: 신규 후보 5곳 중 4곳 구축(KFS·ICSU·CMIS·AIS), 지구촌기독외국인학교는 현재 공식 홈페이지에서 교육과정을 확인하지 못해 조사 상태 유지. 국내 38곳·전체 546곳, 도시 페이지 2개(의정부·거제) 추가로 sitemap 915→921. build.py에 기타 교육과정 모드(`other_curriculum`)와 학교별 `exact_examples`·`course_example` 선택 필드 추가(기존 542곳 바이트 불변, 채드윅은 같은 도시 목록에 CMIS 추가). 애서튼=ISI 거제국제외국인학교로 중복 등록 없음 |
 
-다음 단계: IndexNow 첫 실제 제출 사례(URL이 있는 배포) 결과 확인과 Actions에서 수동 dry-run 확인(자동 연동은 12-07 가동), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+다음 단계: 국내 확장 1차 이후 남은 신규 후보 14곳의 공식 확인(지구촌기독 포함), 기존 학교 중 IGCSE·A-Level만 확인된 학교 페이지의 IB·AP 예시 문구(`exact_examples` 적용 검토), IndexNow 첫 실제 제출 사례(URL이 있는 배포) 결과 확인과 Actions에서 수동 dry-run 확인(자동 연동은 12-07 가동), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.

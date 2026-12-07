@@ -546,3 +546,149 @@ GUIDES = {
         "label": "Frankfurt International School 고등부 교육과정",
     },
 }
+
+
+# GEO_KOREA_EXPANSION_1 (2026-12-07): 국내 확장 1차 학교 안내. 공식 자료에서 확인한 사실만 담는다.
+GUIDES.update({'korea-foreign-school': {'title': '코리아외국인학교(KFS) 수학과외 · 알지브라 · 영어·과학과외',
+                          'intro': '서울 강남구 코리아외국인학교(Korea Foreign School, KFS) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 안내에 따라 Grade 1~5는 IB PYP, '
+                                   'Grade 6~12는 Cambridge 과정이며, 현재 학년과 수강 과목에 맞춰 수학·영어·과학 학습을 상담합니다.',
+                          'sections': [['KFS 수학과외 · Cambridge 수학 Grade 6~12',
+                                        '학교 공식 Cambridge 안내(2026-12-07 확인)에는 Grade 6~8 Cambridge Lower Secondary, Grade 9~10 Cambridge '
+                                        'Upper Secondary(IGCSE 평가), Grade 11~12 Cambridge Advanced(AS·A Level, AICE Diploma)가 소개되어 있습니다. 세 '
+                                        '단계 모두 과목 목록에 Mathematics가 있습니다. 현재 단원, 최근 시험, 풀이 과정을 보고 계산 실수와 개념 이해 부족을 구분해 상담합니다. 선택과목은 최소 3명이 '
+                                        '있어야 개설되며 수요가 부족하면 열리지 않을 수 있다고 학교가 밝히고 있어, 실제 개설 과목은 학교 시간표로 확인합니다.'],
+                                       ['KFS 알지브라 과외 · Cambridge 수학 안의 대수',
+                                        '공식 과목 목록에는 Mathematics가 있을 뿐 Algebra I·II 같은 미국식 독립 과목명은 확인되지 않았습니다. 따라서 알지브라는 방정식, 식의 변형, 함수처럼 '
+                                        'Cambridge 수학 안에서 다루는 대수 영역을 뜻하며, 학생이 실제 받은 과제의 단원명을 기준으로 상담합니다. 같은 학교에서도 학년마다 수학 과정이 다를 수 있습니다.'],
+                                       ['KFS 영어과외 · English와 학업 영어',
+                                        'Grade 6~12 공식 과목 목록에 English가 있고, 학교 메뉴에는 English Language Learners(ELL) 안내가 별도로 있습니다. 읽기 자료의 어휘, '
+                                        '서술형 답안 구성, 에세이 초안 수정처럼 학생이 가져온 과제를 기준으로 상담합니다. 학교 수업을 대신하거나 점수를 약속하지 않습니다.'],
+                                       ['KFS 과학과외 · Combined Science와 Chemistry',
+                                        'Grade 9~10 과목 목록에는 Combined Science(Physics, Biology, Chemistry)가, Grade 11~12 목록에는 Chemistry가 '
+                                        '있습니다. Grade 6~8은 Science가 과목으로 명시됩니다. 실험 보고서, 그래프 해석, 용어 정리처럼 현재 수강 과목과 평가 범위를 먼저 확인합니다. 학교 IGCSE '
+                                        '시험은 매년 6월 교내에서 치러지고 결과는 8월에 나온다고 안내되어 있습니다.'],
+                                       ['KFS 초등 PYP와 학교 과정의 구분',
+                                        '학교는 Grade 1~5에 IB PYP를, Grade 6~12에 Cambridge 과정을 제공한다고 FAQ에서 밝힙니다. PYP는 IB Diploma(DP)가 아니므로 이 '
+                                        '학교를 IB DP 학교나 AP 학교로 분류하지 않습니다. 초등 학생은 현재 학습 자료와 단원 질문을 중심으로, 중고등 학생은 Cambridge 단계별 과목을 중심으로 '
+                                        '상담합니다. 학교는 WASC 인증과 교육부 외국인학교 등록을 안내합니다.'],
+                                       ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                        '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 교사 배정 가능 여부는 상담에서 '
+                                        '확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 아닙니다.']],
+                          'sources': [{'url': 'https://koreaforeign.org/cambridge-grade-6-12',
+                                       'label': 'KFS 공식 Cambridge Grade 6~12 안내 (2026-12-07 확인)'},
+                                      {'url': 'https://koreaforeign.org/admission-faqs',
+                                       'label': 'KFS 공식 입학 FAQ · Grade 1~5 IB PYP, Grade 6~12 Cambridge (2026-12-07 확인)'},
+                                      {'url': 'https://koreaforeign.org/accreditation-and-affiliations',
+                                       'label': 'KFS 공식 인증·소속 안내 (2026-12-07 확인)'},
+                                      {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do',
+                                       'label': '외국교육기관·외국인학교 종합안내 외국인학교 목록 (2026-12-07 확인)'}]},
+ 'international-christian-school-uijeongbu': {'title': '의정부 국제크리스쳔학교(ICSU) 수학과외 · 알지브라 · 영어·과학과외',
+                                              'intro': '경기 의정부 국제크리스쳔학교(International Christian School Uijeongbu, ICSU) 학생의 1:1 화상과외 상담 '
+                                                       '안내입니다. 평택 국제크리스천스쿨(ICSP)과는 별개의 학교입니다. 학교 공식 안내의 북미식 교육과정과 AP 과목에 맞춰 수학·영어·과학 학습을 '
+                                                       '상담합니다.',
+                                              'sections': [['ICSU 수학과외 · 졸업 학점과 AP 수학',
+                                                            '학교 공식 안내(2026-12-07 확인)는 교육과정 틀이 미국 Common Core와 기타 미국·국제 기준에 기반한다고 밝힙니다. '
+                                                            '2026–27 고등부 프로필에는 졸업에 수학 3학점(Honors Diploma는 4학점)이 필요하고, 2024–2027 AP 과목에 AP '
+                                                            'Calculus AB와 AP Statistics가 포함됩니다. 다만 학년별 수학 과목 순서(Algebra II, Geometry 등)는 '
+                                                            '공식 자료에서 확인하지 못했으므로 현재 시간표의 과목명을 기준으로 상담합니다.'],
+                                                           ['ICSU 알지브라 과외 · Algebra I 이수 시기',
+                                                            '고등부 프로필에는 Algebra I이 보통 8학년에 이수되며 성적표에도 기록된다고 적혀 있습니다. 그 이후 Algebra II 등 과목의 '
+                                                            '개설 여부와 순서는 확인되지 않았습니다. 방정식, 함수, 식의 변형처럼 학생이 어려워하는 부분을 최근 풀이로 확인합니다.'],
+                                                           ['ICSU 영어과외 · AP 영어와 에세이',
+                                                            '2026–27 고등부 프로필의 AP 과목에 AP English Language & Composition과 AP English '
+                                                            'Literature & Composition이 있고, 졸업에는 영어 4학점이 필요합니다. 독해, 문학 분석, 논증 글쓰기 중 필요한 부분을 '
+                                                            '구분하고 학생의 초안과 과제 질문을 기준으로 상담합니다.'],
+                                                           ['ICSU 과학과외 · 졸업 학점과 AP Chemistry',
+                                                            '졸업에는 과학 3학점이 필요하고 AP 과목에 AP Chemistry가 있습니다. 생물, 물리 등 다른 과목의 개설표는 공식 자료에서 '
+                                                            '확인하지 못했습니다. 현재 수강 과목과 실험 보고서, 시험 범위를 먼저 확인합니다.'],
+                                                           ['ICSU 학년 구성과 AP 수강 조건',
+                                                            '학교 공식 홈페이지는 4학년~12학년 학교라고 소개합니다. 정부 종합안내와 외부 디렉토리에는 유치원부터로 표기된 곳도 있어 학교 공식 '
+                                                            '안내를 기준으로 했습니다. AP는 10학년 최대 2과목, 11·12학년 최대 3과목으로 제한되고 성적과 선수 과목이 고려되며, 학교 외 '
+                                                            '온라인 AP는 NorthStar Academy와 연계된다고 프로필에 적혀 있습니다. PSAT는 10·11학년이 가을에, SAT는 교내에서 '
+                                                            '응시할 수 있다고 안내됩니다.'],
+                                                           ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                                            '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 '
+                                                            '상담하며 교사 배정 가능 여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 '
+                                                            '아닙니다.']],
+                                              'sources': [{'url': 'https://icsu.kr/academics',
+                                                           'label': 'ICSU 공식 학업 안내 · Common Core 기반, AP, 졸업 요건 (2026-12-07 확인)'},
+                                                          {'url': 'https://icsu.kr/accreditations',
+                                                           'label': 'ICSU 공식 인증 안내 · WASC·ACSI, 교육부 외국인학교 인정 (2026-12-07 확인)'},
+                                                          {'url': 'https://icsu.kr/director',
+                                                           'label': 'ICSU 공식 교장 인사 · 2026–27 학년도 (2026-12-07 확인)'},
+                                                          {'url': 'https://drive.google.com/file/d/1keO8wytMHHNzzRSaujhZjGY955aXa7Zv/view?usp=drive_link',
+                                                           'label': 'ICSU 공식 2026–27 High School Profile(학교 홈페이지 연결 PDF) · AP 과목, Algebra '
+                                                                    'I 이수 시기, 졸업 학점 (2026-12-07 확인)'},
+                                                          {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do',
+                                                           'label': '외국교육기관·외국인학교 종합안내 외국인학교 목록 (2026-12-07 확인)'}]},
+ 'calvin-manitoba-international-school': {'title': '칼빈매니토바국제학교(CMIS) 수학과외 · 알지브라 · 영어·과학과외',
+                                          'intro': '인천 송도 칼빈매니토바국제학교(Calvin Manitoba International School, CMIS) 학생의 1:1 화상과외 상담 안내입니다. '
+                                                   '캐나다 매니토바주 K~12 교육과정이며 IB, AP, IGCSE 학교로 분류하지 않습니다. 현재 학년과 수강 과목에 맞춰 수학·영어·과학 학습을 '
+                                                   '상담합니다.',
+                                          'sections': [['CMIS 수학과외 · Manitoba 수학 과목',
+                                                        '학교 공식 고등부 안내(2026-12-07 확인)에는 Grade 9 Mathematics 10F, Grade 10 Intro to Applied '
+                                                        'and Pre-Calculus Mathematics 20S, Grade 11 Pre-Calculus 30S·Applied Mathematics '
+                                                        '30S·Essentials Mathematics 30S, Grade 12 Pre-Calculus 40S·Applied Mathematics '
+                                                        '40S·Essential Mathematics 40S와 선택 과목 Calculus 42S가 적혀 있습니다. 개설 여부와 학기는 해마다 달라질 수 '
+                                                        '있으니 현재 시간표의 과목명을 기준으로 상담합니다.'],
+                                                       ['CMIS 알지브라 과외 · 미국식 Algebra 과목과의 차이',
+                                                        'Manitoba 과정의 수학 과목명은 Pre-Calculus, Applied, Essential 등으로 구성되고 Algebra I·II 같은 '
+                                                        '미국식 독립 과목명은 공식 목록에서 확인되지 않았습니다. 알지브라는 방정식, 함수, 식의 변형 같은 대수 영역으로 보고, 학생이 받은 과제의 '
+                                                        '단원명을 기준으로 상담합니다.'],
+                                                       ['CMIS 영어과외 · English Language Arts',
+                                                        'Grade 9 English 10F, Grade 10 English 20F, Grade 11 English Comprehensive Focus '
+                                                        '30S, Grade 12 English Comprehensive 40S와 English Language and Composition 42S가 공식 '
+                                                        '안내에 있습니다. 읽기, 쓰기, 말하기와 영어 에세이를 학생의 과제에 맞춰 상담합니다. 학교 과목은 영어, 스페인어, 한국어로 수업이 이루어진다고 '
+                                                        '정부 종합안내에 적혀 있습니다.'],
+                                                       ['CMIS 과학과외 · Science와 선택 과학',
+                                                        'Grade 9 Science 10F, Grade 10 Science 20F, Grade 11 Physics 30S·Chemistry '
+                                                        '30S·Biology 30S, Grade 12 Biology 40S와 Physics·Chemistry 42S가 공식 안내에 있습니다. '
+                                                        'Chemistry 30S는 2025/2026학년에 개설된다고 표시되어 있어, 실제 개설은 해마다 확인해야 합니다.'],
+                                                       ['CMIS AP Option 표기와 졸업 요건',
+                                                        '일부 선택과목(Calculus 42S, Statistics 42S, Psychology 42S, US History 42S, World '
+                                                        'History: Modern 42S)에는 AP Option이라는 표기가 있습니다. 이 표기만으로 학교를 AP 학교로 분류하지 않으며, 실제 수강 '
+                                                        '방식은 학교에 확인해야 합니다. 졸업에는 Grade 9~12에서 최소 30학점이 필요하고 모든 과목에 기말 시험 또는 과제가 최종 성적의 '
+                                                        '30%%를 차지한다고 학교가 안내합니다. 캐나다 매니토바주 교육부는 이 학교를 해외 운영 학교(K–12)로 공개하고 있습니다.'],
+                                                       ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                                        '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 '
+                                                        '교사 배정 가능 여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 아닙니다.']],
+                                          'sources': [{'url': 'https://calvinschool.kr/html/30',
+                                                       'label': 'CMIS 공식 고등부 과목 안내 · Grade 9~12 과목과 졸업 학점 (2026-12-07 확인)'},
+                                                      {'url': 'https://www.edu.gov.mb.ca/k12/masop/index.html',
+                                                       'label': '캐나다 매니토바주 교육부 해외 운영 학교 목록 (2026-12-07 확인)'},
+                                                      {'url': 'https://isi.go.kr/schl/info/SinfoView.do?schoolId=120&schoolType=ST02',
+                                                       'label': '외국교육기관 종합안내 칼빈매니토바국제학교 학교개요 · 2023-09-01 개교, K~12, 수업 언어 (2026-12-07 확인)'},
+                                                      {'url': 'https://www.ifez.go.kr/journaleng/eng/view.do?jrnl_pst_sn=524',
+                                                       'label': '인천경제자유구역청 소개 기사 · 2023년 9월 송도 개교 (2026-12-07 확인)'}]},
+ 'atherton-international-school': {'title': '애서튼국제외국인학교(AIS) 수학과외 · 알지브라 · 영어·과학과외',
+                                   'intro': '경남 거제 애서튼국제외국인학교(Atherton International School, AIS) 학생의 1:1 화상과외 상담 안내입니다. 정부 종합안내에는 '
+                                            '거제국제외국인학교로 등재된 같은 학교입니다. 학교 공식 안내의 영국 국가교육과정과 Cambridge IGCSE·A Level에 맞춰 수학·영어·과학 학습을 상담합니다.',
+                                   'sections': [['AIS 수학과외 · Year별 수학 교재와 IGCSE',
+                                                 '학교 공식 학업 안내(2026-12-07 확인)에 따르면 Primary Years의 수학과 과학은 White Rose와 Pearson 교재를, Years '
+                                                 '7~9 수학은 Pearson Maths Progress International을 사용합니다. Years 10~11은 최대 8과목의 Cambridge '
+                                                 'IGCSE를 공부하고 영어, 수학, 과학, Global Perspectives가 필수이며, Years 12~13은 최대 4과목의 A Level을 공부합니다. '
+                                                 'A Level 선택 과목에 mathematics가 있습니다. 현재 학년과 교재를 확인하고 단원별 질문을 상담합니다.'],
+                                                ['AIS 알지브라 과외 · 영국식 수학 안의 대수',
+                                                 '영국 국가교육과정과 Cambridge 수학에서는 알지브라가 별도 과목이 아니라 수학 단원으로 다뤄집니다. Algebra I·II 같은 미국식 독립 과목명은 '
+                                                 '공식 자료에서 확인되지 않았습니다. 방정식, 식의 변형, 함수 그래프 등 학생이 받은 단원명을 기준으로 상담합니다.'],
+                                                ['AIS 영어과외 · KS3 영어와 IGCSE English',
+                                                 'Years 7~9 영어는 영국 Key Stage 3 틀에 기반해 문학, 문법, 쓰기, 말하기와 듣기를 다루고, Years 10~11에는 English가 '
+                                                 'IGCSE 필수 과목입니다. A Level 선택 과목에도 English가 있습니다. 독해와 에세이 구성, 서술형 답안을 학생의 과제 기준으로 상담합니다.'],
+                                                ['AIS 과학과외 · Exploring Science와 IGCSE 과학',
+                                                 'Years 7~9 과학은 Pearson Exploring Science International을 쓰며 생물, 화학, 물리의 기초를 다룹니다. Years '
+                                                 '10~11은 과학이 IGCSE 필수 과목이고, A Level에는 physics와 chemistry가 선택 과목으로 있습니다. 학교의 과목 선택과 시간표가 '
+                                                 '학생마다 다를 수 있어 실제 수강 과목을 먼저 확인합니다.'],
+                                                ['AIS 학년 구성과 학교 명칭',
+                                                 '학교는 2세부터 18세까지의 학생을 받으며 Early Years(EYFS), Primary(Year 1~6), Middle(Year 7~9), Higher '
+                                                 'Years(Year 10~13)로 나뉩니다. 정부 종합안내의 등재명 거제국제외국인학교의 홈페이지(iskoje.org)는 현재 학교 공식 '
+                                                 '사이트(atherton.sc.kr)로 연결됩니다. 학교 소개 페이지에는 IGCSE 앞 단계가 영국 국가교육과정으로 설명되며, 별도 국제 초등·중등 '
+                                                 '과정(IPC·IMYC 등)은 이 페이지에서 확인되지 않았습니다.'],
+                                                ['영어로 수학·과학 수업 또는 교재 없는 경우',
+                                                 '희망 언어, 학년, 과목명, 수업 가능 시간과 최근 과제나 단원명을 알려주세요. 학생 스스로 문제를 해결하고 설명하도록 돕는 방향으로 상담하며 교사 배정 가능 '
+                                                 '여부는 상담에서 확인합니다. 인터튜터는 학교와 별개의 과외 상담 서비스이며 학교와의 제휴나 학교 공식 수업이 아닙니다.']],
+                                   'sources': [{'url': 'https://www.atherton.sc.kr/academics',
+                                                'label': 'AIS 공식 학업 안내 · 영국 국가교육과정, Cambridge IGCSE, A Level (2026-12-07 확인)'},
+                                               {'url': 'https://www.atherton.sc.kr/',
+                                                'label': 'AIS 공식 홈페이지 (정부 종합안내 거제국제외국인학교 기재 주소 iskoje.org에서 연결, 2026-12-07 확인)'},
+                                               {'url': 'https://isi.go.kr/isi/kr/isitBbs/sc_Data_k_03_03.do',
+                                                'label': '외국교육기관·외국인학교 종합안내 외국인학교 목록(거제국제외국인학교 등재, 2026-12-07 확인)'}]}})

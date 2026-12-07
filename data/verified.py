@@ -239,6 +239,22 @@ EXTRA = [
      "quote": "Across the IB continuum, AISG redefines education / from the Early Years to the IB Diploma / Ersha Campus: PK - Gr. 3 / Science Park: Gr. 4 - 12"},
     {"match": ("Gyeongnam International Foreign School", "대한민국"), "source": "https://www.gifs.or.kr/", "checked": "2026-11-18",
      "quote": "IB@GIFS: PYP / MYP & DP (학교 홈페이지 교육과정 메뉴 및 IB 프로그램 로고)"},
+    {"match": ("Korea Foreign School", "대한민국"), "source": "https://koreaforeign.org/cambridge-grade-6-12", "checked": "2026-12-07",
+     "quote": "Korea Foreign School is an authorized Cambridge International School, which offers Cambridge Advanced (AS & A Levels) and AICE Diploma for its high school students. / Cambridge Upper Secondary Programme (Grade 9 to 10) ... Cambridge IGCSE assessments"},
+    {"match": ("Korea Foreign School", "대한민국"), "source": "https://koreaforeign.org/admission-faqs", "checked": "2026-12-07",
+     "quote": "We offer the IB PYP Curriculum (Primary Years Programme) from the Grade 1 to Grade 5, Cambridge Curriculum in Grades 6 - 12."},
+    {"match": ("Korea Foreign School", "대한민국"), "source": "https://koreaforeign.org/accreditation-and-affiliations", "checked": "2026-12-07",
+     "quote": "Korea Foreign School is registered with the Ministry of Education of Korea and is officially recognized as a foreign school."},
+    {"match": ("International Christian School Uijeongbu", "대한민국"), "source": "https://icsu.kr/academics", "checked": "2026-12-07",
+     "quote": "ICSU offers students the opportunity to enroll in Advanced Placement (AP) courses approved by the US College Board. / ICSU offers a selection of AP classes on-site, but can offer over 20 other AP classes online through NorthStar Academy."},
+    {"match": ("International Christian School Uijeongbu", "대한민국"), "source": "https://icsu.kr/accreditations", "checked": "2026-12-07",
+     "quote": "It is recognized by the Korean Ministry of Education as a foreign school. / accredited by the Western Association of Schools and Colleges (WASC) and the Association of Christian Schools International (ACSI)"},
+    {"match": ("Calvin Manitoba International School", "대한민국"), "source": "https://calvinschool.kr/html/30", "checked": "2026-12-07",
+     "quote": "Calvin Manitoba's educational curriculum is fully designed and set forth by the Manitoba Ministry of Education and Advanced Learning. / Manitoba High School Diploma / Grade 9 to Grade 12"},
+    {"match": ("Calvin Manitoba International School", "대한민국"), "source": "https://www.edu.gov.mb.ca/k12/masop/index.html", "checked": "2026-12-07",
+     "quote": "South Korea: Calvin Manitoba International School (K-12), Incheon, South Korea (Manitoba 교육부 해외 운영 학교 목록)"},
+    {"match": ("Atherton International School", "대한민국"), "source": "https://www.atherton.sc.kr/academics", "checked": "2026-12-07",
+     "quote": "Learning in the Primary Years follows the English National Curriculum / Students in the Higher Years study for a range of Cambridge International Qualifications / In Years 12 and 13, students study up to four Advanced Level (A Level) qualifications."},
 ]
 
 
