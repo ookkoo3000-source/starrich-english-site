@@ -36,6 +36,7 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `_config.yml` | GitHub Pages(Jekyll) 배포 제외 목록: posts/·data/·tools/·docs/·build.py·README.md. .nojekyll 추가 금지(제외가 Jekyll 처리에 의존) |
 | `51bf07571d954de9a53732cd6aea9b06.txt` | IndexNow(Bing) 소유권 인증 키 파일. 내용은 파일명과 같은 키. 삭제·이동 금지, sitemap 미포함(PR #20, 2026-12-07) |
 | `tools/indexnow_submit.py` | IndexNow 제출 도구. `python tools/indexnow_submit.py --before <마지막 제출 커밋> --after HEAD`로 dry-run 확인 후 `--submit`. Pages 배포 완료 후에만 실행(운영 본문=커밋 검사). 마지막 제출 커밋은 GEO 문서 변경 기록에 적음(현재 fa7fdf6) |
+| `tools/indexnow_auto.py` + `.github/workflows/indexnow.yml` | IndexNow 자동 제출(미병합 PR 단계). 트리거는 "pages build and deployment" 워크플로가 success로 끝났을 때(`workflow_run`)와 수동 `workflow_dispatch`(기본 dry-run). 마지막 제출 커밋은 원격 브랜치 `indexnow-last`에 기록(앞으로만 이동). 제출 성공 또는 후보 0건일 때만 갱신, 오류 시 유지. 병합·첫 실행 전에는 수동 제출 기준(fa7fdf6)을 쓴다 |
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
 ## 4. 현재 상태 (2026-12-07)

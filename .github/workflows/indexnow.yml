@@ -1,0 +1,59 @@
+# Submits changed public URLs to IndexNow after GitHub Pages has really deployed.
+# Trigger: the built-in "pages build and deployment" workflow finished with
+# conclusion == success (a page_build event alone is NOT treated as success).
+# Logic lives in tools/indexnow_auto.py; this file only wires triggers and state.
+name: indexnow-submit
+
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      submit:
+        description: "Really call the IndexNow API (false = dry-run)"
+        type: boolean
+        default: false
+      after:
+        description: "Commit to cover (default: current main head)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write   # only to fast-forward the indexnow-last state branch
+
+# One run at a time; a queued run replaces older queued ones. State is
+# range-based, so the last run always covers everything not yet submitted.
+concurrency:
+  group: indexnow-submit
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AFTER: ${{ github.event.workflow_run.head_sha || inputs.after || github.sha }}
+      SUBMIT: ${{ github.event_name == 'workflow_run' || inputs.submit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || inputs.after || 'main' }}
+          fetch-depth: 0   # needs full history and the indexnow-last branch
+
+      - name: Submit changed public URLs
+        id: run
+        run: |
+          flags=""
+          if [ "$SUBMIT" = "true" ]; then flags="--submit"; fi
+          python3 tools/indexnow_auto.py --after "$AFTER" $flags
+
+      - name: Advance last-submitted commit
+        if: steps.run.outputs.advance == 'true'
+        run: |
+          # Plain push = fast-forward only; fails instead of moving the state backwards.
+          git push origin "${{ steps.run.outputs.after }}:refs/heads/indexnow-last"
