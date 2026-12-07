@@ -45,4 +45,6 @@ SCHOOLS = [
     {"name": "의정부 국제크리스쳔학교 (ICSU)", "name_en": "International Christian School Uijeongbu", "country": "대한민국", "city": "경기 의정부", "curricula": ["ap"], "course_example": "AP Calculus AB, AP Statistics", "note": "4~12학년, 북미식 교육과정·AP 과목(학교 공식 안내)"},
     {"name": "칼빈매니토바국제학교 (CMIS)", "name_en": "Calvin Manitoba International School", "country": "대한민국", "city": "인천 송도", "curricula": [], "other_curriculum": "캐나다 매니토바주 교육과정", "note": "K~12 캐나다 매니토바주 정규 교육과정(학교·교육부 외국교육기관 안내)"},
     {"name": "애서튼국제외국인학교 (AIS)", "name_en": "Atherton International School", "country": "대한민국", "city": "경남 거제", "curricula": ["igcse", "alevel"], "exact_examples": True, "course_example": "IGCSE Mathematics, A Level Mathematics", "note": "영국 국가교육과정 후 Cambridge IGCSE·A Level(학교 공식 안내). 구 거제국제외국인학교"},
+    # 국내 확장 2차(2026-12-07): 학교 공식 교육과정 페이지와 교육부 종합안내로 확인, 영어·한국어 교과 병행이 확인된 학교만 구축
+    {"name": "한국한성화교소학교", "name_en": "Seoul Chinese Primary School", "country": "대한민국", "city": "서울", "curricula": [], "other_curriculum": "중국어·영어·한국어 3과정", "note": "유치원·초등, 중국어 몰입·글로벌 영어·한국어(국내 초등 교과서) 과정(학교 공식 안내)"},
 ]

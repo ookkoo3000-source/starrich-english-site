@@ -255,6 +255,10 @@ EXTRA = [
      "quote": "South Korea: Calvin Manitoba International School (K-12), Incheon, South Korea (Manitoba 교육부 해외 운영 학교 목록)"},
     {"match": ("Atherton International School", "대한민국"), "source": "https://www.atherton.sc.kr/academics", "checked": "2026-12-07",
      "quote": "Learning in the Primary Years follows the English National Curriculum / Students in the Higher Years study for a range of Cambridge International Qualifications / In Years 12 and 13, students study up to four Advanced Level (A Level) qualifications."},
+    {"match": ("Seoul Chinese Primary School", "대한민국"), "source": "https://www.hanxiao.or.kr/en/information/curriculum.php", "checked": "2026-12-07",
+     "quote": "Chinese Immersion Program: All subjects are taught in Chinese. / Global English Program: Classes are conducted entirely in English by native English-speaking teachers. / Korean Academic Program: Based on the Korean elementary school curriculum and textbooks, all classes are taught in Korean."},
+    {"match": ("Seoul Chinese Primary School", "대한민국"), "source": "https://isi.go.kr/schl/info/SinfoView.do?schoolId=15&schoolType=ST01", "checked": "2026-12-07",
+     "quote": "한국한성화교소학교(SEOUL CHINESE PRIMARY SCHOOL), 외국인학교, 서울특별시 중구 명동2길 35, 개교일 1909-10-05, 개설과정 유치원·초등학교, 교수언어 중국어 (교육부 외국교육기관·외국인학교 종합안내)"},
 ]
 
 
