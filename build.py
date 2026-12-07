@@ -10,6 +10,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, "data"))
 from subjects import SUBJECTS, CURRICULA
 from course_guides import GUIDES
+from subject_hubs import HUBS
 import verified
 
 BRAND = "인터튜터"            # 가칭
@@ -392,6 +393,7 @@ def build_index(schools, countries, by_country, posts=()):
 <section id="subjects"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">과목 · 교육과정</span><h2>과목은 넷, 기준은 교육과정</h2><p>학교 페이지에서 과목을 누르면 그 학교 교육과정 기준 수업 포인트가 나옵니다.</p></div>
   <div class="grid g4">{subj_cards}</div>
+  <div class="region-list" style="margin-top:16px">{hub_links()}</div>
   <div class="grid g4" style="margin-top:16px">{curr_cards}</div>
 </div></section>
 
@@ -438,6 +440,50 @@ def build_index(schools, countries, by_country, posts=()):
     schema_json = _json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
     body = body.replace("</head>", f'<script type="application/ld+json">{schema_json}</script>\n</head>', 1)
     write("index.html", body)
+
+
+def hub_links(current=""):
+    prefix = "" if current else "subject/"
+    return "".join(f'<a href="{prefix}{h["slug"]}.html">{esc(h["title"])}</a>'
+                   for h in HUBS if h["slug"] != current)
+
+
+def build_subject_hubs(schools, countries):
+    rel = "../"
+    by_slug = {s["slug"]: s for s in schools}
+    for h in HUBS:
+        path = f"subject/{h['slug']}.html"
+        sections = "".join(f'<div class="card"><h2>{esc(q)}</h2><p>{esc(a)}</p></div>'
+                           for q, a in h["sections"])
+        faqs = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>'
+                       for q, a in h["faq"])
+        links = "".join(f'<a href="{rel}school/{slug}.html">{esc(by_slug[slug]["name"])} 과목 안내</a>'
+                        for slug in h["schools"] if slug in by_slug and slug in GUIDES)
+        body = head(f"{h['title']} | 1:1 화상과외 상담 {BRAND}", h["intro"], path, rel)
+        body += header(rel)
+        body += f"""
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="../index.html">홈</a> › {esc(h['title'])}</div>
+  <h1>{esc(h['title'])}</h1><p>{esc(h['intro'])}</p>
+  <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a></div>
+</div></section>
+<section><div class="wrap"><div class="grid g2">{sections}</div></div></section>
+<section style="background:#fff"><div class="wrap">
+  <h2>학교별 공식 출처와 과목 안내</h2>
+  <p>다음 학교별 안내에는 공식 자료와 확인 범위가 표시되어 있습니다. 교사 배정과 실제 개설 과목은 별도로 확인합니다.</p>
+  <div class="region-list">{links}</div><p><a href="../schools.html">전체 학교 찾기 →</a></p>
+</div></section>
+<section><div class="wrap">
+  <h2>수업 상담을 시작하려면</h2><p>학교·학년·현재 과목명·최근 학습 자료·희망 수업 언어·현지 가능 시간을 알려주세요. 조건에 맞는 선생님을 찾아 안내하며, 배정 가능 여부와 수업료는 상담 때 확인합니다. 상담 신청은 무료입니다.</p>
+  <p>인터튜터는 학교와 별개의 과외 상담 서비스이며 성적 향상이나 교사 배정을 보장하지 않습니다.</p>
+</div></section>
+<section style="background:#fff"><div class="wrap faq"><h2>자주 묻는 질문</h2>{faqs}</div></section>
+<section><div class="wrap"><h2>다른 과목별 안내</h2><div class="region-list">{hub_links(h["slug"])}</div></div></section>
+"""
+        body += contact_form(rel)
+        body += footer(rel, countries)
+        body = add_breadcrumb(body, [("홈", ""), (h["title"], path)])
+        write(path, body)
 
 
 def build_schools_index(schools, countries, by_country):
@@ -823,6 +869,7 @@ def build_sitemap(schools, countries, city_pages, posts):
     urls += [f"{DOMAIN}/city/{slug}.html" for slug, _ in city_pages.values()]
     urls += [f"{DOMAIN}/school/{s['slug']}.html" for s in schools]
     urls += [f"{DOMAIN}/column.html"] + [f"{DOMAIN}/column/{p['slug']}.html" for p in posts]
+    urls += [f"{DOMAIN}/subject/{h['slug']}.html" for h in HUBS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     # lastmod is optional; omit until reliable per-page significant-change dates exist.
     xml += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n"
@@ -873,6 +920,7 @@ def main():
     build_column_index(posts, countries)
     for p in posts:
         build_post(p, posts, countries, city_pages)
+    build_subject_hubs(schools, countries)
     build_rss(posts)
     n = build_sitemap(schools, countries, city_pages, posts)
     nv = sum(1 for s in schools if s["verified"])
