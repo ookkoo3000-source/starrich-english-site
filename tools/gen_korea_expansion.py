@@ -1,0 +1,205 @@
+# -*- coding: utf-8 -*-
+"""data/korea_survey.py -> docs/GEO_KOREA_EXPANSION.md 생성 + 정합성 검사.
+사용: python tools/gen_korea_expansion.py [--check]   (--check: 문서 갱신 없이 검사만)
+검사 실패 시 비정상 종료. 사이트(HTML/sitemap)는 건드리지 않는다.
+"""
+import os, sys, collections
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "data"))
+import korea_survey as K
+import dir_korea
+
+SIDO = ["서울", "경기", "인천", "강원", "충북", "충남", "대전", "세종", "전북", "전남", "광주", "경북", "경남", "대구", "부산", "울산", "제주"]
+
+
+def check():
+    errs = []
+    base_names = {s["name"] for s in dir_korea.SCHOOLS}
+    if len(K.BASE) != len(dir_korea.SCHOOLS) or len(K.BASE) != 34:
+        errs.append("BASE 수가 dir_korea(34)와 다름: %d" % len(K.BASE))
+    names = [c["name_ko"] for c in K.CANDIDATES]
+    if len(names) != len(set(names)) or len(names) != 18:
+        errs.append("신규 후보는 중복 없는 18곳이어야 함: %d" % len(names))
+    base_ko = {b["name_ko"] for b in K.BASE}
+    for c in K.CANDIDATES:
+        if c["name_ko"] in base_ko:
+            errs.append("후보가 기존 34와 중복: " + c["name_ko"])
+        if not c["sources"] or not c["checked"]:
+            errs.append("출처/조사일 누락: " + c["name_ko"])
+    for group in (K.BASE, K.CANDIDATES, K.ISI_HIDDEN, K.KINDERGARTEN, K.UPCOMING):
+        for r in group:
+            if r["sido"] not in SIDO:
+                errs.append("알 수 없는 시도: %s %s" % (r.get("name_ko"), r["sido"]))
+    un = [u["name"] for u in K.UNLICENSED]
+    if len(un) != len(set(un)):
+        errs.append("미인가 목록 중복 이름")
+    if K.COUNTS["isi_foreign_schools"] + K.COUNTS["isi_foreign_edu_k12"] + K.COUNTS["isi_jeju"] != K.COUNTS["atlas_official"]:
+        errs.append("ISI 분류 합계(38+3+4)가 공식 45와 다름")
+    return errs
+
+
+def yn(v):
+    return "있음" if v else "없음"
+
+
+def cur(c):
+    return ", ".join(c) if c else "미확인"
+
+
+def esc(s):
+    return str(s).replace("|", "/").replace("\n", " ")
+
+
+def build():
+    L = []
+    A = L.append
+    cnt = K.COUNTS
+    A("# 국내 국제학교 전수조사 프로젝트 (GEO 확장)")
+    A("")
+    A("조사일 %s. 데이터 원본은 `data/korea_survey.py`이며 이 문서는 `python tools/gen_korea_expansion.py`로 생성한다(직접 수정하지 말고 데이터를 고친 뒤 재생성)." % K.DATE)
+    A("관련 문서: [GEO_KOREA_PROJECT.md](GEO_KOREA_PROJECT.md)(국내 학교 개선 진행), [MANAGEMENT.md](MANAGEMENT.md)(전체 운영).")
+    A("")
+    A("## 0. 목표와 원칙")
+    A("- 목표: 대한민국의 국제학교·외국인학교·외국교육기관·국제고·국제형 대안기관 전체를 조사해 학교별 콘텐츠와 GPT 검색 노출 대상으로 확장한다.")
+    A("- 이번 회차는 조사 목록과 관리 문서만 만든다. 학교 페이지·칼럼·sitemap은 바꾸지 않는다(542개 학교, sitemap 915 URL 유지).")
+    A("- 출처 우선순위: 1) 교육부 외국교육기관·외국인학교 종합안내(isi.go.kr) 2) 학교 공식 홈페이지 3) 시·도교육청·언론 보도. 학교 아틀라스(schoolatlas.kr) 같은 민간 디렉토리는 후보 발굴에만 쓰고, 그 내용(교육과정 요약, 미인가 기관 등)은 학교 공식 확인 전까지 공개 페이지에 쓰지 않는다.")
+    A("- 금지: 확인되지 않은 학교의 페이지 대량 생성, 인가 여부·교육과정·학비의 추정 게재, 폐교 여부의 단정.")
+    A("- IndexNow 자동 제출과의 관계: 이 작업은 docs/·data/·tools/만 바꾸고 이 폴더들은 Pages 제외 대상이라 공개 URL 변화가 없다. 자동 제출은 후보 0건으로 끝나 기준 커밋만 전진한다.")
+    A("")
+    A("## 1. 요약")
+    A("")
+    A("| 구분 | 수 | 비고 |")
+    A("|---|---|---|")
+    A("| 기존 조사 기준 목록(dir_korea.py) | %d | ISI 등재 27곳 + ISI 대상 아님 7곳(공립 국제고 6, 사립 국제중고 1) |" % len(K.BASE))
+    A("| ISI 외국인학교 | %d | 화면 노출 38행. KIS 서울·판교 별개 2행 포함 |" % cnt["isi_foreign_schools"])
+    A("| ISI 외국인유치원 | %d | 남산국제유치원, 프란치스코 외국인 유치원 |" % cnt["isi_kindergartens"])
+    A("| ISI 외국교육기관(유초중등) | %d | 대구국제학교, 채드윅송도, 칼빈매니토바 |" % cnt["isi_foreign_edu_k12"])
+    A("| ISI 제주국제학교 | %d | NLCS, KIS, BHA, SJA(ISI 표에 KIS가 2행 중복) |" % cnt["isi_jeju"])
+    A("| ISI 화면 비공개(HTML 주석) 학교 | %d | 폐교 여부 미확인 |" % cnt["isi_hidden"])
+    A("| 신규 후보(이번 등록) | %d | 요청 목록 18곳, 중복 정리 후에도 18곳 |" % len(K.CANDIDATES))
+    A("| 별칭·중복 판정 | %d | 5장 |" % len(K.ALIASES))
+    A("| 폐교 확정 | %d | 근거 확인된 폐교 없음 |" % len(K.CLOSED))
+    A("| 개교 예정 | %d | 제주 FSAA |" % len(K.UPCOMING))
+    A("| 비인가·국제형 대안기관 후보 | %d | 학교 아틀라스 공개 자료 중 수집분. 아틀라스 표시 총 %d건 중 수집 %d건 |" % (len(K.UNLICENSED), cnt["atlas_alt_total_listed"], len(K.UNLICENSED)))
+    A("")
+    A("ISI 공식 수치(외국인학교 38 + 외국교육기관 3 + 제주 4 = 45)는 학교 아틀라스의 '법령상 유형' 45곳과 일치한다. 요청서의 '외국인학교·외국인유치원 38개 항목'은 ISI 표의 외국인학교 38행(유치원 2행 별도)과 일치한다.")
+    A("")
+    A("## 2. 지역별 조사 학교 수")
+    A("")
+    A("| 시도 | 기존 34 | 신규 후보 | ISI 비공개 | 유치원 | 개교 예정 | 소계(공식 분류) | 미인가·대안 후보(참고) |")
+    A("|---|---|---|---|---|---|---|---|")
+    tot = collections.Counter()
+    for sd in SIDO:
+        row = [sum(1 for r in K.BASE if r["sido"] == sd), sum(1 for r in K.CANDIDATES if r["sido"] == sd), sum(1 for r in K.ISI_HIDDEN if r["sido"] == sd), sum(1 for r in K.KINDERGARTEN if r["sido"] == sd), sum(1 for r in K.UPCOMING if r["sido"] == sd)]
+        u = sum(1 for r in K.UNLICENSED if r["sido"] == sd)
+        if sum(row) + u == 0:
+            continue
+        A("| %s | %d | %d | %d | %d | %d | %d | %d |" % (sd, *row, sum(row), u))
+        for i, v in enumerate(row):
+            tot[i] += v
+        tot["u"] += u
+    A("| **합계** | %d | %d | %d | %d | %d | %d | %d |" % (tot[0], tot[1], tot[2], tot[3], tot[4], sum(tot[i] for i in range(5)), tot["u"]))
+    A("")
+    A("비공개 7곳과 유치원 2곳의 지역은 ISI 전화 지역번호·학교명 기준 추정을 포함한다. 소계는 서로 겹치지 않는 분류의 단순 합이며 ISI 등재 학교 수가 아니다.")
+    A("")
+    A("## 3. 기존 34곳 — 조사 기준 목록")
+    A("")
+    A("`data/dir_korea.py` 34곳을 기준 목록으로 등록하고 ISI와 대조했다. 대조 결과: ISI 등재 27곳(외국인학교 21, 외국교육기관 2, 제주국제학교 4), ISI 대상이 아닌 곳 7곳(공립 국제고 6, 청심국제중고).")
+    A("")
+    A("| 한글명 | 영문명 | 약칭 | 지역 | 공식 홈페이지(ISI 기재) | 인가·등록 형태 | 교육과정(기존 데이터) | 운영 여부 | 학년(아틀라스 참고) | 출처 | 조사일 | 페이지 구축 상태 |")
+    A("|---|---|---|---|---|---|---|---|---|---|---|---|")
+    for b in K.BASE:
+        pg = b["page"]
+        st = "학교 페이지 있음 / 칼럼 %d편 / 과목 안내 %s / 공식 출처 %d건" % (pg["columns"], yn(pg["course_guide"]), pg["official_sources"])
+        site = ("%s (%s)" % (b["site"], b["site_check"])) if b["site"] else b["site_check"]
+        src = ", ".join("[ISI](%s)" % u for u in b["sources"]) or "미대조"
+        A("| %s | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s |" % tuple(esc(x) for x in (b["name_ko"], b["name_en"], b["abbr"] or "-", b["area"], site, b["kind"], cur(b["curricula"]), b["status"], b["grades"] or "-", src, K.DATE, st)))
+    A("")
+    A("교육과정이 '미확인'인 학교는 `dir_korea.py`에 확신 있는 값이 없는 곳이다. 학교별 공식 확인은 GEO_KOREA_PROJECT.md의 절차를 따른다.")
+    A("")
+    A("## 4. 신규 후보 18곳")
+    A("")
+    A("요청된 18곳 전부가 ISI 현재 목록에 등재되어 있고 기존 34곳과 겹치지 않는다. 교육과정·학년은 학교 아틀라스 요약(민간)이라 학교 공식 확인 전에는 사용하지 않는다. 학교 페이지는 만들지 않았다.")
+    A("")
+    A("| # | 한글명 | 영문명 | 약칭 | 지역 | 공식 홈페이지(ISI 기재) | 인가·등록 형태 | 교육과정(참고, 미확인) | 운영 여부 | 학년(참고) | 출처 | 조사일 | 페이지 상태 | 비고 |")
+    A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+    for i, c in enumerate(K.CANDIDATES, 1):
+        site = ("%s (%s)" % (c["site"], c["site_check"])) if c["site"] else c["site_check"]
+        src = ", ".join("[ISI](%s)" % u for u in c["sources"])
+        A("| %d | %s |" % (i, " | ".join(esc(x) for x in (c["name_ko"], c["name_en"], c["abbr"] or "-", c["area"], site, c["kind"], c["curricula_ref"], c["status"], c["grades"] or "-", src, c["checked"], c["page_state"], c["note"] or "-"))))
+    A("")
+    A("## 5. 동일 학교 다른 명칭·캠퍼스 중복 확인")
+    A("")
+    A("| 명칭 | 판정 | 근거 |")
+    A("|---|---|---|")
+    for a in K.ALIASES:
+        A("| %s | %s | %s |" % (esc(" / ".join(a["names"])), esc(a["verdict"]), esc(a["evidence"])))
+    A("")
+    A("## 6. 폐교·개교 예정·ISI 비공개")
+    A("")
+    A("**폐교 확정: %d곳.** 공식 출처로 폐교가 확인된 학교는 없다." % len(K.CLOSED))
+    A("")
+    A("ISI 표에서 HTML 주석으로 숨겨진 7곳은 화면에 보이지 않는 상태다. 폐교인지, 통합·명칭 변경인지, 단순 비공개인지는 확인하지 못했으므로 '폐교'로 분류하지 않고 별도 확인 대상으로 둔다.")
+    A("")
+    A("| 학교 | 지역 | ISI 상태 | 홈페이지 점검 | 운영 판정 | 비고 | 조사일 |")
+    A("|---|---|---|---|---|---|---|")
+    for h in K.ISI_HIDDEN:
+        A("| %s | %s | %s | %s | %s | %s | %s |" % tuple(esc(x) for x in (h["name_ko"], h["area"], h["isi_state"], (h["site"] + " " if h["site"] else "") + h["site_check"], h["status"], h["note"] or "-", h["checked"])))
+    A("")
+    A("개교 예정:")
+    A("")
+    A("| 학교 | 지역 | 상태 | 출처 | 비고 |")
+    A("|---|---|---|---|---|")
+    for u in K.UPCOMING:
+        A("| %s | %s | %s | %s | %s |" % (esc(u["name_ko"]), esc(u["area"]), esc(u["status"]), ", ".join("[보도](%s)" % s for s in u["sources"]), esc(u["note"])))
+    A("")
+    A("## 7. 외국인유치원 (ISI 2곳)")
+    A("")
+    A("| 기관 | 지역 | 홈페이지 점검 | 운영 판정 | 페이지 상태 |")
+    A("|---|---|---|---|---|")
+    for k in K.KINDERGARTEN:
+        A("| %s | %s | %s | %s | %s |" % tuple(esc(x) for x in (k["name_ko"], k["area"], (k["site"] + " " if k["site"] else "") + k["site_check"], k["status"], k["page_state"])))
+    A("")
+    A("## 8. 비인가·국제형 대안기관 조사 목록 (후보 %d곳)" % len(K.UNLICENSED))
+    A("")
+    A("교육부·교육청 등록 학교가 아니라 '국제교육을 표방하는 기관'의 후보 목록이다. 법적 등록 형태(학원·교습소·대안교육기관 등), 현재 운영·모집 여부, 교육과정은 전부 미확인이며 학교 페이지 대상이 아니다. 이름·지역은 학교 아틀라스 공개 자료에서 수집했다.")
+    A("")
+    A("수집 한계: 아틀라스는 대안기관 후보를 %d건으로 표시하지만 서버가 내려주는 것은 첫 페이지(24건)와 상세 페이지 123곳뿐이다. 나머지는 브라우저 조작이나 robots.txt가 막은 /api/ 경로가 필요해 수집하지 않았다. 중복 제거 후 %d곳을 담았고, 전수 확보는 후속 과제다." % (cnt["atlas_alt_total_listed"], len(K.UNLICENSED)))
+    A("")
+    A("시도별: " + ", ".join("%s %d" % (sd, n) for sd, n in sorted(collections.Counter(u["sido"] for u in K.UNLICENSED).items(), key=lambda x: -x[1])))
+    A("")
+    A("| 기관 | 지역 | 학교급(참고) | 교육과정(참고) | 운영 상태 | 홈페이지 | 출처 |")
+    A("|---|---|---|---|---|---|---|")
+    for u in K.UNLICENSED:
+        A("| %s |" % " | ".join(esc(x or "-") for x in (u["name"], u["area"], u["levels"], u["curricula_ref"], u["status"], u["site"], u["source"])))
+    A("")
+    A("## 9. 범위 밖으로 분류한 항목")
+    A("")
+    for k, v in K.OUT_OF_SCOPE.items():
+        A("- %s: %d곳 — 국제학교가 아니어서 이번 조사 대상에서 제외(개수만 기록)." % (k, v))
+    A("- 외국교육기관(고등): 대학 분교·캠퍼스 6곳(FAU 부산, 조지메이슨 송도, 겐트, 유타, 뉴욕주립대, 네덜란드국제물류대학) — 유초중등 국제학교가 아니라 제외.")
+    A("")
+    A("## 10. 다음 단계")
+    A("")
+    A("1. 신규 후보 18곳 중 학교 공식 홈페이지가 응답하고 영어·한국어 자료가 있는 곳부터 공식 출처(교육과정·학년·입학)를 확인한다. 확인된 학교만 `data/dir_korea.py`로 승격하고 별도 PR에서 학교 페이지를 만든다.")
+    A("2. 화교학교·일본인학교·몽골학교는 자국 교육과정 중심이라 인터튜터 서비스(영어 국제 교육과정 과외)와의 적합성을 먼저 판단한다. 판단 전에는 페이지를 만들지 않는다.")
+    A("3. ISI 비공개 7곳(특히 서울아카데미, 레인보우, 의정부화교소)과 유치원 2곳의 운영 여부를 시·도교육청 자료나 학교 연락으로 확인한다.")
+    A("4. 인천화교학교의 기관 수(1 또는 2), 코리아외국인학교와 레인보우의 관계를 확인한다.")
+    A("5. 기존 34곳 중 공식 대조가 안 된 7곳(국제고 6, 청심)은 학교알리미 공시와 학교 홈페이지로 확인한다.")
+    A("6. 비인가 대안기관은 학교 페이지 대상이 아니다. 필요하면 별도 '국제형 대안기관 안내' 성격의 콘텐츠를 설계하되 법적 지위를 단정하지 않는다.")
+    A("7. ISI 목록 재점검은 분기 1회 권장(ISI 표는 주석으로 항목이 숨겨지는 등 변경이 조용히 일어남).")
+    A("")
+    return "\n".join(L) + "\n"
+
+
+if __name__ == "__main__":
+    errs = check()
+    if errs:
+        print("CHECK FAILED:\n- " + "\n- ".join(errs))
+        sys.exit(1)
+    print("check ok")
+    if "--check" not in sys.argv:
+        path = os.path.join(ROOT, "docs", "GEO_KOREA_EXPANSION.md")
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(build())
+        print("wrote", path)
