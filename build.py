@@ -751,8 +751,100 @@ GENERIC_POINTS = {
 }
 
 
+_TUITION_CACHE = {}
+
+
+def tuition_facts():
+    """학교 페이지 요약·FAQ·Offer에 쓰는 수업료 값. data/tuition.json에서만 계산한다."""
+    if not _TUITION_CACHE:
+        t = load_tuition()
+        f0, d0 = min(t["frequencies"]), min(t["durations"])
+        monthly = sorted(tuition_price(t, f, d, 1)[1] for f in t["frequencies"] for d in t["durations"])
+        _TUITION_CACHE.update({
+            "f0": f0, "d0": d0, "weeks": t["weeks_per_month"],
+            "low": tuition_price(t, f0, d0, 1)[1],
+            "twice": tuition_price(t, max(t["frequencies"]), d0, 1)[1],
+            "f1": max(t["frequencies"]),
+            "high": monthly[-1], "count": len(monthly),
+            "pct": max(round(p["discount"] * 100) for p in t["plans"]),
+            "disc_months": [p["months"] for p in t["plans"] if p["discount"]],
+        })
+        _TUITION_CACHE["combos"] = [(f, d, tuition_price(t, f, d, 1)[1]) for f in t["frequencies"] for d in t["durations"]]
+        _TUITION_CACHE["months_txt"] = "·".join(f"{m}개월" for m in _TUITION_CACHE["disc_months"])
+        _TUITION_CACHE["faq_combo"] = ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in _TUITION_CACHE["combos"])
+        _TUITION_CACHE["combo_txt"] = (f"주 {f0}~{max(t['frequencies'])}회, 회당 "
+                                       + "·".join(str(d) for d in t["durations"]) + "분")
+    return _TUITION_CACHE
+
+
+def school_answer_html(s, has_curr, curr_names, generic, rel):
+    """학교 페이지 상단 답변형 요약. 수업료는 tuition.json, 교육과정은 페이지 데이터 그대로."""
+    tf = tuition_facts()
+    months = "·".join(f"{m}개월" for m in tf["disc_months"])
+    subjects = " · ".join(x["name"] for x in SUBJECTS)
+    if s["curricula"] or generic:
+        curr_dd = f"{esc(curr_names)} · 학생의 실제 코스는 학교 자료로 확인"
+    else:
+        curr_dd = "학교 공식 안내로 아직 확인하지 않았습니다 · 상담 때 학생이 듣는 코스 기준으로 정리"
+    src_note = "이 학교 정보의 공식 출처와 확인일은 아래 과목 안내 끝에 있습니다." if s["sources"] else ""
+    return f"""
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">{s['name']} 과외 한눈에 보기</b>
+  <p>{BRAND}는 {s['name']}({esc(s['name_en'])}, {s['city']}) 학생에게 {subjects} 1:1 화상과외를 안내합니다. 학생이 받은 syllabus·과제·시험 범위를 기준으로 수업합니다. {src_note}</p>
+  <dl class="answer-list">
+    <div><dt>수업 방식</dt><dd>선생님 1명과 학생 1명의 화상수업, 현지 시간대에 맞춰 일정 조율</dd></div>
+    <div><dt>지원 과목</dt><dd>{subjects}</dd></div>
+    <div><dt>교육과정</dt><dd>{curr_dd}</dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {months} 등록 시 {tf['pct']}% 할인 · <a href="{rel}index.html#tuition">수업료 전체 보기</a></dd></div>
+    <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분 무료 테스트 신청 가능</dd></div>
+  </dl>
+  <p class="answer-cta"><a class="btn btn-d" href="#contact">{s['name']} 무료 상담·테스트 신청</a></p>
+</div></div></section>"""
+
+
+def _plain(fragment):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
+
+
+def add_school_graph(body, s, title, has_curr, curr_names):
+    """학교 페이지 JSON-LD: 화면 FAQ와 같은 FAQPage + Service/AggregateOffer(tuition.json) + 홈 Organization @id."""
+    url = f"{DOMAIN}/school/{s['slug']}.html"
+    home = DOMAIN + "/"
+    org = home + "#organization"
+    tf = tuition_facts()
+    faq_sec = re.search(r'<section id="faq".*?</section>', body, re.S)
+    qa = re.findall(r"<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>", faq_sec.group(0), re.S) if faq_sec else []
+    months = "·".join(f"{m}개월" for m in tf["disc_months"])
+    graph = [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "inLanguage": "ko",
+         "isPartOf": {"@id": home + "#website"}, "publisher": {"@id": org},
+         "about": {"@id": url + "#service"},
+         "mentions": {"@type": "School", "name": s["name_en"], "alternateName": s["name"],
+                      "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressCountry": s["country"]}}},
+        {"@type": "Service", "@id": url + "#service",
+         "name": f"{s['name']} 1:1 화상과외",
+         "serviceType": "국제학교 1:1 화상과외",
+         "description": f"{s['name']}({s['name_en']}) 학생을 위한 " + " · ".join(x["name"] for x in SUBJECTS) +
+                        f" 1:1 화상과외. 교육과정: {curr_names if has_curr else '학교 공식 안내로 아직 확인 전(상담 때 학생 코스 기준으로 정리)'}. 정규 수업 전 약 20분 무료 테스트.",
+         "provider": {"@id": org},
+         "audience": {"@type": "EducationalAudience", "educationalRole": "student",
+                      "audienceType": f"{s['name']} 재학생·입학 준비 학생"},
+         "offers": {"@type": "AggregateOffer", "priceCurrency": "KRW",
+                    "lowPrice": tf["low"], "highPrice": tf["high"], "offerCount": tf["count"],
+                    "description": f"{tf['weeks']}주 기준 1개월 수업료({tf['combo_txt']}). {months} 등록 시 {tf['pct']}% 할인.",
+                    "url": home + "#tuition"}},
+        {"@type": "Organization", "@id": org, "name": BRAND, "url": home},
+    ]
+    if qa:
+        graph.insert(2, {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+                         "mainEntity": [{"@type": "Question", "name": _plain(q),
+                                         "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in qa]})
+    return add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
+
+
 def build_school(s, all_rows, countries, city_pages, posts=()):
     rel = "../"
+    tf = tuition_facts()
     generic = _generic_curr(s)
     exact = _exact_examples(s)
     has_curr = bool(s["curricula"]) or generic
@@ -846,7 +938,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <p>{s['name_en']} · {s['city']} · 1:1 화상과외</p>
   <div class="facts">{facts}</div>
   <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
-</div></section>{legal_html}{course_html}
+</div></section>{school_answer_html(s, has_curr, curr_names, generic, rel)}{legal_html}{course_html}
 
 <section><div class="wrap">
   {figure_html(s, rel)}
@@ -880,7 +972,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{s['name']} 과외 자주 묻는 질문</h2></div>
   <details open><summary>{s['name']} 교육과정을 알고 수업하나요?</summary><p>{"이 학교의 교육과정(" + curr_names + ")을 기준으로 안내하고," if has_curr else "학교 교육과정은 상담 때 학교 공식 안내로 함께 확인하고,"} 학생의 실제 코스(예: {course_example})는 학교 자료로 확인합니다.</p></details>
   {legal_faq}<details><summary>{s['name']} 학생이 아니어도 신청할 수 있나요?</summary><p>네. {s['city']}의 다른 학교 학생이나 입학 준비 중인 학생도 같은 방법으로 신청하실 수 있습니다.</p></details>
-  <details><summary>수업료는 얼마인가요?</summary><p>학년·과목·교육과정·주당 횟수에 따라 달라서 상담 때 안내합니다. 상담 신청은 무료입니다.</p></details>
+  <details><summary>수업료는 얼마인가요?</summary><p>{tf['weeks']}주 기준 수업료는 {tf['faq_combo']}이며 {tf['months_txt']} 등록 시 {tf['pct']}% 할인됩니다. 그 밖의 수업 구성은 상담 때 안내하며, 상담 신청과 약 20분 무료 테스트는 무료입니다.</p></details>
   <details><summary>입학 준비도 도와주나요?</summary><p>학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향을 상담합니다. 내부 기출이나 학교와의 제휴는 없으며 합격을 보장하지 않습니다.</p></details>
 </div></section>
 
@@ -897,6 +989,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
         trail.append((s["city"], f"city/{city_slug_}.html"))
     trail.append((s["name"], f"school/{s['slug']}.html"))
     body = add_breadcrumb(body, trail)
+    body = add_school_graph(body, s, title, has_curr, curr_names)
     write(f"school/{s['slug']}.html", body)
 
 
