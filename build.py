@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.join(ROOT, "data"))
 from subjects import SUBJECTS, CURRICULA
 from course_guides import GUIDES
 from subject_hubs import HUBS
+from school_subjects import PAGES as SS_PAGES, TEACHER_PROFILES
 import verified
 
 BRAND = "인터튜터"            # 가칭
@@ -585,6 +586,13 @@ def build_subject_hubs(schools, countries):
                        for q, a in h["faq"])
         links = "".join(f'<a href="{rel}school/{slug}.html">{esc(by_slug[slug]["name"])} 과목 안내</a>'
                         for slug in h["schools"] if slug in by_slug and slug in GUIDES)
+        ss = [p for p in SS_PAGES if p["hub"] == h["slug"]]
+        ss_html = ("" if not ss else
+                   '\n<section><div class="wrap">\n  <h2>학교별 과목 전용 안내</h2>\n'
+                   '  <p>학교 공식 자료로 과목명·학년·선수 조건을 확인해 정리한 학교+과목 페이지입니다.</p>\n'
+                   '  <div class="region-list">' + "".join(
+                       f'<a href="{rel}{ss_path(p)}">{esc(by_slug[p["school"]]["name"])} {esc(p["subject"])} 과외</a>' for p in ss) +
+                   '</div>\n</div></section>')
         body = head(f"{h['title']} | 1:1 화상과외 상담 {BRAND}", h["intro"], path, rel)
         body += header(rel)
         body += f"""
@@ -598,7 +606,7 @@ def build_subject_hubs(schools, countries):
   <h2>학교별 공식 출처와 과목 안내</h2>
   <p>다음 학교별 안내에는 공식 자료와 확인 범위가 표시되어 있습니다. 교사 배정과 실제 개설 과목은 별도로 확인합니다.</p>
   <div class="region-list">{links}</div><p><a href="../schools.html">전체 학교 찾기 →</a></p>
-</div></section>
+</div></section>{ss_html}
 <section><div class="wrap">
   <h2>수업 상담을 시작하려면</h2><p>학교·학년·현재 과목명·최근 학습 자료·희망 수업 언어·현지 가능 시간을 알려주세요. 조건에 맞는 선생님을 찾아 안내하며, 배정 가능 여부와 수업료는 상담 때 확인합니다. 상담 신청은 무료입니다.</p>
   <p>인터튜터는 학교와 별개의 과외 상담 서비스이며 성적 향상이나 교사 배정을 보장하지 않습니다.</p>
@@ -1055,7 +1063,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   {panels}
   <div style="margin-top:18px">{src}</div>
   <div class="sec-head" style="margin-top:26px"><h3>과목별 학습·상담 안내</h3><p>아래 링크는 국제학교 학생을 위한 일반 과목 안내입니다. 학교별 실제 개설 과목과 학년별 배정은 위 학교 자료를 기준으로 확인합니다.</p></div>
-  <div class="region-list" aria-label="과목별 학습 안내">{subject_links}</div>
+  <div class="region-list" aria-label="과목별 학습 안내">{subject_links}</div>{school_subject_links_html(s, rel)}
 </div></section>
 
 <section style="background:#fff"><div class="wrap">
@@ -1101,6 +1109,184 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     body = page_updated(f"school/{s['slug']}.html", body)
     write(f"school/{s['slug']}.html", body)
 
+
+# ---------------- 학교+과목 전용 페이지 (GEO 2) ----------------
+# 데이터: data/school_subjects.py (PAGES). URL /school/<학교 slug>-<과목 key>.html
+def ss_path(p):
+    return f"school/{p['school']}-{p['key']}.html"
+
+
+def ss_pages_for(slug):
+    return [p for p in SS_PAGES if p["school"] == slug]
+
+
+def school_subject_links_html(s, rel):
+    """학교 페이지 → 그 학교의 학교+과목 페이지 링크 (페이지가 있는 학교만)."""
+    mine = ss_pages_for(s["slug"])
+    if not mine:
+        return ""
+    links = "".join(f'<a href="{rel}{ss_path(p)}">{esc(s["name"])} {esc(p["subject"])} 과외</a>' for p in mine)
+    return (f'\n  <div class="sec-head" style="margin-top:26px"><h3>{s["name"]} 과목별 전용 안내</h3>'
+            f'<p>학교 공식 자료로 확인한 과목명·학년·선수 조건을 과목별로 정리한 페이지입니다.</p></div>\n'
+            f'  <div class="region-list" aria-label="{s["name"]} 과목별 전용 안내">{links}</div>')
+
+
+def build_school_subjects(schools, countries, city_pages, posts):
+    import about_content as ac
+    rel = "../"
+    by_slug = {s["slug"]: s for s in schools}
+    hubs = {h["slug"]: h for h in HUBS}
+    reviews = {r["no"]: r for r in ac.REVIEWS}
+    tf = tuition_facts()
+    months = "·".join(f"{m}개월" for m in tf["disc_months"])
+    home, org = DOMAIN + "/", DOMAIN + "/#organization"
+    for p in SS_PAGES:
+        s = by_slug[p["school"]]
+        path = ss_path(p)
+        url = f"{DOMAIN}/{path}"
+        hub = hubs[p["hub"]]
+        cslug = s["cslug"]
+        city_slug_ = city_pages[(s["country"], s["city"])][0]
+        srcs = p["sources"]
+        title = f"{p['title']} | {BRAND}"
+        name_subj = f"{s['name']} {p['subject']} 과외"
+        price = (f"{BRAND} 수업은 선생님 1명과 학생 1명의 화상수업이며, 수업료는 {tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 "
+                 f"{_won(tf['low'])}원부터이고 정규 수업 전 약 20분 무료 테스트를 신청할 수 있습니다.")
+        facts = "".join(
+            f'<li><b>{esc(lb)}</b> {esc(tx)} <span class="ss-ref">[출처 {i + 1} · 확인일 {srcs[i]["checked"]}]</span></li>'
+            for lb, tx, i in p["facts"])
+        rows = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td>{esc(c)}</td></tr>" for a, b, c in p["courses"])
+        general = "".join(f'<div class="card"><h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for h, t in p["general"])
+        lesson = "".join(f"<li>{esc(x)}</li>" for x in p["lesson"])
+        tnote = f'<p>{esc(p["teacher_note"])}</p>' if p["teacher_note"] else ""
+        teachers = "".join(f'<li><b>선생님 {chr(65 + i)}(익명)</b> {esc(TEACHER_PROFILES[t])}</li>' for i, t in enumerate(p["teachers"]))
+        tfacts = TEACHER_FACTS
+        rv = ""
+        if p["reviews"]:
+            rv = "".join(f'<blockquote class="ss-review"><b>{esc(reviews[n]["title"])}</b><p>{esc(reviews[n]["text"])}</p>'
+                         f'<cite>국제학교 학부모(익명, 게시 동의) · 학교명은 밝히지 않은 후기</cite></blockquote>' for n in p["reviews"])
+            rv = f'<h3 style="margin-top:22px">학부모 후기</h3>{rv}'
+        faqs = "".join(f"<details{' open' if i == 0 else ''}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>"
+                       for i, (q, a) in enumerate(p["faq"]))
+        # 내부 링크: 학교 페이지, 과목 허브, 같은 도시(없으면 같은 국가) 다른 학교의 학교+과목 페이지, 그 학교 칼럼
+        others = [o for o in SS_PAGES if o is not p and by_slug[o["school"]]["city"] == s["city"]]
+        scope = f"{s['city']} 다른 학교"
+        if not others:
+            others = [o for o in SS_PAGES if o is not p and by_slug[o["school"]]["country"] == s["country"]]
+            scope = f"{s['country']} 다른 학교"
+        same_subj = sorted(others, key=lambda o: (o["hub"] != p["hub"]))
+        other_links = "".join(f'<a href="{rel}{ss_path(o)}">{esc(by_slug[o["school"]]["name"])} {esc(o["subject"])} 과외</a>' for o in same_subj[:8])
+        sibling = "".join(f'<a href="{rel}{ss_path(o)}">{esc(s["name"])} {esc(o["subject"])} 과외</a>' for o in ss_pages_for(s["slug"]) if o is not p)
+        mine_posts = [x for x in posts if x["school"] and x["school"]["slug"] == s["slug"]][:3]
+        post_links = "".join(f'<a href="{rel}column/{x["slug"]}.html">{esc(x["title"])}</a>' for x in mine_posts)
+        src_items = "".join(
+            f'<li>[출처 {i + 1}] <a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["label"])}</a> · 확인일 {x["checked"]}</li>'
+            for i, x in enumerate(srcs))
+        chips = "".join(f"<span>{esc(c)}</span>" for c in [s["city"]] + p["chips"])
+        body = head(title, p["desc"], path, rel, og=og_image_url(s))
+        body += header(rel)
+        body += f"""
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="{rel}index.html">홈</a> › <a href="{rel}region/{cslug}.html">{s['country']}</a>{'' if s['city'] == s['country'] else ' › <a href="' + rel + 'city/' + city_slug_ + '.html">' + s['city'] + '</a>'} › <a href="{rel}school/{s['slug']}.html">{s['name']}</a> › {esc(p['subject'])}</div>
+  <h1>{esc(p['title'])}</h1>
+  <p>{esc(s['name_en'])} · {esc(p['subject_full'])} · 1:1 화상과외</p>
+  <div class="facts">{chips}</div>
+  <div class="cta"><a class="btn btn-p" href="#contact">무료 상담·테스트 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
+</div></section>
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">{esc(name_subj)}, 무엇을 준비해야 하나요?</b>
+  <p>{esc(p['answer'])} {price}</p>
+  <dl class="answer-list">
+    <div><dt>학교 과정</dt><dd>{esc(p['curr_line'])}</dd></div>
+    <div><dt>수업 방식</dt><dd>1:1 화상수업, 학교 자료 기준, 현지 시간대 조율</dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {months} 등록 시 {tf['pct']}% 할인 · <a href="{rel}index.html#tuition">수업료 전체 보기</a></dd></div>
+    <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분 무료 테스트</dd></div>
+  </dl>
+  <p class="answer-cta"><a class="btn btn-d" href="#contact">{esc(name_subj)} 상담 신청</a> <a href="#evidence">이 페이지의 근거 보기</a></p>
+</div></div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">학교 공식 자료</span><h2>{s['name']} {esc(p['subject'])}: 학교 자료로 확인한 내용</h2><p>아래 내용은 학교 공식 자료에서 확인한 것만 적었습니다. 출처 번호는 아래 ‘이 페이지의 근거’ 목록과 같습니다.</p></div>
+  <ul class="ss-facts">{facts}</ul>
+  <div class="ss-table-wrap"><table class="ss-table"><thead><tr><th>학년·시기</th><th>과목</th><th>조건·비고</th></tr></thead><tbody>{rows}</tbody></table></div>
+  <p class="ss-small">권장 학년·선수 조건은 학교 자료 기준이며 실제 배정은 학교가 학생별로 정합니다.</p>
+</div></section>
+
+<section style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">일반 설명</span><h2>학년별 학습 포인트와 흔한 어려움</h2><p>아래는 교육과정·과목 일반 설명이며 {s['name']} 자료가 아닙니다. 실제 진도와 평가는 학교 syllabus를 따릅니다.</p></div>
+  <div class="grid g2">{general}</div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수업 진행</span><h2>{esc(name_subj)}에서 다루는 내용</h2></div>
+  <ul class="ss-list">{lesson}</ul>
+  <h3 style="margin-top:22px">선생님 근거</h3>
+  {tnote}<ul class="ss-list">{teachers}</ul>
+  <p class="ss-small">선생님 이름·사진은 공개하지 않으며, 위 내용은 각 선생님 프로필에 적힌 학력·경력·지도 영역 요약입니다. 실제 배정은 학생 과목·시간대에 따라 상담 때 정합니다.
+  인터튜터 선생님 구성: {tfacts['basis']} 해외 대학·대학원 학위 {tfacts['overseas_degree']}명, 교원자격·TESOL 등 {tfacts['cert']}명. <a href="{rel}about.html">선생님 구성과 매칭 기준</a></p>
+  {rv}
+</div></section>
+
+<section id="faq" style="background:#fff"><div class="wrap faq">
+  <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{esc(name_subj)} 자주 묻는 질문</h2></div>
+  {faqs}
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><h2>함께 보면 좋은 안내</h2></div>
+  <div class="region-list">
+    <a href="{rel}school/{s['slug']}.html">{s['name']} 과외 전체 안내</a>
+    <a href="{rel}subject/{hub['slug']}.html">{esc(hub['title'])}</a>{sibling}
+  </div>
+  {'<h3 style="margin-top:18px">' + esc(scope) + ' 과목별 과외</h3><div class="region-list">' + other_links + '</div>' if other_links else ''}
+  {'<h3 style="margin-top:18px">' + s['name'] + ' 칼럼</h3><div class="region-list">' + post_links + '</div>' if post_links else ''}
+</div></section>
+
+<section id="evidence"><div class="wrap"><div class="evidence-box">
+  <h2>이 페이지의 근거</h2>
+  <dl class="evidence-list">
+    <div><dt>공식 출처</dt><dd><ul class="evidence-src">{src_items}</ul></dd></div>
+    <div><dt>공식 확인 범위</dt><dd>‘학교 자료로 확인한 내용’과 과목표는 위 출처에서 확인한 내용입니다. 출처에 없는 진도·평가 방식은 추측하지 않았습니다. 학교 자료는 학년도마다 바뀔 수 있으니 최종 판단 전에는 학교 공식 안내를 다시 확인해 주세요.</dd></div>
+    <div><dt>일반 설명</dt><dd>‘학년별 학습 포인트와 흔한 어려움’은 교육과정 일반 설명이며 이 학교 자료가 아닙니다.</dd></div>
+    <div><dt>선생님 정보</dt><dd>{BRAND} 선생님 프로필(2026년 12월 기준) 요약이며 이름·사진은 싣지 않습니다.</dd></div>
+    <div><dt>수업료·테스트</dt><dd>{BRAND} 공개 수업료표(<a href="{rel}index.html#tuition">홈 수업료</a>)와 약 20분 무료 테스트 운영 기준입니다. 학교와의 제휴는 없습니다.</dd></div>
+    <div><dt>최종 업데이트</dt><dd><time datetime="{PAGE_UPDATED_TOKEN}">{PAGE_UPDATED_TOKEN}</time> · 이 페이지 내용이 마지막으로 바뀐 날</dd></div>
+    <div><dt>정정 요청</dt><dd>학교 정보가 다르거나 바뀌었다면 페이지 주소와 학교 공식 페이지 링크를 <a href="#contact">상담 신청서</a>의 ‘남기실 말씀’이나 카카오톡으로 보내 주세요. <a href="{rel}about.html#editorial">작성·검수 기준</a></dd></div>
+  </dl>
+</div></div></section>
+"""
+        body += contact_form(rel, default_school=s["name"], example=p["form_example"])
+        body += footer(rel, countries)
+        trail = [("홈", ""), (s["country"], f"region/{cslug}.html")]
+        if s["city"] != s["country"]:
+            trail.append((s["city"], f"city/{city_slug_}.html"))
+        trail += [(s["name"], f"school/{s['slug']}.html"), (p["subject"], path)]
+        body = add_breadcrumb(body, trail)
+        graph = [
+            {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "inLanguage": "ko",
+             "isPartOf": {"@id": home + "#website"}, "publisher": {"@id": org},
+             "dateModified": PAGE_UPDATED_TOKEN, "isBasedOn": [x["url"] for x in srcs],
+             "about": {"@id": url + "#service"},
+             "mentions": {"@type": "School", "name": s["name_en"], "alternateName": s["name"],
+                          "url": f"{DOMAIN}/school/{s['slug']}.html",
+                          "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressCountry": s["country"]}}},
+            {"@type": "Service", "@id": url + "#service", "name": f"{s['name']} {p['subject']} 1:1 화상과외",
+             "serviceType": f"국제학교 {p['subject']} 1:1 화상과외",
+             "description": f"{s['name']}({s['name_en']}) 학생을 위한 {p['subject_full']} 1:1 화상과외. 학교 과정: {p['curr_line']}. 정규 수업 전 약 20분 무료 테스트.",
+             "provider": {"@id": org},
+             "audience": {"@type": "EducationalAudience", "educationalRole": "student",
+                          "audienceType": f"{s['name']} 재학생·입학 준비 학생"},
+             "offers": {"@type": "AggregateOffer", "priceCurrency": "KRW",
+                        "lowPrice": tf["low"], "highPrice": tf["high"], "offerCount": tf["count"],
+                        "description": f"{tf['weeks']}주 기준 1개월 수업료({tf['combo_txt']}). {months} 등록 시 {tf['pct']}% 할인.",
+                        "url": home + "#tuition"}},
+            {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
+            {"@type": "Organization", "@id": org, "name": BRAND, "url": home},
+        ]
+        body = add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
+        body = page_updated(path, body)
+        write(path, body)
 
 
 # ---------------- column (posts) ----------------
@@ -1459,6 +1645,11 @@ def build_llms(schools, countries, by_country, posts):
           f"- URL 형식: {DOMAIN}/school/<slug>.html (학교별 교육과정·지원 과목·수업료·공식 출처·FAQ)",
           f"- 대한민국 {len(kr)}곳:"]
     L += [f"  - [{s['name']} ({s['name_en']}, {s['city']})]({DOMAIN}/school/{s['slug']}.html)" for s in kr]
+    if SS_PAGES:
+        names = {s["slug"]: s["name"] for s in schools}
+        L += ["", "## 학교+과목 과외 안내", "",
+              f"- URL 형식: {DOMAIN}/school/<학교 slug>-<과목>.html (학교 공식 자료로 확인한 과목명·학년·선수 조건, 출처·확인일, 과목 FAQ, 수업료)"]
+        L += [f"- [{names[p['school']]} {p['subject']} 과외]({DOMAIN}/{ss_path(p)}): {p['subject_full']}, {p['curr_line']}" for p in SS_PAGES]
     L += ["", "## 연락 방법", "",
           f"- 상담 전화: {PHONE_DISPLAY}",
           f"- 카카오톡 오픈채팅: {KAKAO}",
@@ -1471,6 +1662,7 @@ def build_sitemap(schools, countries, city_pages, posts):
     urls += [f"{DOMAIN}/region/{cs}.html" for _, cs in countries]
     urls += [f"{DOMAIN}/city/{slug}.html" for slug, _ in city_pages.values()]
     urls += [f"{DOMAIN}/school/{s['slug']}.html" for s in schools]
+    urls += [f"{DOMAIN}/{ss_path(p)}" for p in SS_PAGES]
     urls += [f"{DOMAIN}/column.html"] + [f"{DOMAIN}/column/{p['slug']}.html" for p in posts]
     urls += [f"{DOMAIN}/subject/{h['slug']}.html" for h in HUBS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -1520,6 +1712,7 @@ def main():
         build_city(c, city, slug, [s for s in by_country[c] if s["city"] == city], countries, by_country[c][0]["cslug"])
     for s in schools:
         build_school(s, schools, countries, city_pages, posts)
+    build_school_subjects(schools, countries, city_pages, posts)
     save_page_updates()
     build_column_index(posts, countries)
     for p in posts:
