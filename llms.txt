@@ -83,6 +83,15 @@
   - [국제영재아카데미 (GPA) (Global Prodigy Academy, 전북 전주)](https://starrichenglish.co.kr/school/global-prodigy-academy.html)
   - [거창국제학교 (GIS) (Geochang International School, 경남 거창)](https://starrichenglish.co.kr/school/geochang-international-school.html)
 
+## 학교+과목 과외 안내
+
+- URL 형식: https://starrichenglish.co.kr/school/<학교 slug>-<과목>.html (학교 공식 자료로 확인한 과목명·학년·선수 조건, 출처·확인일, 과목 FAQ, 수업료)
+- [청라달튼외국인학교 (CDS) 수학 과외](https://starrichenglish.co.kr/school/cheongna-dalton-school-math.html): 수학(Algebra·Geometry·Pre-Calculus·AP Calculus), 미국식 교육과정·AP (2026–27 고등부 과목 안내서 기준)
+- [채드윅 송도국제학교 IB 수학 과외](https://starrichenglish.co.kr/school/chadwick-international-ib-math.html): IB 수학(MYP Math·DP Math AA/AI), IB MYP(Grade 9~10)·IB DP/IBCP(Grade 11~12)
+- [서울외국인학교 (SFS) 화학 과외](https://starrichenglish.co.kr/school/seoul-foreign-school-chemistry.html): 화학(MYP Science·IB DP Chemistry), IB MYP(Grade 9~10)·IB DP(Grade 11~12), 화학은 DP Chemistry SL/HL
+- [한국외국인학교 판교 (KIS Pangyo) AP 미적분 과외](https://starrichenglish.co.kr/school/korea-international-school-pangyo-ap-calculus.html): AP 미적분(AP Calculus AB·BC), AP 과정 (2026–27 핸드북·실러버스, 2027–28 과목 안내서 기준)
+- [덜위치 칼리지 서울 IGCSE 영어 과외](https://starrichenglish.co.kr/school/dulwich-college-seoul-igcse-english.html): IGCSE 영어(English Language A·Literature in English), 영국식 교육과정 → IGCSE(Year 10~11) → IB DP(Year 12~13)
+
 ## 연락 방법
 
 - 상담 전화: 010-3131-5305
