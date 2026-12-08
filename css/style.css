@@ -138,3 +138,14 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;font-siz
 .ch-cta:hover{background:var(--navy2);transform:translateY(-1px)}
 .ch-cta .ch-ic{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--amber);font-size:15px}
 @media(max-width:900px){.ch-cta{display:none}.top-cta{display:none}}
+.answer-sec{padding:28px 0 0}
+.answer-box{background:#fff;border:1px solid var(--line);border-left:4px solid var(--mint2);border-radius:var(--r);padding:20px 22px}
+.answer-title{display:block;font-size:18px;color:var(--navy);margin-bottom:6px}
+.answer-box p{margin:0 0 12px;color:#445;font-size:15px}
+.answer-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:0 0 14px}
+.answer-list div{display:flex;gap:10px;font-size:14.5px;border-top:1px solid var(--line);padding-top:8px}
+.answer-list dt{flex:0 0 76px;font-weight:700;color:var(--mint2)}
+.answer-list dd{margin:0;color:#334}
+.answer-list a{color:var(--mint2);text-decoration:underline}
+.answer-box .answer-cta{margin:0}
+@media(max-width:700px){.answer-list{grid-template-columns:1fr}}
