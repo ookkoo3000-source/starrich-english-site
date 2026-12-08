@@ -5,6 +5,7 @@ exclude:
   - posts/
   - data/
   - tools/
+  - templates/
   - docs/
   - build.py
   - README.md
