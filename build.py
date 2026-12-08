@@ -501,7 +501,7 @@ def home_footer(countries):
 <p>© {datetime.date.today().year} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다.</p></div>
 <div class="wrap footer-links"><div><h4>국가별 안내</h4>{region_links}<a href="regions.html">전체 국가·도시 →</a></div>
 <div><h4>과목별 과외</h4>{subj_links}<a href="schools.html">전체 학교 목록 →</a></div>
-<div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="index.html#faq">자주 묻는 질문</a></div></div></footer>
+<div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="index.html#faq">자주 묻는 질문</a><a href="about.html">인터튜터 소개·작성 기준</a></div></div></footer>
 <div class="m-cta"><a class="btn out" href="#schools">학교 찾기</a><button type="button" class="btn out ch-open">실시간 상담</button><a class="btn dark" href="#contact">20분 무료 테스트 ↗</a></div>
 <button type="button" class="ch-cta ch-open" aria-label="실시간 상담하기"><span class="ch-ic">💬</span><span class="ch-txt">실시간 상담하기</span></button>
 <script>
@@ -787,6 +787,7 @@ def school_answer_html(s, has_curr, curr_names, generic, rel):
     else:
         curr_dd = "학교 공식 안내로 아직 확인하지 않았습니다 · 상담 때 학생이 듣는 코스 기준으로 정리"
     src_note = "이 학교 정보의 공식 출처와 확인일은 아래 과목 안내 끝에 있습니다." if s["sources"] else ""
+    src_note += (" " if src_note else "") + f'<a href="{rel}about.html">{BRAND} 소개와 학교 정보 작성·검수 기준</a>'
     return f"""
 <section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
   <b class="answer-title">{s['name']} 과외 한눈에 보기</b>
@@ -1121,8 +1122,244 @@ def school_posts_html(s, posts, rel):
 </div></section>"""
 
 
+ABOUT_UPDATED = "2026-12-08"   # /about.html 내용을 고칠 때만 바꾼다(빌드 날짜가 아님)
+TEACHER_FACTS = {   # starrich-ops/evidence (2026-12-08). 프로필 수정 중이므로 기준일·모수를 항상 함께 표기
+    "basis": "2026년 12월 기준 선생님 프로필 232명 중",
+    "overseas_degree": 130, "cert": 56,
+    "intl_alumni": 100, "intl_alumni_src": "2026년 12월, 인터튜터 운영팀 집계",
+}
+
+
+def about_faq():
+    import about_content as ac
+    return [(ac.CONCERN_TITLES[n], a) for n, a in ac.CONCERNS]
+
+
+def build_about(schools, countries):
+    """/about.html: 서비스 범위·수업 방식·선생님 구성·매칭 기준·수업료·절차·학교 정보 작성 기준·후기·고민 답변·연락처."""
+    import about_content as ac
+    rel = ""
+    path = "about.html"
+    url = f"{DOMAIN}/{path}"
+    home = DOMAIN + "/"
+    org = home + "#organization"
+    t = load_tuition()
+    tf = tuition_facts()
+    tch = TEACHER_FACTS
+    n_cities = len({(s["country"], s["city"]) for s in schools})
+    title = f"{BRAND} 소개 | 국제학교 1:1 화상과외 서비스·선생님·학교 정보 기준"
+    desc = (f"{BRAND}는 국내·해외 국제학교 학생을 위한 1:1 화상과외 서비스입니다. 지원 교육과정·과목, 수업 방식, 선생님 구성과 매칭 기준, "
+            f"수업료, 20분 무료 테스트, 학교 정보 작성·검수 기준을 안내합니다.")
+    curr = "".join(f"<li><b>{n}</b> · {d}</li>" for n, d in [
+        ("IB", "PYP·MYP·DP (MYP 수학, DP Math AA/AI, 과학 평가 기준 등)"),
+        ("AP", "미국식 교과와 Advanced Placement (Algebra 1·2, AP Calculus, 과학 교과 등)"),
+        ("IGCSE", "Cambridge·Edexcel (Extended/Core 수학, Physics·Chemistry·Biology 등)"),
+        ("A-Level", "수학·과학 심화 개념과 학교 진도·평가 대비")])
+    subj = "".join(f"<li><b>{n}</b> · {d}</li>" for n, d in [
+        ("수학", "Algebra, Geometry, Calculus 등 학교 수학 과목과 평가 대비"),
+        ("영어·에세이", "Literature 분석, Academic Writing(학업용 글쓰기), IA·EE·에세이 지도"),
+        ("과학", "Physics·Chemistry·Biology 개념, 영어 교과 용어, 자료 해석, 서술형 답안과 실험 보고서"),
+        ("입학 준비", "학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향 상담"),
+        ("SAT 병행", "학교 내신과 SAT 준비를 함께 보는 학습 계획")])
+    services = [
+        ("상담 때 학교 자료 확인", "학교·학년·성적표·과제를 먼저 확인하고 수업 방향을 상담합니다."),
+        ("20분 무료 테스트", "정규 수업 전 약 20분 시범 수업으로 설명 방식과 소통을 확인합니다."),
+        ("선생님 교체·재매칭", "수업이 맞지 않으면 인터튜터가 중간에서 조율하고 다른 선생님을 다시 매칭합니다."),
+        ("수업 후 학부모 피드백", "수업이 끝난 뒤 학부모님께 수업 피드백을 드립니다."),
+        ("해외 거주 시차 맞춤", "거주 국가의 현지 시간과 학교 일정에 맞춰 수업 시간을 조율합니다."),
+        ("한국어+영어 설명", "영어 교과 용어는 그대로 쓰고, 어려운 개념은 한국어로 보충합니다."),
+        ("IA·EE·에세이 지도", "IB IA·EE와 학교 에세이(Academic Writing)를 따로 상담합니다."),
+        ("SAT 병행·학습 계획·숙제 관리", "학교 수업과 SAT를 함께 보며 학습 계획과 숙제를 관리합니다."),
+    ]
+    svc_html = "".join(f'<div class="card"><h3>{i:02d}. {esc(h)}</h3><p>{esc(p)}</p></div>' for i, (h, p) in enumerate(services, 1))
+    heads = "".join(f"<th scope=\"col\">{p['months']}개월</th>" for p in t["plans"])
+    rows = ""
+    for f in t["frequencies"]:
+        for d in t["durations"]:
+            rows += f"<tr><td>주 {f}회 {d}분</td>" + "".join(f"<td>{_won(tuition_price(t, f, d, p['months'])[1])}원</td>" for p in t["plans"]) + "</tr>"
+    reviews = "".join(f'<figure class="card about-review"><h3>{esc(r["title"])}</h3><blockquote>{esc(r["text"])}</blockquote>'
+                      f'<figcaption>— 국제학교 학부모</figcaption></figure>' for r in ac.REVIEWS)
+    faq = about_faq()
+    faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
+    body = head(title, desc, path, rel)
+    body += header(rel)
+    body += f"""
+<main class="about-page">
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">홈</a> › {BRAND} 소개</div>
+  <h1>{BRAND} 소개</h1>
+  <p>{BRAND}(INTERTUTOR)는 국내·해외 국제학교·외국인학교 재학생과 입학 준비 학생을 위한 1:1 화상과외 서비스입니다. 학생의 학교와 교육과정, 과목을 먼저 확인한 뒤 맞는 선생님을 안내합니다.</p>
+  <div class="facts"><span>1:1 화상수업</span><span>IB · AP · IGCSE · A-Level</span><span>수학 · 영어 · 과학</span><span>20분 무료 테스트</span></div>
+  <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a></div>
+</div></section>
+
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">{BRAND} 한눈에 보기</b>
+  <dl class="answer-list">
+    <div><dt>서비스</dt><dd>국제학교 학생 1:1 화상과외 (선생님 1명 · 학생 1명)</dd></div>
+    <div><dt>교육과정</dt><dd>IB(PYP·MYP·DP) · AP · IGCSE · A-Level</dd></div>
+    <div><dt>과목</dt><dd>수학 · 영어·에세이 · 과학 · 입학 준비 · SAT 병행</dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {tf['months_txt']} 등록 시 {tf['pct']}% 할인</dd></div>
+    <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분</dd></div>
+    <div><dt>안내 학교</dt><dd>{len(schools):,}곳 · {len(countries)}개 국가·지역 · {n_cities}개 도시 (안내 자료 기준, 제휴 학교 수 아님)</dd></div>
+  </dl>
+  <p>최종 업데이트 {ABOUT_UPDATED}</p>
+</div></div></section>
+
+<section id="scope"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">서비스 범위</span><h2>국제학교 1:1 화상과외, 무엇을 가르치나요</h2>
+  <p>한국과 해외의 국제학교·외국인학교에 다니는 학생과 입학을 준비하는 학생이 대상입니다. 목록에 없는 학교도 상담할 수 있습니다.</p></div>
+  <div class="two">
+    <div class="card"><h3>지원 교육과정</h3><ul class="about-list">{curr}</ul></div>
+    <div class="card"><h3>지원 과목</h3><ul class="about-list">{subj}</ul></div>
+  </div>
+  <p class="about-note">{BRAND}는 학교와 별개의 과외 서비스입니다. 어느 학교와도 제휴·협약이 없고, 학교 내부 시험지나 기출은 보유하지 않습니다. 성적 향상이나 합격을 보장하지 않습니다.</p>
+</div></section>
+
+<section id="method" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수업 방식</span><h2>학교 자료를 기준으로 하는 1:1 화상수업</h2></div>
+  <div class="grid g3">
+    <div class="card"><h3>학교 자료 기준</h3><p>교재, syllabus, 과제와 시험 범위를 확인해 수업 방향을 정하고, 학교 평가 일정에 맞춰 개념 이해부터 과제·시험 준비까지 조정합니다.</p></div>
+    <div class="card"><h3>설명 언어 조율</h3><p>영어·한국어 혼합, 영어 중심, 100% 영어 수업 가운데 학생의 영어 이해도와 희망에 맞춰 정합니다. 어려운 개념은 한국어로 풀고 영어 교과 용어와 문제 풀이로 연결합니다.</p></div>
+    <div class="card"><h3>현지 시간 맞춤</h3><p>아시아·유럽·미주·오세아니아 등 거주 국가의 시차와 학교 일정을 고려해 수업 시간을 조율합니다. 수업 가능 시간은 선생님과 조율합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">실제 제공 서비스</span><h2>상담부터 수업 관리까지 제공하는 8가지</h2></div>
+  <div class="grid g4">{svc_html}</div>
+</div></section>
+
+<section id="teachers" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">선생님 구성</span><h2>어떤 선생님이 가르치나요</h2>
+  <p>선생님 프로필에 적힌 학력·자격을 집계했습니다. 이름과 사진은 공개하지 않으며, 상담 때 학생에게 맞는 선생님의 실제 프로필을 안내합니다.</p></div>
+  <div class="grid g3">
+    <div class="card about-stat"><b>{tch['overseas_degree']}명</b><p>해외 대학·대학원 학위<br><small>{tch['basis']} (교환학생·어학연수·재학 중 제외)</small></p></div>
+    <div class="card about-stat"><b>{tch['cert']}명</b><p>교원자격·TESOL 등 자격<br><small>{tch['basis']} (정교사·교원자격증, TESOL·TESL·TEFL 등)</small></p></div>
+    <div class="card about-stat"><b>{tch['intl_alumni']}명</b><p>국제학교 출신 선생님<br><small>{tch['intl_alumni_src']}</small></p></div>
+  </div>
+  <p class="about-note">과목별 담당 선생님과 수업 가능 일정은 상담 때 확인합니다. 선생님 프로필은 계속 업데이트되며, 수치는 위에 적은 기준일의 값입니다.</p>
+  <h2 id="matching" style="margin-top:40px">선생님 매칭 기준</h2>
+  <p>같은 과목이라도 필요한 설명과 수업 방식은 학생마다 다릅니다. 다음 네 가지를 확인해 선생님을 안내합니다.</p>
+  <div class="grid g4">
+    <div class="card"><h3>01. 학교·교육과정·학년</h3><p>학교와 학년, IB·AP·IGCSE·A-Level 등 현재 교육과정</p></div>
+    <div class="card"><h3>02. 희망 과목·학교 진도</h3><p>학교 시간표의 과목명과 현재 단원, 과제·시험 일정</p></div>
+    <div class="card"><h3>03. 영어 이해도·수업 언어</h3><p>영어·한국어 혼합, 영어 중심, 100% 영어 중 희망 방식</p></div>
+    <div class="card"><h3>04. 현지 시간·수업 일정</h3><p>거주 도시의 시차와 가능한 수업 시간대</p></div>
+  </div>
+  <p class="about-note">매칭 후에는 20분 무료 테스트로 서로 맞는지 확인하고, 정규 수업 중에도 맞지 않으면 인터튜터가 중간에서 조율해 선생님을 다시 매칭합니다.</p>
+</div></section>
+
+<section id="tuition"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수업료</span><h2>기본 수업료와 20분 무료 테스트</h2>
+  <p>{tf['weeks']}주 기준 기본 수업 구성의 수업료입니다. {tf['months_txt']}은 {tf['pct']}% 할인이 적용된 총액입니다.</p></div>
+  <div class="about-table-wrap"><table class="about-table"><thead><tr><th scope="col">수업 구성</th>{heads}</tr></thead><tbody>{rows}</tbody></table></div>
+  <ul class="about-list">
+    <li>상담 신청과 정규 수업 전 약 20분 테스트는 무료입니다.</li>
+    <li>3개월·6개월 등록 후 중도 해지하더라도 별도 위약금이 없고 기존 할인 혜택을 반환할 필요가 없습니다.</li>
+    <li>환불 정산과 수업 취소의 세부 기준은 상담 때 안내합니다.</li>
+    <li>그 밖의 수업 횟수·시간 구성은 학교 일정과 현지 시간에 맞춰 조율하며, 수업료는 상담으로 안내합니다.</li>
+  </ul>
+  <p><a href="index.html#tuition">홈페이지 수업료 계산기 보기 →</a></p>
+</div></section>
+
+<section id="process" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">진행 절차</span><h2>수업은 이렇게 시작됩니다</h2></div>
+  <div class="steps">
+    <div class="step"><h3>학습 상담</h3><p>학교·학년·과목과 현재 학습 고민, 성적표·과제를 확인합니다.</p></div>
+    <div class="step"><h3>선생님 안내</h3><p>교육과정과 과목에 맞는 선생님의 프로필을 안내합니다.</p></div>
+    <div class="step"><h3>20분 무료 테스트</h3><p>수업 방식과 학생의 학습 상황을 확인합니다.</p></div>
+    <div class="step"><h3>정규 수업</h3><p>학교 진도·과제·평가 일정에 맞춰 수업 방향을 조정합니다.</p></div>
+    <div class="step"><h3>학습 점검</h3><p>성적표와 피드백을 반영해 다음 계획을 상담합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="editorial"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">학교 정보 기준</span><h2>학교 정보는 이렇게 작성·검수합니다</h2></div>
+  <ul class="about-list">
+    <li><b>공식 출처만 사용</b> · 학교명·소재지는 공개 정보를 기준으로 하고, 교육과정·개설 과목·입학 전형은 각 학교 공식 홈페이지와 학교가 발행한 자료(course guide, school profile 등)에서 확인한 내용만 씁니다.</li>
+    <li><b>출처와 확인일 표기</b> · 학교 자료를 인용한 경우 해당 학교 페이지에 출처 링크와 확인일을 함께 적고, 공식 출처를 확인한 학교에는 ‘공식 출처 확인’ 표시를 붙입니다.</li>
+    <li><b>확인 전 정보는 단정하지 않음</b> · 공식 자료로 교육과정을 확인하지 못한 학교는 이를 단정하지 않고 ‘교육과정 확인 전’ 또는 ‘학생의 실제 코스는 학교 자료로 확인’으로 안내하며, 상담 때 학생이 듣는 실제 코스를 기준으로 정리합니다.</li>
+    <li><b>일반 설명과 학교 고유 정보 구분</b> · IB·AP·IGCSE·A-Level의 일반적인 과정 설명은 학교별 개설 과목·학년 구조와 구분해 씁니다. 학교의 진도·난도·채점 성향은 추측해 쓰지 않습니다.</li>
+    <li><b>검수</b> · 공식 출처를 인용한 학교 정보와 칼럼은 출처와 대조하는 사실 검수를 거친 뒤 게시하며, 학교 자료가 바뀔 수 있으므로 최종 판단 전에는 학교 공식 안내를 다시 확인해 주세요.</li>
+  </ul>
+  <div class="src"><b>정정 요청 방법</b>학교 정보가 틀렸거나 바뀐 경우 카카오톡 오픈채팅, 전화({PHONE_DISPLAY}), 아래 상담 신청서의 ‘남기실 말씀’으로 알려 주세요. 해당 페이지 주소, 고쳐야 할 내용, 근거가 되는 학교 공식 페이지 링크를 함께 보내 주시면 공식 자료를 다시 확인해 고칩니다.</div>
+</div></section>
+
+<section id="reviews" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">학부모 후기</span><h2>학부모님들이 남긴 후기</h2>
+  <p>학부모님께 받은 후기를 게시 동의를 받아 원문 그대로 싣습니다. 개인정보 보호를 위해 이름과 학교는 적지 않습니다.</p></div>
+  <div class="grid g3">{reviews}</div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+  <div class="sec-head"><span class="eyebrow">자주 하는 고민</span><h2>학부모님들이 자주 하는 고민과 답변</h2>
+  <p>국제학교 과외를 알아보시는 학부모님들이 들려주신 고민입니다(이용 후기가 아닙니다). 각 고민에 {BRAND}가 실제로 제공하는 서비스로 답합니다.</p></div>
+  {faq_html}
+</div></section>
+
+<section id="links" style="background:#fff"><div class="wrap">
+  <h2>더 알아보기</h2>
+  <div class="region-list"><a href="schools.html">학교 찾기</a><a href="regions.html">국가·도시별 학교</a>{hub_links()}<a href="column.html">교육 칼럼</a><a href="index.html#faq">자주 묻는 질문</a></div>
+</div></section>
+</main>
+"""
+    body += contact_form(rel, generic=True)
+    body += footer(rel, countries)
+    graph = [
+        {"@type": "AboutPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
+         "inLanguage": "ko", "isPartOf": {"@id": home + "#website"}, "about": {"@id": org},
+         "mainEntity": {"@id": org}, "publisher": {"@id": org}, "dateModified": ABOUT_UPDATED},
+        {"@type": "Organization", "@id": org, "name": BRAND, "alternateName": "INTERTUTOR", "url": home,
+         "description": "국내·해외 국제학교·외국인학교 학생을 위한 1:1 화상과외 서비스(IB·AP·IGCSE·A-Level 수학·영어·과학).",
+         "contactPoint": {"@type": "ContactPoint", "telephone": "+82-" + PHONE_DISPLAY[1:],
+                          "contactType": "customer service", "availableLanguage": ["Korean", "English"]}},
+        {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+    ]
+    body = add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
+    body = add_breadcrumb(body, [("홈", ""), (f"{BRAND} 소개", path)])
+    write(path, body)
+
+
+def build_llms(schools, countries, by_country, posts):
+    """/llms.txt (llmstxt.org 형식): 사이트 개요·주요 섹션 URL·연락 방법. 수치는 빌드 데이터에서 계산."""
+    tf = tuition_facts()
+    n_cities = len({(s["country"], s["city"]) for s in schools})
+    kr = by_country.get("대한민국", [])
+    L = [f"# {BRAND} (INTERTUTOR)", "",
+         f"> 국내·해외 국제학교·외국인학교 학생을 위한 학교별 1:1 화상과외 서비스. IB(PYP·MYP·DP)·AP·IGCSE·A-Level 교육과정의 수학·영어(에세이)·과학 수업과 입학 준비 상담을 안내합니다. 학교와의 제휴·협약은 없습니다.", "",
+         f"- 수업 방식: 선생님 1명과 학생 1명의 화상수업, 영어·한국어 혼합/영어 중심/100% 영어 중 선택, 해외 거주 학생은 현지 시간에 맞춰 일정 조율",
+         f"- 수업료: {tf['weeks']}주 기준 " + ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in tf["combos"]) + f" (1개월). {tf['months_txt']} 등록 시 {tf['pct']}% 할인",
+         "- 정규 수업 전 약 20분 무료 테스트, 상담 신청 무료",
+         f"- 안내 학교: {len(schools):,}곳, {len(countries)}개 국가·지역, {n_cities}개 도시 (안내 자료 기준이며 제휴 학교 수가 아님)",
+         "- 학교 정보: 교육과정·개설 과목·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기", "",
+         "## 주요 페이지", "",
+         f"- [홈]({DOMAIN}/): 서비스 안내, 수업료, 자주 묻는 질문, 상담 신청",
+         f"- [{BRAND} 소개]({DOMAIN}/about.html): 서비스 범위, 수업 방식, 선생님 구성·매칭 기준, 수업료, 진행 절차, 학교 정보 작성·검수 기준과 정정 요청, 학부모 후기",
+         f"- [학교 찾기]({DOMAIN}/schools.html): 국가별 전체 학교 목록과 학교별 과외 안내 페이지 링크",
+         f"- [국가·도시별 학교]({DOMAIN}/regions.html): 국가·지역과 도시별 국제학교 안내",
+         f"- [수업료]({DOMAIN}/#tuition): 수업 구성별 기본 수업료",
+         f"- [사이트맵]({DOMAIN}/sitemap.xml): 전체 URL", "",
+         "## 과목 허브", ""]
+    L += [f"- [{h['title']}]({DOMAIN}/subject/{h['slug']}.html): {h['intro']}" for h in HUBS]
+    L += ["", "## 교육 칼럼", "",
+          f"- [교육 칼럼 목록]({DOMAIN}/column.html): 학교 공식 출처를 함께 확인한 교육과정·과목별 칼럼 {len(posts)}편",
+          f"- [RSS]({DOMAIN}/rss.xml)", "",
+          "## 학교별 과외 안내", "",
+          f"- URL 형식: {DOMAIN}/school/<slug>.html (학교별 교육과정·지원 과목·수업료·공식 출처·FAQ)",
+          f"- 대한민국 {len(kr)}곳:"]
+    L += [f"  - [{s['name']} ({s['name_en']}, {s['city']})]({DOMAIN}/school/{s['slug']}.html)" for s in kr]
+    L += ["", "## 연락 방법", "",
+          f"- 상담 전화: {PHONE_DISPLAY}",
+          f"- 카카오톡 오픈채팅: {KAKAO}",
+          f"- 상담 신청서: {DOMAIN}/#contact (학교·학년·과목 입력, 20분 무료 테스트 신청)", ""]
+    write("llms.txt", "\n".join(L))
+
+
 def build_sitemap(schools, countries, city_pages, posts):
-    urls = [f"{DOMAIN}/", f"{DOMAIN}/schools.html", f"{DOMAIN}/regions.html"]
+    urls = [f"{DOMAIN}/", f"{DOMAIN}/about.html", f"{DOMAIN}/schools.html", f"{DOMAIN}/regions.html"]
     urls += [f"{DOMAIN}/region/{cs}.html" for _, cs in countries]
     urls += [f"{DOMAIN}/city/{slug}.html" for slug, _ in city_pages.values()]
     urls += [f"{DOMAIN}/school/{s['slug']}.html" for s in schools]
@@ -1179,6 +1416,8 @@ def main():
     for p in posts:
         build_post(p, posts, countries, city_pages)
     build_subject_hubs(schools, countries)
+    build_about(schools, countries)
+    build_llms(schools, countries, by_country, posts)
     build_rss(posts)
     n = build_sitemap(schools, countries, city_pages, posts)
     nv = sum(1 for s in schools if s["verified"])

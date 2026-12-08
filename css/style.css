@@ -149,3 +149,10 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;font-siz
 .answer-list a{color:var(--mint2);text-decoration:underline}
 .answer-box .answer-cta{margin:0}
 @media(max-width:700px){.answer-list{grid-template-columns:1fr}}
+/* about page */
+.about-list{margin:0;padding-left:20px}.about-list li{margin-bottom:8px;color:#334}
+.about-note{color:var(--mute);font-size:14.5px;margin:16px 0 0}
+.about-stat b{display:block;font-size:30px;color:var(--navy);font-weight:900}.about-stat p{margin:4px 0 0;color:#334}.about-stat small{color:var(--mute)}
+.about-table-wrap{overflow-x:auto;margin:0 0 16px}.about-table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}.about-table th,.about-table td{border:1px solid var(--line);padding:10px 12px;text-align:left}.about-table th{background:var(--bg)}
+.about-review{margin:0}.about-review h3{font-size:16px}.about-review blockquote{margin:8px 0 10px;color:#445;font-size:15px;line-height:1.75}.about-review figcaption{color:var(--mute);font-size:14px}
+.about-page .card h3{font-size:16px;margin-bottom:6px}.about-page .card p{margin:0;color:#445;font-size:14.5px}

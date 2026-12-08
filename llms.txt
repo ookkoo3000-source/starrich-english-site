@@ -1,0 +1,90 @@
+# 인터튜터 (INTERTUTOR)
+
+> 국내·해외 국제학교·외국인학교 학생을 위한 학교별 1:1 화상과외 서비스. IB(PYP·MYP·DP)·AP·IGCSE·A-Level 교육과정의 수학·영어(에세이)·과학 수업과 입학 준비 상담을 안내합니다. 학교와의 제휴·협약은 없습니다.
+
+- 수업 방식: 선생님 1명과 학생 1명의 화상수업, 영어·한국어 혼합/영어 중심/100% 영어 중 선택, 해외 거주 학생은 현지 시간에 맞춰 일정 조율
+- 수업료: 4주 기준 주 1회 60분 240,000원, 주 1회 90분 360,000원, 주 2회 60분 480,000원, 주 2회 90분 720,000원 (1개월). 3개월·6개월 등록 시 10% 할인
+- 정규 수업 전 약 20분 무료 테스트, 상담 신청 무료
+- 안내 학교: 557곳, 55개 국가·지역, 177개 도시 (안내 자료 기준이며 제휴 학교 수가 아님)
+- 학교 정보: 교육과정·개설 과목·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기
+
+## 주요 페이지
+
+- [홈](https://starrichenglish.co.kr/): 서비스 안내, 수업료, 자주 묻는 질문, 상담 신청
+- [인터튜터 소개](https://starrichenglish.co.kr/about.html): 서비스 범위, 수업 방식, 선생님 구성·매칭 기준, 수업료, 진행 절차, 학교 정보 작성·검수 기준과 정정 요청, 학부모 후기
+- [학교 찾기](https://starrichenglish.co.kr/schools.html): 국가별 전체 학교 목록과 학교별 과외 안내 페이지 링크
+- [국가·도시별 학교](https://starrichenglish.co.kr/regions.html): 국가·지역과 도시별 국제학교 안내
+- [수업료](https://starrichenglish.co.kr/#tuition): 수업 구성별 기본 수업료
+- [사이트맵](https://starrichenglish.co.kr/sitemap.xml): 전체 URL
+
+## 과목 허브
+
+- [국제학교 수학과외](https://starrichenglish.co.kr/subject/math.html): 미국식 수학, IB MYP·DP, IGCSE·A-Level의 현재 코스와 학교 평가 범위에 맞춘 1:1 화상과외 상담입니다.
+- [국제학교 알지브라 과외](https://starrichenglish.co.kr/subject/algebra.html): Pre-Algebra, Algebra 1·2 및 IB 수학의 대수 개념을 어려워하는 학생을 위한 1:1 화상과외 상담입니다.
+- [국제학교 영어과외](https://starrichenglish.co.kr/subject/english.html): 교과 영어, 문학 분석, Reading·Writing 및 영어 에세이 학습을 위한 1:1 화상과외 상담입니다.
+- [국제학교 과학과외](https://starrichenglish.co.kr/subject/science.html): Biology·Chemistry·Physics 및 중등 통합과학의 개념 이해와 영어 과학 용어, 실험 자료 해석을 위한 1:1 화상과외 상담입니다.
+
+## 교육 칼럼
+
+- [교육 칼럼 목록](https://starrichenglish.co.kr/column.html): 학교 공식 출처를 함께 확인한 교육과정·과목별 칼럼 141편
+- [RSS](https://starrichenglish.co.kr/rss.xml)
+
+## 학교별 과외 안내
+
+- URL 형식: https://starrichenglish.co.kr/school/<slug>.html (학교별 교육과정·지원 과목·수업료·공식 출처·FAQ)
+- 대한민국 49곳:
+  - [서울외국인학교 (SFS) (Seoul Foreign School, 서울)](https://starrichenglish.co.kr/school/seoul-foreign-school.html)
+  - [서울용산국제학교 (YISS) (Yongsan International School of Seoul, 서울)](https://starrichenglish.co.kr/school/yongsan-international-school-of-seoul.html)
+  - [드와이트 외국인학교 서울 (Dwight School Seoul, 서울)](https://starrichenglish.co.kr/school/dwight-school-seoul.html)
+  - [한국외국인학교 서울캠퍼스 (KIS Seoul) (Korea International School Seoul Campus, 서울)](https://starrichenglish.co.kr/school/korea-international-school-seoul-campus.html)
+  - [덜위치 칼리지 서울 (Dulwich College Seoul, 서울)](https://starrichenglish.co.kr/school/dulwich-college-seoul.html)
+  - [아시아퍼시픽국제외국인학교 (APIS) (Asia Pacific International School, 서울)](https://starrichenglish.co.kr/school/asia-pacific-international-school.html)
+  - [한국켄트외국인학교 (KKFS) (Korea Kent Foreign School, 서울)](https://starrichenglish.co.kr/school/korea-kent-foreign-school.html)
+  - [서울프랑스학교 (LFS) (Lycée Français de Séoul, 서울)](https://starrichenglish.co.kr/school/lyc-e-fran-ais-de-s-oul.html)
+  - [서울독일학교 (DSSI) (Deutsche Schule Seoul International, 서울)](https://starrichenglish.co.kr/school/deutsche-schule-seoul-international.html)
+  - [하비에르 국제학교 (Xavier International School, 서울)](https://starrichenglish.co.kr/school/xavier-international-school.html)
+  - [서울국제고등학교 (Seoul Global High School, 서울)](https://starrichenglish.co.kr/school/seoul-global-high-school.html)
+  - [서울국제학교 (SIS) (Seoul International School, 경기 성남)](https://starrichenglish.co.kr/school/seoul-international-school.html)
+  - [한국외국인학교 판교 (KIS Pangyo) (Korea International School Pangyo, 경기 성남)](https://starrichenglish.co.kr/school/korea-international-school-pangyo.html)
+  - [경기수원외국인학교 (GSIS) (Gyeonggi Suwon International School, 경기 수원)](https://starrichenglish.co.kr/school/gyeonggi-suwon-international-school.html)
+  - [청심국제중고등학교 (Cheongshim International Academy, 경기 가평)](https://starrichenglish.co.kr/school/cheongshim-international-academy.html)
+  - [고양국제고등학교 (Goyang Global High School, 경기 고양)](https://starrichenglish.co.kr/school/goyang-global-high-school.html)
+  - [동탄국제고등학교 (Dongtan Global High School, 경기 화성)](https://starrichenglish.co.kr/school/dongtan-global-high-school.html)
+  - [국제크리스천스쿨 평택 (ICS Pyeongtaek) (International Christian School Pyeongtaek, 경기 평택)](https://starrichenglish.co.kr/school/international-christian-school-pyeongtaek.html)
+  - [채드윅 송도국제학교 (Chadwick International, 인천 송도)](https://starrichenglish.co.kr/school/chadwick-international.html)
+  - [청라달튼외국인학교 (CDS) (Cheongna Dalton School, 인천 청라)](https://starrichenglish.co.kr/school/cheongna-dalton-school.html)
+  - [인천국제고등학교 (Incheon International High School, 인천)](https://starrichenglish.co.kr/school/incheon-international-high-school.html)
+  - [NLCS 제주 (North London Collegiate School Jeju, 제주 영어교육도시)](https://starrichenglish.co.kr/school/north-london-collegiate-school-jeju.html)
+  - [브랭섬홀 아시아 (BHA) (Branksome Hall Asia, 제주 영어교육도시)](https://starrichenglish.co.kr/school/branksome-hall-asia.html)
+  - [한국국제학교 제주 (KIS Jeju) (Korea International School Jeju, 제주 영어교육도시)](https://starrichenglish.co.kr/school/korea-international-school-jeju.html)
+  - [세인트존스베리 아카데미 제주 (SJA Jeju) (St. Johnsbury Academy Jeju, 제주 영어교육도시)](https://starrichenglish.co.kr/school/st-johnsbury-academy-jeju.html)
+  - [대전외국인학교 (TCIS) (Taejon Christian International School, 대전)](https://starrichenglish.co.kr/school/taejon-christian-international-school.html)
+  - [대구국제학교 (DIS) (Daegu International School, 대구)](https://starrichenglish.co.kr/school/daegu-international-school.html)
+  - [부산외국인학교 (BFS) (Busan Foreign School, 부산)](https://starrichenglish.co.kr/school/busan-foreign-school.html)
+  - [부산국제외국인학교 (BIFS) (Busan International Foreign School, 부산)](https://starrichenglish.co.kr/school/busan-international-foreign-school.html)
+  - [부산국제고등학교 (Busan International High School, 부산)](https://starrichenglish.co.kr/school/busan-international-high-school.html)
+  - [세종국제고등학교 (Sejong International High School, 세종)](https://starrichenglish.co.kr/school/sejong-international-high-school.html)
+  - [광주국제외국인학교 (GIS) (Gwangju International School, 광주)](https://starrichenglish.co.kr/school/gwangju-international-school.html)
+  - [현대외국인학교 (HFS) (Hyundai Foreign School, 울산)](https://starrichenglish.co.kr/school/hyundai-foreign-school.html)
+  - [경남국제외국인학교 (GIFS) (Gyeongnam International Foreign School, 경남 사천)](https://starrichenglish.co.kr/school/gyeongnam-international-foreign-school.html)
+  - [코리아외국인학교 (KFS) (Korea Foreign School, 서울)](https://starrichenglish.co.kr/school/korea-foreign-school.html)
+  - [의정부 국제크리스쳔학교 (ICSU) (International Christian School Uijeongbu, 경기 의정부)](https://starrichenglish.co.kr/school/international-christian-school-uijeongbu.html)
+  - [칼빈매니토바국제학교 (CMIS) (Calvin Manitoba International School, 인천 송도)](https://starrichenglish.co.kr/school/calvin-manitoba-international-school.html)
+  - [애서튼국제외국인학교 (AIS) (Atherton International School, 경남 거제)](https://starrichenglish.co.kr/school/atherton-international-school.html)
+  - [한국한성화교소학교 (Seoul Chinese Primary School, 서울)](https://starrichenglish.co.kr/school/seoul-chinese-primary-school.html)
+  - [BC 콜리지에잇 어퍼캠퍼스 (BCC) (BC Collegiate Upper Campus, 서울)](https://starrichenglish.co.kr/school/bc-collegiate-upper-campus.html)
+  - [세인트폴 프렙 서울 (SPPS) (Saint Paul Preparatory Seoul, 서울)](https://starrichenglish.co.kr/school/saint-paul-preparatory-seoul.html)
+  - [서울스칼라스인터내셔널 대치 (SSI) (Seoul Scholars International, 서울)](https://starrichenglish.co.kr/school/seoul-scholars-international.html)
+  - [한국기독글로벌학교 (KCIS) (Korea Christian International School, 경기 고양)](https://starrichenglish.co.kr/school/korea-christian-international-school.html)
+  - [경기글로벌스쿨 (GGS) (Gyeonggi Global School, 경기 고양)](https://starrichenglish.co.kr/school/gyeonggi-global-school.html)
+  - [페이스튼 프렙 수지 (Fayston Suji) (Fayston Preparatory of Suji, 경기 용인)](https://starrichenglish.co.kr/school/fayston-preparatory-of-suji.html)
+  - [아메라시안 크리스천 아카데미 (ACA) (Amerasian Christian Academy, 경기 동두천)](https://starrichenglish.co.kr/school/amerasian-christian-academy.html)
+  - [한동글로벌학교 (HIS) (Handong International School, 경북 포항)](https://starrichenglish.co.kr/school/handong-international-school.html)
+  - [국제영재아카데미 (GPA) (Global Prodigy Academy, 전북 전주)](https://starrichenglish.co.kr/school/global-prodigy-academy.html)
+  - [거창국제학교 (GIS) (Geochang International School, 경남 거창)](https://starrichenglish.co.kr/school/geochang-international-school.html)
+
+## 연락 방법
+
+- 상담 전화: 010-3131-5305
+- 카카오톡 오픈채팅: https://open.kakao.com/o/sX9no5Ki
+- 상담 신청서: https://starrichenglish.co.kr/#contact (학교·학년·과목 입력, 20분 무료 테스트 신청)
