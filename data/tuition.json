@@ -1,0 +1,14 @@
+{
+  "_doc": "홈페이지 수업료 단일 원천. 수정 후 python build.py 만 실행하면 홈페이지 수업료 카드·전체표·계산기(JS)가 모두 갱신된다. 가격 = 주당횟수 × 회당분 × rate_per_minute × weeks_per_month × 개월수 (3·6개월은 discount 적용, 원 단위 반올림).",
+  "rate_per_minute": 1000,
+  "weeks_per_month": 4,
+  "frequencies": [1, 2],
+  "durations": [60, 90],
+  "default": {"frequency": 2, "duration": 60},
+  "recommended_months": 3,
+  "plans": [
+    {"months": 1, "discount": 0},
+    {"months": 3, "discount": 0.1},
+    {"months": 6, "discount": 0.1}
+  ]
+}

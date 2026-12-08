@@ -38,6 +38,12 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | `tools/indexnow_submit.py` | IndexNow 제출 도구. `python tools/indexnow_submit.py --before <마지막 제출 커밋> --after HEAD`로 dry-run 확인 후 `--submit`. Pages 배포 완료 후에만 실행(운영 본문=커밋 검사). 마지막 제출 커밋은 GEO 문서 변경 기록에 적음(현재 fa7fdf6) |
 | `tools/indexnow_auto.py` + `.github/workflows/indexnow.yml` | IndexNow 자동 제출(2026-12-07 병합·가동, 첫 자동 실행 success). 트리거는 Pages 배포 워크플로(등록 이름 `pages-build-deployment`, 표시 이름 "pages build and deployment" — 둘 다 지정해야 발동)가 success로 끝났을 때(`workflow_run`)와 수동 `workflow_dispatch`(기본 dry-run). 마지막 제출 커밋은 원격 브랜치 `indexnow-last`에 기록(앞으로만 이동). 제출 성공 또는 후보 0건일 때만 갱신, 오류 시 유지. 대상은 main 이력 커밋만, 기준 갱신 전 해당 SHA의 Pages 배포 실행 success를 API로 확인. 상태 브랜치는 `indexnow-last`(현재 6f6f935) |
 | `docs/GEO_KOREA_EXPANSION.md` + `data/korea_survey.py` + `tools/gen_korea_expansion.py` | 국내 국제학교 전수조사 프로젝트(2026-12-07 시작). ISI 대조, 신규 후보 18곳, 별칭·중복, 폐교·개교 예정, 비인가 대안기관 후보 목록. 문서는 데이터에서 생성(`python tools/gen_korea_expansion.py`, 검사만은 `--check`). 사이트 빌드는 이 데이터를 읽지 않음 |
+| `templates/home.html` | 프리미엄 홈페이지 본문 템플릿(시안 intertutor-premium-v11 기반). `{{N_SCHOOLS}}` 등 토큰만 build.py `build_index()`가 최신 데이터로 치환. 디자인·문구 수정은 여기서 |
+| `css/home.css` · `js/home.js` | 홈 전용 스타일·스크립트. 홈만 로드하며 `css/style.css`(학교·도시·칼럼 등 하위 페이지)와 완전 분리 — 한쪽 수정이 다른 쪽에 영향 없음 |
+| `img/home/*.webp` | 홈 이미지 6장(hero·philosophy·online·science·curriculum·consult). 시안의 base64를 별도 파일로 분리 |
+| `data/tuition.json` | 수업료 단일 원천(분당 단가·4주·할인율·3개월 추천). 홈 카드·전체표·계산기(JS)가 모두 여기서 나온다 |
+| `data/home_content.py` | 홈 국가 디렉토리 지역 묶음, 대표 학교 6곳(slug·라벨). 목록에 없는 신규 국가는 '기타 지역'으로 자동 추가 |
+| `tools/check_home.py` | 홈 회귀 검수(링크·메타·인증코드·noindex·상담연동·수업료 12조합·사이트맵·하위페이지 무변경). 실패 시 배포 금지 |
 | `README.md` | 기본 안내(데이터 구조 설명은 2026-12-02 현행화됨) |
 
 ## 4. 현재 상태 (2026-12-07)
@@ -93,3 +99,13 @@ ChatGPT와 VS Code(Claude Code)가 GitHub를 통해 공동 관리하는 프로�
 | 2026-12-08 | 사용자 요청 → Claude Code | 81600ee | 국내 확장 5차(경기·서울 외 39곳): 학교 공식 사이트로 조사해 A 2(한동글로벌학교 HIS[포항]·국제영재아카데미 GPA[전주])·B 1(거창국제학교 GIS, IGCSE·AS & A Level, 과목 개설 단정 없이 지원 범위 안내)을 구축하고 C 30·D 6(IM선교회 계열 TCS 3·IEM 비인가 시설, 폴앤다니엘 옥천 중복 등)은 조사 유지/제외. 접속 거부·TLS 오류·robots 제한 사이트는 우회하지 않고 보류. 서울·경기는 재조사하지 않음. 국내 1차 전수조사 최종 집계는 GEO_KOREA_EXPANSION.md 13장. 빌드: 학교 557·도시 177·공식출처 117·교육과정 표기 454·URL 937(신규 학교 3 + 도시 3, 기존 931 보존). 방문 추적 스크립트·디자인 미변경. |
 
 다음 단계: 국내 확장 4차(경기 국제형 교육기관 후보 40곳, 서울 보류 중 코너스톤·SICA·BEK 재검토), 보류 13곳(공식 학교)의 사유별 재조사, 국제중·국제고 누락 후보 5곳의 공식 확인(학교알리미), IB와 IGCSE가 섞인 학교 페이지의 FAQ 예시 "AP 과목" 문구 검토(85곳), IndexNow 첫 실제 제출 사례(URL이 있는 배포) 결과 확인과 Actions에서 수동 dry-run 확인(자동 연동은 12-07 가동), 채드윅 2025–26 College Counseling Profile 공식 링크 재확보(이번 회차 재검색 실패), 커스텀 404, 학교 breadcrumb 깊이 통일 여부. Bing Webmaster 등록·sitemap 제출은 12-07 완료, GSC 확인은 계정 작업. sitemap lastmod는 신뢰할 수 있는 페이지별 변경일 체계가 생기면 재도입. 주의: docs/는 운영 URL에서 404(의도된 제외), 저장소에서 열람. Claude Code — 다음 칼럼 10편은 별도 요청 시 국내 미작성 학교부터.
+
+## 7. 프리미엄 홈페이지 운영 (2026-12-08 정식 리뉴얼)
+**변경**: 운영 홈(`index.html`)을 최종 승인 시안 `intertutor-premium-v11`의 디자인으로 교체했다. 단순 파일 교체가 아니라 `build.py build_index()`가 `templates/home.html`을 읽어 수치·목록을 채우므로 `python build.py`를 다시 돌려도 디자인이 유지된다. 미리보기 요소(DESIGN PREVIEW 띠·가상 alert 폼·noindex)는 제거, 상담폼은 기존 FormSubmit(수신 ookkoo12@naver.com)·채널톡·카카오톡·전화로 연결.
+**자동 반영(최신 데이터)**: 학교·국가·도시 수, 국가별 학교 수(지역 묶음), 대표 학교, 최신 칼럼 6편, 국내 지역·과목 안내 링크 목록(학교별 교육과정 안내), 사이트맵. 직접 고칠 숫자 없음.
+**수업료 관리**: 가격 변경은 `data/tuition.json`만 수정 → `python build.py`. 계산식 = 주당횟수 × 회당분 × `rate_per_minute` × `weeks_per_month` × 개월수, 3·6개월은 `plans[].discount`(0.1) 적용·원 단위 반올림. 현재 4주 기준 주1·60분 240,000원 / 주1·90분 360,000원 / 주2·60분 480,000원 / 주2·90분 720,000원(1개월), 3개월·6개월은 각 ×3·×6에서 10% 할인. 3·6개월 중도 해지 위약금 없음, 기존 할인 반환 의무 없음 — 환불 정산 세부는 임의로 쓰지 않고 '상담 시 안내'로 둔다. 20분 무료 테스트 유지. 선택한 과정은 상담폼 숨은 필드 `희망과정`으로 전달(확정 아님 문구 포함).
+**학교·칼럼 추가**: 기존 절차 그대로(`data/dir_*.py`, `posts/`) 후 `python build.py` → `python tools/check_home.py` → 커밋·푸시. 홈 템플릿은 건드릴 필요 없음.
+**빌드·배포**: `python build.py && python tools/check_home.py`(0건 실패 필수) → main 커밋·푸시 → GitHub Pages → IndexNow 자동 제출(상태 브랜치 `indexnow-last`가 배포 커밋으로 이동하면 완료).
+**SEO/GEO 자산 보호**: 학교·국가·도시·과목·칼럼 URL·내부 링크·title/description/canonical/JSON-LD·구글3+네이버1 인증 메타·robots 허용·sitemap 기존 URL은 변경 금지. 홈 H1은 '국제학교 맞춤 1:1 화상과외'(국제학교·화상과외 의미 유지). 도시 URL 번호는 국가 내 첫 등장 순서라, 신규 학교는 **기존 도시 뒤에** 넣어야 재배정되지 않는다(check_home.py가 sitemap 기존 URL 보존을 검사).
+**복구**: 리뉴얼 직전 상태 = 태그 `pre-premium-home-20261208`(커밋 97dea56). 홈만 되돌리려면 `git checkout pre-premium-home-20261208 -- index.html` 후 커밋(홈은 build.py가 덮어쓰므로 build.py·templates도 함께 되돌릴 것), 전체는 `git revert <리뉴얼 커밋>`.
+**주의**: `js/vr.js`(방문 추적)는 다른 작업 세션 소유이므로 수정 금지. 홈 디자인 변경은 `templates/home.html`·`css/home.css`에서만, 하위 페이지 CSS는 `css/style.css`에서만 한다.

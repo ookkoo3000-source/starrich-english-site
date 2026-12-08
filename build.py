@@ -129,7 +129,7 @@ def card_html(s, rel, style=""):
 </figure>"""
 
 # ---------------- html pieces ----------------
-def head(title, desc, path, rel, og=None):
+def head(title, desc, path, rel, og=None, css_file="css/style.css", theme="#123a2e"):
     canonical = f"{DOMAIN}/{path}" if path else f"{DOMAIN}/"
     og = og or f"{DOMAIN}/img/og-default.jpg"
     return f"""<!DOCTYPE html>
@@ -157,11 +157,11 @@ def head(title, desc, path, rel, og=None):
 <link rel="icon" href="{rel}img/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="{rel}img/favicon.svg">
 <link rel="apple-touch-icon" href="{rel}img/apple-touch-icon.png">
-<meta name="theme-color" content="#123a2e">
+<meta name="theme-color" content="{theme}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="{rel}css/style.css">
+<link rel="stylesheet" href="{rel}{css_file}">
 </head>
 <body>"""
 
@@ -346,98 +346,205 @@ def steps_html(school=None):
 
 
 # ---------------- pages ----------------
-def build_index(schools, countries, by_country, posts=()):
-    n_cities = len({(s["country"], s["city"]) for s in schools})
+HOME_TEMPLATE = os.path.join(ROOT, "templates", "home.html")
+TUITION_FILE = os.path.join(ROOT, "data", "tuition.json")
+
+
+def load_tuition():
+    return _json.load(open(TUITION_FILE, encoding="utf-8"))
+
+
+def tuition_price(t, freq, minutes, months):
+    """기본 수업료(원). 할인은 plans[].discount, 원 단위 반올림."""
+    plan = next(p for p in t["plans"] if p["months"] == months)
+    base = freq * minutes * t["rate_per_minute"] * t["weeks_per_month"] * months
+    return base, round(base * (1 - plan["discount"]))
+
+
+def _won(n):
+    return f"{n:,}"
+
+
+def tuition_plans_html(t):
+    f, d = t["default"]["frequency"], t["default"]["duration"]
+    out = []
+    for p in t["plans"]:
+        m = p["months"]
+        base, price = tuition_price(t, f, d, m)
+        rec = (m == t["recommended_months"])
+        label = f"{m}-MONTH PLAN" + (" · RECOMMENDED" if rec else "")
+        saving = (f"{round(p['discount']*100)}% 할인 · {_won(base-price)}원 절약" if p["discount"] else "기본 수업료")
+        out.append(
+            f'<article class="plan{" feature" if rec else ""}" data-months="{m}"><small>{label}</small><h3>{m}개월 과정</h3>'
+            f'<p class="plan-meta">{m*t["weeks_per_month"]}주 · 총 <span data-sessions>{f*t["weeks_per_month"]*m}</span>회</p>'
+            f'<p class="plan-original" data-original>{(_won(base)+"원") if p["discount"] else ""}</p>'
+            f'<p class="plan-price"><b data-price>{_won(price)}</b><span>원</span></p><p class="plan-save" data-saving>{saving}</p><hr>'
+            f'<a class="btn{"" if rec else " out"}" href="#contact" data-plan-select="{m}">이 과정 상담하기 ↗</a></article>')
+    return "".join(out)
+
+
+def tuition_table_html(t):
+    heads = "".join(f"<th>{p['months']}개월</th>" for p in t["plans"])
+    rows = ""
+    for f in t["frequencies"]:
+        for d in t["durations"]:
+            cells = "".join(f"<td>{_won(tuition_price(t, f, d, p['months'])[1])}원</td>" for p in t["plans"])
+            rows += f"<tr><td>주 {f}회 {d}분</td>{cells}</tr>"
+    pct = max(round(p["discount"] * 100) for p in t["plans"])
+    return (f'<details class="tuition-table"><summary>수업 구성별 기본 수업료 전체표 보기</summary><table>'
+            f'<caption>4주 기준 기본 수업 구성의 수업료입니다. 3개월·6개월은 {pct}% 할인이 적용된 금액입니다. 그 밖의 횟수·시간 구성은 상담으로 안내합니다.</caption>'
+            f'<thead><tr><th scope="col">수업 구성</th>{heads}</tr></thead><tbody>{rows}</tbody></table></details>')
+
+
+def home_region_groups(countries, by_country):
+    import home_content
+    avail = {c: cs for c, cs in countries}
+    used, groups = set(), []
+    for en, ko, members in home_content.REGION_GROUPS:
+        groups.append((en, ko, [c for c in members if c in avail]))
+        used.update(members)
+    rest = [c for c, _ in countries if c not in used]
+    if rest:
+        groups.append(("OTHER REGIONS", "기타 지역", rest))
+    html_out = ""
+    n = 0
+    for en, ko, members in groups:
+        if not members:
+            continue
+        n += 1
+        total = sum(len(by_country[c]) for c in members)
+        links = "".join(f'<a href="region/{avail[c]}.html"><span>{c}</span><small>{len(by_country[c])}개교 <span aria-hidden="true">↗</span></small></a>' for c in members)
+        html_out += (f'<details class="region-group"{" open" if n == 1 else ""}><summary><span class="region-num">{n:02d}</span>'
+                     f'<span class="region-title"><small>{esc(en)}</small><strong>{esc(ko)}</strong></span>'
+                     f'<span class="region-count">{len(members)}개 지역 · {total}개교</span><span aria-hidden="true" class="region-toggle"></span></summary>'
+                     f'<div class="region-links">{links}</div></details>')
+    return html_out
+
+
+def home_featured(schools):
+    import home_content
+    by_slug = {s["slug"]: s for s in schools}
+    out = ""
+    for slug, label in home_content.FEATURED_SCHOOLS:
+        s = by_slug.get(slug)
+        if s:
+            out += (f'<a class="school" href="school/{slug}.html"><small>{esc(label)}</small>'
+                    f'<strong>{esc(s["name"])}</strong><span>{esc(s["name_en"])} →</span></a>')
+    return out
+
+
+def home_columns(posts):
+    out = ""
+    for p in posts[:6]:
+        tag = p["date"] + ((" · " + p["school"]["name"]) if p["school"] else "")
+        out += (f'<a class="tile" href="column/{p["slug"]}.html"><span class="num">{esc(tag)}</span>'
+                f'<h3>{esc(p["title"])}</h3><span class="arrow">칼럼 읽기 →</span></a>')
+    return out
+
+
+def home_link_index(schools, by_country):
+    """홈에서 기존 내부 링크(과정 안내·국내 지역·과목 허브·공식 출처 학교)를 계속 노출한다."""
     kr = by_country.get("대한민국", [])
     kr_cities = []
     for s in kr:
         if s["city"] not in kr_cities:
             kr_cities.append(s["city"])
-    kr_items = "".join(f'<a href="region/korea.html#{ascii_slug(str(i))}">{c}<span>학교 {sum(1 for s in kr if s["city"]==c)}곳</span></a>' for i, c in enumerate(kr_cities))
-    ov_items = "".join(f'<a href="region/{cs}.html">{c}<span>학교 {len(by_country[c])}곳</span></a>' for c, cs in countries if c != "대한민국")
+    kr_items = "".join(f'<a href="region/korea.html#{ascii_slug(str(i))}">{esc(c)} {sum(1 for s in kr if s["city"]==c)}곳</a>' for i, c in enumerate(kr_cities))
+    course = "".join(f'<a href="school/{slug}.html">{esc(g["title"])}</a>' for slug, g in GUIDES.items())
     featured = [s for s in schools if s["verified"] and s["curricula"]][:6]
-    course_links = "".join(
-        f'<a href="school/{slug}.html">{esc(guide["title"])}</a>'
-        for slug, guide in GUIDES.items()
-    )
-    feat_cards = "".join(school_card(s, "") for s in featured)
-    subj_cards = "".join(f'<a class="card subj" href="#contact"><i>{esc(x["icon"])}</i><div><h3 style="margin:0;font-size:16px">{x["name"]}</h3><p style="font-size:13px">{x["desc"]}</p></div></a>' for x in SUBJECTS)
-    curr_cards = "".join(f'<div class="card"><h3>{c["name"]}</h3><p>{c["full"]}</p></div>' for c in CURRICULA.values())
+    feat = "".join(f'<a href="school/{s["slug"]}.html">{esc(s["name"])}</a>' for s in featured)
+    return ('<div class="link-index">'
+            f'<h3>국내 지역별 학교</h3><div class="chips">{kr_items}</div>'
+            f'<h3>학교별 수학·과학 수업 안내</h3><div class="chips">{course}</div>'
+            f'<h3>공식 출처를 함께 적은 학교</h3><div class="chips">{feat}</div>'
+            f'<h3>과목·지역별 안내</h3><div class="chips">{hub_links()}<a href="regions.html">국가·도시별 보기</a></div></div>')
+
+
+def home_form():
+    subj = "".join(f"<option>{x['name']}</option>" for x in SUBJECTS) + "<option>기타 (남기실 말씀에 적어 주세요)</option>"
+    curr = "".join(f"<option>{c['name']}</option>" for c in CURRICULA.values()) + "<option>모름 / 상담 때 확인</option>"
+    return f"""<form class="form" id="consult-form" action="https://formsubmit.co/{LEAD_EMAIL}" method="POST">
+<input type="hidden" name="_subject" value="[{BRAND}] 상담 신청 (홈페이지)">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="{DOMAIN}/index.html#contact">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<input type="hidden" name="희망과정" id="plan-pick" value="">
+<div class="form-heading full"><small>COMPLIMENTARY TRIAL</small><h3>무료 테스트 수업 신청</h3><p>20분 · 1:1 온라인</p></div>
+<label>학부모 / 학생 이름<input name="이름" placeholder="이름" required></label>
+<label>연락처<input name="연락처" placeholder="전화번호 또는 카카오톡 ID" required></label>
+<label>학교<input name="학교" placeholder="재학 중인 학교 (입학 준비 중이면 희망 학교)" required></label>
+<label>학년<input name="학년" placeholder="예: Grade 8 / MYP 3" required></label>
+<label>과목<select name="과목" required><option value="" disabled selected>희망 과목 선택</option>{subj}</select></label>
+<details class="extra-fields full"><summary>교육과정·시간대·학습 고민 추가 (선택)</summary><div class="extra-grid">
+<label>교육과정<select name="교육과정"><option value="">선택</option>{curr}</select></label>
+<label>희망 수업 언어<select name="수업언어"><option>상담 후 결정</option><option>영어·한국어 혼합</option><option>영어 중심</option><option>100% 영어</option></select></label>
+<label>거주 지역 (국내 시·구 / 해외 도시)<input name="거주지" placeholder="예: 인천 송도 / 싱가포르"></label>
+<label>희망 수업 시간대<input name="시간대" placeholder="예: 평일 저녁 8시 이후 (현지 시간)"></label>
+<label class="full">남기실 말씀<textarea name="메모" rows="3" placeholder="현재 코스(학교 시간표의 과목명), 목표, 고민 등"></textarea></label>
+</div></details>
+<button class="btn dark full" type="submit">20분 무료 테스트 신청하기</button>
+<span class="notice full">남겨주신 정보는 상담 연락 외의 목적으로 쓰지 않습니다.</span>
+</form>"""
+
+
+HOME_CHANNEL_JS = """(function(){var w=window;if(w.ChannelIO){return;}var ch=function(){ch.c(arguments);};ch.q=[];ch.c=function(args){ch.q.push(args);};w.ChannelIO=ch;function l(){if(w.ChannelIOInitialized){return;}w.ChannelIOInitialized=true;var s=document.createElement("script");s.type="text/javascript";s.async=true;s.src="https://cdn.channel.io/plugin/ch-plugin-web.js";var x=document.getElementsByTagName("script")[0];if(x&&x.parentNode){x.parentNode.insertBefore(s,x);}else{document.head.appendChild(s);}}if(document.readyState==="complete"){l();}else{w.addEventListener("DOMContentLoaded",l);w.addEventListener("load",l);}})();
+ChannelIO('boot', { "pluginKey": "%s", "hideChannelButtonOnBoot": true });
+document.querySelectorAll('.ch-open').forEach(function(b){ b.addEventListener('click', function(){ ChannelIO('showMessenger'); }); });""" % CHANNEL_KEY
+
+
+def home_footer(countries):
+    region_links = "".join(f'<a href="region/{cs}.html">{c} 국제학교 과외</a>' for c, cs in countries[:12])
+    subj_links = "".join(f'<a href="index.html#subjects">국제학교 {x["name"]} 과외</a>' for x in SUBJECTS)
+    return f"""<footer class="footer"><div class="wrap"><a class="brand" href="index.html"><span class="brand-main">INTERTUTOR<span>.</span></span><small>{BRAND} | 국제학교 전문교육</small></a>
+<p>국제학교·외국인학교 학생을 위한 1:1 화상과외 상담 안내. 학교와의 제휴·협약은 없습니다.<br><span class="footer-contact">상담 전화 <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> · <a href="{KAKAO}" target="_blank" rel="noopener">카카오톡 오픈채팅</a></span></p>
+<p>© {datetime.date.today().year} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다.</p></div>
+<div class="wrap footer-links"><div><h4>국가별 안내</h4>{region_links}<a href="regions.html">전체 국가·도시 →</a></div>
+<div><h4>과목별 과외</h4>{subj_links}<a href="schools.html">전체 학교 목록 →</a></div>
+<div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="index.html#faq">자주 묻는 질문</a></div></div></footer>
+<div class="m-cta"><a class="btn out" href="#schools">학교 찾기</a><button type="button" class="btn out ch-open">실시간 상담</button><a class="btn dark" href="#contact">20분 무료 테스트 ↗</a></div>
+<button type="button" class="ch-cta ch-open" aria-label="실시간 상담하기"><span class="ch-ic">💬</span><span class="ch-txt">실시간 상담하기</span></button>
+<script>
+{HOME_CHANNEL_JS}
+</script>
+<script src="js/home.js" defer></script>
+<script src="js/vr.js" defer></script>
+</body></html>"""
+
+
+def build_index(schools, countries, by_country, posts=()):
+    """프리미엄 홈페이지. 디자인은 templates/home.html + css/home.css + js/home.js, 수치·목록은 아래에서 최신 데이터로 주입한다.
+    학교·칼럼을 추가하고 python build.py 만 다시 돌리면 디자인이 유지된 채 갱신된다."""
+    n_cities = len({(s["country"], s["city"]) for s in schools})
+    t = load_tuition()
+    tpl = open(HOME_TEMPLATE, encoding="utf-8").read()
+    repl = {
+        "{{N_SCHOOLS}}": f"{len(schools):,}",
+        "{{N_COUNTRIES}}": str(len(countries)),
+        "{{N_CITIES}}": str(n_cities),
+        "{{REGION_GROUPS}}": home_region_groups(countries, by_country),
+        "{{FEATURED}}": home_featured(schools),
+        "{{LINK_INDEX}}": home_link_index(schools, by_country),
+        "{{COLUMNS}}": home_columns(posts),
+        "{{PLANS}}": tuition_plans_html(t),
+        "{{TUITION_TABLE}}": tuition_table_html(t),
+        "{{TUITION_JSON}}": _json.dumps({k: t[k] for k in ("rate_per_minute", "weeks_per_month", "plans")}, ensure_ascii=False, separators=(",", ":")),
+        "{{FORM}}": home_form(),
+        "{{CONTACT_ACTIONS}}": (f'<div class="contact-actions"><a class="btn" href="{KAKAO}" target="_blank" rel="noopener">카카오톡 상담 ↗</a>'
+                                f'<a class="btn out" href="tel:{PHONE_TEL}">전화 상담 {PHONE_DISPLAY}</a>'
+                                '<button type="button" class="btn out ch-open">실시간 상담 ↗</button></div>'),
+        "{{FOOTER}}": home_footer(countries),
+    }
+    main = tpl
+    for k, v in repl.items():
+        main = main.replace(k, v)
+    left = re.findall(r"\{\{[A-Z_]+\}\}", main)
+    if left:
+        raise SystemExit(f"홈 템플릿 치환 누락: {left}")
     body = head(f"{BRAND} | 국제학교 학교별 1:1 화상과외 (IB·AP·IGCSE·A-Level)",
-                f"국내·해외 국제학교 {len(schools)}곳 학교별 1:1 화상과외 상담. 학교 이름으로 찾고 IB·AP·IGCSE·A-Level 교육과정과 과목으로 고르는 수학·영어·과학 과외, 상담 신청은 무료입니다.", "", "")
-    body += header("")
-    body += f"""
-<section class="hero"><div class="wrap">
-  <div>
-    <div class="tag">국제학교 · 외국인학교 학교별 1:1 화상과외</div>
-    <h1>우리 아이 학교의 교육과정에<br>맞춘 1:1 화상과외</h1>
-    <p>같은 수학이어도 IB·AP·IGCSE는 평가 방식이 다릅니다. 학교를 먼저 고르면 그 학교의 교육과정 기준으로 과목과 수업 방향을 안내합니다. 국내·해외 어디서든 화상으로 진행합니다.</p>
-    <div class="cta">
-      <a class="btn btn-p" href="schools.html">우리 학교 찾기 →</a>
-      <a class="btn btn-o" href="#contact">무료 상담 신청</a>
-    </div>
-  </div>
-  <div>
-    <div class="pill">IB DP</div><div class="pill">IGCSE</div><div class="pill">AP</div><div class="pill">A-Level</div>
-    <div class="stats" style="margin-top:14px">
-      <div class="stat"><b>{len(schools):,}</b><span>안내 학교</span></div>
-      <div class="stat"><b>{len(countries)}</b><span>국가</span></div>
-      <div class="stat"><b>{n_cities}</b><span>도시</span></div>
-      <div class="stat"><b>1:1</b><span>화상 수업</span></div>
-    </div>
-  </div>
-</div></section>
-
-<div class="wrap"><div class="finder">
-  <form action="schools.html" method="get" onsubmit="location.href='schools.html#q='+encodeURIComponent(this.q.value);return false;">
-    <input name="q" placeholder="학교 이름으로 찾기 (예: 채드윅, Dulwich, 싱가포르)" required style="grid-column:span 3">
-    <button class="btn btn-d" type="submit">학교 찾기</button>
-  </form>
-</div></div>
-
-<section id="schools"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">학교별 과외</span><h2>국내 국제학교·외국인학교·국제고</h2><p>지역을 누르면 학교 목록이 나옵니다. 목록에 없는 학교도 상담 접수는 가능합니다.</p></div>
-  <div class="region-list">{kr_items}</div>
-  <div class="sec-head" style="margin-top:36px"><h2 style="font-size:22px">해외 국제학교</h2><p>한인 가정이 많은 도시의 국제학교를 국가별로 정리했습니다.</p></div>
-  <div class="region-list">{ov_items}</div>
-  <h3>학교별 수학·과학 수업 안내</h3><div class="region-list">{course_links}</div>
-  <p style="margin-top:16px"><a class="btn btn-d" href="schools.html">전체 학교 {len(schools):,}곳 보기</a> <a class="btn btn-o" style="border-color:var(--navy);color:var(--navy)" href="regions.html">국가·도시별 보기</a></p>
-</div></section>
-
-<section style="background:#fff"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">공식 출처 확인 학교</span><h2>공식 출처를 함께 적은 학교</h2><p>학교 공식 홈페이지에서 확인한 내용(교육과정·입학 전형 등)을 출처와 확인일과 함께 적은 페이지입니다. 차례로 늘려 갑니다.</p></div>
-  <div class="grid g3">{feat_cards}</div>
-</div></section>
-
-<section id="subjects"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">과목 · 교육과정</span><h2>과목은 넷, 기준은 교육과정</h2><p>학교 페이지에서 과목을 누르면 그 학교 교육과정 기준 수업 포인트가 나옵니다.</p></div>
-  <div class="grid g4">{subj_cards}</div>
-  <div class="region-list" style="margin-top:16px">{hub_links()}</div>
-  <div class="grid g4" style="margin-top:16px">{curr_cards}</div>
-</div></section>
-
-<section id="how" style="background:#fff"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">진행 절차</span><h2>수업은 이렇게 시작됩니다</h2></div>
-  {steps_html()}
-</div></section>
-
-<section id="column"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">칼럼</span><h2>최근 칼럼</h2><p>학교별 교육과정·과목 공부법을 학교 공식 출처와 함께 정리합니다. 매일 새 글이 올라옵니다.</p></div>
-  <div class="grid g3">{"".join(post_card(p, "") for p in posts[:6])}</div>
-  <p style="margin-top:14px"><a class="btn btn-d" href="column.html">칼럼 전체 보기</a></p>
-</div></section>
-
-<section id="faq" style="background:#fff"><div class="wrap faq">
-  <div class="sec-head"><span class="eyebrow">FAQ</span><h2>자주 묻는 질문</h2></div>
-  <details open><summary>상담 신청에 비용이 드나요?</summary><p>상담 신청은 무료입니다. 수업료는 학년·과목·교육과정·주당 횟수에 따라 다르므로 상담 때 안내합니다.</p></details>
-  <details><summary>목록에 우리 학교가 없는데 신청할 수 있나요?</summary><p>네. 상담 접수는 국내·해외 어느 학교든 가능합니다. 폼에 학교 이름과 교육과정을 적어 주세요.</p></details>
-  <details><summary>해외에 살고 있어도 되나요?</summary><p>네. 화상 수업이라 지역 제한이 없습니다. 거주 도시와 가능한 시간대(현지 시간)를 적어 주시면 시차를 맞춰 안내합니다.</p></details>
-  <details><summary>"교육과정 확인 전"은 무슨 뜻인가요?</summary><p>학교 공식 홈페이지에서 아직 교육과정을 확인하지 않아 단정하지 않은 상태입니다. 상담 때 학생이 실제 듣는 코스를 기준으로 안내합니다.</p></details>
-  <details><summary>입학시험 기출문제가 있나요?</summary><p>학교 내부 시험지나 기출은 보유하지 않으며, 학교와 제휴도 없습니다. 각 학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향을 상담합니다.</p></details>
-</div></section>
-"""
-    body += contact_form("")
-    body += footer("", countries)
+                f"국내·해외 국제학교 {len(schools)}곳 학교별 1:1 화상과외 상담. 학교 이름으로 찾고 IB·AP·IGCSE·A-Level 교육과정과 과목으로 고르는 수학·영어·과학 과외, 상담 신청은 무료입니다.",
+                "", "", css_file="css/home.css", theme="#111f29")
+    body = body.replace("<body>", '<body class="home">', 1) + "\n" + main
     # Describe only the brand and service actually shown on the homepage.
     home_url = DOMAIN + "/"
     organization_id = home_url + "#organization"
