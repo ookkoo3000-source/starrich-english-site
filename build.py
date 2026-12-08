@@ -786,8 +786,10 @@ def school_answer_html(s, has_curr, curr_names, generic, rel):
         curr_dd = f"{esc(curr_names)} · 학생의 실제 코스는 학교 자료로 확인"
     else:
         curr_dd = "학교 공식 안내로 아직 확인하지 않았습니다 · 상담 때 학생이 듣는 코스 기준으로 정리"
-    src_note = "이 학교 정보의 공식 출처와 확인일은 아래 과목 안내 끝에 있습니다." if s["sources"] else ""
-    src_note += (" " if src_note else "") + f'<a href="{rel}about.html">{BRAND} 소개와 학교 정보 작성·검수 기준</a>'
+    src_note = ('공식 출처·확인일·최종 업데이트일은 아래 <a href="#evidence">이 페이지의 근거</a>에 있습니다.'
+                if (s["sources"] or GUIDES.get(s["slug"])) else
+                '학교 공식 출처 확인 여부와 최종 업데이트일은 아래 <a href="#evidence">이 페이지의 근거</a>에 있습니다.')
+    src_note += f' <a href="{rel}about.html">{BRAND} 소개와 학교 정보 작성·검수 기준</a>'
     return f"""
 <section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
   <b class="answer-title">{s['name']} 과외 한눈에 보기</b>
@@ -807,6 +809,108 @@ def _plain(fragment):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
 
 
+# ---------------- 페이지별 최종 업데이트일 (GEO 1(e)) ----------------
+# data/page_updates.json: {경로: [최종 업데이트일, 내용 해시]}. 빌드 때 페이지 내용(날짜 자리 제외)의
+# 해시가 바뀐 경우에만 날짜를 빌드 날짜로 바꾼다. 내용이 같으면 예전 날짜를 유지한다(재빌드만으로 날짜가 바뀌지 않음).
+PAGE_UPDATES_FILE = os.path.join(ROOT, "data", "page_updates.json")
+PAGE_UPDATED_TOKEN = "__PAGE_UPDATED__"
+_PAGE_UPDATES = {"old": None, "new": {}}
+
+
+def page_updated(path, body):
+    """body 안의 PAGE_UPDATED_TOKEN을 그 페이지의 최종 업데이트일로 바꿔 돌려준다."""
+    import hashlib
+    if _PAGE_UPDATES["old"] is None:
+        _PAGE_UPDATES["old"] = (_json.load(open(PAGE_UPDATES_FILE, encoding="utf-8"))
+                                if os.path.exists(PAGE_UPDATES_FILE) else {})
+    h = hashlib.sha256(body.encode("utf-8")).hexdigest()[:20]
+    prev = _PAGE_UPDATES["old"].get(path)
+    day = prev[0] if prev and prev[1] == h else TODAY
+    _PAGE_UPDATES["new"][path] = [day, h]
+    return body.replace(PAGE_UPDATED_TOKEN, day)
+
+
+def save_page_updates():
+    rows = sorted(_PAGE_UPDATES["new"].items())
+    text = "{\n" + ",\n".join(f'"{k}": ["{d}", "{h}"]' for k, (d, h) in rows) + "\n}\n"
+    with open(PAGE_UPDATES_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
+def school_evidence_sources(s, guide):
+    """학교 공식 출처 목록 [(url, 표시명, 확인일)] — verified(학교 공식 홈페이지 인용)와 학교별 과목 안내 출처를 합친다."""
+    out, idx = [], {}
+    key = lambda u: u.rstrip("/")
+    for v in s["sources"]:
+        u = v["source"]
+        if not u:
+            continue
+        if key(u) in idx:   # 같은 주소를 여러 번 확인했으면 가장 최근 확인일만
+            i = idx[key(u)]
+            out[i] = (out[i][0], out[i][1], max(out[i][2], v["checked"]))
+            continue
+        idx[key(u)] = len(out)
+        short = re.sub(r"^https?://(www\.)?", "", u).rstrip("/")
+        short = short if len(short) <= 48 else short[:47] + "…"
+        host = re.sub(r"^https?://", "", u).split("/")[0]
+        kind = "정부 공식 자료" if host.endswith(".go.kr") or ".gov." in host + "." else "학교 공식 자료"
+        out.append((u, kind + " · " + short, v["checked"]))
+    if guide:
+        for gs in guide.get("sources") or [{"url": guide["source"], "label": guide["label"]}]:
+            if not gs["url"]:
+                continue
+            m = re.search(r"(\d{4}-\d{2}-\d{2})\s*확인", gs["label"])
+            if key(gs["url"]) in idx:   # 이미 있는 주소면 더 최근 확인일만 반영
+                i = idx[key(gs["url"])]
+                if m:
+                    out[i] = (out[i][0], out[i][1], max(out[i][2], m.group(1)))
+                continue
+            idx[key(gs["url"])] = len(out)
+            label = re.sub(r"\s*\(\s*\d{4}-\d{2}-\d{2}\s*확인\s*\)", "", gs["label"])   # "(날짜 확인)"
+            label = re.sub(r"\s*,\s*\d{4}-\d{2}-\d{2}\s*확인", "", label)                  # "(…, 날짜 확인)"
+            label = re.sub(r"\d{4}-\d{2}-\d{2}\s*확인\s*,\s*", "", label).strip()          # "(날짜 확인, …)"
+            out.append((gs["url"], label, m.group(1) if m else ""))
+    return out
+
+
+def school_evidence_html(s, guide, has_curr, curr_names, rel):
+    """학교 페이지 '이 페이지의 근거' 블록: 공식 출처·확인일, 공식 확인 범위와 일반 설명 구분, 수업료 근거, 최종 업데이트일, 정정 요청."""
+    srcs = school_evidence_sources(s, guide)
+    if srcs:
+        items = "".join(
+            f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(lb)}</a>' + (f" · 확인일 {d}" if d else " · 확인일 기록 없음") + "</li>"
+            for u, lb, d in srcs)
+        official = f'<ul class="evidence-src">{items}</ul>'
+        where = (["‘학교 과목과 상담 준비’"] if guide else []) + (["‘학교 정보 출처’ 상자"] if s["sources"] else [])
+        scope = (f"위 출처에서 확인한 학교 정보는 {'와 '.join(where)}에 적었고, 출처에 없는 진도·평가 방식은 추측하지 않았습니다. "
+                 "등록 형태 안내 등 다른 학교 정보는 해당 문장에 적힌 확인일·기준을 따릅니다. 학교 자료는 바뀔 수 있으니 최종 판단 전에는 학교 공식 안내를 다시 확인해 주세요.")
+    else:
+        official = "아직 이 페이지에 연결한 학교·정부 공식 출처가 없습니다."
+        if has_curr:
+            scope = (f"학교명·소재지는 공개 정보 기준입니다. 교육과정 표기({esc(curr_names)})는 공개 자료로 정리한 것이며 "
+                     "학교 공식 출처 링크는 아직 붙이지 않았습니다. 학생의 실제 코스는 학교 자료로 확인합니다.")
+        else:
+            scope = ("학교명·소재지는 공개 정보 기준입니다. 교육과정·개설 과목·입학 전형은 학교 공식 안내로 아직 확인하지 않아 "
+                     "단정하지 않으며, 상담 때 학생이 실제 듣는 코스를 기준으로 정리합니다.")
+    general = ("과목 탭의 학습 포인트는 특정 교육과정이 아닌 일반 학습·상담 안내이며, 이 학교 자료가 아닙니다." if _generic_curr(s) else
+               f"과목 탭의 학습 포인트는 {esc(curr_names)} 교육과정 일반 설명입니다. 이 학교의 실제 개설 과목·진도·평가 방식과 다를 수 있습니다."
+               if has_curr else
+               "과목 탭의 학습 포인트는 IB DP·IGCSE·AP·A-Level 교육과정 일반 설명이며, 이 학교 자료가 아닙니다.")
+    return f"""
+<section id="evidence"><div class="wrap"><div class="evidence-box">
+  <h2>이 페이지의 근거</h2>
+  <dl class="evidence-list">
+    <div><dt>공식 출처</dt><dd>{official}</dd></div>
+    <div><dt>공식 확인 범위</dt><dd>{scope}</dd></div>
+    <div><dt>일반 설명</dt><dd>{general}</dd></div>
+    <div><dt>수업료·테스트</dt><dd>{BRAND} 공개 수업료표(<a href="{rel}index.html#tuition">홈 수업료</a>)와 약 20분 무료 테스트 운영 기준입니다. 학교와의 제휴는 없습니다.</dd></div>
+    <div><dt>최종 업데이트</dt><dd><time datetime="{PAGE_UPDATED_TOKEN}">{PAGE_UPDATED_TOKEN}</time> · 이 페이지 내용이 마지막으로 바뀐 날</dd></div>
+    <div><dt>정정 요청</dt><dd>학교 정보가 다르거나 바뀌었다면 페이지 주소와 학교 공식 페이지 링크를 <a href="#contact">상담 신청서</a>의 ‘남기실 말씀’이나 카카오톡으로 보내 주세요. <a href="{rel}about.html#editorial">작성·검수 기준</a></dd></div>
+  </dl>
+</div></div></section>
+"""
+
+
 def add_school_graph(body, s, title, has_curr, curr_names):
     """학교 페이지 JSON-LD: 화면 FAQ와 같은 FAQPage + Service/AggregateOffer(tuition.json) + 홈 Organization @id."""
     url = f"{DOMAIN}/school/{s['slug']}.html"
@@ -816,9 +920,12 @@ def add_school_graph(body, s, title, has_curr, curr_names):
     faq_sec = re.search(r'<section id="faq".*?</section>', body, re.S)
     qa = re.findall(r"<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>", faq_sec.group(0), re.S) if faq_sec else []
     months = "·".join(f"{m}개월" for m in tf["disc_months"])
+    based = [u for u, _, _ in school_evidence_sources(s, GUIDES.get(s["slug"]))]
     graph = [
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "inLanguage": "ko",
          "isPartOf": {"@id": home + "#website"}, "publisher": {"@id": org},
+         "dateModified": PAGE_UPDATED_TOKEN,
+         **({"isBasedOn": based} if based else {}),
          "about": {"@id": url + "#service"},
          "mentions": {"@type": "School", "name": s["name_en"], "alternateName": s["name"],
                       "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressCountry": s["country"]}}},
@@ -976,7 +1083,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <details><summary>수업료는 얼마인가요?</summary><p>{tf['weeks']}주 기준 수업료는 {tf['faq_combo']}이며 {tf['months_txt']} 등록 시 {tf['pct']}% 할인됩니다. 그 밖의 수업 구성은 상담 때 안내하며, 상담 신청과 약 20분 무료 테스트는 무료입니다.</p></details>
   <details><summary>입학 준비도 도와주나요?</summary><p>학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향을 상담합니다. 내부 기출이나 학교와의 제휴는 없으며 합격을 보장하지 않습니다.</p></details>
 </div></section>
-
+{school_evidence_html(s, guide, has_curr, curr_names, rel)}
 {school_posts_html(s, posts, rel)}
 <section><div class="wrap">
   <div class="sec-head"><span class="eyebrow">{s['city']}</span><h2>{s['city']} 다른 국제학교</h2><p><a href="{rel}city/{city_slug_}.html">{s['city']} 전체 보기 →</a> · <a href="{rel}region/{cslug}.html">{s['country']} 전체 보기 →</a></p></div>
@@ -991,6 +1098,7 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     trail.append((s["name"], f"school/{s['slug']}.html"))
     body = add_breadcrumb(body, trail)
     body = add_school_graph(body, s, title, has_curr, curr_names)
+    body = page_updated(f"school/{s['slug']}.html", body)
     write(f"school/{s['slug']}.html", body)
 
 
@@ -1412,6 +1520,7 @@ def main():
         build_city(c, city, slug, [s for s in by_country[c] if s["city"] == city], countries, by_country[c][0]["cslug"])
     for s in schools:
         build_school(s, schools, countries, city_pages, posts)
+    save_page_updates()
     build_column_index(posts, countries)
     for p in posts:
         build_post(p, posts, countries, city_pages)

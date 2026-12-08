@@ -318,6 +318,7 @@ def build():
 # 확장 루틴 회차 기록: (날짜, 회차, 내용, 변경 범위)
 ROUTINE_LOG = [
     ("2026-12-08", "16:30", "학교 페이지 557곳 상단 답변형 요약(학교명·1:1 화상과외·지원 과목·교육과정·data/tuition.json 기본 수업료·20분 무료 테스트·상담 링크), FAQ 수업료 답변을 tuition.json 값으로 표시, JSON-LD @graph(WebPage·Service+AggregateOffer·화면 FAQ와 같은 FAQPage·홈 Organization @id) 추가", "build.py, css/style.css, school/ 557. title·description·canonical·상담폼·sitemap·홈 불변"),
+    ("2026-12-08", "21:30", "학교 페이지 557곳에 '이 페이지의 근거' 블록(공식 출처·확인일, 공식 확인 범위와 교육과정 일반 설명 구분, 수업료 근거, 최종 업데이트일, 정정 요청) 추가. 최종 업데이트일은 data/page_updates.json(페이지 내용 해시가 바뀔 때만 날짜 갱신)으로 관리, JSON-LD WebPage에 dateModified·isBasedOn(공식 출처 URL) 추가. 공식 출처 연결 120곳, 미연결 437곳은 미확인으로 표시", "build.py, css/style.css, data/page_updates.json(신규), school/ 557. title·description·canonical·상담폼·sitemap·홈 불변"),
 ]
 
 

@@ -149,6 +149,16 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;font-siz
 .answer-list a{color:var(--mint2);text-decoration:underline}
 .answer-box .answer-cta{margin:0}
 @media(max-width:700px){.answer-list{grid-template-columns:1fr}}
+.evidence-box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.evidence-box h2{font-size:19px;color:var(--navy);margin:0 0 10px}
+.evidence-list{margin:0}
+.evidence-list div{display:flex;gap:12px;font-size:14.5px;border-top:1px solid var(--line);padding:9px 0}
+.evidence-list dt{flex:0 0 104px;font-weight:700;color:var(--mint2)}
+.evidence-list dd{margin:0;color:#334}
+.evidence-list a{color:var(--mint2);text-decoration:underline}
+.evidence-src{margin:0;padding-left:18px}
+.evidence-src li{margin:0 0 4px;overflow-wrap:anywhere}
+@media(max-width:700px){.evidence-list div{flex-direction:column;gap:2px}.evidence-list dt{flex:none}}
 /* about page */
 .about-list{margin:0;padding-left:20px}.about-list li{margin-bottom:8px;color:#334}
 .about-note{color:var(--mute);font-size:14.5px;margin:16px 0 0}
