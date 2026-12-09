@@ -277,7 +277,7 @@ def contact_form(rel, default_school="", ap_only=False, generic=False, example="
     <input type="hidden" name="_subject" value="[{BRAND}] 상담 신청{(' - ' + default_school) if default_school else ''}">
     <input type="hidden" name="_captcha" value="false">
     <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="{DOMAIN}/{rel}index.html#contact">
+    <input type="hidden" name="_next" value="{DOMAIN}/index.html#contact">
     <input type="text" name="_honey" style="display:none">
     <div class="row">
       <div><label class="req">학부모/학생 이름</label><input name="이름" required></div>
