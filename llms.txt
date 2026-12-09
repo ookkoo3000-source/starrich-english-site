@@ -91,6 +91,11 @@
 - [서울외국인학교 (SFS) 화학 과외](https://starrichenglish.co.kr/school/seoul-foreign-school-chemistry.html): 화학(MYP Science·IB DP Chemistry), IB MYP(Grade 9~10)·IB DP(Grade 11~12), 화학은 DP Chemistry SL/HL
 - [한국외국인학교 판교 (KIS Pangyo) AP 미적분 과외](https://starrichenglish.co.kr/school/korea-international-school-pangyo-ap-calculus.html): AP 미적분(AP Calculus AB·BC), AP 과정 (2026–27 핸드북·실러버스, 2027–28 과목 안내서 기준)
 - [덜위치 칼리지 서울 IGCSE 영어 과외](https://starrichenglish.co.kr/school/dulwich-college-seoul-igcse-english.html): IGCSE 영어(English Language A·Literature in English), 영국식 교육과정 → IGCSE(Year 10~11) → IB DP(Year 12~13)
+- [호치민 국제학교 (ISHCMC) IB 수학 과외](https://starrichenglish.co.kr/school/international-school-ho-chi-minh-city-ib-math.html): IB 수학(MYP Standard·Extended·Further, DP Math AA/AI), IB MYP(Grade 6~10)·IB DP(Grade 11~12), 2026–27 중등 교육과정 안내서 기준
+- [사이공 사우스 국제학교 (SSIS) IB 수학 과외](https://starrichenglish.co.kr/school/saigon-south-international-school-ib-math.html): IB 수학(Math AA·AI SL/HL)과 Algebra·Precalculus 경로, 미국식 교육과정(Grade 9~12) + AP + IB 과목·IB 디플로마(Grade 11~12), 2026–27 Program of Studies 기준
+- [UNIS 하노이 (유엔 국제학교) IB 수학 과외](https://starrichenglish.co.kr/school/united-nations-international-school-of-hanoi-ib-math.html): IB 수학(MYP Mathematics Standard·Extended, DP Math AA/AI), IB MYP(Grade 6~10)·IB DP(Grade 11~12)
+- [상하이 아메리칸 스쿨 (SAS) AP 수학 과외](https://starrichenglish.co.kr/school/shanghai-american-school-ap-math.html): AP 수학(AP Pre-Calculus·Calculus AB/BC·Statistics), 미국식 교육과정 + AP·IB (푸시 캠퍼스 2026–27 과목 안내서 기준)
+- [브리티시 국제학교 하노이 (BIS 하노이) IGCSE 수학 과외](https://starrichenglish.co.kr/school/british-international-school-hanoi-igcse-math.html): IGCSE 수학(Cambridge 0580·Additional Mathematics 0606)과 IB 수학 연결, 영국 National Curriculum(KS3 Year 7~9) → IGCSE(Year 10~11) → IB DP·BIS Diploma(Year 12~13)
 
 ## 연락 방법
 
