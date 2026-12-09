@@ -1349,6 +1349,38 @@ def build_column_index(posts, countries):
     write("column.html", body)
 
 
+# ---------------- 칼럼 '다른 칼럼' 카드 고정 (2026-12-09) ----------------
+# data/column_related.json: {칼럼 slug: [관련 칼럼 slug, ...]}. 칼럼이 처음 빌드될 때 정한 '다른 칼럼' 목록을
+# 고정한다. 예전에는 빌드마다 '같은 국가 최신 3편'을 다시 계산해서, 새 칼럼 1편을 추가하면 같은 국가 기존 칼럼
+# 전체(2026-12-09 기준 31편)의 HTML이 새 글 카드로 바뀌었다. 이제 목록에 있는 칼럼은 저장된 목록을 쓰고,
+# 목록에 없는 칼럼(새 칼럼)만 같은 규칙으로 계산해 추가한다. 기존 칼럼의 카드를 바꾸려면 이 파일을 직접 고친다.
+COLUMN_RELATED_FILE = os.path.join(ROOT, "data", "column_related.json")
+_COLUMN_RELATED = {"old": None, "new": {}}
+
+
+def column_related(p, posts):
+    """p의 '다른 칼럼' 목록. 저장된 목록이 있으면 그대로(삭제된 글만 빠짐), 없으면 같은 국가 최신 3편(없으면 전체 최신 3편)."""
+    if _COLUMN_RELATED["old"] is None:
+        _COLUMN_RELATED["old"] = (_json.load(open(COLUMN_RELATED_FILE, encoding="utf-8"))
+                                  if os.path.exists(COLUMN_RELATED_FILE) else {})
+    by_slug = {q["slug"]: q for q in posts}
+    saved = [by_slug[x] for x in _COLUMN_RELATED["old"].get(p["slug"], []) if x in by_slug and x != p["slug"]]
+    if saved:
+        related = saved
+    else:
+        s = p["school"]
+        related = [q for q in posts if q["slug"] != p["slug"] and (s and q["school"] and q["school"]["country"] == s["country"])][:3] or [q for q in posts if q["slug"] != p["slug"]][:3]
+    _COLUMN_RELATED["new"][p["slug"]] = [q["slug"] for q in related]
+    return related
+
+
+def save_column_related():
+    rows = sorted(_COLUMN_RELATED["new"].items())
+    text = "{\n" + ",\n".join(_json.dumps(k) + ": " + _json.dumps(v) for k, v in rows) + "\n}\n"
+    with open(COLUMN_RELATED_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
 def build_post(p, posts, countries, city_pages):
     rel = "../"
     s = p["school"]
@@ -1360,7 +1392,7 @@ def build_post(p, posts, countries, city_pages):
     if s:
         school_box = f"""<div class="card" style="margin:26px 0"><span class="badge curr">{curr_text(s)}</span><span class="badge region">{s['city']}</span>
   <h3 style="margin-top:10px">{s['name']} 과외 안내 페이지</h3><p>{s['name_en']} · 과목별 1:1 화상과외 포인트와 출처 보기 → <a href="{rel}school/{s['slug']}.html" style="color:var(--mint2);text-decoration:underline">{s['name']} 과외</a></p></div>"""
-    related = [q for q in posts if q["slug"] != p["slug"] and (s and q["school"] and q["school"]["country"] == s["country"])][:3] or [q for q in posts if q["slug"] != p["slug"]][:3]
+    related = column_related(p, posts)
     rel_cards = "".join(post_card(q, rel) for q in related)
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["summary"], "datePublished": p["date"], "dateModified": p["date"],
           "author": {"@type": "Organization", "name": BRAND}, "publisher": {"@type": "Organization", "name": BRAND}, "mainEntityOfPage": f"{DOMAIN}/column/{p['slug']}.html"}
@@ -1717,6 +1749,7 @@ def main():
     build_column_index(posts, countries)
     for p in posts:
         build_post(p, posts, countries, city_pages)
+    save_column_related()
     build_subject_hubs(schools, countries)
     build_about(schools, countries)
     build_llms(schools, countries, by_country, posts)
