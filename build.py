@@ -1698,8 +1698,13 @@ def build_sitemap(schools, countries, city_pages, posts):
     urls += [f"{DOMAIN}/column.html"] + [f"{DOMAIN}/column/{p['slug']}.html" for p in posts]
     urls += [f"{DOMAIN}/subject/{h['slug']}.html" for h in HUBS]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    # lastmod is optional; omit until reliable per-page significant-change dates exist.
-    xml += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n"
+    # lastmod: data/page_updates.json의 페이지별 최종 업데이트일(내용 해시가 바뀐 날)만 쓴다.
+    # 기록이 없는 URL(홈·지역·도시·칼럼·허브 등)은 신뢰할 날짜가 없으므로 생략한다.
+    upd = _PAGE_UPDATES["new"]
+    def _row(u):
+        d = upd.get(u[len(DOMAIN) + 1:])
+        return f"  <url><loc>{u}</loc><lastmod>{d[0]}</lastmod></url>\n" if d else f"  <url><loc>{u}</loc></url>\n"
+    xml += "".join(_row(u) for u in urls) + "</urlset>\n"
     write("sitemap.xml", xml)
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
     return len(urls)
