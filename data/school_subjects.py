@@ -899,3 +899,331 @@ PAGES += [
         ],
     },
 ]
+
+PAGES += [
+    # ================================================================ 2026-12-10 08:30 해외 1순위 2차 (하노이·호치민)
+    # ---------------------------------------------------------------- AIS 사이공 수학 (호치민, IGCSE→IB)
+    {
+        "school": "australian-international-school-saigon", "key": "math", "hub": "math",
+        "subject": "수학", "subject_full": "수학(IGCSE Mathematics·Additional Mathematics·IB DP Math AA/AI)",
+        "title": "호주국제학교 사이공(AIS) 수학과외 · IGCSE·IB Math AA/AI(온라인 1:1)",
+        "desc": "호주국제학교 사이공(AIS) 수학과외 안내. Year 10~11 IGCSE Mathematics(0580) Core·Extended와 Additional Mathematics(0606), Year 12~13 IB DP Math AA·AI SL/HL로 이어지는 학교 안내서 기준 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Year 10~11 Cambridge IGCSE", "Mathematics 0580 · Additional 0606", "Year 12~13 IB DP Math AA·AI"],
+        "answer": ("호주국제학교 사이공(AIS)에서 IGCSE 수학을 공부하고 있다면, IB 수학으로 넘어가기 전에 무엇부터 준비해야 할까요? "
+                   "학교의 2024–25 IGCSE 안내서는 Mathematics(0580)의 Core·Extended와 Additional Mathematics(0606)를 구분하고, 같은 학년도 Senior 안내서는 Mathematics: Analysis and Approaches(AA)와 Applications and Interpretation(AI)를 각각 SL·HL로 안내합니다. "
+                   "다만 HL에 필요한 IGCSE 성적은 안내서와 쪽마다 B 이상, A 이상, A/A*로 다르게 적혀 있어, 필요한 성적은 학생이 진학할 학년도의 학교 안내로 확인해야 합니다. "
+                   "과외에서는 현재 시험지와 풀이를 보고 다음 과정 전에 보완할 단원을 정합니다."),
+        "curr_line": "Cambridge IGCSE(Year 10~11) → IB DP(Year 12~13) · 세부 과목은 2024–25 안내서 기준",
+        "facts": [
+            ("학년별 수학 과정", "AIS 공식 IGCSE 안내에 따르면 Year 10~11은 Cambridge IGCSE, Year 12~13은 IB Diploma Programme입니다. IGCSE 수학은 Mathematics 또는 Additional Mathematics로 안내합니다.", 0),
+            ("Mathematics 0580 · Core/Extended", "2024–25 IGCSE 안내서 기준 Mathematics(0580)는 필수 과목이고, 이전 수학 성취도에 따라 Core 또는 Extended 반에 배정되며 최종시험 비중은 100%입니다.", 1),
+            ("Additional Mathematics 0606", "2024–25 IGCSE 안내서는 Additional Mathematics(0606)를 Extended 시험에서 최소 ‘high B’를 받은 학생을 위한 과목으로 소개하며, 최종시험 비중을 100%로 안내합니다.", 1),
+            ("IB DP AA·AI 과목과 평가", "2024–25 Senior 안내서 기준 Analysis and Approaches(AA)와 Applications and Interpretation(AI)는 각각 SL·HL로 실려 있고, 두 과목 모두 외부평가 80%·내부평가(IA) 20%입니다.", 2),
+            ("HL·SL 선택: Senior 안내서", "2024–25 Senior 안내서 p.7은 AA·AI HL 희망자에게 IGCSE Extended 또는 Additional Mathematics에서 B 이상을 권고하고 B 미만이면 SL을 권하지만, 같은 안내서의 과목 소개(pp.32~33)는 AA·AI HL 모두 IGCSE A/A*(취득 또는 예상)를 선수 수준으로 적고 있습니다.", 2),
+            ("HL 진입: IGCSE 안내서", "같은 학년도 IGCSE 안내서는 IB 수학 HL 진입에 대해 Extended 항목에는 A 이상, Additional Mathematics 항목에는 B 이상이라고 적고 있습니다. Senior 안내서 p.7의 ‘Extended B 이상’ 권고와는 차이가 있습니다.", 1),
+        ],
+        "courses": [
+            ("Year 10~11", "IGCSE Mathematics (0580) · Core / Extended", "필수 · 이전 수학 성취도에 따라 배정(2024–25)"),
+            ("Year 10~11", "IGCSE Additional Mathematics (0606)", "Extended 시험 최소 ‘high B’ 학생 대상(2024–25)"),
+            ("Year 12~13", "Mathematics: Analysis and Approaches (AA) · SL/HL", "HL 기준은 진학 학년도 학교 안내로 확인"),
+            ("Year 12~13", "Mathematics: Applications and Interpretation (AI) · SL/HL", "HL 기준은 진학 학년도 학교 안내로 확인"),
+        ],
+        "general": [
+            ("IGCSE Core와 Extended", "Core와 Extended는 같은 수학 과목의 두 범위이고 Extended는 Core 내용을 포함합니다. 기본 개념의 빈틈을 먼저 메운 뒤 여러 단원이 이어지는 문제로 넘어가는 순서가 효율적입니다."),
+            ("IGCSE Additional Mathematics", "지수·로그, 미분과 적분 기초를 다룹니다. 식을 변형하는 과정과 그 식이 그래프에서 무엇을 뜻하는지를 함께 확인하는 연습이 도움이 됩니다."),
+            ("IB Math AA와 AI", "AA는 식과 그래프로 수학적 관계를 설명하는 데, AI는 모델과 데이터를 활용해 실제 맥락의 문제를 해석하는 데 무게를 둡니다."),
+            ("IB 수학 내부평가(IA)", "IA는 학생이 고른 주제에 수학을 적용하는 보고서라, 주제를 좁히고 사용한 방법이 왜 적절한지 근거를 붙이는 연습이 필요합니다."),
+        ],
+        "lesson": [
+            "최근 학교 시험지의 오답을 같이 풀어 보며 개념을 몰라 막힌 문제와 풀이 과정에서 점수를 잃은 문제를 나눕니다.",
+            "Core·Extended·Additional 중 지금 듣는 범위에서 먼저 보완할 단원을 정하고, IB로 넘어갈 학생은 함수와 그래프 이해도도 살펴봅니다.",
+            "영어 문제가 요구하는 답의 형태를 짚고, 계산 결과뿐 아니라 그 답이 나온 근거까지 쓰도록 연습합니다.",
+            "IB 학생은 AA 또는 AI의 문제 유형에 맞춰 연습하고, IA는 학생이 세운 질문과 수학적 접근을 스스로 설명할 수 있게 피드백합니다.",
+        ],
+        "faq": [
+            ("AIS의 IGCSE Mathematics는 Core와 Extended 중 직접 고르나요?", "2024–25 IGCSE 안내서는 이전 수학 성취도에 따라 Core 또는 Extended에 배정한다고 설명합니다. 과외를 시작할 때는 학교에서 받은 반과 최근 시험지를 먼저 확인합니다."),
+            ("AIS의 Additional Mathematics는 Extended와 같은 과목인가요?", "아닙니다. 2024–25 안내서에서 Extended는 Mathematics(0580)의 한 범위이고, Additional Mathematics는 별도 과목(0606)입니다. 학교는 Additional을 Extended 시험에서 최소 ‘high B’를 받은 학생을 위한 과정으로 소개했습니다."),
+            ("AIS에서 Extended 성적이 B면 IB Math HL을 들을 수 있나요?", "B만으로 단정하기 어렵습니다. 2024–25 Senior 안내서는 Extended 또는 Additional Mathematics B 이상을 권고하지만, 같은 안내서의 AA·AI 과목 소개는 HL에 IGCSE A/A*를, 같은 해 IGCSE 안내서의 Extended 항목은 A 이상을 적고 있습니다. 진학할 학년도의 기준을 학교에 확인하세요."),
+            ("AIS IB 수학 과외는 시험 대비만 하나요?", "2024–25 Senior 안내서에는 AA·AI 모두 외부평가 80%와 내부평가(IA) 20%로 안내돼 있습니다. 시험 문제 연습과 함께, IA를 준비하는 학생은 자신이 정한 탐구 질문과 풀이 방법을 설명하는 연습도 합니다."),
+        ],
+        "teachers": ["T025", "T013", "T201"],
+        "teacher_note": "IGCSE 0580·0606이나 Math AA·AI를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님은 IGCSE·IB 수업이나 영어로 하는 수학 수업을 프로필에 적었고, Core·Extended·Additional 범위에 맞는 배정은 상담 때 확인합니다.",
+        "reviews": [],
+        "form_example": "Year 11 Mathematics Extended(0580), Year 12 Math AA HL 희망",
+        "sources": [
+            {"url": "https://www.aisvietnam.com/cambridge-international-ho-chi-minh-city", "label": "AIS 공식 Cambridge IGCSE 안내 (학년별 과정·IGCSE 수학 과목)", "checked": "2026-12-10"},
+            {"url": "https://www.aisvietnam.com/sites/school77/files/2024-10/4._igcse_curriculum_handbook_2024-2025.pdf", "label": "AIS 공식 2024–25 IGCSE Curriculum Handbook pp.9~10 (0580·0606 배정·평가·HL 진입 안내)", "checked": "2026-12-10"},
+            {"url": "https://www.aisvietnam.com/sites/school77/files/2024-10/5._senior_curriculum_handbook_2024-2025.pdf", "label": "AIS 공식 2024–25 Senior Curriculum Handbook p.7, pp.31~33 (HL·SL 권고·AA·AI 평가)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- BIS 호치민 IB 수학 (호치민, IGCSE→IBDP)
+    {
+        "school": "british-international-school-ho-chi-minh-city", "key": "ib-math", "hub": "math",
+        "subject": "IB 수학", "subject_full": "IB 수학(Math AA·AI HL/SL·IGCSE Mathematics)",
+        "title": "브리티시 국제학교 호치민(BIS HCMC) IB 수학과외 · Math AA·AI HL/SL(온라인 1:1)",
+        "desc": "브리티시 국제학교 호치민(BIS HCMC) IB 수학과외 안내. Year 10~11 IGCSE Mathematics(0580)에서 Year 12~13 Math AA·AI HL/SL로 이어지는 과정과 학교 안내서의 IGCSE 성적 기준·시험 방식에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Year 10~11 IGCSE Mathematics 0580", "Year 12~13 IB Math AA·AI HL/SL", "HL 진입 IGCSE A* 기준"],
+        "answer": ("BIS HCMC에서 IGCSE 수학을 공부 중이라면, IB에서 Math AA와 AI 중 어느 쪽을 어떤 레벨로 고를지가 첫 질문입니다. "
+                   "학교는 Year 12~13에 Mathematics: Analysis and Approaches(AA)와 Applications and Interpretation(AI)를 각각 HL·SL로 개설하고, 2026–27 IB 과목 안내서에서 SL은 IGCSE 수학 C 이상을, HL은 AA가 A*를 기대하고 AI가 A*를 요구한다고 적고 있습니다. "
+                   "그래서 IGCSE 단계의 성적 관리와 희망 과목의 시험 방식을 함께 보며, IB 진학 전에 보완할 단원과 풀이 습관을 정합니다."),
+        "curr_line": "Year 10~11 Cambridge IGCSE · Year 12~13 IB DP (IGCSE 2027–29·IBDP 2026–27 안내서 기준)",
+        "facts": [
+            ("학년별 과정", "2026–27 Secondary School Profile 기준 Year 10~11은 2년 과정 IGCSE(Pre-IBDP), Year 12~13은 2년 과정 IB Diploma Programme입니다.", 0),
+            ("IGCSE Mathematics · Additional 경로", "2027–29 IGCSE 안내서의 Mathematics 코드는 0580입니다. Additional 경로에 선발된 학생은 Year 10에 IGCSE Extended Mathematics, Year 11에 IGCSE Additional Mathematics를 공부하며, 선발은 이전 성취와 꾸준한 수학적 사고의 근거를 봅니다.", 1),
+            ("Math AA 진입 기준", "2026–27 IB 과목 안내서는 Analysis and Approaches를 HL·SL로 안내하고, IGCSE 수학 성적으로 HL은 A*, SL은 C 이상을 기대한다고 적습니다.", 2),
+            ("Math AI 진입 기준", "같은 안내서에서 Applications and Interpretation은 HL·SL로 안내되며, HL은 IGCSE 수학 A*가 필요하고 SL은 C 이상을 기대한다고 적습니다.", 2),
+            ("IB 수학 시험과 내부평가", "AA는 Paper 1이 계산기 미사용, Paper 2가 계산기 사용이고, AI는 모든 최종 시험에 계산기를 씁니다. 두 과목 모두 HL에는 계산기 사용 Paper 3이 추가되고, 내부평가 탐구(20%)는 Year 12에 진행합니다.", 2),
+            ("IB 과목 선택 일정", "2026–27 선택 절차의 최종 제출일은 2026년 11월 6일이었고, 학교는 2027년 3월에 선택 과목을 최종 확인한 뒤 2027년 8월 IGCSE 결과가 나오기 전까지는 바꾸지 않도록 안내합니다.", 2),
+        ],
+        "courses": [
+            ("Year 10~11", "IGCSE Mathematics (0580)", "수학 교사와 수학과가 과정 결정(2027–29 안내서)"),
+            ("Year 10 → 11", "IGCSE Extended Mathematics → IGCSE Additional Mathematics", "Additional 경로 선발 학생"),
+            ("Year 12~13", "Mathematics: Analysis and Approaches (AA) HL / SL", "IGCSE 수학 HL A* 기대 · SL C 이상 기대"),
+            ("Year 12~13", "Mathematics: Applications and Interpretation (AI) HL / SL", "IGCSE 수학 HL A* 필요 · SL C 이상 기대"),
+        ],
+        "general": [
+            ("Math AA", "함수, 대수, 미적분 문제에서 식을 세운 이유와 풀이의 논리를 단계별로 적는 연습이 중요합니다. 계산기 없이 푸는 시험지가 있어 손계산 정확도도 함께 챙겨야 합니다."),
+            ("Math AI", "실제 자료에 맞는 모형을 고르고, 계산기로 얻은 수치나 그래프가 문제 맥락에서 무엇을 뜻하는지 해석하는 연습이 도움이 됩니다."),
+            ("수학 내부평가(IA)", "범위를 좁힌 탐구 질문을 세우고, 방법을 고른 이유와 결과의 한계를 학생의 언어로 설명하는 것이 중요합니다."),
+        ],
+        "lesson": [
+            "첫 수업에서는 학생이 최근 틀린 문제를 다시 풀어 보며 개념, 영어 문항 해석, 풀이 서술 중 어디에서 막히는지 확인합니다.",
+            "IGCSE 단계라면 지금 경로에서 보완할 단원을 고르고, 희망하는 DP 수학 과목·레벨로 이어지는 문제부터 연습합니다.",
+            "DP 학생은 AA의 계산기 미사용 풀이나 AI의 그래프·자료 해석처럼 실제로 듣는 과목과 레벨에 맞춰 문제를 구성합니다.",
+            "IA는 학생이 직접 세운 질문과 풀이를 바탕으로 근거가 빠진 부분을 짚고, 다음 수업 전까지 스스로 보완할 내용을 정합니다.",
+        ],
+        "faq": [
+            ("BIS HCMC에서 Year 10 Extended를 들으면 Year 11 Additional로 자동으로 넘어가나요?", "2027–29 IGCSE 안내서(2027년 Year 10 진학생 대상)의 Extended → Additional 순서는 Additional 경로에 선발된 학생에게 해당합니다. 단순히 Extended 수업을 듣는 것과는 다르므로 현재 배정된 경로와 Year 11 계획을 수학과에 확인하는 것이 좋습니다."),
+            ("IGCSE 수학이 A라면 BIS HCMC에서 AA HL이나 AI HL을 고를 수 있나요?", "2026–27 안내서에서 A는 두 HL 과목의 안내 성적보다 낮습니다. AA HL은 A*를 기대하고 AI HL은 A*를 요구하므로, 실제 선택 가능 여부는 학교에 확인하고 SL도 함께 비교하는 것이 좋습니다."),
+            ("BIS HCMC AA SL과 AI SL 중 계산기 없이 보는 시험이 있나요?", "2026–27 안내서 기준 AA SL은 Paper 1을 계산기 없이, Paper 2를 계산기와 함께 풉니다. AI SL은 두 최종 시험 모두 계산기를 씁니다."),
+            ("BIS HCMC IB 수학 IA는 Year 13에 시작해도 되나요?", "2026–27 안내서에 따르면 AA·AI 모두 Year 12에 내부평가 탐구를 진행하고 비중은 20%입니다. 과외에서는 학생이 직접 탐구할 수 있도록 질문 범위와 수학적 근거를 점검합니다."),
+        ],
+        "teachers": ["T025", "T201", "T013"],
+        "teacher_note": "Math AA·AI를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님은 IB·IGCSE 수업이나 영어로 하는 수학 수업 경력을 프로필에 적었고, 과목과 레벨에 맞는 배정은 상담 때 확인합니다.",
+        "reviews": [],
+        "form_example": "Year 11 IGCSE Extended Mathematics, Year 12 Math AA HL",
+        "sources": [
+            {"url": "https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/parent-essentials/senior-school-profile/2026-27/bis-hcmc-secondary-school-profile-26-27.pdf?rev=6327fd188eea4d20bb462813b115b72a", "label": "BIS HCMC 공식 2026–27 Secondary School Profile pp.3~4 (학년별 과정)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/academic-excellence/igcse/igcse-options-booklet-2027-2029.pdf?rev=9dc018afc1204128b497baefa45eeca8&hash=FE466DE90EAF80CE844ABFBA916F1825", "label": "BIS HCMC 공식 2027–29 IGCSE Options Booklet p.12 (Mathematics 0580·Additional 경로)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/academic-excellence/ibdp-booklet/bis-hcmc-ibdp-options-booklet-2026-27.pdf?rev=ac2734f2f8984f09beb3cd987fc024ea&hash=80CAC81AC7CE2F6B242AF92A01B2F406", "label": "BIS HCMC 공식 2026–27 IBDP Options Booklet p.8, pp.54~55 (AA·AI HL/SL 기준·평가·선택 일정)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- BVIS 하노이 영어 (하노이, IGCSE→A Level)
+    {
+        "school": "british-vietnamese-international-school-hanoi", "key": "english", "hub": "english",
+        "subject": "영어", "subject_full": "영어(KS3 English·IGCSE English 0500/0510·Literature 0475·AS & A Level English Literature 9695)",
+        "title": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 · IGCSE English·A Level Literature(온라인 1:1)",
+        "desc": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 안내. IGCSE English First Language(0500)·Second Language(0510)·Literature in English(0475) 배정과 Cambridge AS & A Level English Literature(9695)에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Year 10~11 IGCSE 0500 · 0510", "Literature in English 0475", "AS & A Level English Literature 9695"],
+        "answer": ("BVIS 하노이 영어과외는 학교가 학생을 어느 IGCSE 영어 과목에 배정했는지부터 확인해야 합니다. "
+                   "학교의 2026–27 안내서에 따르면 Year 10~11 영어는 English First Language(0500) 또는 English as a Second Language(0510)로 배정되고, 일부 0500 학생은 Literature in English(0475)를 함께 듣습니다. "
+                   "Year 12~13에서는 선택 과목으로 Cambridge International AS & A Level English Literature(9695)가 있어, 지금 과목의 답안 쓰기와 다음 단계 문학 에세이를 이어서 준비합니다."),
+        "curr_line": "영국식 교육과정 · Year 7~9 중등 → Cambridge IGCSE(Year 10~11) → International A Level 또는 High School Diploma(Year 12~13)",
+        "facts": [
+            ("이중언어 교육과 학년 구조", "학교 교육과정 안내에 따르면 유아·초등은 영국 국가 교육과정을 영어와 베트남어 이중언어로 운영하고, Year 10~11은 IGCSE, Year 12~13은 International A Level 또는 High School Diploma 과정입니다.", 0),
+            ("IGCSE 영어 배정", "2026–27 IGCSE 과목 안내서는 English First Language(0500) 또는 English as a Second Language(0510, Speaking endorsement) 배정을 안내하고, 0510이 너무 어려운 일부 학생은 English as an Additional Language(0472)를 대신 볼 수 있다고 적습니다.", 1),
+            ("Literature in English 0475", "2026–27 Year 10 교육과정 안내서는 일부 학생이 First Language(0500)와 English Literature(0475)를 함께, 일부는 0500만 듣는다고 설명하고, 어느 경로로 갈지는 English·EAL 부서가 함께 정한다고 적습니다.", 2),
+            ("Year 11 ESL 시험 시기", "2026–27 Year 11 교육과정 안내서는 English as a Second Language 과정에서 4월에 말하기 시험을 마치고 5~6월 IGCSE 시험 전에 전체 영역을 복습한다고 안내합니다.", 3),
+            ("AS & A Level English Literature 9695", "2026–27 A Level 과목 안내서에는 Cambridge International AS & A Level English - Literature(9695)가 실려 있고, 각 과목은 신청 학생이 충분할 때만 개설한다고 적혀 있습니다. 과목 선택표 최종 제출 시기는 안내서 안에서 2월과 12월 중순으로 다르게 표시돼 있어, 정확한 일정은 학교 공지로 확인해야 합니다.", 4),
+            ("High School Diploma 영어", "2026–27 High School Diploma 안내서에 따르면 Diploma 경로의 영어는 읽기·쓰기·말하기를 평가하고, 단원말 시험 대신 학기 중 완성한 과제의 수준으로 진도를 봅니다.", 5),
+        ],
+        "courses": [
+            ("Year 10~11", "Cambridge IGCSE English - First Language (0500)", "학교 배정"),
+            ("Year 10~11", "Cambridge IGCSE English as a Second Language (0510, Speaking endorsement)", "학교 배정 · 일부 학생은 0472로 대체 가능"),
+            ("Year 10~11", "Cambridge IGCSE Literature in English (0475)", "English·EAL 부서 결정에 따라 일부 0500 학생이 추가"),
+            ("Year 12~13", "Cambridge International AS & A Level English - Literature (9695)", "선택 과목 · 신청 인원이 충분할 때 개설"),
+            ("Year 12~13", "High School Diploma English", "Diploma 경로 · 읽기·쓰기·말하기 과제 평가"),
+        ],
+        "general": [
+            ("IGCSE First Language와 Second Language", "First Language는 글쓴이의 표현 효과 분석과 독자·목적에 맞춘 글쓰기에, Second Language는 읽기·쓰기·듣기·말하기에서 정보를 정확히 주고받는 데 무게가 있습니다."),
+            ("문학 과목(IGCSE·A Level)", "줄거리 요약이 아니라 작가의 언어·형식·구조가 의미를 어떻게 만드는지 짧은 인용과 함께 논증해야 합니다. 정해진 시간 안에 질문의 초점을 유지하는 연습도 필요합니다."),
+            ("말하기 시험 준비", "짧은 답을 이유와 예시로 넓히고, 질문의 의도를 다시 확인하는 표현을 익히면 대화형 말하기에서 흐름이 끊기지 않습니다."),
+        ],
+        "lesson": [
+            "첫 수업은 학생이 최근 쓴 영어 답안을 함께 보며 지문 이해, 근거 선택, 문단 구성 중 어느 단계에서 점수를 잃는지 찾습니다.",
+            "0500 학생은 같은 내용을 독자와 목적에 맞춰 다른 형식으로 다시 써 보고, 0510 학생은 듣기·말하기에서 놓친 정보를 짚어 다시 답해 봅니다.",
+            "0475나 9695를 듣는 학생은 학교에서 읽는 작품의 짧은 인용을 골라, 표현이 만드는 효과를 한 문단으로 설명하는 연습을 합니다.",
+            "고친 문단은 학생이 직접 다시 쓰고, 다음 시간에 새 지문에도 같은 방법을 적용할 수 있는지 확인합니다.",
+        ],
+        "faq": [
+            ("BVIS 하노이에서는 IGCSE Literature(0475)를 모두 듣나요?", "아닙니다. 2026–27 Year 10 안내서는 First Language(0500)만 듣는 학생과 Literature(0475)를 함께 듣는 학생을 구분하고, 경로는 English·EAL 부서가 정한다고 적습니다. 학교 배정에 맞춰 준비합니다."),
+            ("Year 11 ESL(0510) 학생은 말하기를 언제까지 준비해야 하나요?", "2026–27 Year 11 안내서는 말하기 시험을 4월에 마치고 5~6월 IGCSE 시험을 본다고 안내합니다. 말하기는 4월 전에 답변을 넓히는 연습을 하고, 읽기·쓰기·듣기는 그 뒤 시험까지 이어서 준비합니다."),
+            ("BVIS 하노이 Year 12 영어 문학은 IB English인가요?", "학교 안내서의 선택 과목은 Cambridge International AS & A Level English - Literature(9695)입니다. 신청 인원이 충분할 때 개설되므로 최신 개설 여부와 수강 조건은 학교에 확인하는 것이 좋습니다."),
+            ("High School Diploma 영어도 A Level Literature처럼 시험을 보나요?", "별도 과정입니다. 2026–27 Diploma 안내서는 영어를 읽기·쓰기·말하기로 평가하되 단원말 시험 대신 학기 중 과제의 수준으로 본다고 설명합니다. 그래서 과외에서도 학생이 받은 과제와 평가 기준을 먼저 확인합니다."),
+        ],
+        "teachers": ["T001", "T003", "T083"],
+        "teacher_note": "IGCSE 0500·0475나 A Level Literature를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님은 Cambridge IGCSE ESL, 국제학교 영어 수업, 영어 에세이 지도를 프로필에 적었습니다.",
+        "reviews": [],
+        "form_example": "Year 11 ESL(0510) 말하기, IGCSE Literature(0475) 에세이",
+        "sources": [
+            {"url": "https://www.nordangliaeducation.com/bvis-hanoi/academic-excellence", "label": "BVIS 하노이 공식 교육과정 안내 (이중언어·학년별 과정)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/igcse-booklets/eng-igcse-options-information.pdf?rev=5fb6a7e1425c42298f638925406f4497&hash=68334E373FC21332B2F844E7B99C1C7C", "label": "BVIS 하노이 공식 2026–27 IGCSE 과목 안내서 pp.9~10 (0500·0510·0472)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/secondary-curriculum-booklets/y10-eng.pdf?rev=-1&hash=9CD6AF2087BFD2AE7BC2B0D34C308945", "label": "BVIS 하노이 공식 2026–27 Year 10 교육과정 안내서 (0500·0475 경로)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/secondary-curriculum-booklets/y11-eng.pdf?rev=-1&hash=2B1E98EA3F53E3116BDD3898E0E82BCA", "label": "BVIS 하노이 공식 2026–27 Year 11 교육과정 안내서 (0510 시험 시기)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/a-level-booklets/eng-a-level-options-information.pdf?rev=5413d64826ab46c7a9843e2f94f2555d&hash=516E22B8DB5E2291403B8F1919E834E4", "label": "BVIS 하노이 공식 2026–27 A Level 과목 안내서 pp.7·10·19 (9695·개설 조건·선택 일정)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/high-school-diploma-booklets/eng-high-school-diploma-booklet-final.pdf?rev=-1&hash=2786C0F47270516440B558E2441D90AB", "label": "BVIS 하노이 공식 2026–27 High School Diploma 안내서 p.13 (영어 평가)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- BVIS 호치민 수학 (호치민, Edexcel IGCSE→IAL)
+    {
+        "school": "british-vietnamese-international-school-ho-chi-minh-city", "key": "math", "hub": "math",
+        "subject": "수학", "subject_full": "수학(KS3 Maths·Edexcel IGCSE Mathematics 4MA1·International AS/A Level Mathematics)",
+        "title": "브리티시 베트남 국제학교 호치민(BVIS) 수학과외 · IGCSE 4MA1·A Level 수학(온라인 1:1)",
+        "desc": "브리티시 베트남 국제학교 호치민(BVIS HCMC) 수학과외 안내. Year 7~9 KS3 Maths, Pearson Edexcel IGCSE Mathematics(4MA1) Foundation·Higher, Edexcel International AS/A Level Mathematics에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Year 7~9 KS3 Maths(영어 수업)", "Edexcel IGCSE 4MA1 · Foundation/Higher", "International AS/A Level Mathematics"],
+        "answer": ("브리티시 베트남 국제학교 호치민(BVIS HCMC) 수학과외는 학생이 지금 KS3, IGCSE, A Level 중 어느 단계에 있는지부터 봐야 합니다. "
+                   "학교 안내에 따르면 Year 7~9 수학은 영어로 배우고, 2026–27 과목 안내서 기준 Year 10~11에는 필수 과목인 Pearson Edexcel IGCSE Mathematics(4MA1)를 공부하며 Year 11에 교사가 Foundation·Higher 시험 레벨을 정합니다. "
+                   "Year 12~13 수학 선택 과목은 Edexcel International AS/A Level Mathematics이고 안내서는 IGCSE 6 이상 또는 동등 성적을 적합한 기준으로 제시하므로, IGCSE 단계부터 그 다음을 염두에 두고 준비합니다."),
+        "curr_line": "잉글랜드 국가 교육과정 KS3(Year 7~9) · Edexcel IGCSE(Year 10~11) · International AS/A Level(Year 12~13)",
+        "facts": [
+            ("KS3 수학 수업 언어", "학교 Key Stage 3 안내에 따르면 Year 7~9는 잉글랜드 국가 교육과정을 기반으로 하며, 수학은 영어로 가르치는 과목에 들어 있습니다.", 0),
+            ("Year 10~11 필수 수학", "2026–27 IGCSE 과목 안내서 기준 Year 10~11 수학은 필수이며 과목은 Pearson Edexcel IGCSE Mathematics(4MA1)입니다.", 1),
+            ("Foundation·Higher 결정과 평가", "같은 안내서에 따르면 Year 11에 교사가 과정 중 성취와 학습 경과를 보고 Foundation 또는 Higher 중 맞는 경로를 정하고, 모든 학생이 필기시험 2개를 봅니다.", 1),
+            ("International AS/A Level 진입", "2026–27 A Level 과목 안내서는 Edexcel International AS·A Level Mathematics를 개설하고, IGCSE 6 이상 또는 동등 성적을 받은 학생에게 적합하다고 안내합니다. Year 12는 International AS, Year 13은 International A Level 단계입니다.", 2),
+            ("AS/A Level 수학 단원 구성", "같은 안내서 기준 과정은 Pure 4개·Applied 2개, 총 6개 단원으로 나뉘고 각 단원 비중은 같습니다. Year 12는 Pure 1·2와 Statistics 1, Year 13은 Pure 3·4와 Mechanics 1 또는 Decision 1입니다.", 2),
+            ("BVIS Diploma 수학", "같은 안내서의 BVIS High School Diploma 경로는 Year 13에 시작하며, Maths for High School Diploma 과목이 있고 Diploma 과목은 모두 학교가 내부 평가합니다.", 2),
+        ],
+        "courses": [
+            ("Year 7~9", "KS3 Maths", "잉글랜드 국가 교육과정 기반 · 영어 수업"),
+            ("Year 10~11", "Pearson Edexcel IGCSE Mathematics (4MA1)", "필수 · Year 11에 Foundation/Higher 결정"),
+            ("Year 12", "Edexcel International AS Mathematics", "IGCSE 6 이상 또는 동등 성적 권장 · Pure 1·2, Statistics 1"),
+            ("Year 13", "Edexcel International A Level Mathematics", "Pure 3·4, Mechanics 1 또는 Decision 1"),
+            ("Year 13 대안 경로", "Maths for High School Diploma", "BVIS Diploma 과목 · 내부 평가"),
+        ],
+        "general": [
+            ("KS3 수학 기초", "분수·비율·음수 계산을 문자식, 좌표, 그래프와 연결해 두면 IGCSE 단원에서 이전 개념을 꺼내 쓰기 쉬워집니다."),
+            ("IGCSE Foundation과 Higher", "두 레벨은 다루는 범위와 받을 수 있는 등급 범위가 다릅니다. 레벨이 정해지면 해당 시험지 형식으로 연습하고, 문장제에서 필요한 정보를 골라 식을 세우는 습관을 들이는 것이 좋습니다."),
+            ("A Level Pure와 Applied", "Pure는 함수·삼각함수·미적분의 원리를, Applied는 통계나 역학 문제에 맞는 모델을 다룹니다. 식을 풀기 전에 어떤 조건과 가정을 쓰는지 먼저 말해 보는 연습이 도움이 됩니다."),
+        ],
+        "lesson": [
+            "첫 수업은 학교 성적표와 최근 단원평가를 보고 KS3·IGCSE·AS 중 현재 단계에서 비어 있는 단원을 목록으로 정리하는 데서 시작합니다.",
+            "KS3 학생은 영어로 주어진 조건을 식이나 그림으로 옮기고, 그 식을 세운 이유를 말로 설명해 봅니다.",
+            "IGCSE 학생은 학교가 정한 Foundation 또는 Higher 범위에 맞춰, 풀이 과정을 끝까지 적는 서술 습관을 함께 연습합니다.",
+            "AS/A Level 학생은 Pure와 Applied 단원을 나눠 진도를 관리하고, 다음 수업에서 다시 풀 오답을 정해 둡니다.",
+        ],
+        "faq": [
+            ("BVIS HCMC는 베트남어 수업도 있는데 Year 8 수학은 어느 언어로 배우나요?", "학교 KS3 안내는 수업의 약 80%를 영어로 한다고 설명하고, 수학은 영어로 가르치는 과목에 들어 있습니다. 과외에서는 개념을 한국어로 풀어 설명하고, 문제 조건과 풀이 과정은 영어로도 정리합니다."),
+            ("BVIS IGCSE 수학은 Foundation과 Higher를 언제 정하나요?", "2026–27 안내서는 Year 11에 교사가 성취와 학습 경과를 보고 정한다고 안내합니다. 결정 전에는 두 레벨의 공통 단원을 점검하고, 결정 후에는 해당 레벨 시험지로 연습합니다."),
+            ("BVIS에서 A Level 수학을 들으려면 IGCSE 수학 성적이 얼마나 필요하나요?", "2026–27 A Level 과목 안내서는 IGCSE 6 이상 또는 동등 성적을 받은 학생에게 적합하다고 안내합니다. 실제 수강 여부는 학교에 확인하고, 과외에서는 AS 초반에 필요한 대수와 함수부터 점검합니다."),
+            ("BVIS HCMC에서 Further Maths도 들을 수 있나요?", "학교 Key Stage 5 웹페이지에는 Further Maths가 언급되지만, 2026–27 A Level 과목 안내서에서는 별도 과목으로 확인되지 않았습니다. 해당 학년도 개설 여부는 학교에 먼저 확인하는 것이 좋습니다."),
+        ],
+        "teachers": ["T015", "T013", "T164"],
+        "teacher_note": "Edexcel IGCSE 4MA1이나 International A Level Mathematics를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님은 IGCSE, Algebra·Geometry 등 학교 수학, 영어로 하는 수학 수업을 프로필에 적었고, 단계에 맞는 배정은 상담 때 확인합니다.",
+        "reviews": [],
+        "form_example": "IGCSE Mathematics 4MA1 Higher, International AS Mathematics Pure 1",
+        "sources": [
+            {"url": "https://www.nordangliaeducation.com/bvis-hcmc/academic-excellence/secondary-ks3", "label": "BVIS HCMC 공식 Key Stage 3 안내 (Year 7~9·수업 언어)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hcmc/-/media/british-vietnamese-hcmc/academic-excellence/booklet/26-27/bvishcmc-igcse-eng-26-27.pdf?rev=0a0f9e8f7db247deb19549257a830e79&hash=45AEF4F7E677099CA3B9702C8141C235", "label": "BVIS HCMC 공식 2026–27 IGCSE 과목 안내서 pp.32~33 (4MA1·시험 레벨·평가)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hcmc/-/media/british-vietnamese-hcmc/academic-excellence/booklet/26-27/bvishcmc-a-level-eng-26-27.pdf?rev=0123d418f5fc46dd86f31d08369ea042&hash=C6615F78D9D1AFF9AB259C14C52F2ACA", "label": "BVIS HCMC 공식 2026–27 A Level 과목 안내서 pp.10·12~14·38~41 (수학 진입 기준·단원·Diploma 경로)", "checked": "2026-12-10"},
+            {"url": "https://www.nordangliaeducation.com/bvis-hcmc/academic-excellence/secondary-ks5", "label": "BVIS HCMC 공식 Key Stage 5 안내 (Further Maths 언급)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- 콘코디아 하노이 AP 수학 (하노이, 미국식·AP)
+    {
+        "school": "concordia-international-school-hanoi", "key": "ap-math", "hub": "math",
+        "subject": "AP 수학", "subject_full": "AP 수학(Algebra 2·Precalculus·AP Calculus AB/BC·AP Statistics)",
+        "title": "콘코디아 국제학교 하노이 AP 수학과외 · Precalculus·AP Calculus(온라인 1:1)",
+        "desc": "콘코디아 국제학교 하노이 AP 수학과외 안내. 학교 고등부 과목표의 Algebra 2·Precalculus(Honors)·AP Calculus AB/BC·AP Statistics 선수 조건과 2026–27 School Profile의 AP 수강 상한에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Grade 9~12 · 미국식 교육과정", "Algebra 2 · Precalculus Honors", "AP Calculus AB/BC · AP Statistics"],
+        "answer": ("콘코디아 국제학교 하노이에서 Algebra 2 다음에 어떤 AP 수학으로 갈지는 과목마다 선수 조건이 달라서 미리 정리해 둬야 합니다. "
+                   "학교 공개 고등부 과목표에서 AP Statistics의 선수 과목은 Algebra 2이고, AP Calculus AB는 Pre-Calculus 최소 B, AP Calculus BC는 Pre-Calculus의 Honors 교육과정 이수를 조건으로 적습니다. "
+                   "2026–27 School Profile은 학년별 AP 수강 상한도 두고 있어, 지금 듣는 과목의 단원 이해와 다음 학년 AP 계획을 함께 봅니다."),
+        "curr_line": "미국 기준 교육과정·AP (Grade 9~12, 공개 고등부 과목표·2026–27 High School Profile 기준)",
+        "facts": [
+            ("고등부 학년·교육과정", "2026–27 High School Profile은 고등부를 Grade 9~12로 안내하고, 미국 기준 교육과정을 운영하며 WASC·NLSA 인증을 받았다고 적습니다.", 1),
+            ("일반·Honors 수학 선수 과목", "공개 고등부 과목표에서 Geometry는 선수 과목이 없고, Algebra 2는 Algebra 1 또는 Applied Algebra, Algebra 2 Honors는 Algebra 1이 선수 과목입니다. Precalculus는 Algebra 2, Precalculus Honors는 Algebra 2 Honors 또는 Algebra 2와 교사 추천이 조건입니다.", 0),
+            ("AP 수학 과목", "2026–27 High School Profile의 과목 목록에는 수학 AP로 AP Calculus AB, AP Calculus BC, AP Statistics가 있습니다.", 1),
+            ("AP 수학 선수 조건", "공개 고등부 과목표에서 AP Calculus AB는 Pre-Calculus 최소 B와 이전 과목의 적절한 학업 수준, AP Calculus BC는 Pre-Calculus의 Honors 교육과정 이수, AP Statistics는 Algebra 2가 선수 조건입니다.", 0),
+            ("수학 졸업 요건", "2026–27 High School Profile에 따르면 졸업에 수학 3학점이 필요하고, 최소 Algebra 2까지 이수해야 합니다.", 1),
+            ("AP 수강 상한", "같은 Profile 기준 AP는 4년간 최대 8과목이며, 학년별로 Grade 9는 해당 없음, Grade 10은 1과목, Grade 11은 3과목, Grade 12는 4과목입니다. 예외 신청은 개별 심사합니다.", 1),
+        ],
+        "courses": [
+            ("고등부", "Geometry", "선수 과목 없음"),
+            ("고등부", "Algebra 2 / Algebra 2 Honors", "Algebra 1 또는 Applied Algebra / Honors는 Algebra 1"),
+            ("고등부", "Precalculus / Precalculus Honors", "Algebra 2 / Honors는 Algebra 2 Honors 또는 Algebra 2 + 교사 추천"),
+            ("고등부 AP", "AP Calculus AB", "Pre-Calculus 최소 B + 이전 과목 학업 수준"),
+            ("고등부 AP", "AP Calculus BC", "Pre-Calculus Honors 교육과정 이수"),
+            ("고등부 AP", "AP Statistics", "Algebra 2"),
+            ("고등부 Dual Credit", "Multivariable Calculus → Linear Algebra", "Calculus BC 최소 B- + 교사 추천 → Multivariable 최소 C + 교사 추천"),
+        ],
+        "general": [
+            ("Precalculus", "지수·로그·삼각함수를 식과 그래프로 오가며 정의역과 변환을 설명할 수 있어야 미적분 단원이 수월해집니다."),
+            ("AP Calculus AB·BC", "극한·미분·적분 계산과 그 결과가 뜻하는 바를 설명하는 서술형은 별도 연습이 필요합니다. BC에서는 AB 내용 외에 급수, 매개변수·극좌표 곡선이 추가로 나옵니다."),
+            ("AP Statistics", "자료에 맞는 분석 방법을 고르고 조건을 확인한 뒤, 결론을 문제 상황에 맞는 문장으로 쓰는 것이 핵심입니다."),
+        ],
+        "lesson": [
+            "첫 화상수업에서는 최근에 막혔던 문제를 함께 풀며 개념, 영어 지문, 풀이 기록 중 어디부터 보완할지 정합니다.",
+            "Algebra 2나 Precalculus를 듣는 학생은 학교 진도에 맞추되, 목표 AP 과목에 필요한 함수·그래프 개념을 짧게 미리 다룹니다.",
+            "AP Calculus는 식과 그래프의 연결을, AP Statistics는 분석 방법을 고른 이유와 결론 문장을 답안에 쓰는 연습을 합니다.",
+            "수업 끝에는 혼자 다시 풀어 볼 문제와 다음 시간에 점검할 부분을 정리해 학부모님께도 공유합니다.",
+        ],
+        "faq": [
+            ("콘코디아 하노이에서 AP Calculus BC를 들으려면 AB를 먼저 들어야 하나요?", "공개 과목표의 BC 선수 조건에는 AB 이수가 아니라 Pre-Calculus의 Honors 교육과정 이수가 적혀 있습니다. AB는 Pre-Calculus 최소 B와 이전 과목의 학업 수준을 조건으로 따로 안내합니다."),
+            ("AP Statistics 전에 Precalculus가 필요한가요?", "학교 과목표는 AP Statistics의 선수 과목으로 Algebra 2를 적고 있고 Precalculus는 적지 않습니다. 준비할 때는 Algebra 2 복습과 자료 해석 연습을 나눠서 진행합니다."),
+            ("일반 Algebra 2를 듣고 Precalculus Honors로 갈 수 있나요?", "과목표는 Algebra 2 Honors 이수 외에 일반 Algebra 2 이수와 교사 추천도 조건으로 인정합니다. 지금 배우는 함수 단원을 점검하되 실제 배정은 학교에 확인하는 것이 좋습니다."),
+            ("Grade 10에 AP 수학과 다른 AP를 함께 들을 수 있나요?", "2026–27 High School Profile에서 Grade 10의 AP 상한은 전체 합계 1과목입니다. 예외 신청은 학교가 개별 심사하므로 두 과목을 계획한다면 수강 신청 전에 학교와 상의하세요."),
+        ],
+        "teachers": ["T015", "T153", "T164"],
+        "teacher_note": "AP Calculus·AP Statistics를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님은 Algebra·Pre-Calculus·AP Pre-Calc 등 미국식 수학이나 영어로 하는 수학 수업을 프로필에 적었고, AP 과목 배정은 상담 때 확인합니다.",
+        "reviews": [],
+        "form_example": "Algebra 2, Precalculus Honors, AP Calculus BC",
+        "sources": [
+            {"url": "https://www.concordiahanoi.org/learn/high-school", "label": "콘코디아 하노이 공식 고등부 과목표 (STEM·AP 수학 과목과 선수 조건, 학년도 미표기)", "checked": "2026-12-10"},
+            {"url": "https://resources.finalsite.net/images/v1794796871/concordiahanoiorg/tylm0esyhdf3fdwe8ccx/2026-2027ConcordiaInternationalSchoolHanoiHSProfile.pdf", "label": "콘코디아 하노이 공식 2026–27 High School Profile pp.1~2 (교육과정·AP 과목·졸업 요건·AP 수강 상한)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- 세인트 폴 아메리칸 스쿨 하노이 AP 수학 (하노이, 미국식·AP)
+    {
+        "school": "st-paul-american-school-hanoi", "key": "ap-math", "hub": "math",
+        "subject": "AP 수학", "subject_full": "AP 수학(Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
+        "title": "세인트 폴 아메리칸 스쿨 하노이 AP 수학과외 · Pre-Calculus·AP Calculus(온라인 1:1)",
+        "desc": "세인트 폴 아메리칸 스쿨 하노이(SPASH) AP 수학과외 안내. 2026–27 공식 과목 안내서의 Algebra I·Geometry·Algebra II·Pre-Calculus 경로, AP Calculus AB·BC 80% 배정 기준과 AP Statistics 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["미국식 고등부 · Grade 9~12", "Algebra II · Pre-Calculus", "AP Calculus AB·BC · AP Statistics"],
+        "answer": ("세인트 폴 아메리칸 스쿨 하노이(SPASH)에서 AP 수학을 목표로 한다면 Pre-Calculus 성적이 첫 관문입니다. "
+                   "2026–27 과목 안내서는 Algebra I → Geometry → Algebra II → Pre-Calculus 경로를 제시하고, AP Calculus 배정에는 Pre-Calculus 또는 Accelerated Algebra 2에서 80% 이상이 필요하다고 적습니다. "
+                   "AP Statistics는 선수 과목이 Algebra II라 경로가 다르므로, 지금 듣는 과목과 목표 AP를 함께 놓고 수업 순서를 정합니다."),
+        "curr_line": "미국식 고등부(Grade 9~12)·AP (2026–27 Secondary Course Catalog 기준)",
+        "facts": [
+            ("고등부 학년·교육과정", "학교 공식 고등부 안내는 Grade 9~12 학생을 대상으로 미국 교육과정 기반의 고등부 과정을 운영한다고 설명합니다.", 1),
+            ("Cognia 인증", "2026–27 High School Profile은 인증 기관으로 Cognia를 적고 있습니다.", 2),
+            ("기본 수학 경로", "2026–27 과목 안내서에서 Geometry(Grade 8~10)의 선수 과목은 Algebra I, Algebra II(Grade 9~11)는 Geometry, Pre-Calculus(Grade 10~12)는 Algebra II입니다.", 0),
+            ("AP Calculus AB·BC 배정", "같은 안내서에서 AP Calculus AB·BC는 모두 Grade 10~12 과목이고 선수 과목은 Pre-Calculus 또는 Accelerated Algebra II/Pre-Calculus이며, AP Calculus 배정에는 Pre-Calculus 또는 Accelerated Algebra 2에서 80% 이상이 필요합니다.", 0),
+            ("AP Statistics", "2026–27 과목 안내서는 AP Statistics를 Grade 10~12 과목으로 표시하고 선수 과목을 Algebra II로 적습니다.", 0),
+            ("졸업 학점", "같은 안내서에 따르면 St. Paul American School 졸업장에는 최소 44학점이 필요하고 그중 수학은 6학점(3과목)이며, 1학점은 60시간 이상 한 학기 과목입니다.", 0),
+        ],
+        "courses": [
+            ("Grade 8~10", "Geometry", "선수 Algebra I"),
+            ("Grade 9~11", "Algebra II", "선수 Geometry"),
+            ("Grade 9~11", "Accelerated Algebra II/Pre-Calculus", "Grade 9·10: Geometry 94% 이상 + 교사 추천 + AP Calculus 희망, 해당 학년 신입생은 수강 불가"),
+            ("Grade 10~12", "Pre-Calculus", "선수 Algebra II"),
+            ("Grade 10~12", "AP Calculus AB · BC", "Pre-Calculus 또는 Accelerated Algebra 2 80% 이상"),
+            ("Grade 10~12", "AP Statistics", "선수 Algebra II"),
+        ],
+        "general": [
+            ("Algebra II와 Geometry", "Algebra II는 영어 문장제 조건을 식과 그래프로 옮기는 연습이, Geometry는 어떤 정의·정리를 썼는지 풀이에 남기는 습관이 중요합니다."),
+            ("Pre-Calculus에서 AP Calculus로", "함수의 정의역, 그래프 변환, 삼각함수를 정확히 다루면 극한과 미분이 수월해집니다. AP 서술형에서는 계산값이 문제에서 무엇을 뜻하는지까지 설명해야 합니다."),
+            ("AP Statistics", "표본 추출과 실험 설계, 확률, 추론을 다루며, 수치 계산보다 이 자료로 무엇을 말할 수 있는지를 문장으로 정확히 쓰는 연습이 중요합니다."),
+        ],
+        "lesson": [
+            "첫 수업 전에 학생의 현재 과목과 학기 성적을 받아, 목표 AP 과목까지 남은 과목 순서와 성적 기준을 표로 정리합니다.",
+            "Pre-Calculus를 듣는 학생은 AP Calculus 배정 기준(80%)을 염두에 두고 학교 진도의 함수·삼각함수 단원을 먼저 점검합니다.",
+            "AP Calculus는 미분·적분 결과의 의미를, AP Statistics는 분석 결과로 어디까지 결론을 낼 수 있는지를 영어 답안으로 써 봅니다.",
+            "수업을 마칠 때 학생이 풀이를 다시 설명해 보고, 다음 시간 전까지 복습할 유형을 정합니다.",
+        ],
+        "faq": [
+            ("SPASH Grade 10이면 AP Calculus를 바로 신청할 수 있나요?", "2026–27 안내서는 AP Calculus AB·BC를 Grade 10~12 과목으로 표시하지만, 학년만으로 배정되지는 않습니다. Pre-Calculus 또는 Accelerated Algebra 2에서 80% 이상이 필요합니다. 안내서에는 Algebra II에서 바로 AP Calculus로 가는 경로도 있는데, Algebra II 2학기 B 이상, AP Precalculus 시험 독학 응시 5점, 교사 추천이 모두 필요합니다."),
+            ("SPASH AP Statistics를 들으려면 Pre-Calculus가 필요한가요?", "2026–27 과목 안내서에 적힌 AP Statistics 선수 과목은 Algebra II입니다. AP Calculus와 조건이 다르므로 목표 과목에 맞춰 준비 순서를 정합니다."),
+            ("Grade 9나 10에 전학하면 Accelerated Algebra II/Pre-Calculus를 들을 수 있나요?", "2026–27 안내서는 Grade 9~10 신입생은 이 가속 과목에 등록할 수 없다고 적고 있습니다. 전학 직후에는 학교가 배정한 과목 진도에 맞춰 과외를 진행합니다."),
+            ("SPASH 졸업에 수학은 몇 학점이 필요한가요?", "2026–27 안내서 기준 졸업 최소 44학점 중 수학은 6학점(3과목)이고, 1학점은 한 학기 과목입니다. AP 수학을 언제 넣을지는 졸업 요건과 다른 과목 부담을 함께 보고 상담합니다."),
+        ],
+        "teachers": ["T015", "T153", "T164"],
+        "teacher_note": "AP Calculus나 AP Statistics를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님은 미국식 Algebra II·Pre-Calculus 수업이나 영어로 진행하는 수학 수업 경력을 적었고, SPASH 수강 과목에 맞는 배정은 상담 때 확인합니다.",
+        "reviews": [],
+        "form_example": "Pre-Calculus, AP Calculus AB, AP Statistics",
+        "sources": [
+            {"url": "https://drive.google.com/file/d/1mfrxsq4owaqqQxpPyvx5UDjHklib3Cn8/view?usp=sharing", "label": "SPASH 공식 2026–27 Secondary Course Catalog pp.4·14~19 (수학 경로·선수 과목·AP 배정·졸업 학점, 학교 고등부 페이지 연결)", "checked": "2026-12-10"},
+            {"url": "https://stpaulhanoi.com/learn/middle-school-and-high-school/", "label": "SPASH 공식 Middle School & High School 안내 (고등부 학년·미국 교육과정)", "checked": "2026-12-10"},
+            {"url": "https://drive.google.com/file/d/15WxuLxPBdOUVZJJ94lgU2mBDJ117Q2Nf/view?usp=drive_link", "label": "SPASH 공식 2026–27 High School Profile (인증, 학교 고등부 페이지 연결)", "checked": "2026-12-10"},
+        ],
+    },
+]
