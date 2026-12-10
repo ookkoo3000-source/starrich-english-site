@@ -1178,6 +1178,13 @@ def build_school_subjects(schools, countries, city_pages, posts):
         other_links = "".join(f'<a href="{rel}{ss_path(o)}">{esc(by_slug[o["school"]]["name"])} {esc(o["subject"])} 과외</a>' for o in same_subj[:8])
         sibling = "".join(f'<a href="{rel}{ss_path(o)}">{esc(s["name"])} {esc(o["subject"])} 과외</a>' for o in ss_pages_for(s["slug"]) if o is not p)
         mine_posts = [x for x in posts if x["school"] and x["school"]["slug"] == s["slug"]][:3]
+        post_head = s['name'] + ' 칼럼'
+        if not mine_posts and p.get("columns"):
+            # 그 학교 칼럼이 없으면 생성기 항목의 "columns"(같은 과목·도시 관련 칼럼 slug)를 쓴다 (2026-12-11)
+            by_post = {x["slug"]: x for x in posts}
+            mine_posts = [by_post[c] for c in p["columns"] if c in by_post][:3]
+            assert len(mine_posts) == len(p["columns"][:3]), ("unknown column slug", p["school"], p["columns"])
+            post_head = '관련 칼럼'
         post_links = "".join(f'<a href="{rel}column/{x["slug"]}.html">{esc(x["title"])}</a>' for x in mine_posts)
         src_items = "".join(
             f'<li>[출처 {i + 1}] <a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["label"])}</a> · 확인일 {x["checked"]}</li>'
@@ -1239,7 +1246,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
     <a href="{rel}subject/{hub['slug']}.html">{esc(hub['title'])}</a>{sibling}
   </div>
   {'<h3 style="margin-top:18px">' + esc(scope) + ' 과목별 과외</h3><div class="region-list">' + other_links + '</div>' if other_links else ''}
-  {'<h3 style="margin-top:18px">' + s['name'] + ' 칼럼</h3><div class="region-list">' + post_links + '</div>' if post_links else ''}
+  {'<h3 style="margin-top:18px">' + post_head + '</h3><div class="region-list">' + post_links + '</div>' if post_links else ''}
 </div></section>
 
 <section id="evidence"><div class="wrap"><div class="evidence-box">
