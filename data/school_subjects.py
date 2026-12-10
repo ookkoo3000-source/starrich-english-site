@@ -1227,3 +1227,359 @@ PAGES += [
         ],
     },
 ]
+
+TEACHER_PROFILES.update({
+    "T204": "IB Diploma 이수 · University of Toronto 경제·범죄법학 복수전공 · 1:1 수업 10년(국제학교·IB Diploma 등) · 프로필 지도 영역: IB 과정 수업, 국제학교 수업, 에세이, 토론",
+    "T111": "대만 Kaohsiung American School 졸업 · 스위스 EHL 호텔경영학 전공 · 프로필 지도 영역: 국제학교 및 해외 초중고 영어·역사·TOK 수업, 입시 에세이·논문 첨삭",
+})
+
+TEACHER_PROFILES.update({
+    "T204": "IB Diploma 이수 · University of Toronto 경제·범죄법학 복수전공 · 1:1 수업 10년(국제학교·IB Diploma 등) · 프로필 지도 영역: IB 과정 수업, 국제학교 수업, 에세이, 토론",
+    "T111": "대만 Kaohsiung American School 졸업 · 스위스 EHL 호텔경영학 전공 · 프로필 지도 영역: 국제학교 및 해외 초중고 영어·역사·TOK 수업, 입시 에세이·논문 첨삭",
+})
+
+TEACHER_PROFILES.update({
+    "T204": "IB Diploma 이수 · University of Toronto 경제·범죄법학 복수전공 · 1:1 수업 10년(국제학교·IB Diploma 등) · 프로필 지도 영역: IB 과정 수업, 국제학교 수업, 에세이, 토론",
+    "T111": "대만 Kaohsiung American School 졸업 · 스위스 EHL 호텔경영학 전공 · 프로필 지도 영역: 국제학교 및 해외 초중고 영어·역사·TOK 수업, 입시 에세이·논문 첨삭",
+})
+
+PAGES += [
+    # ================================================================ 2026-12-10 13:30 국내 3차 (제주·인천·경기·대전·부산)
+    # ---------------------------------------------------------------- KIS 제주 AP 수학 (제주, 미국식 AP)
+    {
+        "school": "korea-international-school-jeju",
+        "key": "ap-math",
+        "hub": "math",
+        "subject": "AP 수학",
+        "subject_full": "AP 수학(Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
+        "title": "한국국제학교 제주(KIS Jeju) AP 수학과외 · AP Calculus AB/BC·AP Statistics(온라인 1:1)",
+        "desc": "한국국제학교 제주(KIS Jeju) 고등부 AP 수학과외. 2026–27 학교 안내서의 Algebra II, Pre-Calculus, AP Calculus AB/BC, AP Statistics와 수강 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["미국식 고등부 · AP","Grade 11 수학 4가지 선택지","AP Calculus AB/BC · AP Statistics"],
+        "answer": "KIS 제주에서 10학년 Algebra II를 마치면, 11학년에 어떤 수학을 고를 수 있을까요? 학교의 2026–27 과목 안내서는 Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics를 11학년 수학 선택지로 안내합니다. AP 과목에는 수강 기준이 있고, 특히 11학년 BC는 별도 신청 절차가 있습니다. 과외에서는 최근 학교 시험과 풀이를 보고 지금 보완할 단원과 다음 과목을 함께 정리합니다.",
+        "curr_line": "미국식 고등부 교육과정 · AP (2026–27 High School Course Guide 기준)",
+        "facts": [
+            ("미국식 고등부 교육과정", "학교는 고등부를 미국식 교육과정으로 운영한다고 안내합니다.", 0),
+            ("수학 졸업 요건과 11학년 선택", "2026–27 안내서 기준 졸업에 필요한 수학은 3학점입니다. 11학년에는 Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics 중에서 선택합니다.", 0),
+            ("9~10학년 Geometry · Algebra II", "9학년 Geometry의 선수 조건은 안내서 표기상 Math 8/Algebra I이며, 10학년 Algebra II의 선수 과목은 Geometry입니다.", 0),
+            ("11학년 Pre-Calculus", "학교 안내서에 실린 과목명은 AP Precalculus가 아닌 Pre-Calculus입니다. 11학년 과목이며 선수 과목은 Algebra II입니다.", 0),
+            ("AP 일반 신청 기준", "AP 신청은 원칙적으로 선수 과목의 가장 최근 학기 성적 B+ 이상(선수 과목이 AP라면 B 이상)과 희망 과목 AP Predictor 50% 이상이 필요합니다. 11학년 AP Calculus BC는 별도 기준을 적용합니다.", 0),
+            ("AP Calculus AB", "11~12학년 AP Calculus AB는 Algebra II 또는 Pre-Calculus가 선수 과목이며 AP 신청 기준도 충족해야 합니다.", 0),
+            ("11학년 AP Calculus BC 별도 심사", "11학년에 AP Calculus BC를 신청하려면 AP Eligibility Request 양식을 제출해야 합니다. 학교는 AP Calculus AB Predictor 90% 이상, Algebra II 1학기 A, 같은 학기 NG 없음 여부를 심사합니다.", 0),
+            ("AP Statistics", "11~12학년 AP Statistics는 Algebra II와 AP 신청 기준이 기본 조건입니다. 더 최근 수학 성적이 더 높다면 그 성적을 근거로 예외를 요청할 수 있습니다.", 0),
+            ("12학년 일반 Calculus", "12학년 Calculus는 AP Calculus AB의 대안으로 소개되며, 선수 과목은 Pre-Calculus입니다.", 0),
+            ("12학년 Linear Algebra 신설", "2026–27 안내서는 Linear Algebra를 신설 과목으로 소개합니다. 12학년 과정이며 AP Calculus AB 또는 BC 이수와 해당 AP 시험 4점 이상이 조건입니다.", 0),
+        ],
+        "courses": [
+            ("Grade 9", "Geometry", "선수 조건: Math 8/Algebra I(학교 표기)"),
+            ("Grade 10", "Algebra II", "선수 Geometry"),
+            ("Grade 11", "Pre-Calculus", "선수 Algebra II · 안내서상 일반 과목"),
+            ("Grade 11~12", "AP Calculus AB", "Algebra II 또는 Pre-Calculus + AP 신청 기준"),
+            ("Grade 11~12", "AP Calculus BC", "11학년: 별도 양식 및 심사 기준 · 12학년: 학생 이수 경로에 따른 조건을 학교에 확인"),
+            ("Grade 11~12", "AP Statistics", "Algebra II + AP 신청 기준 · 더 최근의 높은 수학 성적으로 예외 요청 가능"),
+            ("Grade 12", "Calculus", "선수 Pre-Calculus · AP Calculus AB의 대안"),
+            ("Grade 12", "Linear Algebra", "AP Calculus AB 또는 BC 이수 + 해당 AP 시험 4점 이상"),
+        ],
+        "general": [
+            ("Algebra II · Pre-Calculus", "대수식은 풀 수 있어도 그래프 해석에서 막힐 수 있습니다. 식, 그래프, 말로 설명한 함수의 성질을 서로 연결하면 미적분을 준비하는 데 도움이 됩니다."),
+            ("AP Calculus AB · BC", "AB와 BC는 극한, 미분, 적분을 다루며 BC에는 무한급수와 매개변수·극좌표 곡선의 미적분이 더해집니다."),
+            ("AP Statistics", "자료 분석, 표본과 실험 설계, 확률, 통계적 추론을 공부하며, 계산 결과를 문제의 맥락에 맞게 문장으로 설명하는 연습이 중요합니다."),
+        ],
+        "lesson": [
+            "첫 수업에서는 Geometry나 Algebra II에서 최근에 틀린 문제를 다시 풀어 보며 다음 과정에 필요한 개념 중 어디가 비어 있는지 살펴봅니다.",
+            "11학년 수학을 고르는 학생은 Pre-Calculus, AP Calculus, AP Statistics 중 희망 과목을 놓고 현재 이수 과목과 비교한 뒤 보완할 단원을 정합니다.",
+            "AP Calculus는 그래프에서 읽은 변화율과 식의 미분을 연결하고, AP Statistics는 자료를 보고 어떤 통계 방법을 쓸지 영어로 설명하는 연습을 합니다.",
+            "수업이 끝나면 이번에 해결한 오답과 다음 학교 시험 전에 혼자 풀어 볼 문제를 학생과 학부모님께 정리해 드립니다.",
+        ],
+        "faq": [
+            ("KIS 제주의 Pre-Calculus는 AP Precalculus인가요?", "2026–27 안내서는 11학년 과목을 Pre-Calculus로 표기하고 Algebra II를 선수 과목으로 안내합니다. 같은 안내서의 AP 과목 목록에는 AP Precalculus가 따로 실려 있지 않습니다."),
+            ("KIS 제주에서 Pre-Calculus를 안 듣고 AP Calculus AB에 지원할 수 있나요?", "안내서상 AB의 선수 과목은 Algebra II 또는 Pre-Calculus입니다. Algebra II를 들었다면 Pre-Calculus가 반드시 필요한 것은 아니지만, 학교의 AP 신청 기준은 별도로 충족해야 합니다."),
+            ("KIS 제주 11학년이 AP Calculus BC를 바로 신청하려면 무엇을 준비해야 하나요?", "AP Eligibility Request 양식이 필요합니다. 학교 안내서는 AP Calculus AB Predictor 90% 이상, Algebra II 1학기 A 및 같은 학기 NG 없음 여부를 심사 기준으로 적고 있습니다."),
+            ("KIS 제주에서 AP Statistics를 들으려면 AP Calculus를 먼저 해야 하나요?", "안내서의 기본 조건은 Algebra II와 AP 신청 기준 충족입니다. AP Calculus는 선수 과목으로 적혀 있지 않으며, 학교는 더 최근 수학 성적이 더 높을 때 예외를 요청할 수 있다고 안내합니다."),
+        ],
+        "teachers": ["T015", "T153", "T164"],
+        "teacher_note": "KIS 제주 11학년 이후 과목인 AP Calculus AB·BC나 AP Statistics를 프로필에 그대로 적은 선생님은 아직 없습니다. Geometry·Algebra II·Pre-Calculus 같은 미국식 수학이나 영어로 하는 수학 수업을 적은 선생님을 소개하며, AP 과목을 맡을 수 있는지는 상담에서 확인합니다.",
+        "reviews": [],
+        "form_example": "Grade 10 Algebra II 수강 중, Grade 11 AP Calculus AB 또는 AP Statistics 희망",
+        "sources": [
+            {"url": "https://drive.google.com/file/d/19QcKUX8iuF_qqp8cqgnHoH6t78ZfrF4Y/view?usp=sharing", "label": "KIS Jeju 공식 2026–27 High School Course Guide pp. 4–6, 8, 19–20 (교육과정·AP 신청·수학 과목 및 선수 조건)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- SJA 제주 영어 (제주, 미국식 AP)
+    {
+        "school": "st-johnsbury-academy-jeju",
+        "key": "english",
+        "hub": "english",
+        "subject": "영어",
+        "subject_full": "영어(English 9~12·AP English Language and Composition·AP English Literature and Composition·EAL)",
+        "title": "세인트존스베리 아카데미 제주(SJA Jeju) 영어과외 · English 9~12·AP English(온라인 1:1)",
+        "desc": "세인트존스베리 아카데미 제주(SJA Jeju) 영어과외. English 9~12의 읽기·에세이 과제, AP English Language·Literature의 분석 글쓰기, EAL English Foundations에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["고등부 Grade 9~12 · AP","English 9~12 · 영어 졸업 6학점","AP English Language·Literature · EAL"],
+        "answer": "SJA Jeju에서 English 10을 듣는 아이가 AP 영어를 생각한다면, 지금부터 무엇을 준비해야 할까요? 학교의 2026–27 과목 안내서는 AP English Language and Composition과 AP English Literature and Composition 모두 English 10을 선수 과목으로 안내하고, 두 과목을 English 11 또는 English 12 대신 들을 수 있다고 설명합니다. AP English Language and Composition은 등록할 때 제한 시간 안에 샘플 에세이도 씁니다. 과외에서는 최근 영어 과제를 바탕으로 아이가 근거를 고르는 데 막히는지, 근거를 자기 말로 설명하는 데 막히는지부터 살펴봅니다.",
+        "curr_line": "고등부 Grade 9~12 · English 9~12 및 College Board AP (2026–27 고등부 과목 안내서 기준)",
+        "facts": [
+            ("졸업 요건과 9~10학년 영어", "2026–27 고등부 과목 안내서 기준 영어 졸업 요건은 6학점입니다. 9학년은 English 9가 필수이고, 10학년은 English 10 또는 English: AP Seminar를 듣습니다.", 0),
+            ("English 9 평가", "English 9는 1년 과정이며 단원마다 여러 글쓰기 평가와 단원 내용에 맞춘 프로젝트가 있습니다.", 0),
+            ("English 11·12 운영", "English 11과 English 12는 각각 한 학기 과목입니다. 해당 학년 영어 졸업 요건을 충족하는 AP 과목을 듣지 않는 학생이 대상입니다.", 0),
+            ("English: AP Seminar", "English: AP Seminar의 선수 과목은 English 9입니다. 4개년 계획표는 10학년 또는 11학년에 수강해 English 10 또는 English 11을 대신할 수 있다고 안내합니다.", 0),
+            ("AP English Language and Composition", "English 10이 선수 과목이며 English 11 또는 English 12를 대신할 수 있습니다. 학교는 등록 때 시간을 정해 샘플 에세이를 쓰도록 하고, 등록 전 학교 승인과 학습 서약서(work agreement) 서명도 필요하다고 안내합니다.", 0),
+            ("AP English Literature and Composition", "English 11 또는 English 12를 대신할 수 있으며, 2026–27 안내서의 이 과목 선수 과목란에는 English 10이 적혀 있습니다.", 0),
+            ("EAL English Foundations", "고등부 EAL의 English Foundations는 어휘, 지문 정독, 기초 문법을 다룹니다. 9학년 선택 안내에는 EAL 프로그램에 등록한 학생이 듣는 1학점 과목으로 나옵니다.", 0),
+        ],
+        "courses": [
+            ("Grade 9", "English 9", "필수 · 1년 · 2학점"),
+            ("Grade 10", "English 10", "English: AP Seminar로 대체 가능 · 선수 English 9 · 1년 · 2학점"),
+            ("Grade 10~11", "English: AP Seminar", "선수 English 9 · English 10 또는 English 11 대체 가능"),
+            ("Grade 11", "English 11", "해당 영어 요건을 충족하는 AP 과목 미수강 시 · 한 학기 · 1학점"),
+            ("Grade 12", "English 12", "해당 영어 요건을 충족하는 AP 과목 미수강 시 · 한 학기 · 1학점"),
+            ("Grade 11~12 영어 대체", "AP English Language and Composition", "선수 English 10 · 제한 시간 내 샘플 에세이"),
+            ("Grade 11~12 영어 대체", "AP English Literature and Composition", "2026–27 선수 과목란: English 10"),
+            ("Grade 9 선택 안내 기준", "English Foundations (EAL)", "EAL 프로그램 등록 학생 · 1학점"),
+        ],
+        "general": [
+            ("AP English Language", "비문학에서 글쓴이가 독자와 목적에 맞춰 어떤 표현을 골랐는지 분석합니다. 여러 자료를 종합하거나 자기 주장을 세울 때는 어떤 근거가 논지에 직접 도움이 되는지도 판단해야 합니다."),
+            ("AP English Literature", "시와 소설 등 문학 작품에서 시점, 구성, 비유가 해석에 어떤 차이를 만드는지 살핍니다. 줄거리를 다시 말하는 대신 짧은 인용을 논지와 연결하는 연습이 중요합니다."),
+        ],
+        "lesson": [
+            "첫 화상수업에서는 학생이 최근에 받은 영어 과제와 직접 쓴 답안을 나란히 보며 지문 이해, 근거 선택, 문단 구성 중 어디를 먼저 보완할지 정합니다.",
+            "English 9~10 학생은 지금 읽는 지문에서 인용할 문장을 골라 분석 문단을 쓰고, 11~12학년 일반 영어는 수업에서 요구하는 논증이나 시간 제한 글쓰기에 맞춰 연습합니다.",
+            "AP English Language를 준비하면 비문학 지문으로 시간을 재며 샘플 에세이 연습을 하고, AP English Literature에서는 시나 소설의 표현을 짚어 해석을 뒷받침합니다.",
+            "English Foundations를 듣는 학생은 교과 지문에 나온 어휘와 문장 구조를 먼저 풀어 본 뒤, 읽은 내용을 자기 문장으로 다시 써 봅니다.",
+        ],
+        "faq": [
+            ("SJA Jeju 10학년이면 English 10을 꼭 들어야 하나요?", "2026–27 안내서는 English 10 대신 English: AP Seminar를 들을 수 있다고 안내합니다. AP Seminar의 선수 과목은 English 9입니다. 이 경로로 간 뒤 AP 영어를 희망한다면 English 10 선수 요건을 어떻게 충족하는지는 학교에 확인하세요."),
+            ("SJA Jeju에서 AP 영어 두 과목 모두 등록용 에세이를 쓰나요?", "2026–27 안내서는 AP English Language and Composition에 제한 시간 내 샘플 에세이가 필요하다고 안내합니다. AP English Literature and Composition 설명에는 샘플 에세이 요건이 적혀 있지 않습니다. 별도 평가가 필요한지는 수강 신청 전에 학교에 확인하는 편이 좋습니다."),
+            ("SJA Jeju English 11과 English 12는 English 9처럼 1년 내내 듣나요?", "아닙니다. 2026–27 안내서에서 English 9는 1년, English 11과 English 12는 각각 한 학기입니다. 학교가 영어 요건을 충족한다고 안내한 AP 과목을 듣는다면 해당 학년의 일반 영어 과목을 대신할 수 있습니다."),
+            ("SJA Jeju 9학년 English Foundations를 들으면 English 9는 안 들어도 되나요?", "English 9는 필수이고, English Foundations는 EAL 프로그램에 등록한 학생을 위한 별도 선택 과목입니다. 2026–27 안내서에 따르면 English Foundations는 어휘와 지문 정독, 기초 문법을 다룹니다."),
+        ],
+        "teachers": ["T003", "T083", "T001"],
+        "teacher_note": "SJA 제주의 AP English Language·Literature를 과목명으로 적은 프로필은 아직 없습니다. 아래 선생님들은 국제학교 영어 수업, 에세이 첨삭, 영어 교원 자격이나 TESOL을 프로필에 적었고, English 9~12와 AP 중 어느 과목을 맡을지는 상담에서 정합니다.",
+        "reviews": [],
+        "form_example": "Grade 10 English 10 에세이, AP English Language 샘플 에세이 준비",
+        "sources": [
+            {"url":"https://drive.google.com/file/d/16XKUcOrSIQzW2-wzNZSiE1r82WB352yL/view?usp=sharing","label":"SJA Jeju 공식 2026–27 High School Program of Studies (Ver. 2) pp.11~12, 27~28, 31","checked":"2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- 채드윅 송도 IB 영어 (인천, MYP→DP)
+    {
+        "school": "chadwick-international", "key": "ib-english", "hub": "english",
+        "subject": "IB 영어", "subject_full": "IB 영어(MYP English Language & Literature·English Language Acquisition·DP English A HL/SL)",
+        "title": "채드윅 송도국제학교(CI) IB 영어과외 · MYP 영어·DP English A HL/SL(온라인 1:1)",
+        "desc": "채드윅 송도국제학교 MYP English Language & Literature·English Language Acquisition, DP English Language & Literature·English Literature HL/SL에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Grade 6~10 MYP 영어", "English Language & Literature / Acquisition", "Grade 11~12 DP English A HL/SL"],
+        "answer": ("채드윅에서 MYP 영어를 듣고 있는데, DP English A를 준비하려면 지금 무엇부터 연습해야 할까요? "
+                   "학교 핸드북에 따르면 Grade 6~10 영어는 English Language & Literature와 English Language Acquisition 중 하나에 배정되고, 두 과목은 보는 평가 기준이 다릅니다. "
+                   "Grade 11~12 DP 과정표에는 English Language & Literature와 English Literature가 각각 HL과 SL로 실려 있습니다. "
+                   "최근 과제에서 글을 이해하는 데 막히는지, 이해한 내용을 영어로 분석해 쓰는 데 막히는지부터 확인해 수업 순서를 정합니다."),
+        "curr_line": "Grade 6~10 IB MYP 영어 · Grade 11~12 IB DP English A (CI 공식 핸드북·학교 프로필 기준)",
+        "facts": [
+            ("학년별 IB 과정", "학교 입학 FAQ는 Grade 6~10을 IB MYP, Grade 11~12를 IB DP 운영 학년으로 안내합니다.", 0),
+            ("MYP 영어 배정", "학교 핸드북은 Grade 6~10 학생이 English Language & Literature 또는 English Language Acquisition 중 하나에 배정된다고 안내합니다.", 1),
+            ("Grade 10 Language & Literature 평가", "Grade 10 말 Language & Literature 평가는 분석, 글과 생각의 구성, 텍스트 산출, 언어 사용의 네 영역을 봅니다.", 1),
+            ("English Language Acquisition 단계와 평가", "학교 핸드북은 MYP English Language Acquisition을 영어 숙련도에 따른 6단계로 나누며, 평가 영역은 듣기·읽기·말하기·쓰기입니다.", 1),
+            ("DP English A 과목과 레벨", "학교 핸드북 Grade 11~12 DP 과목표에는 2년 과정인 English Language & Literature와 English Literature가 각각 HL·SL로 실려 있습니다.", 1),
+            ("Grade 11~12 과목 배정", "핸드북에 따르면 Grade 11~12의 모든 과목 신청은 확정 전 과목 교사, 진학 상담 담당자, 프로그램 코디네이터가 상황에 맞게 검토합니다.", 1),
+            ("Class of 2025 영어 과목표", "2025–26 학교 프로필의 Class of 2025 과목표에는 DP 영어 두 과목과 별도로 CI English Language Acquisition I/II와 CI English Literature I/II도 실려 있습니다.", 2),
+            ("EAL 학습 지원", "학교 입학 FAQ는 EAL 담당자가 교과 교사와 협력해 공동 수업, 읽기·쓰기 지원, 교과별 언어 학습 전략을 제공한다고 설명합니다.", 0),
+        ],
+        "courses": [
+            ("Grade 6~10", "MYP English Language & Literature", "English Language Acquisition과 별도 경로 · 학교 배정"),
+            ("Grade 6~10", "MYP English Language Acquisition", "영어 숙련도별 Phase 1~6"),
+            ("Grade 11~12", "DP English Language & Literature HL / SL", "Group 1 · 2년 과정 · 학교 과목 신청 검토"),
+            ("Grade 11~12", "DP English Literature HL / SL", "Group 1 · 2년 과정 · 학교 과목 신청 검토"),
+        ],
+        "general": [
+            ("MYP Language & Literature", "글의 내용을 요약하는 데서 그치지 않고, 표현이나 구조가 독자에게 어떤 효과를 주는지 텍스트 속 근거로 설명합니다."),
+            ("DP Language A 두 과목의 차이", "Literature는 문학 작품을 중심으로 읽고, Language and Literature는 문학 작품과 광고·기사 같은 비문학 텍스트를 함께 분석합니다."),
+            ("DP Language A 평가", "두 과목 모두 처음 보는 텍스트를 분석하는 Paper 1, 수업에서 읽은 문학 작품 두 편을 비교하는 Paper 2, 개별 구술 평가가 있습니다. HL에는 별도의 에세이가 추가됩니다."),
+        ],
+        "lesson": [
+            "첫 수업에서는 실제 과제와 교사 피드백을 보면서 지금 듣는 과목과 자주 놓치는 평가 항목을 찾습니다.",
+            "MYP Language & Literature 학생은 텍스트에서 근거를 골라 표현의 효과를 설명하고, 그 설명이 문단의 주장으로 이어지게 고쳐 씁니다.",
+            "English Language Acquisition 학생은 학교에서 배정받은 단계와 과제에 맞춰 읽거나 들은 내용을 자기 말로 설명한 뒤 짧은 글로 정리합니다.",
+            "DP 단계에서는 학생의 과목과 레벨에 따라 처음 보는 글 분석, 두 작품의 비교 논지, 구술 답변 중 필요한 부분을 골라 연습합니다.",
+        ],
+        "faq": [
+            ("채드윅 Grade 9 영어 시간표에 English Acquisition이라고 적혀 있는데, Language & Literature와 같은 수업인가요?", "같은 과목이 아닙니다. 학교 핸드북은 MYP English Language Acquisition에서 듣기·읽기·말하기·쓰기를, Language & Literature에서 분석·구성·텍스트 산출·언어 사용을 본다고 안내합니다. 수업 계획은 시간표와 최근 평가표에 적힌 과목을 기준으로 잡습니다."),
+            ("채드윅 Grade 10 Language & Literature에서 줄거리는 잘 아는데 분석 점수가 낮으면 무엇부터 봐야 하나요?", "Grade 10 말 네 평가 영역 중 분석 기준은 내용뿐 아니라 표현·구조와 작가의 선택이 독자에게 미치는 효과도 봅니다. 최근 채점표를 보면서 줄거리 요약을 줄이고, 인용한 표현이 논지를 어떻게 뒷받침하는지 설명하는 연습부터 합니다."),
+            ("채드윅에서 DP English Literature를 SL로 고를 수 있나요?", "학교 핸드북에는 English Literature와 English Language & Literature가 모두 HL·SL로 실려 있습니다. Grade 11~12 과목 신청은 학교 검토를 거쳐 확정되므로, 해당 학년도의 개설과 본인 배정은 학교 과목 선택 안내에서 확인하는 게 좋습니다."),
+            ("채드윅의 EAL 지원과 MYP English Language Acquisition은 같은 건가요?", "학교 FAQ의 EAL은 교과 교사와 협력해 영어 학습을 돕는 지원을 뜻합니다. 핸드북의 English Language Acquisition은 단계별 평가 기준이 있는 MYP 영어 과목입니다. 자녀가 받는 지원과 실제 영어 과목은 따로 확인해 주세요."),
+        ],
+        "teachers": ["T204", "T111", "T001"],
+        "teacher_note": "DP English A(Language & Literature·Literature)를 과목명으로 적은 프로필은 아직 없습니다. 아래는 IB Diploma 이수와 IB 과정 수업, 국제학교 영어·TOK 수업, Cambridge IGCSE ESL·에세이 지도를 프로필에 적은 선생님이며, MYP 영어 경로와 DP 레벨에 맞는 배정은 상담 때 확인합니다.",
+        "reviews": [],
+        "form_example": "Grade 9 English Acquisition Phase 4, Grade 11 English Literature SL",
+        "sources": [
+            {"url": "https://www.chadwickinternational.org/admission/faq", "label": "CI 공식 입학 FAQ (IB 운영 학년·EAL 지원, 학년도 미표기)", "checked": "2026-12-10"},
+            {"url": "https://resources.finalsite.net/images/v1714096699/chadwickis/yle7acebxwtpp2xxcjs5/20240411_MiddleandUpperSchoolCourseHandbook1.pdf", "label": "CI 공식 Middle and Upper School Course Handbook (2024년 파일, 학년도 미표기) pp.38, 41~43, 47", "checked": "2026-12-10"},
+            {"url": "https://resources.finalsite.net/images/v1757997476/chadwickis/geiekqkvaga3b9d1muff/2025-2026CollegeCounselingProfile.pdf", "label": "CI 공식 2025–26 College Counseling Profile p.3 (Class of 2025 영어 과목표)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- GSIS IB 수학 (경기 수원, MYP→DP)
+    {
+        "school": "gyeonggi-suwon-international-school", "key": "ib-math", "hub": "math",
+        "subject": "IB 수학", "subject_full": "IB 수학(MYP Math Standard·Extended·DP Math AA/AI)",
+        "title": "경기수원외국인학교(GSIS) IB 수학과외 · MYP·Math AA HL/SL·AI SL(온라인 1:1)",
+        "desc": "경기수원외국인학교(GSIS) IB 수학과외 안내. Grade 6 Math 1, Grade 7~10 MYP Math Standard·Extended와 2026–27 DP Math AA HL/SL·AI SL에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Grade 6 Math 1", "Grade 7~10 MYP Standard·Extended", "DP Math AA HL/SL · AI SL"],
+        "answer": ("경기수원외국인학교(GSIS)에서 Math Standard를 듣는데, Grade 11에는 어떤 IB 수학을 고를 수 있을까요? "
+                   "학교 MYP 과목표에는 Grade 6에 Math 1, Grade 7~10에는 학년별 Math Standard와 Math Extended가 나옵니다. "
+                   "2026–27 Grade 11 과목 선택서에는 Mathematics Analysis and Approaches(AA) HL·SL과 Mathematics Applications and Interpretations(AI) SL이 있고, AI HL은 목록에 없습니다. "
+                   "AA HL에 필요한 선수 과목이나 성적은 공개 자료에서 확인되지 않아 학교에 문의하고, 과외에서는 최근 풀이를 보며 다음 과정 전에 보완할 단원을 정합니다."),
+        "curr_line": "IB MYP(Grade 6~10) → IB DP(Grade 11~12) · DP 과목은 2026–27 선택서 기준",
+        "facts": [
+            ("IB MYP 학년", "GSIS 공식 MYP 안내는 Grade 6(MYP 1)부터 Grade 10(MYP 5)까지를 5년 과정으로 소개합니다.", 0),
+            ("Grade 6~8 수학", "학교 Grade 6~8 과목표에는 Grade 6에 공통 Math 1, Grade 7에 Math 2 Standard·Extended, Grade 8에 Math 3 Standard·Extended가 실려 있습니다.", 1),
+            ("Grade 9~10 필수 수학", "학교 Grade 9~10 과목표의 필수 수학에는 Grade 9의 Math 4 Standard·Extended와 Grade 10의 Math 5 Standard·Extended가 실려 있습니다.", 2),
+            ("IB DP 학년", "GSIS 공식 IB Diploma 안내는 Grade 11~12 학생을 대상으로 하는 2년 과정으로 DP를 소개합니다.", 3),
+            ("2026–27 DP 수학 선택지", "Grade 11 과목 선택서의 Group 5에는 Mathematics Analysis and Approaches(AA)가 HL·SL로, Mathematics Applications and Interpretations(AI)는 SL만 실려 있습니다.", 4),
+            ("고등부 수학 졸업 학점", "2026–27 Secondary School Profile의 고등부 과목표는 졸업에 필요한 수학 학점을 3학점으로 표시합니다.", 5),
+        ],
+        "courses": [
+            ("Grade 6", "Math 1", "MYP 1 공통 과목으로 표기"),
+            ("Grade 7", "Math 2 Standard / Math 2 Extended", "MYP 2 · 공개 과목표에 배정 기준 미기재"),
+            ("Grade 8", "Math 3 Standard / Math 3 Extended", "MYP 3 · 공개 과목표에 배정 기준 미기재"),
+            ("Grade 9", "Math 4 Standard / Math 4 Extended", "MYP 4 필수 수학 · 공개 과목표에 배정 기준 미기재"),
+            ("Grade 10", "Math 5 Standard / Math 5 Extended", "MYP 5 필수 수학 · 공개 과목표에 배정 기준 미기재"),
+            ("Grade 11~12", "Mathematics Analysis and Approaches (AA) HL / SL", "2026–27 Grade 11 선택지 · 선수 조건은 학교에 확인"),
+            ("Grade 11~12", "Mathematics Applications and Interpretations (AI) SL", "2026–27 Grade 11 선택서에 AI HL 미기재"),
+        ],
+        "general": [
+            ("MYP Standard와 Extended", "IB MYP에서 Standard는 수학의 기본 원리와 풀이 능력을 기르고, Extended는 같은 틀에 주제와 기술을 더해 더 넓고 깊게 다룹니다."),
+            ("DP Math AA와 AI", "AA는 대수적 조작과 함수 관계를 논리적으로 설명하는 데, AI는 실제 자료를 모델링하고 계산 결과를 맥락에 맞게 해석하는 데 무게를 둡니다."),
+            ("DP 수학의 내부평가(IA)", "수학 탐구에서는 학생이 직접 질문을 정하고, 선택한 수학적 방법이 왜 적절한지와 결과의 한계를 설명합니다."),
+        ],
+        "lesson": [
+            "Math 1 학생은 최근 과제에서 영어 문항이 묻는 내용과 계산 과정 중 어디에서 막혔는지 먼저 확인합니다.",
+            "Math 2~5 학생은 학교에서 듣는 Standard 또는 Extended의 최근 단원에 맞춰 이전에 배운 개념을 연결하고, 풀이를 한 줄씩 설명해 봅니다.",
+            "DP를 앞둔 학생은 AA의 함수·대수 문제와 AI의 자료 해석 문제를 각각 풀어 보고, 학교에 확인할 선택지와 스스로 보완할 부분을 나눠 정리합니다.",
+            "DP 수업은 현재 과목과 레벨에 맞춘 문제로 진행하고, IA를 준비한다면 학생이 직접 정한 질문과 풀이에 대해 근거가 빠진 부분을 짚어 줍니다.",
+        ],
+        "faq": [
+            ("GSIS Grade 6부터 수학이 Standard와 Extended로 나뉘나요?", "학교 Grade 6~8 과목표에서 Grade 6은 공통 Math 1입니다. 두 수준은 Grade 7의 Math 2와 Grade 8의 Math 3부터 각각 표시됩니다."),
+            ("GSIS Grade 9에서 Grade 10으로 올라가면 수학 과목명이 어떻게 바뀌나요?", "공식 과목표에는 Grade 9의 Math 4 Standard·Extended, Grade 10의 Math 5 Standard·Extended가 각각 나옵니다. 같은 수준으로 자동 배정되는지는 공개 과목표에서 확인되지 않으니 다음 학년 배정은 학교에 확인하세요."),
+            ("GSIS에서 AI HL도 신청할 수 있나요?", "2026–27 Grade 11 과목 선택서에는 AA가 HL과 SL로 실려 있지만 AI는 SL만 나옵니다. 이후 학년도에 진학한다면 그해 선택서에서 다시 확인하세요."),
+            ("GSIS Math 5 Extended를 들어야 AA HL을 신청할 수 있나요?", "2026–27 Grade 11 선택서에는 AA HL이 선택지로 있지만, Math 5 Extended 필수 여부나 최소 성적은 적혀 있지 않습니다. 선택서가 안내하는 학교 카운슬러에게 학생의 이수 과목과 성적을 바탕으로 확인하는 게 정확합니다."),
+        ],
+        "teachers": ["T025", "T201", "T013"],
+        "teacher_note": "GSIS Math 1~5나 DP Math AA·AI를 과목명으로 적은 프로필은 아직 없습니다. IB·IGCSE 수업이나 영어로 하는 수학·과학 수업을 프로필에 적은 선생님 중에서, 학생이 듣는 Standard·Extended 반과 희망 DP 레벨을 듣고 배정합니다.",
+        "reviews": [],
+        "form_example": "Grade 10 Math 5 Standard, Grade 11 Math AA HL 희망",
+        "sources": [
+            {"url": "https://www.gsis.sc.kr/programs/ib-myp", "label": "GSIS 공식 IB MYP 안내 (학년도 미표기·학년 범위)", "checked": "2026-12-10"},
+            {"url": "https://drive.google.com/file/d/1V5J3_fixYy-k-0W8SLCVcWXyRqfWbOpR/view?usp=share_link", "label": "GSIS 공식 MYP Curriculum Structure Grades 6–8 p.1 (학년도 미표기·Math 1 및 Standard/Extended)", "checked": "2026-12-10"},
+            {"url": "https://resources.finalsite.net/images/v1787048820/gsissckr/ujh75cupgprnd85ccs8q/MYPCurriculumStructure-Grade910MYP4MYP5.pdf", "label": "GSIS 공식 MYP Curriculum Structure Grades 9–10 p.1 (학년도 미표기·필수 수학 Standard/Extended)", "checked": "2026-12-10"},
+            {"url": "https://www.gsis.sc.kr/programs/ib-diploma", "label": "GSIS 공식 IB Diploma 안내 (학년 범위·2026–27 선택서 링크)", "checked": "2026-12-10"},
+            {"url": "https://resources.finalsite.net/images/v1787030713/gsissckr/y4jkg0jahximozti9gln/26-27SYGrade11SubjectSelectionForm.pdf", "label": "GSIS 공식 2026–27 Grade 11 Subject Selection Form p.1 (Group 5 개설 과목·상담 안내)", "checked": "2026-12-10"},
+            {"url": "https://resources.finalsite.net/images/v1790137827/gsissckr/snbv9ls1bh90xq8nixtc/RGBGSISSchoolProfile2026-20271.pdf", "label": "GSIS 공식 2026–27 Secondary School Profile p.4 (고등부 수학 과목 및 졸업 학점)", "checked": "2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- TCIS IB 수학 (대전, MYP→DP)
+    {
+        "school": "taejon-christian-international-school",
+        "key": "ib-math",
+        "hub": "math",
+        "subject": "IB 수학",
+        "subject_full": "IB 수학(MYP Math Standard·Extended·DP Math AA/AI)",
+        "title": "대전외국인학교(TCIS) IB 수학과외 · MYP Math·DP Math AA/AI(온라인 1:1)",
+        "desc": "대전외국인학교(TCIS) IB 수학과외 안내. Grade 9~10 MYP Math Standard·Extended부터 Class of 2027의 DP Math AA SL·HL 및 AI SL까지, 수강 과목에 맞춰 개념과 영어 풀이를 점검하는 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Grade 9~10 MYP Math Standard·Extended","Class of 2027: AA SL·HL · AI SL","Grade 11~12 IB DP"],
+        "answer": "대전외국인학교(TCIS)에서 MYP 수학을 듣는 아이가 DP 수학으로 넘어가기 전에 무엇부터 준비하면 좋을까요? 2026–27 학교 프로필은 Grade 9~10에 MYP Math Standard와 Extended를, 현재 12학년인 Class of 2027의 과목표에는 DP Math Analysis & Approaches(AA) SL·HL과 DP Math Applications & Interpretations(AI) SL을 안내합니다. 공개 자료에서 수학 선수조건은 확인되지 않아, 다음 학년도 개설 과목과 배정 기준은 학교에 확인하는 게 좋습니다. 과외에서는 지금 배우는 단원의 시험지와 풀이를 함께 보며 희망 과목으로 넘어가기 전에 보완할 부분을 찾습니다.",
+        "curr_line": "IB MYP(Grade 6~10) → IB DP(Grade 11~12) · 세부 수학 과목은 2026–27 학교 프로필 기준",
+        "facts": [
+            ("학년별 IB 과정", "2026–27 학교 프로필 기준 MYP는 Grade 6~10, DP는 Grade 11~12입니다.", 0),
+            ("Grade 9~10 MYP 수학", "2026–27 학교 프로필에는 Grade 9~10 수학이 MYP Math Standard와 Extended로 나뉘어 있습니다.", 0),
+            ("Class of 2027 DP 수학", "2026–27 학교 프로필의 Class of 2027 과목표에는 DP Math Analysis & Approaches(AA) SL·HL과 DP Math Applications & Interpretations(AI) SL이 각각 2년 과정으로 실려 있습니다. 이 과목표에는 AI HL이 없습니다.", 0),
+            ("비DP Math Applications", "학교 프로필은 Grade 11~12의 Math Applications를 DP Math AI와 다른 TCIS Track 과목으로 구분합니다.", 0),
+            ("수학 졸업 학점", "2026–27 학교 프로필의 기본 졸업 요건은 총 28학점이며, 이 중 수학은 3학점입니다.", 0),
+            ("Full IB Diploma의 레벨 구성", "2026–27 학교 프로필은 Full IB Diploma 과정을 HL 3과목과 SL 3과목으로 안내합니다.", 0),
+            ("DP 과목 선택 안내", "현재 학교 DP 안내는 학생이 강점, 목표, 관심, 준비도를 바탕으로 이수 경로와 과목 조합 선택을 지도받는다고 안내합니다.", 1),
+        ],
+        "courses": [
+            ("Grade 9~10", "MYP Math Standard / Extended", "공개 자료에서 반 배정·이동 기준 미확인"),
+            ("Grade 11~12", "DP Math Analysis & Approaches (AA) SL / HL", "Class of 2027의 2년 과정 · 선수조건은 학교 확인"),
+            ("Grade 11~12", "DP Math Applications & Interpretations (AI) SL", "Class of 2027의 2년 과정 · 이 과목표에 AI HL 표기 없음"),
+            ("Grade 11~12", "Math Applications", "IB DP가 아닌 TCIS Track 과목"),
+        ],
+        "general": [
+            ("IB MYP 수학", "정답뿐 아니라 어떤 규칙을 찾았는지, 그 규칙이 다른 예에도 적용되는지 설명하는 연습이 도움이 됩니다."),
+            ("IB DP Math AA와 AI", "AA는 수학적 구조와 논증에, AI는 실제 상황의 자료와 모델을 해석하는 데 무게를 둡니다. 두 과목 모두 풀이의 근거를 말과 식으로 설명할 수 있어야 합니다."),
+            ("IB DP 수학 내부평가(IA)", "학생이 스스로 정한 질문을 수학으로 탐구하고, 사용한 방법이 적절한 이유와 결과의 한계를 설명하는 활동입니다."),
+        ],
+        "lesson": [
+            "학교에서 사용한 교재와 최근 답안을 확인해 현재 MYP Math Standard·Extended 중 어느 과정인지, 어떤 단원에서 풀이가 막히는지 살펴봅니다.",
+            "DP 과목 선택을 앞뒀다면 AA에 필요한 함수·식 변형과 AI에서 자주 쓰는 그래프·자료 해석을 짧은 문제로 비교해 봅니다.",
+            "이미 DP를 듣고 있다면 수강 중인 과목과 레벨에 맞춰 문제를 고르고, 영어 답안에서 풀이의 근거가 빠지는 지점을 함께 고칩니다.",
+            "IA를 준비하는 학생은 탐구 질문과 방법을 직접 설명한 뒤, 다음 수업 전 스스로 보완할 부분을 정리합니다.",
+        ],
+        "faq": [
+            ("TCIS Grade 9에서 Math Standard와 Extended는 어떻게 배정되나요?", "2026–27 학교 프로필은 Grade 9~10에 두 과정이 있다고 안내하지만, 배정 점수나 과정 변경 기준은 공개 자료에서 확인되지 않았습니다. 현재 수강 과목과 변경 가능 여부는 학교에 확인하세요."),
+            ("TCIS에서 Grade 10 Math Standard를 들으면 AA HL을 선택할 수 없나요?", "공개 자료만으로는 Standard 학생의 AA HL 지원 가능 여부나 Extended 필수 여부를 단정할 수 없습니다. 학교에 해당 학년도 조건을 확인하고, 과외에서는 최근 풀이를 바탕으로 함수와 대수 기초부터 점검합니다."),
+            ("TCIS에서 Math AI도 HL을 선택할 수 있나요?", "2026–27 학교 프로필의 Class of 2027 과목표에는 AA가 SL·HL, AI는 SL로만 실려 있습니다. 이후 졸업반의 AI HL 개설 여부는 진학할 학년도의 학교 과목표로 확인해야 합니다."),
+            ("TCIS 성적표의 Math Applications는 IB DP Math AI와 같은 과목인가요?", "아닙니다. 학교 프로필은 Grade 11~12의 Math Applications를 학교 자체 TCIS Track 과목으로, DP Math Applications & Interpretations를 IB 과목으로 구분합니다. 상담 때는 성적표에 적힌 과목명을 그대로 알려 주세요."),
+        ],
+        "teachers": ["T201", "T025", "T164"],
+        "teacher_note": "IB 수학 과목명(AA·AI)을 직접 적은 프로필은 아직 없어, 국제학교·IB 수업 또는 영어로 하는 수학 수업을 프로필에 적은 선생님을 소개합니다. TCIS에서 듣는 MYP·DP 과목에 맞는 선생님은 상담에서 정합니다.",
+        "reviews": [],
+        "form_example": "Grade 10 MYP Math Extended, Grade 11 DP Math AA HL 희망",
+        "sources": [
+            {"url":"https://resources.finalsite.net/images/v1793056014/taejon/taejon/taejon/kgoj7ymclf9d9do8ra8e/TCIS_Profile_Website.pdf","label":"TCIS 공식 2026–27 School Profile pp.1~3 (학년별 IB 과정·Class of 2027 수학 과목표·졸업 요건)","checked":"2026-12-10"},
+            {"url":"https://www.tcis.or.kr/learn/ib/diploma-program-dp","label":"TCIS 공식 IB Diploma Programme 안내 (과목 선택 상담, 학년도 표기 없음)","checked":"2026-12-10"},
+        ],
+    },
+    # ---------------------------------------------------------------- ISB(BIFS) IB 수학 (부산, MYP→DP)
+    {
+        "school": "busan-international-foreign-school", "key": "ib-math", "hub": "math",
+        "subject": "IB 수학", "subject_full": "IB 수학(MYP Standard·Extended Mathematics, DP Math AA HL·SL·AI SL, ISB Mathematics)",
+        "title": "부산국제외국인학교(ISB) IB 수학과외 · MYP 수학·DP Math AA·AI(온라인 1:1)",
+        "desc": "부산국제외국인학교(ISB) IB 수학과외. MYP Standard·Extended Mathematics, DP Math AA HL·SL·AI SL, 학교 자체 ISB Mathematics까지 학교 과목표에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "chips": ["Grade 6~10 IB MYP", "Grade 10 수학 eAssessment", "DP AA HL·SL · AI SL (2025–26 과목표)"],
+        "answer": ("부산국제외국인학교(ISB)에서 MYP 수학을 듣고 있다면, Grade 11 과목을 고르기 전에 무엇부터 살펴봐야 할까요? "
+                   "학교의 2025–26 High School Profile에는 Grade 9~10 MYP Standard Mathematics·Extended Mathematics, Grade 11~12 DP Mathematics: Analysis & Approaches(AA) HL·SL, Mathematics: Applications & Interpretation(AI) SL과 학교 자체 ISB Mathematics가 실려 있습니다. "
+                   "Grade 10 수학 화면 시험은 2026–27 Parent Handbook에 Standard 또는 Extended로 안내되어 있습니다. 다만 DP 과목별 개설 레벨은 2025–26 과목표 기준이므로 진학할 학년도의 과목표로 다시 확인하세요. "
+                   "과외에서는 최근 학교 과제와 시험지를 보고 지금 보완할 단원과 다음 과정에 필요한 풀이 습관을 함께 정합니다."),
+        "curr_line": "IB MYP(Grade 6~10) → IB DP(Grade 11~12) · ISB Diploma 경로 별도 · 세부 수학 개설표는 2025–26 기준",
+        "facts": [
+            ("MYP·DP 학년", "2026–27 Parent Handbook은 Grade 6~10 교육과정을 IB MYP, Grade 11~12 교육과정을 IB DP로 안내합니다.", 0),
+            ("Grade 9~10 MYP 수학", "2025–26 High School Profile에는 Grade 9~10 수학으로 MYP Standard Mathematics와 MYP Extended Mathematics가 실려 있습니다.", 1),
+            ("Grade 10 수학 eAssessment", "2026–27 Parent Handbook은 Grade 10 MYP 수학 eAssessment를 Standard 또는 Extended 화면 시험으로 안내합니다.", 0),
+            ("Grade 11~12 DP 수학 개설표", "2025–26 High School Profile에는 Mathematics: Analysis & Approaches(AA)가 HL·SL, Mathematics: Applications & Interpretation(AI)이 SL로 실려 있습니다. 이 개설표에는 AI HL이 없습니다.", 1),
+            ("학교 자체 ISB Mathematics", "2025–26 High School Profile에는 Grade 11~12 학교 자체 수학 과목인 ISB Mathematics가 DP 수학 과목과 별도로 실려 있습니다.", 1),
+            ("학교 자체 과목의 평가", "2026–27 Parent Handbook은 학교 자체 ISB 과목을 같은 수업에서 듣되 IB 평가 대신 학교가 만든 평가와 시험으로 평가한다고 안내합니다.", 0),
+            ("IB Diploma 추가 입학 기준", "2026–27 Parent Handbook의 IB Diploma 과정 추가 입학 기준에는 Grade 10 MYP 과목 점수 SL 진입 3점 이상, HL 진입 4점 이상이 있습니다(해당 항목 중 하나 이상 적용). 기준에 못 미쳐도 코디네이터와 교장 재량으로 조건부 입학할 수 있으며, 수학 AA·AI별 별도 기준은 아닙니다.", 0),
+            ("수학 졸업 학점", "2026–27 Parent Handbook의 ISB 졸업 요건에는 수학 3학점이 포함됩니다.", 0),
+            ("학년별 준비 계산기", "학교 FAQ는 Grade 6~8에 분수 기능이 있는 공학용 계산기, Grade 9~12에 TI-NSpire CX(non-CAS) 그래핑 계산기를 준비하도록 안내합니다.", 2),
+        ],
+        "courses": [
+            ("Grade 9~10", "MYP Standard Mathematics · MYP Extended Mathematics", "2025–26 과목표 · Grade 10 수학 화면 시험은 Standard 또는 Extended"),
+            ("Grade 11~12", "DP Mathematics: Analysis & Approaches (AA) HL · SL", "2025–26 과목표 · 개설 레벨은 진학 학년도 학교 안내 확인"),
+            ("Grade 11~12", "DP Mathematics: Applications & Interpretation (AI) SL", "2025–26 과목표에는 AI HL 미기재"),
+            ("Grade 11~12", "ISB Mathematics", "2025–26 과목표의 학교 자체 과목 · IB가 아닌 학교 평가 방식"),
+        ],
+        "general": [
+            ("MYP Standard와 Extended", "Standard는 수학의 기본 원리와 문제 해결을 다루고, Extended는 여기에 주제와 기술을 더해 범위와 깊이를 넓힙니다."),
+            ("DP Math AA와 AI", "AA는 식과 함수의 관계를 분석하고 풀이의 논리를 설명하는 데, AI는 자료와 수학적 모델을 이용해 실제 맥락을 해석하는 데 무게를 둡니다."),
+            ("DP 수학 내부평가(IA)", "학생이 정한 주제를 수학적으로 탐구하는 과제입니다. 어떤 방법을 택했는지, 결과를 어떻게 해석했는지 자신의 말로 설명하는 연습이 도움이 됩니다."),
+        ],
+        "lesson": [
+            "처음에는 최근 과제와 시험지를 화면에 띄워 학생이 막힌 지점이 개념인지, 영어 문항 해석인지, 풀이 서술인지 함께 확인합니다.",
+            "Grade 10 MYP 학생은 학교에서 안내한 Standard 또는 Extended 범위에 맞춰 화면형 문항을 읽고 풀이 근거를 정리하는 연습을 합니다.",
+            "DP 학생은 듣는 과목과 레벨에 따라 AA의 함수·대수 풀이 또는 AI의 자료·그래프 해석에서 보완할 부분을 고릅니다.",
+            "ISB Mathematics를 듣는 학생은 학교 과제와 평가 안내를 기준으로 다음 수업 전까지 다시 풀어 볼 문제를 정합니다.",
+        ],
+        "faq": [
+            ("ISB Grade 10 수학 eAssessment는 Standard와 Extended가 같은 시험인가요?", "2026–27 안내서는 Grade 10 수학 화면 시험을 Standard 또는 Extended로 구분합니다. 학교에서 안내받은 응시 범위에 맞춰 준비하면 됩니다."),
+            ("ISB에서는 AI도 HL로 선택할 수 있나요?", "2025–26 공식 과목표에는 AA HL·SL과 AI SL이 실려 있고 AI HL은 적혀 있지 않습니다. 이후 학년도의 개설 여부는 학교의 최신 과목 선택 안내에서 확인하세요."),
+            ("ISB Grade 10 MYP 수학이 4점이면 AA HL 배정이 확정되나요?", "아닙니다. 2026–27 안내서의 4점 이상은 IB Diploma 과정의 HL 진입 기준 중 하나이고, AA HL 배정을 확정하는 별도 기준이라는 뜻은 아닙니다. 현재 성적과 희망 과목을 갖고 학교에 배정 가능 여부를 확인하세요."),
+            ("ISB Mathematics는 IB Math AA나 AI와 무엇이 다른가요?", "2025–26 과목표는 ISB Mathematics를 DP 수학과 별도로 적습니다. 2026–27 안내서에 따르면 학교 자체 ISB 과목은 같은 수업에서 듣더라도 IB 평가 대신 학교가 만든 평가와 시험을 봅니다."),
+        ],
+        "teachers": ["T013", "T025", "T201"],
+        "teacher_note": "아직 프로필에 MYP Mathematics나 Math AA·AI를 그대로 적은 선생님은 없습니다. 영어로 수학을 가르치거나 IB 수업 경력을 적은 선생님 가운데, ISB에서 듣는 MYP 범위와 DP 레벨을 확인한 뒤 상담 때 배정합니다.",
+        "reviews": [],
+        "form_example": "Grade 10 MYP Extended Mathematics, Grade 11 Math AA HL 희망",
+        "sources": [
+            {"url": "https://www.isbusan.org/_files/ugd/49dc78_b82dafc748194bac984e920bac2319e4.pdf", "label": "ISB 공식 2026–27 Parent Handbook pp.40–43, 55–57 (인쇄 쪽수: MYP·DP 학년, 수학 화면 시험, 이수·진입 기준)", "checked": "2026-12-10"},
+            {"url": "https://www.isbusan.org/_files/ugd/add61f_c5c03a282103484992b20819dbb1d638.pdf", "label": "ISB 공식 2025–26 High School Profile PDF p.1 (MYP·DP·ISB 수학 개설표)", "checked": "2026-12-10"},
+            {"url": "https://www.isbusan.org/frequently-asked-questions", "label": "ISB 공식 Frequently Asked Questions 문항 6 (학년별 준비 계산기, 학년도 미표기)", "checked": "2026-12-10"},
+        ],
+    },
+]
