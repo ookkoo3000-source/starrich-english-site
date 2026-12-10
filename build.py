@@ -1169,10 +1169,10 @@ def build_school_subjects(schools, countries, city_pages, posts):
         faqs = "".join(f"<details{' open' if i == 0 else ''}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>"
                        for i, (q, a) in enumerate(p["faq"]))
         # 내부 링크: 학교 페이지, 과목 허브, 같은 도시(없으면 같은 국가) 다른 학교의 학교+과목 페이지, 그 학교 칼럼
-        others = [o for o in SS_PAGES if o is not p and by_slug[o["school"]]["city"] == s["city"]]
+        others = [o for o in SS_PAGES if o["school"] != p["school"] and by_slug[o["school"]]["city"] == s["city"]]
         scope = f"{s['city']} 다른 학교"
         if not others:
-            others = [o for o in SS_PAGES if o is not p and by_slug[o["school"]]["country"] == s["country"]]
+            others = [o for o in SS_PAGES if o["school"] != p["school"] and by_slug[o["school"]]["country"] == s["country"]]
             scope = f"{s['country']} 다른 학교"
         same_subj = sorted(others, key=lambda o: (o["hub"] != p["hub"]))
         other_links = "".join(f'<a href="{rel}{ss_path(o)}">{esc(by_slug[o["school"]]["name"])} {esc(o["subject"])} 과외</a>' for o in same_subj[:8])

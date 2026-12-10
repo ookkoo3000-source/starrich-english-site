@@ -107,6 +107,12 @@
 - [브리티시 베트남 국제학교 호치민 (BVIS) 수학 과외](https://starrichenglish.co.kr/school/british-vietnamese-international-school-ho-chi-minh-city-math.html): 수학(KS3 Maths·Edexcel IGCSE Mathematics 4MA1·International AS/A Level Mathematics), 잉글랜드 국가 교육과정 KS3(Year 7~9) · Edexcel IGCSE(Year 10~11) · International AS/A Level(Year 12~13)
 - [콘코디아 국제학교 하노이 AP 수학 과외](https://starrichenglish.co.kr/school/concordia-international-school-hanoi-ap-math.html): AP 수학(Algebra 2·Precalculus·AP Calculus AB/BC·AP Statistics), 미국 기준 교육과정·AP (Grade 9~12, 공개 고등부 과목표·2026–27 High School Profile 기준)
 - [세인트 폴 아메리칸 스쿨 하노이 AP 수학 과외](https://starrichenglish.co.kr/school/st-paul-american-school-hanoi-ap-math.html): AP 수학(Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics), 미국식 고등부(Grade 9~12)·AP (2026–27 Secondary Course Catalog 기준)
+- [한국국제학교 제주 (KIS Jeju) AP 수학 과외](https://starrichenglish.co.kr/school/korea-international-school-jeju-ap-math.html): AP 수학(Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics), 미국식 고등부 교육과정 · AP (2026–27 High School Course Guide 기준)
+- [세인트존스베리 아카데미 제주 (SJA Jeju) 영어 과외](https://starrichenglish.co.kr/school/st-johnsbury-academy-jeju-english.html): 영어(English 9~12·AP English Language and Composition·AP English Literature and Composition·EAL), 고등부 Grade 9~12 · English 9~12 및 College Board AP (2026–27 고등부 과목 안내서 기준)
+- [채드윅 송도국제학교 IB 영어 과외](https://starrichenglish.co.kr/school/chadwick-international-ib-english.html): IB 영어(MYP English Language & Literature·English Language Acquisition·DP English A HL/SL), Grade 6~10 IB MYP 영어 · Grade 11~12 IB DP English A (CI 공식 핸드북·학교 프로필 기준)
+- [경기수원외국인학교 (GSIS) IB 수학 과외](https://starrichenglish.co.kr/school/gyeonggi-suwon-international-school-ib-math.html): IB 수학(MYP Math Standard·Extended·DP Math AA/AI), IB MYP(Grade 6~10) → IB DP(Grade 11~12) · DP 과목은 2026–27 선택서 기준
+- [대전외국인학교 (TCIS) IB 수학 과외](https://starrichenglish.co.kr/school/taejon-christian-international-school-ib-math.html): IB 수학(MYP Math Standard·Extended·DP Math AA/AI), IB MYP(Grade 6~10) → IB DP(Grade 11~12) · 세부 수학 과목은 2026–27 학교 프로필 기준
+- [부산국제외국인학교 (BIFS) IB 수학 과외](https://starrichenglish.co.kr/school/busan-international-foreign-school-ib-math.html): IB 수학(MYP Standard·Extended Mathematics, DP Math AA HL·SL·AI SL, ISB Mathematics), IB MYP(Grade 6~10) → IB DP(Grade 11~12) · ISB Diploma 경로 별도 · 세부 수학 개설표는 2025–26 기준
 
 ## 연락 방법
 
