@@ -1176,6 +1176,13 @@ def build_school_subjects(schools, countries, city_pages, posts):
             scope = f"{s['country']} 다른 학교"
         same_subj = sorted(others, key=lambda o: (o["hub"] != p["hub"]))
         other_links = "".join(f'<a href="{rel}{ss_path(o)}">{esc(by_slug[o["school"]]["name"])} {esc(o["subject"])} 과외</a>' for o in same_subj[:8])
+        # 같은 도시 블록이 있으면 같은 국가의 다른 도시 학교+과목 페이지도 함께 건다(같은 과목 우선, 최대 6) (2026-12-11)
+        country_links, country_scope = "", f"{s['country']} 다른 도시"
+        if scope != f"{s['country']} 다른 학교":
+            far = [o for o in SS_PAGES if o["school"] != p["school"] and by_slug[o["school"]]["country"] == s["country"]
+                   and by_slug[o["school"]]["city"] != s["city"]]
+            far = sorted(far, key=lambda o: (o["hub"] != p["hub"]))
+            country_links = "".join(f'<a href="{rel}{ss_path(o)}">{esc(by_slug[o["school"]]["name"])} {esc(o["subject"])} 과외</a>' for o in far[:6])
         sibling = "".join(f'<a href="{rel}{ss_path(o)}">{esc(s["name"])} {esc(o["subject"])} 과외</a>' for o in ss_pages_for(s["slug"]) if o is not p)
         mine_posts = [x for x in posts if x["school"] and x["school"]["slug"] == s["slug"]][:3]
         post_head = s['name'] + ' 칼럼'
@@ -1245,7 +1252,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
     <a href="{rel}school/{s['slug']}.html">{s['name']} 과외 전체 안내</a>
     <a href="{rel}subject/{hub['slug']}.html">{esc(hub['title'])}</a>{sibling}
   </div>
-  {'<h3 style="margin-top:18px">' + esc(scope) + ' 과목별 과외</h3><div class="region-list">' + other_links + '</div>' if other_links else ''}
+  {'<h3 style="margin-top:18px">' + esc(scope) + ' 과목별 과외</h3><div class="region-list">' + other_links + '</div>' if other_links else ''}{'<h3 style="margin-top:18px">' + esc(country_scope) + ' 학교 과목별 과외</h3><div class="region-list">' + country_links + '</div>' if country_links else ''}
   {'<h3 style="margin-top:18px">' + post_head + '</h3><div class="region-list">' + post_links + '</div>' if post_links else ''}
 </div></section>
 
