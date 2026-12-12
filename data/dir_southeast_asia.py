@@ -45,7 +45,7 @@ SCHOOLS = [
     {"name": "콜레지 툰쿠 자파르 (KTJ)", "name_en": "Kolej Tuanku Ja'afar", "country": "말레이시아", "city": "쿠알라룸푸르", "curricula": ["igcse", "alevel"], "note": "영국식 기숙학교, 느그리슴빌란"},
     {"name": "헬프 국제학교", "name_en": "HELP International School", "country": "말레이시아", "city": "쿠알라룸푸르", "curricula": ["igcse"], "note": "영국식 커리큘럼, 샤알람"},
     {"name": "쳄파카 국제학교", "name_en": "Cempaka International School", "country": "말레이시아", "city": "쿠알라룸푸르", "curricula": ["igcse"], "note": "영국식 커리큘럼"},
-    {"name": "SJI 인터내셔널 말레이시아", "name_en": "St. Joseph's Institution International School Malaysia", "country": "말레이시아", "city": "쿠알라룸푸르", "curricula": ["ibdp", "igcse"], "note": "트로피카나 소재, IGCSE 후 IB"},
+    {"name": "SJI 인터내셔널 말레이시아", "name_en": "St. Joseph's Institution International School Malaysia", "country": "말레이시아", "city": "쿠알라룸푸르", "curricula": ["ibdp", "igcse"], "note": "트로피카나 소재, IGCSE 후 Cambridge A Level"},
     {"name": "호주 국제학교 말레이시아 (AISM)", "name_en": "Australian International School Malaysia", "country": "말레이시아", "city": "쿠알라룸푸르", "curricula": [], "note": "호주식 커리큘럼"},
     {"name": "말버러 칼리지 말레이시아", "name_en": "Marlborough College Malaysia", "country": "말레이시아", "city": "조호바루", "curricula": ["ibdp", "igcse"], "note": "이스칸다르 푸테리 소재, 영국 말버러 분교"},
     {"name": "래플스 아메리칸 스쿨", "name_en": "Raffles American School", "country": "말레이시아", "city": "조호바루", "curricula": ["ap"], "note": "미국식 커리큘럼, 이스칸다르"},
