@@ -366,6 +366,7 @@ PAGES += [
     # ---------------------------------------------------------------- SSIS IB 수학 (베트남 호치민, 미국식+AP+IB)
     {
         "school": "saigon-south-international-school", "key": "ib-math", "hub": "math",
+        "columns": ["sas-shanghai-ap-vs-ib-math", "ruamrudee-bangkok-ap-calculus-vs-ib-math-aa", "unis-hanoi-myp-math-to-dp-aa-ai-choice"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "IB 수학", "subject_full": "IB 수학(Math AA·AI SL/HL)과 Algebra·Precalculus 경로",
         "title": "사이공 사우스 국제학교 SSIS IB 수학과외 · Math AA·AI HL/SL(온라인 1:1)",
         "desc": "호치민 사이공 사우스 국제학교(SSIS) IB 수학과외 안내. 2026–27 Program of Studies의 Algebra 1 → GSP → Algebra 2 → Precalculus 경로와 IB Math AA·AI SL/HL 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -726,6 +727,7 @@ PAGES += [
     # ---------------------------------------------------------------- YISS 영어 (국내 서울, 미국식·AP)
     {
         "school": "yongsan-international-school-of-seoul", "key": "english", "hub": "english",
+        "columns": ["ris-bangkok-ap-lang-vs-ib-english-a", "concordia-shanghai-ap-english-essay", "sja-jeju-high-school-english-essay-types"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "영어", "subject_full": "영어(English 9~12·AP Language·AP Literature·ELL)",
         "title": "서울용산국제학교(YISS) 영어과외 · English 9~12·AP Lang/Lit(온라인 1:1)",
         "desc": "서울용산국제학교(YISS) 영어과외 안내. 2026–2027 High School Profile의 English 9~12(구 Literature for Life·World·American·British Literature), AP Seminar·AP Language·AP Literature, ELL 과정과 AP 수강 규칙에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -906,6 +908,7 @@ PAGES += [
     # ---------------------------------------------------------------- AIS 사이공 수학 (호치민, IGCSE→IB)
     {
         "school": "australian-international-school-saigon", "key": "math", "hub": "math",
+        "columns": ["gsis-hongkong-igcse-to-ib-math", "renaissance-saigon-myp-igcse-ibdp-structure", "bis-hanoi-first-term-of-ibdp-after-igcse"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "수학", "subject_full": "수학(IGCSE Mathematics·Additional Mathematics·IB DP Math AA/AI)",
         "title": "호주국제학교 사이공(AIS) 수학과외 · IGCSE·IB Math AA/AI(온라인 1:1)",
         "desc": "호주국제학교 사이공(AIS) 수학과외 안내. Year 10~11 IGCSE Mathematics(0580) Core·Extended와 Additional Mathematics(0606), Year 12~13 IB DP Math AA·AI SL/HL로 이어지는 학교 안내서 기준 1:1 화상수업, 20분 무료 테스트.",
@@ -1012,6 +1015,7 @@ PAGES += [
     # ---------------------------------------------------------------- BVIS 하노이 영어 (하노이, IGCSE→A Level)
     {
         "school": "british-vietnamese-international-school-hanoi", "key": "english", "hub": "english",
+        "columns": ["bis-hcmc-igcse-english-esl-vs-first-language", "tanglin-igcse-first-language-english-exam", "shrewsbury-bangkok-igcse-english-literature"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "영어", "subject_full": "영어(KS3 English·IGCSE English 0500/0510·Literature 0475·AS & A Level English Literature 9695)",
         "title": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 · IGCSE English·A Level Literature(온라인 1:1)",
         "desc": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 안내. IGCSE English First Language(0500)·Second Language(0510)·Literature in English(0475) 배정과 Cambridge AS & A Level English Literature(9695)에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -1068,6 +1072,7 @@ PAGES += [
     # ---------------------------------------------------------------- BVIS 호치민 수학 (호치민, Edexcel IGCSE→IAL)
     {
         "school": "british-vietnamese-international-school-ho-chi-minh-city", "key": "math", "hub": "math",
+        "columns": ["bis-hanoi-year11-igcse-exam-plan", "bst-tokyo-igcse-to-alevel-math", "island-school-hk-igcse-math-exam-technique"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "수학", "subject_full": "수학(KS3 Maths·Edexcel IGCSE Mathematics 4MA1·International AS/A Level Mathematics)",
         "title": "브리티시 베트남 국제학교 호치민(BVIS) 수학과외 · IGCSE 4MA1·A Level 수학(온라인 1:1)",
         "desc": "브리티시 베트남 국제학교 호치민(BVIS HCMC) 수학과외 안내. Year 7~9 KS3 Maths, Pearson Edexcel IGCSE Mathematics(4MA1) Foundation·Higher, Edexcel International AS/A Level Mathematics에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -1122,6 +1127,7 @@ PAGES += [
     # ---------------------------------------------------------------- 콘코디아 하노이 AP 수학 (하노이, 미국식·AP)
     {
         "school": "concordia-international-school-hanoi", "key": "ap-math", "hub": "math",
+        "columns": ["sis-ap-calculus-ab-bc-roadmap", "tas-taipei-ap-vs-ib-math", "kis-jeju-us-math-sequence"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "AP 수학", "subject_full": "AP 수학(Algebra 2·Precalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "콘코디아 국제학교 하노이 AP 수학과외 · Precalculus·AP Calculus(온라인 1:1)",
         "desc": "콘코디아 국제학교 하노이 AP 수학과외 안내. 학교 고등부 과목표의 Algebra 2·Precalculus(Honors)·AP Calculus AB/BC·AP Statistics 선수 조건과 2026–27 School Profile의 AP 수강 상한에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -1176,6 +1182,7 @@ PAGES += [
     # ---------------------------------------------------------------- 세인트 폴 아메리칸 스쿨 하노이 AP 수학 (하노이, 미국식·AP)
     {
         "school": "st-paul-american-school-hanoi", "key": "ap-math", "hub": "math",
+        "columns": ["asb-bangkok-algebra1-geometry-algebra2-math-sequence", "sis-grade11-sat-ap-schedule", "sis-ap-calculus-ab-bc-roadmap"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "AP 수학", "subject_full": "AP 수학(Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
         "title": "세인트 폴 아메리칸 스쿨 하노이 AP 수학과외 · Pre-Calculus·AP Calculus(온라인 1:1)",
         "desc": "세인트 폴 아메리칸 스쿨 하노이(SPASH) AP 수학과외 안내. 2026–27 공식 과목 안내서의 Algebra I·Geometry·Algebra II·Pre-Calculus 경로, AP Calculus AB·BC 80% 배정 기준과 AP Statistics 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -1530,6 +1537,7 @@ PAGES += [
     # ---------------------------------------------------------------- ISB(BIFS) IB 수학 (부산, MYP→DP)
     {
         "school": "busan-international-foreign-school", "key": "ib-math", "hub": "math",
+        "columns": ["sfs-ib-math-aa-ai", "ishcmc-myp-math-criteria", "chadwick-songdo-g9-10-math-for-dp-hl"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Standard·Extended Mathematics, DP Math AA HL·SL·AI SL, ISB Mathematics)",
         "title": "부산국제외국인학교(ISB) IB 수학과외 · MYP 수학·DP Math AA·AI(온라인 1:1)",
         "desc": "부산국제외국인학교(ISB) IB 수학과외. MYP Standard·Extended Mathematics, DP Math AA HL·SL·AI SL, 학교 자체 ISB Mathematics까지 학교 과목표에 맞춘 1:1 화상수업, 20분 무료 테스트.",
@@ -1654,6 +1662,7 @@ PAGES += [
     # ---------------------------------------------------------------- Dulwich Pudong IB math (Shanghai, IGCSE->IBDP)
     {
         "school": "dulwich-college-shanghai-pudong", "key": "ib-math", "hub": "math",
+        "columns": ["ykpao-shanghai-igcse-math-core-extended", "ofs-singapore-igcse-math-extended-core-to-ib", "scis-shanghai-ib-dp-subject-choice"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "IB 수학", "subject_full": "IB 수학(IGCSE Mathematics·DP Mathematics AA/AI)",
         "title": "덜위치 칼리지 상하이 푸동(Dulwich Pudong) IB 수학과외 · IGCSE·Math AA/AI(온라인 1:1)",
         "desc": "덜위치 칼리지 상하이 푸동 IB 수학과외. Year 10~11 IGCSE Mathematics부터 Year 12~13 IB DP의 Mathematics Analysis & Approaches와 Applications & Interpretation까지, 1:1 화상수업, 20분 무료 테스트.",
@@ -1773,6 +1782,7 @@ PAGES += [
     # ---------------------------------------------------------------- BISS Puxi English (Shanghai, IGCSE->IBDP)
     {
         "school": "the-british-international-school-shanghai-puxi",
+        "columns": ["nlcs-jeju-igcse-english-to-ib", "dulwich-seoul-eal-support-igcse-prep", "island-school-ib-english-paper2-comparative-essay"],  # 2026-12-12 21:30 관련 칼럼 보강
         "key": "english",
         "hub": "english",
         "subject": "영어",
