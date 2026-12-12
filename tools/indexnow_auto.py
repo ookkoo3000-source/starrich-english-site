@@ -16,6 +16,13 @@ Behaviour per run (before = state, after = deployed commit):
   URLs found, --submit                         -> bounded wait until the live site
                                                   equals `after`, ONE API call,
                                                   state may advance only on 200/202
+  more URLs than --limit (default 100)         -> submit only the top --limit URLs by
+                                                  priority (new school+subject pages,
+                                                  new columns, new about.html, other new
+                                                  URLs, then newest sitemap lastmod);
+                                                  the rest are skipped for good and the
+                                                  state advances like a normal submit
+                                                  (2026-12-12 change, user approved)
 Any failure exits non-zero and leaves the state where it was. No automatic retry
 of the API call; the next deployment re-evaluates the same range.
 Outputs `advance` and `after` to $GITHUB_OUTPUT for the workflow to move the state.
@@ -23,10 +30,13 @@ Outputs `advance` and `after` to $GITHUB_OUTPUT for the workflow to move the sta
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
 import urllib.request
+import xml.etree.ElementTree as ET
+from urllib.parse import urlsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import indexnow_submit as ix  # noqa: E402
@@ -35,6 +45,9 @@ BASELINE = "fa7fdf6"  # last manually submitted commit (PR #21 test submission)
 STATE_REF = "refs/remotes/origin/indexnow-last"
 MAIN_REF = "refs/remotes/origin/main"
 DEPLOY_WORKFLOW = "pages build and deployment"
+# School+subject pages: /school/<slug>-<subject>.html (e.g. -ib-math, -ap-math, -english).
+SCHOOL_SUBJECT = re.compile(
+    r"^/school/[a-z0-9-]+-(?:math|english|science|chemistry|physics|biology|algebra|calculus)\.html$")
 
 
 def rev(ref):
@@ -60,6 +73,41 @@ def deployed(after, repo):
         runs = json.loads(res.read().decode("utf-8")).get("workflow_runs", [])
     return any(r.get("name") == DEPLOY_WORKFLOW and r.get("head_sha") == after
                and r.get("status") == "completed" and r.get("conclusion") == "success" for r in runs)
+
+
+def sitemap_lastmod(ref):
+    """loc -> lastmod string (YYYY-MM-DD or '') from sitemap.xml at `ref`."""
+    root = ET.fromstring(ix.git("show", ref + ":sitemap.xml"))
+    out = {}
+    for node in root.findall("s:url", ix.NS):
+        loc = (node.findtext("s:loc", default="", namespaces=ix.NS) or "").strip()
+        if loc:
+            out[loc] = (node.findtext("s:lastmod", default="", namespaces=ix.NS) or "").strip()
+    return out
+
+
+def new_rank(url):
+    path = urlsplit(url).path
+    if SCHOOL_SUBJECT.match(path):
+        return 0
+    if path.startswith("/column/"):
+        return 1
+    if path == "/about.html":
+        return 2
+    return 3
+
+
+def prioritize(urls, new_urls, lastmod):
+    """Order: new URLs (school+subject, column, about, other new), then the rest
+    by sitemap lastmod newest first (no lastmod last). Ties: newest lastmod, then URL."""
+    def ordered(items):
+        items = sorted(items)                                              # URL asc
+        items.sort(key=lambda u: lastmod.get(u, ""), reverse=True)        # stable: lastmod desc
+        return items
+    fresh = ordered(u for u in urls if u in new_urls)
+    fresh.sort(key=new_rank)                                               # stable: rank asc
+    rest = ordered(u for u in urls if u not in new_urls)
+    return fresh + rest
 
 
 def emit(**kw):
@@ -109,10 +157,27 @@ def run(args):
         return
     if not is_ancestor(before, after):
         raise RuntimeError("State commit is not an ancestor of the deployed commit; review manually")
+    if not 1 <= args.limit <= 10000:
+        raise RuntimeError("Invalid --limit %d (allowed 1..10000)" % args.limit)
     changed, removed = ix.candidates(before, after)
     urls = sorted(set(changed + removed))
     print(json.dumps({"before": before, "after": after, "changed": changed, "removed": removed,
                       "count": len(urls), "dry_run": not args.submit}, ensure_ascii=False, indent=2))
+    reason = "submitted"
+    if len(urls) > args.limit:
+        new_urls = ix.sitemap(after) - ix.sitemap(before)
+        picked = prioritize(urls, new_urls, sitemap_lastmod(after))[:args.limit]
+        keep = set(picked)
+        changed = [u for u in changed if u in keep]
+        removed = [u for u in removed if u in keep]
+        skipped = len(urls) - len(picked)
+        urls = sorted(keep)
+        reason = "submitted-partial"
+        print("Over safety limit: %d candidate URLs > %d. Selected %d by priority "
+              "(%d new); %d skipped and will not be resubmitted by later runs."
+              % (len(urls) + skipped, args.limit, len(picked), len(keep & new_urls), skipped))
+        print(json.dumps({"selected": picked, "selected_count": len(picked), "skipped_count": skipped},
+                         ensure_ascii=False, indent=2))
     if not args.submit:
         print("DRY-RUN: nothing sent, state not changed (would %s)." %
               ("advance without API call" if not urls else "submit %d URL(s) then advance" % len(urls)))
@@ -123,11 +188,11 @@ def run(args):
     if not urls:
         emit(advance="true", after=after, reason="no-urls")
         return
-    if not 1 <= args.limit <= 10000 or len(urls) > args.limit:
-        raise RuntimeError("Safety limit exceeded (%d > %d); review and submit manually" % (len(urls), args.limit))
+    if len(urls) > args.limit:  # defensive: selection above guarantees this cannot happen
+        raise RuntimeError("Safety limit exceeded (%d > %d)" % (len(urls), args.limit))
     wait_live(after, changed, removed, args.attempts, args.delay)
     ix.submit(urls)  # raises on anything other than 200/202; never retried here
-    emit(advance="true", after=after, reason="submitted")
+    emit(advance="true", after=after, reason=reason)
 
 
 def main():
