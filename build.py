@@ -709,7 +709,7 @@ def build_country(country, cslug, rows, countries, city_pages):
   <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
 </div></section>
 <section><div class="wrap">{sections}</div></section>
-<section style="background:#fff"><div class="wrap faq">
+{area_subject_links_html(rows, country, rel)}<section style="background:#fff"><div class="wrap faq">
   <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{country} 거주 학생 자주 묻는 질문</h2></div>
   <details open><summary>{country}에 살고 있는데 시차는 어떻게 맞추나요?</summary><p>상담 신청 때 현지 시간 기준 가능한 시간대를 적어 주세요. 그 시간대에 가능한 선생님을 찾아 안내합니다.</p></details>
   <details><summary>목록에 없는 {country} 학교도 되나요?</summary><p>네. 학교 이름과 교육과정(모르면 "모름")을 적어 주시면 학교 공식 안내를 함께 확인해 상담합니다.</p></details>
@@ -737,7 +737,7 @@ def build_city(country, city, slug, rows, countries, cslug):
   <div class="cta"><a class="btn btn-p" href="#contact">무료 상담 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
 </div></section>
 <section><div class="wrap"><div class="grid g3">{cards}</div></div></section>
-<section style="background:#fff"><div class="wrap">
+{area_subject_links_html(rows, city, rel)}<section style="background:#fff"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">{city} 화상과외</span><h2>{city}에서 화상으로 수업하려면</h2></div>
   <div class="two">
     <div class="card"><h3>시간대</h3><p>상담 신청 때 현지 시간 기준 가능한 요일·시간을 적어 주세요. 그 시간대에 맞는 선생님을 찾아 안내합니다.</p></div>
@@ -1134,6 +1134,20 @@ def school_subject_links_html(s, rel):
     return (f'\n  <div class="sec-head" style="margin-top:26px"><h3>{s["name"]} 과목별 전용 안내</h3>'
             f'<p>학교 공식 자료로 확인한 과목명·학년·선수 조건을 과목별로 정리한 페이지입니다.</p></div>\n'
             f'  <div class="region-list" aria-label="{s["name"]} 과목별 전용 안내">{links}</div>')
+
+
+def area_subject_links_html(rows, area, rel):
+    """국가·도시 페이지 → 그 지역 학교의 학교+과목 페이지 링크 (페이지가 있는 지역만)."""
+    slugs = {s["slug"]: s for s in rows}
+    mine = [p for p in SS_PAGES if p["school"] in slugs]
+    if not mine:
+        return ""
+    links = "".join(f'<a href="{rel}{ss_path(p)}">{esc(slugs[p["school"]]["name"])} {esc(p["subject"])} 과외</a>' for p in mine)
+    return (f'<section><div class="wrap">\n'
+            f'  <div class="sec-head"><span class="eyebrow">학교별 과목 안내</span><h2>{esc(area)} 학교별 과목 과외 페이지 {len(mine)}개</h2>'
+            f'<p>학교 공식 자료에서 확인한 과목 정보를 출처·확인일과 함께 학교와 과목별로 정리한 페이지입니다. 학교가 공개하지 않은 조건은 각 페이지에 따로 적었습니다.</p></div>\n'
+            f'  <div class="region-list" aria-label="{esc(area)} 학교별 과목 과외 페이지">{links}</div>\n'
+            f'</div></section>\n')
 
 
 def build_school_subjects(schools, countries, city_pages, posts):
