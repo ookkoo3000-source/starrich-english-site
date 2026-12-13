@@ -148,7 +148,6 @@ SCHOOLS = [
     {"name": "노드 앵글리아 국제학교 마닐라", "name_en": "Nord Anglia International School Manila", "country": "필리핀", "city": "마닐라", "curricula": [], "note": "노드앵글리아 계열, 파라냐케"},
     {"name": "세부 국제학교 (CIS)", "name_en": "Cebu International School", "country": "필리핀", "city": "세부", "curricula": ["ibdp"], "note": "IB 커리큘럼"},
     {"name": "싱가포르 스쿨 세부", "name_en": "Singapore School Cebu", "country": "필리핀", "city": "세부", "curricula": [], "note": "싱가포르식 커리큘럼"},
-    {"name": "클라크 국제학교", "name_en": "Clark International School", "country": "필리핀", "city": "클라크", "curricula": [], "note": "클라크 프리포트 존"},
 
     # ───────────── 캄보디아 ─────────────
     {"name": "프놈펜 국제학교 (ISPP)", "name_en": "International School of Phnom Penh", "country": "캄보디아", "city": "프놈펜", "curricula": ["ibdp"], "note": "IB 커리큘럼"},

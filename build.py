@@ -67,7 +67,9 @@ def load_schools():
     for s in rows:
         s["curricula"] = [c for c in s.get("curricula", []) if c in CURRICULA]
         s["note"] = s.get("note", "") or ""
-        base = ascii_slug(s["name_en"])
+        base = s.get("url_slug") or ascii_slug(s["name_en"])   # url_slug: 교명이 바뀌어도 기존 주소 유지
+        if s.get("url_slug") and base in seen:
+            raise SystemExit(f"url_slug 중복: {base}")
         slug = base
         n = 2
         while slug in seen:
@@ -1115,6 +1117,48 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
     write(f"school/{s['slug']}.html", body)
 
 
+# ---------------- 정정 안내 페이지 (공식 자료로 확인되지 않아 목록에서 뺀 학교·지역) ----------------
+# 데이터: data/removed_schools.py (NOTICES). 기존 주소 유지, noindex, canonical 자기 자신, sitemap·llms.txt 제외.
+def build_removed_notices(schools, countries, city_pages):
+    from removed_schools import NOTICES
+    rel = "../"
+    live = {f"school/{s['slug']}.html" for s in schools} | {f"city/{v[0]}.html" for v in city_pages.values()}
+    for n in NOTICES:
+        if n["path"] in live:   # 같은 주소에 실제 페이지가 생기면 안내 페이지를 만들지 않는다
+            print("!! 정정 안내 건너뜀(실제 페이지가 같은 주소 사용):", n["path"])
+            continue
+        what = f"{n['name']}({n['name_en']})"
+        if n["kind"] == "school":
+            title = f"{n['name']} 정보 정정 안내 | {BRAND}"
+            desc = f"‘{what}’는 공식 자료로 확인되지 않아 {BRAND} 학교 목록에서 제외했습니다. {n['country']} 국제학교 목록과 상담 안내를 이용해 주세요."
+            h1t = f"{n['name']} 정보 정정 안내"
+            lead = f"이 이름의 학교는 공식 자료로 확인되지 않아 목록에서 제외했습니다."
+        else:
+            title = f"{n['name']} 지역 학교 목록 정정 안내 | {BRAND}"
+            desc = f"{n['name']} 지역에 등록했던 학교가 공식 자료로 확인되지 않아 {BRAND} 목록에서 제외했습니다. {n['country']} 국제학교 목록과 상담 안내를 이용해 주세요."
+            h1t = f"{n['name']} 지역 학교 목록 정정 안내"
+            lead = f"현재 {BRAND} 목록에는 {n['name']} 지역으로 등록된 학교가 없습니다."
+        body = head(title, desc, n["path"], rel).replace(
+            '<link rel="canonical"', '<meta name="robots" content="noindex, follow">\n<link rel="canonical"', 1)
+        assert 'name="robots" content="noindex' in body, n["path"]
+        body += header(rel)
+        body += f"""
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="{rel}index.html">홈</a> › <a href="{rel}region/{n['cslug']}.html">{n['country']}</a> › 정정 안내</div>
+  <h1>{esc(h1t)}</h1>
+  <p>{esc(lead)}</p>
+</div></section>
+<section><div class="wrap"><div class="src">
+  <b>정정 내용 · 확인일 {n['checked']}</b>
+  <p>{esc(n['detail'])} 확인되지 않은 학교를 안내하지 않도록 {BRAND} 학교 목록과 지역 목록에서 뺐습니다. 학교 정보가 다르거나 공식 자료가 있다면 학교 공식 페이지 링크를 상담 신청서나 카카오톡으로 보내 주세요.</p>
+  <p><a href="{rel}region/{n['cslug']}.html">{n['country']} 국제학교 과외 목록 보기 →</a> · <a href="{rel}schools.html">전체 학교 목록 →</a> · <a href="{rel}about.html#editorial">학교 정보 작성·검수 기준</a></p>
+  <p><a class="btn btn-d" href="{rel}index.html#contact">무료 상담 신청</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></p>
+</div></div></section>
+"""
+        body += footer(rel, countries)
+        write(n["path"], body)
+
+
 # ---------------- 학교+과목 전용 페이지 (GEO 2) ----------------
 # 데이터: data/school_subjects.py (PAGES). URL /school/<학교 slug>-<과목 key>.html
 def ss_path(p):
@@ -1783,6 +1827,7 @@ def main():
     for s in schools:
         build_school(s, schools, countries, city_pages, posts)
     build_school_subjects(schools, countries, city_pages, posts)
+    build_removed_notices(schools, countries, city_pages)
     save_page_updates()
     build_column_index(posts, countries)
     for p in posts:
