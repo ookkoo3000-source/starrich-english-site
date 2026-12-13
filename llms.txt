@@ -5,7 +5,7 @@
 - 수업 방식: 선생님 1명과 학생 1명의 화상수업, 영어·한국어 혼합/영어 중심/100% 영어 중 선택, 해외 거주 학생은 현지 시간에 맞춰 일정 조율
 - 수업료: 4주 기준 주 1회 60분 240,000원, 주 1회 90분 360,000원, 주 2회 60분 480,000원, 주 2회 90분 720,000원 (1개월). 3개월·6개월 등록 시 10% 할인
 - 정규 수업 전 약 20분 무료 테스트, 상담 신청 무료
-- 안내 학교: 557곳, 55개 국가·지역, 177개 도시 (안내 자료 기준이며 제휴 학교 수가 아님)
+- 안내 학교: 556곳, 55개 국가·지역, 176개 도시 (안내 자료 기준이며 제휴 학교 수가 아님)
 - 학교 정보: 교육과정·개설 과목·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기
 
 ## 주요 페이지
@@ -65,7 +65,7 @@
   - [부산국제고등학교 (Busan International High School, 부산)](https://starrichenglish.co.kr/school/busan-international-high-school.html)
   - [세종국제고등학교 (Sejong International High School, 세종)](https://starrichenglish.co.kr/school/sejong-international-high-school.html)
   - [광주국제외국인학교 (GIS) (Gwangju International School, 광주)](https://starrichenglish.co.kr/school/gwangju-international-school.html)
-  - [현대외국인학교 (HFS) (Hyundai Foreign School, 울산)](https://starrichenglish.co.kr/school/hyundai-foreign-school.html)
+  - [울산현대국제외국인학교 (UHIS) (Ulsan Hyundai International School, 울산)](https://starrichenglish.co.kr/school/hyundai-foreign-school.html)
   - [경남국제외국인학교 (GIFS) (Gyeongnam International Foreign School, 경남 사천)](https://starrichenglish.co.kr/school/gyeongnam-international-foreign-school.html)
   - [코리아외국인학교 (KFS) (Korea Foreign School, 서울)](https://starrichenglish.co.kr/school/korea-foreign-school.html)
   - [의정부 국제크리스쳔학교 (ICSU) (International Christian School Uijeongbu, 경기 의정부)](https://starrichenglish.co.kr/school/international-christian-school-uijeongbu.html)
@@ -169,7 +169,7 @@
 - [마닐라 국제학교 (ISM) IB 수학 과외](https://starrichenglish.co.kr/school/international-school-manila-ib-math.html): IB 수학(Math Honors 1·2·Integrated Math 1·2·Math 1~4·IB Math Analysis/Applications SL·HL), Grade 9~10 Honors·Integrated·Math 3단계 · Grade 11~12 IB DP/IB Certificate 경로 (2026–27 HS Course Offerings 기준)
 - [브리티시 스쿨 마닐라 (BSM) IB 수학 과외](https://starrichenglish.co.kr/school/british-school-manila-ib-math.html): IB 수학(IGCSE Mathematics → IB Maths Analysis and Approaches·Applications and Interpretations HL/SL), 영국식 KS3(Year 7~9)·IGCSE(Year 10~11)·IB Diploma(Year 12~13) (2026–27 Senior School Profile·입학 안내서 기준)
 - [경남국제외국인학교 (GIFS) IB 수학 과외](https://starrichenglish.co.kr/school/gyeongnam-international-foreign-school-ib-math.html): IB 수학(MYP Mathematics·DP Mathematics: Analysis and Approaches HL/SL), IB MYP(Grade 6~10)·IB DP(Grade 11~12) (2026–27 School Handbook·2026년 11월 MYP/DP Assessment Policy 기준)
-- [현대외국인학교 (HFS) 수학 과외](https://starrichenglish.co.kr/school/hyundai-foreign-school-math.html): 수학(English National Curriculum·White Rose Maths, Year 1~9), 영국 국가 교육과정(English National Curriculum)·IPC(Year 1~6)·IMYC(Year 7~9) (학교 공식 페이지 기준, 학년도 표기 없음)
+- [울산현대국제외국인학교 (UHIS) 수학 과외](https://starrichenglish.co.kr/school/hyundai-foreign-school-math.html): 수학(English National Curriculum·White Rose Maths, Year 1~9), 영국 국가 교육과정(English National Curriculum)·IPC(Year 1~6)·IMYC(Year 7~9) (학교 공식 페이지 기준, 학년도 표기 없음)
 - [BC 콜리지에잇 어퍼캠퍼스 (BCC) AP 수학 과외](https://starrichenglish.co.kr/school/bc-collegiate-upper-campus-ap-math.html): 수학·AP 수학(Pre-Algebra·Algebra I·Geometry·Pre-AP Geometry with Statistics·Pre-AP Algebra II·Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics), Junior Level·High Level 과목 구성과 AP 과정 (학교 공식 과목 안내 페이지 기준, 학년도 표기 없음)
 - [세인트폴 프렙 서울 (SPPS) AP 수학 과외](https://starrichenglish.co.kr/school/saint-paul-preparatory-seoul-ap-math.html): 수학·AP 수학(Geometry·Algebra II·Pre-Calculus·AP Pre-Calculus·AP Calculus AB/BC·SUPA Math 397 Calculus III), 미국식 고등 과정 Grade 9~12·AP·SUPA (학교 공식 홈페이지 학과·이수 요건 페이지 기준, 학년도 표기 없음)
 - [서울스칼라스인터내셔널 대치 (SSI) AP 수학 과외](https://starrichenglish.co.kr/school/seoul-scholars-international-ap-math.html): 수학·AP 수학(Algebra I·Geometry·Algebra II·Pre-Calculus·AP Calculus AB·AP Statistics), 미국식 교과 과정·College Board AP (학교 공식 홈페이지 과목 안내·FAQ 기준, 학년도 표기 없음)
