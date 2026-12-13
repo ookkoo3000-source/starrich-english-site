@@ -5118,11 +5118,11 @@ PAGES += [
     {
         "school": "hyundai-foreign-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(English National Curriculum·White Rose Maths, Year 1~9)",
-        "title": "현대외국인학교(HFS, 현 UHIS) 수학과외 · White Rose Maths·Year 1~9(온라인 1:1)",
-        "desc": "현대외국인학교(현 울산현대국제외국인학교, UHIS) 수학과외 안내. 영국 국가 교육과정과 White Rose Maths, 단원 평가·학기말 평가, MAP Growth 수학 결과를 기준으로 Year 1~9 혼합 학년 반 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
+        "title": "울산현대국제외국인학교(UHIS, 구 현대외국인학교) 수학과외 · White Rose Maths·Year 1~9(온라인 1:1)",
+        "desc": "울산현대국제외국인학교(UHIS, 구 현대외국인학교) 수학과외 안내. 영국 국가 교육과정과 White Rose Maths, 단원 평가·학기말 평가, MAP Growth 수학 결과를 기준으로 Year 1~9 혼합 학년 반 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국 국가 교육과정 · IPC/IMYC", "Year 1~9 혼합 학년 4개 반", "White Rose Maths · MAP Growth"],
         "answer": ("Year 7/8/9 혼합 반에서 수학을 배우는 아이가 자기 학년 목표에 맞게 따라가고 있는지 어떻게 확인할 수 있을까요? "
-                   "학교 공식 수학 안내에 따르면 현대외국인학교(2025년 12월 울산현대국제외국인학교, UHIS로 교명 변경)는 Year 1~9 혼합 학년 반으로 운영하며 English National Curriculum을 바탕으로 White Rose Maths 과정에 따라 수학을 가르치고, 단원 끝 평가와 연 3회 MAP Growth 수학 평가로 진도를 확인합니다. "
+                   "학교 공식 교육과정·평가 안내에 따르면 울산현대국제외국인학교(UHIS, 2025년 12월 현대외국인학교에서 교명 변경)는 Year 1~9 혼합 학년 반으로 운영하며 English National Curriculum을 바탕으로 White Rose Maths 과정에 따라 수학을 가르치고, 단원 끝 평가(Year 5 이상은 연 3회 학기말 평가 추가)와 학년도마다 3회 보는 MAP Growth 수학 평가로 진도를 확인합니다. "
                    "그래서 집으로 오는 단원 평가지와 MAP 결과를 함께 보고, 학년 목표 대비 비어 있는 단계를 찾아 채우는 방식으로 수업을 계획합니다."),
         "curr_line": "영국 국가 교육과정(English National Curriculum)·IPC(Year 1~6)·IMYC(Year 7~9) (학교 공식 페이지 기준, 학년도 표기 없음)",
         "facts": [

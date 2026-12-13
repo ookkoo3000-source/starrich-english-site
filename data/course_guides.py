@@ -942,4 +942,16 @@ GUIDES.update({
    ['상담 방법', _SUP4]],
   'sources': [{'url': 'https://www.gis.or.kr/%ea%b5%90%ec%9c%a1%ea%b3%bc%ec%a0%95/', 'label': 'GIS 공식 교육과정 안내 · IGCSE, AS & A Level (2026-12-08 확인)'},
               {'url': 'https://www.gis.or.kr/%ed%95%99%ea%b5%90%ec%86%8c%ea%b0%9c/', 'label': 'GIS 공식 학교소개 · 등록 형태 자체 표기 (2026-12-08 확인)'}, _ISI5]},
+ 'hyundai-foreign-school': {'title': '울산현대국제외국인학교(UHIS, 구 현대외국인학교) 과외 · Year 1~9 수학·영어',
+  'intro': '울산 동구 울산현대국제외국인학교(Ulsan Hyundai International School, UHIS, 구 현대외국인학교) 학생의 1:1 화상과외 상담 안내입니다. 학교 공식 안내 기준 Year 1~9를 영국 국가 교육과정과 IPC·IMYC로 운영하며, 수학·영어(Literacy)·과학 학습을 현재 학년 수업에 맞춰 상담합니다.',
+  'sections': [
+   ['교명 변경 · 현대외국인학교 → 울산현대국제외국인학교', '학교 공식 Name Change 페이지(2026-12-13 확인)에 따르면 2025년 12월 교명이 Hyundai Foreign School에서 Ulsan Hyundai International School로 바뀌었습니다. 정부 ‘외국교육기관 및 외국인학교 종합안내’(isi.go.kr)의 한국어 학교명은 울산현대국제외국인학교이고, 공식 사이트 주소는 uhis.or.kr입니다.'],
+   ['UHIS 운영 학년과 교육과정 · Year 1~9', '학교 공식 Our Curriculum 페이지(2026-12-13 확인)는 Year 1~6에 International Primary Curriculum(IPC), Year 7~9에 International Middle Years Curriculum(IMYC)을 운영하고, 현재 Year 1/2, 3/4, 5/6, 7/8/9의 혼합 학년 4개 반으로 수업한다고 안내합니다. 공개 자료에 Year 10 이상 과정이나 IB·AP·IGCSE 과정 안내는 없습니다. 정부 종합안내의 개설과정 항목에는 유치원·초등학교·중학교가 적혀 있습니다.'],
+   ['UHIS 수학과외 · White Rose Maths', '같은 페이지 기준 수학은 English National Curriculum을 바탕으로 White Rose Maths 과정으로 가르치고, 단원이 끝날 때마다 짧은 평가를 보며 Year 5 이상은 학기말 평가를 연 3회 봅니다. 학년별 수학 목표와 평가 활용은 아래 수학 전용 페이지에 정리했습니다.'],
+   ['UHIS 영어과외 · Literacy와 Pathways to Write', '학교는 영어 과목을 Literacy라고 부르며 English National Curriculum을 바탕으로 Pathways to Write 과정을 써서 어휘·읽기·쓰기와 문법·철자·구두점을 다룹니다. 영어 도움이 필요한 학생은 처음에 한국어 수업 대신 EAL 수업을 들을 수 있다고 안내합니다.'],
+   ['UHIS 과학 · IPC·IMYC 주제 단원', '학교 교육과정 페이지는 과학 내용을 IPC·IMYC 주제 단원 소개 안에서 보여 줍니다. 예를 들어 IPC ‘How Humans Work’ 단원은 인체 기능과 건강을, IMYC ‘Respect’ 단원의 Science 부분은 막대자석·나침반·자기장, 지구 자기장, 전자석 등 자기와 전류를 다룹니다. 학생이 받은 단원 안내문을 기준으로 개념과 용어를 정리합니다.'],
+   ['Year 9 이후 진학 준비(일반 설명)', '학교 공개 자료의 과정이 Year 9까지이므로 이후에는 다른 학교로 옮기게 됩니다. 옮겨 갈 학교가 영국식(Year 10부터 IGCSE)인지 미국식(Grade 9부터 과목별 과정)인지에 따라 수학·영어 준비 범위가 달라지므로 진학 예정 학교의 과정을 먼저 확인해 상담합니다.']],
+  'sources': [{'url': 'https://uhis.or.kr/name-change/', 'label': 'UHIS 공식 Name Change 페이지 · 2025년 12월 교명 변경 (2026-12-13 확인)'},
+              {'url': 'https://uhis.or.kr/our-curriculum/', 'label': 'UHIS 공식 Our Curriculum 페이지 · IPC Year 1~6, IMYC Year 7~9, 혼합 학년 4개 반, Maths·Literacy (2026-12-13 확인)'},
+              {'url': 'https://isi.go.kr/schl/info/SinfoView.do?schoolId=31&schoolType=ST01', 'label': '정부 외국교육기관 및 외국인학교 종합안내(isi.go.kr) · 울산현대국제외국인학교 학교개황 (2026-12-13 확인)'}]},
 })

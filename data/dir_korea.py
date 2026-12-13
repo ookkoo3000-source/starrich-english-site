@@ -38,7 +38,7 @@ SCHOOLS = [
     {"name": "부산국제고등학교", "name_en": "Busan International High School", "country": "대한민국", "city": "부산", "curricula": [], "note": "공립 국제고"},
     {"name": "세종국제고등학교", "name_en": "Sejong International High School", "country": "대한민국", "city": "세종", "curricula": [], "note": "공립 국제고"},
     {"name": "광주국제외국인학교 (GIS)", "name_en": "Gwangju International School", "country": "대한민국", "city": "광주", "curricula": [], "note": "미국식 커리큘럼, Pre-K~12(학교 공식 안내)"},
-    {"name": "현대외국인학교 (HFS)", "name_en": "Hyundai Foreign School", "country": "대한민국", "city": "울산", "curricula": [], "note": ""},
+    {"name": "울산현대국제외국인학교 (UHIS)", "name_en": "Ulsan Hyundai International School", "url_slug": "hyundai-foreign-school", "country": "대한민국", "city": "울산", "curricula": [], "other_curriculum": "영국 국가 교육과정 · IPC · IMYC (Year 1~9)", "note": "구 현대외국인학교(HFS) · Year 1~9 혼합 학년 4개 반(학교 공식 안내)"},
     {"name": "경남국제외국인학교 (GIFS)", "name_en": "Gyeongnam International Foreign School", "country": "대한민국", "city": "경남 사천", "curricula": [], "note": ""},
     # 국내 확장 1차(2026-12-07): 공식 자료로 교육과정을 확인한 학교만 등록
     {"name": "코리아외국인학교 (KFS)", "name_en": "Korea Foreign School", "country": "대한민국", "city": "서울", "curricula": ["igcse", "alevel"], "exact_examples": True, "course_example": "IGCSE Mathematics, A Level Mathematics", "note": "Grade 1~5 IB PYP, Grade 6~12 Cambridge(IGCSE·AS/A Level·AICE Diploma, 학교 공식 안내)"},
