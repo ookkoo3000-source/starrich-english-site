@@ -542,8 +542,13 @@ def build_index(schools, countries, by_country, posts=()):
     left = re.findall(r"\{\{[A-Z_]+\}\}", main)
     if left:
         raise SystemExit(f"홈 템플릿 치환 누락: {left}")
-    body = head(f"{BRAND} | 국제학교 학교별 1:1 화상과외 (IB·AP·IGCSE·A-Level)",
-                f"국내·해외 국제학교 {len(schools)}곳 학교별 1:1 화상과외 상담. 학교 이름으로 찾고 IB·AP·IGCSE·A-Level 교육과정과 과목으로 고르는 수학·영어·과학 과외, 상담 신청은 무료입니다.",
+    # 홈 title/description: 2026-12-13 사용자 승인('국제학교 과외' 반영). 최저 수업료는 data/tuition.json에서 계산.
+    low_f, low_d = min(t["frequencies"]), min(t["durations"])
+    low_m = min(p["months"] for p in t["plans"])
+    low_price = tuition_price(t, low_f, low_d, low_m)[1]
+    body = head(f"국제학교 과외 | 학교별 IB·AP·IGCSE 1:1 화상과외 - {BRAND}",
+                f"국내·해외 국제학교 과외를 학교별 IB·AP·IGCSE·A-Level 과정에 맞춰 1:1 화상과외로 진행합니다. "
+                f"주 {low_f}회 {low_d}분 {low_m * t['weeks_per_month']}주 기본 수업료는 {_won(low_price)}원이며, 약 20분 무료 테스트를 신청할 수 있습니다.",
                 "", "", css_file="css/home.css", theme="#111f29")
     body = body.replace("<body>", '<body class="home">', 1) + "\n" + main
     # Describe only the brand and service actually shown on the homepage.
