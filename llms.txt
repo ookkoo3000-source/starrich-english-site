@@ -85,7 +85,7 @@
 
 ## 학교+과목 과외 안내
 
-- URL 형식: https://starrichenglish.co.kr/school/<학교 slug>-<과목>.html (학교 공식 자료로 확인한 과목명·학년·선수 조건, 출처·확인일, 과목 FAQ, 수업료)
+- URL 형식: https://starrichenglish.co.kr/school/<학교 slug>-<과목>.html (학교 공식 자료로 확인한 과목명, 학교가 공개한 경우 학년·선수 조건, 출처·확인일, 과목 FAQ, 수업료)
 - [청라달튼외국인학교 (CDS) 수학 과외](https://starrichenglish.co.kr/school/cheongna-dalton-school-math.html): 수학(Algebra·Geometry·Pre-Calculus·AP Calculus), 미국식 교육과정·AP (2026–27 고등부 과목 안내서 기준)
 - [채드윅 송도국제학교 IB 수학 과외](https://starrichenglish.co.kr/school/chadwick-international-ib-math.html): IB 수학(MYP Math·DP Math AA/AI), IB MYP(Grade 9~10)·IB DP/IBCP(Grade 11~12)
 - [서울외국인학교 (SFS) 화학 과외](https://starrichenglish.co.kr/school/seoul-foreign-school-chemistry.html): 화학(MYP Science·IB DP Chemistry), IB MYP(Grade 9~10)·IB DP(Grade 11~12), 화학은 DP Chemistry SL/HL
