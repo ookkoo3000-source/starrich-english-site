@@ -596,7 +596,7 @@ def build_subject_hubs(schools, countries):
         ss = [p for p in SS_PAGES if p["hub"] == h["slug"]]
         ss_html = ("" if not ss else
                    '\n<section><div class="wrap">\n  <h2>학교별 과목 전용 안내</h2>\n'
-                   '  <p>학교 공식 자료로 과목명·학년·선수 조건을 확인해 정리한 학교+과목 페이지입니다.</p>\n'
+                   '  <p>학교 공식 자료로 확인한 과목 정보를 정리한 학교+과목 페이지입니다. 학년·선수 조건은 학교가 공개한 경우에만 적었습니다.</p>\n'
                    '  <div class="region-list">' + "".join(
                        f'<a href="{rel}{ss_path(p)}">{esc(by_slug[p["school"]]["name"])} {esc(p["subject"])} 과외</a>' for p in ss) +
                    '</div>\n</div></section>')
@@ -1176,7 +1176,7 @@ def school_subject_links_html(s, rel):
         return ""
     links = "".join(f'<a href="{rel}{ss_path(p)}">{esc(s["name"])} {esc(p["subject"])} 과외</a>' for p in mine)
     return (f'\n  <div class="sec-head" style="margin-top:26px"><h3>{s["name"]} 과목별 전용 안내</h3>'
-            f'<p>학교 공식 자료로 확인한 과목명·학년·선수 조건을 과목별로 정리한 페이지입니다.</p></div>\n'
+            f'<p>학교 공식 자료로 확인한 과목 정보를 과목별로 정리한 페이지입니다. 학년·선수 조건은 학교가 공개한 경우에만 적었습니다.</p></div>\n'
             f'  <div class="region-list" aria-label="{s["name"]} 과목별 전용 안내">{links}</div>')
 
 
@@ -1757,7 +1757,7 @@ def build_llms(schools, countries, by_country, posts):
     if SS_PAGES:
         names = {s["slug"]: s["name"] for s in schools}
         L += ["", "## 학교+과목 과외 안내", "",
-              f"- URL 형식: {DOMAIN}/school/<학교 slug>-<과목>.html (학교 공식 자료로 확인한 과목명·학년·선수 조건, 출처·확인일, 과목 FAQ, 수업료)"]
+              f"- URL 형식: {DOMAIN}/school/<학교 slug>-<과목>.html (학교 공식 자료로 확인한 과목명, 학교가 공개한 경우 학년·선수 조건, 출처·확인일, 과목 FAQ, 수업료)"]
         L += [f"- [{names[p['school']]} {p['subject']} 과외]({DOMAIN}/{ss_path(p)}): {p['subject_full']}, {p['curr_line']}" for p in SS_PAGES]
     L += ["", "## 연락 방법", "",
           f"- 상담 전화: {PHONE_DISPLAY}",
