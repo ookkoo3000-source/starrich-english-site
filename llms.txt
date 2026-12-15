@@ -15,6 +15,7 @@
 - [학교 찾기](https://starrichenglish.co.kr/schools.html): 국가별 전체 학교 목록과 학교별 과외 안내 페이지 링크
 - [국가·도시별 학교](https://starrichenglish.co.kr/regions.html): 국가·지역과 도시별 국제학교 안내
 - [수업료](https://starrichenglish.co.kr/#tuition): 수업 구성별 기본 수업료
+- [국제학교 과외 수강료 안내](https://starrichenglish.co.kr/price.html): 4주 기준 수업 구성별 수강료표, 3개월·6개월 10% 할인과 중도 해지 조건, 20분 무료 테스트, 정규 수업과 함께 제공되는 것, 과외비 비교 시 확인할 점
 - [사이트맵](https://starrichenglish.co.kr/sitemap.xml): 전체 URL
 
 ## 과목 허브
