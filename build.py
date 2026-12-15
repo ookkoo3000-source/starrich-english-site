@@ -504,7 +504,7 @@ def home_footer(countries):
 <p>© {datetime.date.today().year} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다.</p></div>
 <div class="wrap footer-links"><div><h4>국가별 안내</h4>{region_links}<a href="regions.html">전체 국가·도시 →</a></div>
 <div><h4>과목별 과외</h4>{subj_links}<a href="schools.html">전체 학교 목록 →</a></div>
-<div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="index.html#faq">자주 묻는 질문</a><a href="about.html">인터튜터 소개·작성 기준</a></div></div></footer>
+<div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="price.html">수강료 안내</a><a href="index.html#faq">자주 묻는 질문</a><a href="about.html">인터튜터 소개·작성 기준</a></div></div></footer>
 <div class="m-cta"><a class="btn out" href="#schools">학교 찾기</a><button type="button" class="btn out ch-open">실시간 상담</button><a class="btn dark" href="#contact">20분 무료 테스트 ↗</a></div>
 <button type="button" class="ch-cta ch-open" aria-label="실시간 상담하기"><span class="ch-ic">💬</span><span class="ch-txt">실시간 상담하기</span></button>
 <script>
@@ -813,7 +813,7 @@ def school_answer_html(s, has_curr, curr_names, generic, rel):
     <div><dt>수업 방식</dt><dd>선생님 1명과 학생 1명의 화상수업, 현지 시간대에 맞춰 일정 조율</dd></div>
     <div><dt>지원 과목</dt><dd>{subjects}</dd></div>
     <div><dt>교육과정</dt><dd>{curr_dd}</dd></div>
-    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {months} 등록 시 {tf['pct']}% 할인 · <a href="{rel}index.html#tuition">수업료 전체 보기</a></dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {months} 등록 시 {tf['pct']}% 할인 · <a href="{rel}price.html">수업료 전체 보기</a></dd></div>
     <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분 무료 테스트 신청 가능</dd></div>
   </dl>
   <p class="answer-cta"><a class="btn btn-d" href="#contact">{s['name']} 무료 상담·테스트 신청</a></p>
@@ -1276,7 +1276,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
   <dl class="answer-list">
     <div><dt>학교 과정</dt><dd>{esc(p['curr_line'])}</dd></div>
     <div><dt>수업 방식</dt><dd>1:1 화상수업, 학교 자료 기준, 현지 시간대 조율</dd></div>
-    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {months} 등록 시 {tf['pct']}% 할인 · <a href="{rel}index.html#tuition">수업료 전체 보기</a></dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {months} 등록 시 {tf['pct']}% 할인 · <a href="{rel}price.html">수업료 전체 보기</a></dd></div>
     <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분 무료 테스트</dd></div>
   </dl>
   <p class="answer-cta"><a class="btn btn-d" href="#contact">{esc(name_subj)} 상담 신청</a> <a href="#evidence">이 페이지의 근거 보기</a></p>
@@ -1602,7 +1602,7 @@ def build_about(schools, countries):
     <div><dt>서비스</dt><dd>국제학교 학생 1:1 화상과외 (선생님 1명 · 학생 1명)</dd></div>
     <div><dt>교육과정</dt><dd>IB(PYP·MYP·DP) · AP · IGCSE · A-Level</dd></div>
     <div><dt>과목</dt><dd>수학 · 영어·에세이 · 과학 · 입학 준비 · SAT 병행</dd></div>
-    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {tf['months_txt']} 등록 시 {tf['pct']}% 할인</dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {tf['months_txt']} 등록 시 {tf['pct']}% 할인 · <a href="price.html">수강료 안내 보기</a></dd></div>
     <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분</dd></div>
     <div><dt>안내 학교</dt><dd>{len(schools):,}곳 · {len(countries)}개 국가·지역 · {n_cities}개 도시 (안내 자료 기준, 제휴 학교 수 아님)</dd></div>
   </dl>
@@ -1663,7 +1663,7 @@ def build_about(schools, countries):
     <li>환불 정산과 수업 취소의 세부 기준은 상담 때 안내합니다.</li>
     <li>그 밖의 수업 횟수·시간 구성은 학교 일정과 현지 시간에 맞춰 조율하며, 수업료는 상담으로 안내합니다.</li>
   </ul>
-  <p><a href="index.html#tuition">홈페이지 수업료 계산기 보기 →</a></p>
+  <p><a href="price.html">국제학교 과외 수강료 안내 →</a> · <a href="index.html#tuition">홈페이지 수업료 계산기 보기 →</a></p>
 </div></section>
 
 <section id="process" style="background:#fff"><div class="wrap">
@@ -1726,6 +1726,199 @@ def build_about(schools, countries):
     write(path, body)
 
 
+# ---------------- /price.html 수강료 안내 (2026-12-14 사용자 승인) ----------------
+# 가격은 data/tuition.json에서만 계산한다(값을 직접 쓰지 않는다). 할인·중도 해지 문구는 홈 수업료 섹션 문구 범위,
+# 포함 서비스는 starrich-ops/evidence '실제 제공 서비스'(2026-12-08 사용자 확인) 범위. 환불·취소 세부는 상담 시 안내.
+def _man_won(n):
+    return f"{n // 10000}만 원" if n % 10000 == 0 else f"{_won(n)}원"
+
+
+def price_faq(t, tf):
+    hourly = t["rate_per_minute"] * 60
+    hourly_disc = round(hourly * (1 - tf["pct"] / 100))
+    return [
+        ("국제학교 과외비는 얼마인가요?",
+         f"{BRAND}의 국제학교 1:1 화상과외 수강료는 {tf['weeks']}주(1개월) 기준 " + ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in tf["combos"])
+         + f"입니다. {tf['months_txt']} 등록 시 {tf['pct']}% 할인이 적용됩니다."),
+        (f"{tf['months_txt']} 등록 후 중도에 그만두면 위약금이 있나요?",
+         f"{tf['months_txt']} 등록 후 중도 해지하더라도 별도 위약금이 없고 기존 할인 혜택을 반환할 필요가 없습니다. 환불 정산의 세부 기준은 상담 때 안내합니다."),
+        ("무료 테스트는 어떻게 진행되나요?",
+         "정규 수업 전에 약 20분 무료 테스트를 신청할 수 있습니다. 학교·학년·과목을 확인한 뒤 선생님을 안내하고, 테스트 일정은 상담 때 안내합니다. 테스트에서 설명 방식과 학생에게 맞는 수업인지 확인할 수 있으며, 상담 신청도 무료입니다."),
+        ("과외비를 시간당 단가로 비교하려면 어떻게 계산하나요?",
+         f"표시 금액을 총 수업 시간으로 나누면 됩니다. 예를 들어 {tf['weeks']}주 동안 주 {tf['f0']}회 {tf['d0']}분이면 총 {tf['weeks'] * tf['f0'] * tf['d0'] // 60}시간이므로 {_won(tf['low'])}원 ÷ {tf['weeks'] * tf['f0'] * tf['d0'] // 60}시간 = 시간당 {_won(hourly)}원입니다. "
+         f"{BRAND}의 기본 구성은 모두 시간당 {_won(hourly)}원이고, {tf['months_txt']} 등록 시 시간당 {_won(hourly_disc)}원입니다."),
+        ("표에 없는 수업 횟수나 시간도 가능한가요?",
+         f"표는 기본 수업 구성({tf['weeks']}주 단위) 기준입니다. 학교 일정, 과목, 현지 시간에 따라 다른 수업 횟수와 시간을 조율할 수 있으며, 맞춤 구성의 수업료는 상담 때 안내합니다."),
+        ("수업 중 선생님이 맞지 않으면 바꿀 수 있나요?",
+         f"네. 수업이 맞지 않으면 {BRAND}가 중간에서 조율해 다른 선생님을 다시 매칭합니다."),
+    ]
+
+
+def build_price(countries):
+    """/price.html: 국제학교 과외 수강료 안내. 가격표·할인·중도 해지·무료 테스트·포함 서비스·비교 시 확인할 점·FAQ."""
+    rel = ""
+    path = "price.html"
+    url = f"{DOMAIN}/{path}"
+    home = DOMAIN + "/"
+    org = home + "#organization"
+    t = load_tuition()
+    tf = tuition_facts()
+    hourly = t["rate_per_minute"] * 60
+    hourly_disc = round(hourly * (1 - tf["pct"] / 100))
+    hours0 = tf["weeks"] * tf["f0"] * tf["d0"] // 60
+    long_m = max(tf["disc_months"])
+    title = f"국제학교 과외 수강료 | 주 {tf['f0']}회 {tf['d0']}분 {_man_won(tf['low'])}부터 · 20분 무료 테스트 - {BRAND}"
+    desc = (f"{BRAND} 국제학교 1:1 화상과외 수강료는 {tf['weeks']}주(1개월) 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 "
+            f"주 {tf['f1']}회 {max(t['durations'])}분 {_won(tf['high'])}원까지입니다. "
+            f"{tf['months_txt']} 등록 시 {tf['pct']}% 할인되고 중도 해지 위약금이 없으며, 정규 수업 전 약 20분 무료 테스트를 신청할 수 있습니다.")
+    heads = "".join(f"<th scope=\"col\">{p['months']}개월" + (f" ({round(p['discount'] * 100)}% 할인)" if p["discount"] else f" ({t['weeks_per_month']}주)") + "</th>" for p in t["plans"])
+    rows = ""
+    for f in t["frequencies"]:
+        for d in t["durations"]:
+            rows += (f"<tr><th scope=\"row\">주 {f}회 {d}분</th><td>{f * t['weeks_per_month']}회</td>"
+                     + "".join(f"<td>{_won(tuition_price(t, f, d, p['months'])[1])}원</td>" for p in t["plans"]) + "</tr>")
+    combos_txt = ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in tf["combos"])
+    included = [
+        ("1:1 화상수업", "선생님 1명과 학생 1명이 화상으로 수업합니다. 학교 syllabus·과제·시험 범위를 기준으로 수업 방향을 정합니다."),
+        ("상담 때 학교 자료 확인", "학교·학년·성적표·과제를 먼저 확인하고 학생에게 맞는 선생님과 수업 방향을 상담합니다."),
+        ("선생님 교체·재매칭", f"수업이 맞지 않으면 {BRAND}가 중간에서 조율하고 다른 선생님을 다시 매칭합니다."),
+        ("수업 후 학부모 피드백", "수업이 끝난 뒤 학부모님께 수업 피드백을 드립니다."),
+        ("해외 거주 시차 맞춤", "거주 국가의 현지 시간과 학교 일정에 맞춰 수업 시간을 조율합니다."),
+        ("한국어+영어 설명", "영어 교과 용어는 그대로 쓰고, 어려운 개념은 한국어로 보충합니다."),
+    ]
+    inc_html = "".join(f'<div class="card"><h3>{esc(h)}</h3><p>{esc(p)}</p></div>' for h, p in included)
+    checks = [
+        ("시간당 단가로 바꿔 계산하기",
+         f"월 금액만 보면 수업 횟수와 회당 시간이 달라 비교가 어렵습니다. 표시 금액을 총 수업 시간으로 나눠 보세요. "
+         f"{BRAND}는 {tf['weeks']}주 주 {tf['f0']}회 {tf['d0']}분(총 {hours0}시간) {_won(tf['low'])}원이라 시간당 {_won(hourly)}원이고, {tf['months_txt']} 등록 시 시간당 {_won(hourly_disc)}원입니다. "
+         "1개월을 4주로 보는지, 회당 수업이 몇 분인지도 함께 확인하세요."),
+        ("커리큘럼(IB·AP·IGCSE·A-Level) 전문성",
+         "같은 수학·과학이라도 IB MYP·DP(Math AA/AI), AP, IGCSE(Core/Extended), A-Level은 범위와 평가 방식이 다릅니다. "
+         "학생 시간표의 과목명을 말했을 때 바로 이해하는지, 학교 syllabus·과제·평가 기준에 맞춰 수업하는지 상담 때 물어보세요."),
+        ("선생님 교체가 가능한지",
+         "수업을 시작한 뒤 선생님이 맞지 않을 때 교체할 수 있는지, 누가 조율하는지, 추가 비용이 있는지 확인하세요."),
+        ("무료 테스트와 상담",
+         "등록 전에 짧은 테스트 수업으로 설명 방식과 소통을 직접 확인할 수 있는지 보세요."),
+        ("장기 등록 할인과 중도 해지 조건",
+         "할인 조건과 함께 중도에 그만둘 때 위약금이 있는지, 받은 할인을 돌려줘야 하는지, 환불은 어떻게 정산하는지 등록 전에 확인하세요."),
+        ("수업 시간대·수업 언어·학부모 피드백",
+         "해외에 산다면 현지 시간에 수업할 수 있는지, 영어·한국어 중 어떤 언어로 설명하는지, 수업 후 학부모에게 어떻게 공유하는지도 비교 항목입니다."),
+    ]
+    chk_html = "".join(f"<li><b>{esc(h)}</b> · {esc(p)}</li>" for h, p in checks)
+    faq = price_faq(t, tf)
+    faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
+    body = head(title, desc, path, rel)
+    body += header(rel)
+    body += f"""
+<main class="about-page price-page">
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">홈</a> › 수강료 안내</div>
+  <h1>국제학교 과외 수강료 안내</h1>
+  <p>{BRAND} 국제학교 1:1 화상과외의 수업 구성별 수강료, 장기 등록 할인과 중도 해지 조건, 20분 무료 테스트를 한 페이지에 정리했습니다.</p>
+  <div class="facts"><span>{tf['weeks']}주 기준 {_won(tf['low'])}원부터</span><span>{tf['months_txt']} {tf['pct']}% 할인</span><span>중도 해지 위약금 없음</span><span>20분 무료 테스트</span></div>
+  <div class="cta"><a class="btn btn-p" href="#contact">무료 상담·테스트 신청</a></div>
+</div></section>
+
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">국제학교 과외비는 얼마인가요?</b>
+  <p>{BRAND}의 국제학교 1:1 화상과외 수강료는 {tf['weeks']}주(1개월) 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터입니다. 구성별로는 {combos_txt}이며, {tf['months_txt']} 등록 시 {tf['pct']}% 할인이 적용됩니다. 중도 해지 시 별도 위약금이 없고, 정규 수업 전 약 20분 무료 테스트를 신청할 수 있습니다.</p>
+  <dl class="answer-list">
+    <div><dt>수강료</dt><dd>{tf['weeks']}주 기준 {_won(tf['low'])}원~{_won(tf['high'])}원 (주 {tf['f0']}~{tf['f1']}회, 회당 {'·'.join(str(d) for d in t['durations'])}분)</dd></div>
+    <div><dt>장기 등록</dt><dd>{tf['months_txt']} 등록 시 {tf['pct']}% 할인 · 중도 해지 위약금 없음</dd></div>
+    <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분, 상담 신청 무료</dd></div>
+    <div><dt>수업 방식</dt><dd>선생님 1명과 학생 1명의 화상수업, 현지 시간대에 맞춰 일정 조율</dd></div>
+    <div><dt>교육과정</dt><dd>IB · AP · IGCSE · A-Level 수학 · 영어 · 과학</dd></div>
+  </dl>
+  <p>최종 업데이트 {PAGE_UPDATED_TOKEN}</p>
+</div></div></section>
+
+<section id="price-table"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수강료표</span><h2>수업 구성별 국제학교 과외 수강료</h2>
+  <p>{tf['weeks']}주 기준 기본 수업 구성의 수강료입니다. {tf['months_txt']}은 {tf['pct']}% 할인이 적용된 총액입니다.</p></div>
+  <div class="about-table-wrap"><table class="about-table"><thead><tr><th scope="col">수업 구성</th><th scope="col">{tf['weeks']}주 수업 횟수</th>{heads}</tr></thead><tbody>{rows}</tbody></table></div>
+  <p class="about-note">그 밖의 수업 횟수·시간 구성은 학교 일정과 현지 시간에 맞춰 조율하며, 수업료는 상담으로 안내합니다. <a href="index.html#tuition">홈페이지 수업료 계산기 보기 →</a></p>
+</div></section>
+
+<section id="discount" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">장기 등록</span><h2>{tf['months_txt']} 할인과 중도 해지 조건</h2></div>
+  <ul class="about-list">
+    <li>{tf['months_txt']} 등록 시 <b>{tf['pct']}% 할인</b>이 적용됩니다. 주 {tf['f0']}회 장기 등록 금액도 같은 {tf['pct']}% 할인 기준입니다.</li>
+    <li>중도 해지 시 <b>별도 위약금이 없으며 기존 할인 혜택을 반환할 필요도 없습니다.</b></li>
+    <li>환불 정산과 수업 취소의 세부 기준은 상담 때 안내합니다. 등록 전에 상담에서 확인해 주세요.</li>
+  </ul>
+</div></section>
+
+<section id="trial"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">무료 테스트</span><h2>등록 전 20분 무료 테스트</h2>
+  <p>학생의 학교와 학년, 과목을 확인한 뒤 선생님을 안내합니다. 약 20분의 무료 테스트로 선생님의 설명 방식과 학생에게 맞는 수업인지 직접 확인해 보세요. 테스트 가능 일정은 상담 때 안내합니다.</p></div>
+  <div class="grid g3">
+    <div class="card"><h3>01. 학습 고민 전달</h3><p>어려운 단원이나 학교 진도를 공유합니다.</p></div>
+    <div class="card"><h3>02. 선생님과 첫 수업</h3><p>20분간 설명 방식과 소통을 경험합니다.</p></div>
+    <div class="card"><h3>03. 수업 방향 상담</h3><p>정규 수업 여부와 일정을 논의합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="included" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">함께 제공</span><h2>정규 수업과 함께 제공되는 것</h2>
+  <p>상담 신청과 20분 무료 테스트는 무료이고, 정규 수업에는 아래 내용이 함께 제공됩니다.</p></div>
+  <div class="grid g3">{inc_html}</div>
+  <p class="about-note">IB IA·EE·학교 에세이(Academic Writing) 지도와 SAT 병행 학습 계획·숙제 관리도 상담할 수 있으며, 수업 구성은 상담 때 정합니다.</p>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수업 방식</span><h2>1:1 화상수업, 해외 시차까지 조율</h2></div>
+  <div class="grid g3">
+    <div class="card"><h3>1:1 화상수업</h3><p>교재, syllabus, 과제와 시험 범위를 확인해 수업 방향을 정하고, 학교 평가 일정에 맞춰 개념 이해부터 과제·시험 준비까지 조정합니다.</p></div>
+    <div class="card"><h3>설명 언어 조율</h3><p>영어·한국어 혼합, 영어 중심, 100% 영어 수업 가운데 학생의 영어 이해도와 희망에 맞춰 정합니다.</p></div>
+    <div class="card"><h3>해외 시차 조율</h3><p>아시아·유럽·미주·오세아니아 등 거주 국가의 시차와 학교 일정을 고려해 수업 시간을 조율합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="compare" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">비교 가이드</span><h2>국제학교 과외비를 비교할 때 확인할 점</h2>
+  <p>과외비는 금액만으로 비교하기 어렵습니다. 상담할 때 아래 항목을 같은 기준으로 확인해 보세요.</p></div>
+  <ul class="about-list">{chk_html}</ul>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+  <div class="sec-head"><span class="eyebrow">자주 묻는 질문</span><h2>수강료 자주 묻는 질문</h2></div>
+  {faq_html}
+</div></section>
+
+<section id="links" style="background:#fff"><div class="wrap">
+  <h2>더 알아보기</h2>
+  <div class="region-list"><a href="about.html">{BRAND} 소개</a><a href="schools.html">학교 찾기</a><a href="regions.html">국가·도시별 학교</a>{hub_links()}<a href="column.html">교육 칼럼</a><a href="index.html#faq">자주 묻는 질문</a></div>
+</div></section>
+</main>
+"""
+    body += contact_form(rel, generic=True)
+    body += footer(rel, countries)
+    offers = [{"@type": "Offer", "name": f"주 {f}회 {d}분 ({tf['weeks']}주 기준 1개월)", "price": p, "priceCurrency": "KRW",
+               "url": url + "#price-table"} for f, d, p in tf["combos"]]
+    graph = [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
+         "inLanguage": "ko", "isPartOf": {"@id": home + "#website"}, "publisher": {"@id": org},
+         "about": {"@id": url + "#service"}, "dateModified": PAGE_UPDATED_TOKEN},
+        {"@type": "Service", "@id": url + "#service",
+         "name": "국제학교 1:1 화상과외",
+         "serviceType": "국제학교 1:1 화상과외",
+         "description": "국내·해외 국제학교 학생을 위한 IB·AP·IGCSE·A-Level 수학·영어·과학 1:1 화상과외. 정규 수업 전 약 20분 무료 테스트.",
+         "provider": {"@id": org},
+         "offers": {"@type": "AggregateOffer", "priceCurrency": "KRW",
+                    "lowPrice": tf["low"], "highPrice": tf["high"], "offerCount": tf["count"],
+                    "description": f"{tf['weeks']}주 기준 1개월 수업료({tf['combo_txt']}). {tf['months_txt']} 등록 시 {tf['pct']}% 할인.",
+                    "url": url + "#price-table", "offers": offers}},
+        {"@type": "Organization", "@id": org, "name": BRAND, "url": home},
+        {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+    ]
+    body = add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
+    body = add_breadcrumb(body, [("홈", ""), ("수강료 안내", path)])
+    body = page_updated(path, body)
+    write(path, body)
+
+
 def build_llms(schools, countries, by_country, posts):
     """/llms.txt (llmstxt.org 형식): 사이트 개요·주요 섹션 URL·연락 방법. 수치는 빌드 데이터에서 계산."""
     tf = tuition_facts()
@@ -1744,6 +1937,7 @@ def build_llms(schools, countries, by_country, posts):
          f"- [학교 찾기]({DOMAIN}/schools.html): 국가별 전체 학교 목록과 학교별 과외 안내 페이지 링크",
          f"- [국가·도시별 학교]({DOMAIN}/regions.html): 국가·지역과 도시별 국제학교 안내",
          f"- [수업료]({DOMAIN}/#tuition): 수업 구성별 기본 수업료",
+         f"- [국제학교 과외 수강료 안내]({DOMAIN}/price.html): 4주 기준 수업 구성별 수강료표, {tf['months_txt']} {tf['pct']}% 할인과 중도 해지 조건, 20분 무료 테스트, 정규 수업과 함께 제공되는 것, 과외비 비교 시 확인할 점",
          f"- [사이트맵]({DOMAIN}/sitemap.xml): 전체 URL", "",
          "## 과목 허브", ""]
     L += [f"- [{h['title']}]({DOMAIN}/subject/{h['slug']}.html): {h['intro']}" for h in HUBS]
@@ -1767,7 +1961,7 @@ def build_llms(schools, countries, by_country, posts):
 
 
 def build_sitemap(schools, countries, city_pages, posts):
-    urls = [f"{DOMAIN}/", f"{DOMAIN}/about.html", f"{DOMAIN}/schools.html", f"{DOMAIN}/regions.html"]
+    urls = [f"{DOMAIN}/", f"{DOMAIN}/about.html", f"{DOMAIN}/price.html", f"{DOMAIN}/schools.html", f"{DOMAIN}/regions.html"]
     urls += [f"{DOMAIN}/region/{cs}.html" for _, cs in countries]
     urls += [f"{DOMAIN}/city/{slug}.html" for slug, _ in city_pages.values()]
     urls += [f"{DOMAIN}/school/{s['slug']}.html" for s in schools]
@@ -1828,6 +2022,7 @@ def main():
         build_school(s, schools, countries, city_pages, posts)
     build_school_subjects(schools, countries, city_pages, posts)
     build_removed_notices(schools, countries, city_pages)
+    build_price(countries)
     save_page_updates()
     build_column_index(posts, countries)
     for p in posts:
