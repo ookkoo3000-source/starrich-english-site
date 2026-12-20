@@ -138,15 +138,15 @@ SCHOOLS = [
     # ---------------- 대만 ----------------
     {"name": "타이베이 아메리칸 스쿨 (TAS)", "name_en": "Taipei American School", "country": "대만", "city": "타이베이", "curricula": ["ap", "ibdp"], "note": "미국식 커리큘럼"},
     {"name": "타이베이 유러피언 스쿨 (TES)", "name_en": "Taipei European School", "country": "대만", "city": "타이베이", "curricula": ["igcse", "ibdp"], "note": "영국·프랑스·독일 섹션 운영"},
-    {"name": "도미니칸 인터내셔널 스쿨", "name_en": "Dominican International School", "country": "대만", "city": "타이베이", "curricula": [], "note": "미국식 커리큘럼"},
+    {"name": "도미니칸 인터내셔널 스쿨", "name_en": "Dominican International School", "country": "대만", "city": "타이베이", "curricula": ["ap"], "note": "미국식 커리큘럼"},
     {"name": "모리슨 아카데미 타이베이", "name_en": "Morrison Academy Taipei", "country": "대만", "city": "타이베이", "curricula": ["ap"], "note": "미국식 커리큘럼"},
     {"name": "모리슨 아카데미 타이중", "name_en": "Morrison Academy Taichung", "country": "대만", "city": "타이중", "curricula": ["ap"], "note": "미국식 커리큘럼"},
     {"name": "아메리칸 스쿨 인 타이중 (AST)", "name_en": "American School in Taichung", "country": "대만", "city": "타이중", "curricula": ["ap"], "note": "미국식 커리큘럼"},
     {"name": "가오슝 아메리칸 스쿨 (KAS)", "name_en": "Kaohsiung American School", "country": "대만", "city": "가오슝", "curricula": ["ap"], "note": "미국식 커리큘럼"},
     {"name": "모리슨 아카데미 가오슝", "name_en": "Morrison Academy Kaohsiung", "country": "대만", "city": "가오슝", "curricula": ["ap"], "note": "미국식 커리큘럼"},
-    {"name": "이소우 국제학교 (IIS)", "name_en": "I-Shou International School", "country": "대만", "city": "가오슝", "curricula": ["ibdp"], "note": ""},
-    {"name": "신주 인터내셔널 스쿨 (HIS)", "name_en": "Hsinchu International School", "country": "대만", "city": "신주", "curricula": [], "note": "미국식 커리큘럼"},
-    {"name": "신주현 아메리칸 스쿨 (HCAS)", "name_en": "Hsinchu County American School", "country": "대만", "city": "신주", "curricula": [], "note": "미국식 커리큘럼"},
+    {"name": "이소우 국제학교 (IIS)", "name_en": "I-Shou International School", "country": "대만", "city": "가오슝", "curricula": ["igcse", "ibdp"], "note": "IB MYP(G6~8) → IGCSE(G9~10) → IB DP(G11~12)"},
+    {"name": "신주 홀랜드 인터내셔널 스쿨 (HIS, 신주 인터내셔널 스쿨)", "name_en": "Hsinchu Holland International School", "url_slug": "hsinchu-international-school", "country": "대만", "city": "신주", "curricula": ["ap"], "note": "미국식 커리큘럼, 학교 통칭 Hsinchu International School"},
+    {"name": "신주현 아메리칸 스쿨 (HCAS)", "name_en": "Hsinchu County American School", "country": "대만", "city": "신주", "curricula": ["ap"], "note": "미국식 커리큘럼(Common Core), Pre-AP·AP"},
     {"name": "퍼시픽 아메리칸 스쿨 (PAS)", "name_en": "Pacific American School", "country": "대만", "city": "신주", "curricula": [], "note": "미국식 커리큘럼"},
 
     # ---------------- 일본 ----------------
@@ -167,7 +167,7 @@ SCHOOLS = [
     {"name": "세인트 모어 인터내셔널 스쿨", "name_en": "Saint Maur International School", "country": "일본", "city": "요코하마", "curricula": ["ibdp"], "note": ""},
     {"name": "호라이즌 재팬 인터내셔널 스쿨", "name_en": "Horizon Japan International School", "country": "일본", "city": "요코하마", "curricula": [], "note": ""},
     {"name": "오사카 인터내셔널 스쿨 (OIS)", "name_en": "Osaka International School of Kwansei Gakuin", "country": "일본", "city": "오사카", "curricula": ["ibdp"], "note": "관서학원 산하"},
-    {"name": "오사카 YMCA 인터내셔널 스쿨", "name_en": "Osaka YMCA International School", "country": "일본", "city": "오사카", "curricula": [], "note": ""},
+    {"name": "오사카 YMCA 인터내셔널 스쿨", "name_en": "Osaka YMCA International School", "country": "일본", "city": "오사카", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP, WASC 졸업장 병행"},
     {"name": "캐나디안 아카데미", "name_en": "Canadian Academy", "country": "일본", "city": "고베", "curricula": ["ibdp"], "note": "롯코 아일랜드"},
     {"name": "마리스트 브라더스 인터내셔널 스쿨", "name_en": "Marist Brothers International School", "country": "일본", "city": "고베", "curricula": [], "note": ""},
     {"name": "나고야 인터내셔널 스쿨 (NIS)", "name_en": "Nagoya International School", "country": "일본", "city": "나고야", "curricula": ["ibdp"], "note": "IB 연속과정"},
@@ -175,6 +175,6 @@ SCHOOLS = [
 
     # ---------------- 몽골 ----------------
     {"name": "인터내셔널 스쿨 오브 울란바토르 (ISU)", "name_en": "International School of Ulaanbaatar", "country": "몽골", "city": "울란바토르", "curricula": ["ibdp"], "note": "IB 연속과정"},
-    {"name": "아메리칸 스쿨 오브 울란바토르 (ASU)", "name_en": "American School of Ulaanbaatar", "country": "몽골", "city": "울란바토르", "curricula": [], "note": "미국식 커리큘럼"},
-    {"name": "브리티시 스쿨 오브 울란바토르", "name_en": "The British School of Ulaanbaatar", "country": "몽골", "city": "울란바토르", "curricula": [], "note": "영국식 커리큘럼"},
+    {"name": "아메리칸 스쿨 오브 울란바토르 (ASU)", "name_en": "American School of Ulaanbaatar", "country": "몽골", "city": "울란바토르", "curricula": ["ap"], "note": "미국식 커리큘럼"},
+    {"name": "브리티시 스쿨 오브 울란바토르", "name_en": "The British School of Ulaanbaatar", "country": "몽골", "city": "울란바토르", "curricula": ["igcse", "alevel"], "note": "영국식 커리큘럼"},
 ]

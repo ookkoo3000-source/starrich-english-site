@@ -152,10 +152,10 @@ SCHOOLS = [
     # ───────────── 캄보디아 ─────────────
     {"name": "프놈펜 국제학교 (ISPP)", "name_en": "International School of Phnom Penh", "country": "캄보디아", "city": "프놈펜", "curricula": ["ibdp"], "note": "IB 커리큘럼"},
     {"name": "노스브리지 국제학교 캄보디아 (NISC)", "name_en": "Northbridge International School Cambodia", "country": "캄보디아", "city": "프놈펜", "curricula": ["ibdp"], "note": "노드앵글리아 계열, IB 커리큘럼"},
-    {"name": "캐나다 국제학교 프놈펜 (CIS)", "name_en": "Canadian International School of Phnom Penh", "country": "캄보디아", "city": "프놈펜", "curricula": [], "note": "캐나다 커리큘럼"},
-    {"name": "호프 국제학교", "name_en": "Hope International School", "country": "캄보디아", "city": "프놈펜", "curricula": [], "note": "기독교 계열"},
-    {"name": "로고스 국제학교", "name_en": "Logos International School", "country": "캄보디아", "city": "프놈펜", "curricula": [], "note": "미국식 기독교 학교"},
-    {"name": "아이캔 브리티시 국제학교", "name_en": "iCAN British International School", "country": "캄보디아", "city": "프놈펜", "curricula": [], "note": "영국식 커리큘럼"},
+    {"name": "캐나다 국제학교 프놈펜 (CIS)", "name_en": "Canadian International School of Phnom Penh", "country": "캄보디아", "city": "프놈펜", "curricula": ["ibdp"], "note": "캐나다 앨버타 과정 + IB DP(G11~12)"},
+    {"name": "호프 국제학교", "name_en": "Hope International School", "country": "캄보디아", "city": "프놈펜", "curricula": ["igcse", "ibdp"], "note": "기독교 계열, IGCSE(G9~10) → IB DP(G11~12)"},
+    {"name": "로고스 국제학교", "name_en": "Logos International School", "country": "캄보디아", "city": "프놈펜", "curricula": ["ap"], "note": "미국식 기독교 학교"},
+    {"name": "아이캔 브리티시 국제학교", "name_en": "iCAN British International School", "country": "캄보디아", "city": "프놈펜", "curricula": [], "note": "영국식 커리큘럼, EYFS~Year 6(초등)"},
 
     # ───────────── 미얀마 ─────────────
     {"name": "양곤 국제학교 (ISY)", "name_en": "The International School Yangon", "country": "미얀마", "city": "양곤", "curricula": ["ibdp"], "note": "미국식 커리큘럼, 고등부 IB"},
