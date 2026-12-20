@@ -315,6 +315,24 @@ def _generic_curr(s):
     return bool(s.get("other_curriculum")) and not s["curricula"]
 
 
+def is_us_boarding(s):
+    """미국 보딩스쿨 판별 규칙 (2026-12-20 17:41 사용자 승인, 한 곳에서만 판별).
+    학교 데이터에서 country가 '미국'이고 note에 '보딩'이 있으면 미국 보딩스쿨로 본다.
+    이 규칙은 구조화 데이터(Service serviceType)와 학교+과목 페이지의 과목 안내 링크 문구에만 쓰고,
+    화면 title·description·본문 문구는 바꾸지 않는다."""
+    return s.get("country") == "미국" and "보딩" in (s.get("note") or "")
+
+
+def school_kind(s):
+    """serviceType 등에 쓰는 학교 유형 표기: 미국 보딩스쿨이면 '미국 보딩스쿨', 아니면 '국제학교'."""
+    return "미국 보딩스쿨" if is_us_boarding(s) else "국제학교"
+
+
+def hub_link_label(hub, s):
+    """학교+과목 페이지의 과목 허브 링크 문구. 미국 보딩스쿨만 '국제학교 수학과외' → '미국 보딩스쿨 수학과외'(링크 대상 URL은 그대로)."""
+    return hub["title"].replace("국제학교", "미국 보딩스쿨", 1) if is_us_boarding(s) else hub["title"]
+
+
 def curr_text(s):
     if s["curricula"]:
         return " · ".join(CURRICULA[c]["name"] for c in s["curricula"])
@@ -946,7 +964,7 @@ def add_school_graph(body, s, title, has_curr, curr_names):
                       "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressCountry": s["country"]}}},
         {"@type": "Service", "@id": url + "#service",
          "name": f"{s['name']} 1:1 화상과외",
-         "serviceType": "국제학교 1:1 화상과외",
+         "serviceType": f"{school_kind(s)} 1:1 화상과외",
          "description": f"{s['name']}({s['name_en']}) 학생을 위한 " + " · ".join(x["name"] for x in SUBJECTS) +
                         f" 1:1 화상과외. 교육과정: {curr_names if has_curr else '학교 공식 안내로 아직 확인 전(상담 때 학생 코스 기준으로 정리)'}. 정규 수업 전 약 20분 무료 테스트.",
          "provider": {"@id": org},
@@ -1313,7 +1331,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
   <div class="sec-head"><h2>함께 보면 좋은 안내</h2></div>
   <div class="region-list">
     <a href="{rel}school/{s['slug']}.html">{s['name']} 과외 전체 안내</a>
-    <a href="{rel}subject/{hub['slug']}.html">{esc(hub['title'])}</a>{sibling}
+    <a href="{rel}subject/{hub['slug']}.html">{esc(hub_link_label(hub, s))}</a>{sibling}
   </div>
   {'<h3 style="margin-top:18px">' + esc(scope) + ' 과목별 과외</h3><div class="region-list">' + other_links + '</div>' if other_links else ''}{'<h3 style="margin-top:18px">' + esc(country_scope) + ' 학교 과목별 과외</h3><div class="region-list">' + country_links + '</div>' if country_links else ''}
   {'<h3 style="margin-top:18px">' + post_head + '</h3><div class="region-list">' + post_links + '</div>' if post_links else ''}
@@ -1348,7 +1366,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
                           "url": f"{DOMAIN}/school/{s['slug']}.html",
                           "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressCountry": s["country"]}}},
             {"@type": "Service", "@id": url + "#service", "name": f"{s['name']} {p['subject']} 1:1 화상과외",
-             "serviceType": p.get("service_type") or f"국제학교 {p['subject']} 1:1 화상과외",
+             "serviceType": p.get("service_type") or f"{school_kind(s)} {p['subject']} 1:1 화상과외",
              "description": f"{s['name']}({s['name_en']}) 학생을 위한 {p['subject_full']} 1:1 화상과외. 학교 과정: {p['curr_line']}. 정규 수업 전 약 20분 무료 테스트.",
              "provider": {"@id": org},
              "audience": {"@type": "EducationalAudience", "educationalRole": "student",
