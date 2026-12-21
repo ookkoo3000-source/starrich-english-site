@@ -847,6 +847,7 @@ PAGES += [
         "school": "branksome-hall-asia", "key": "ib-science", "hub": "science",
         "subject": "IB 과학", "subject_full": "IB 과학(MYP Sciences·DP Biology/Chemistry/Physics)",
         "title": "브랭섬홀 아시아(BHA) IB 과학과외 · Biology·Chemistry·Physics HL/SL(온라인 1:1)",
+        "head_title": "브랭섬홀 아시아(BHA) IB 과학과외 · Biology·Chemistry·Physics HL/SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브랭섬홀 아시아(BHA) IB 과학과외 안내. Grade 10 과학 2과목 선택(생물·화학·물리 중 실험 과학 1개 이상)과 Grade 11~12 DP Biology·Chemistry·Physics HL/SL, HL 진입 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB PYP·MYP·DP", "Grade 10 과학 2과목 선택", "DP Biology · Chemistry · Physics HL/SL"],
         "answer": ("브랭섬홀 아시아(BHA) IB 과학과외는 Grade 10에 고르는 과학 2과목이 DP 과학 선택과 HL 진입으로 이어진다는 점에서 준비해야 합니다. "
@@ -1018,6 +1019,7 @@ PAGES += [
         "columns": ["bis-hcmc-igcse-english-esl-vs-first-language", "tanglin-igcse-first-language-english-exam", "shrewsbury-bangkok-igcse-english-literature"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "영어", "subject_full": "영어(KS3 English·IGCSE English 0500/0510·Literature 0475·AS & A Level English Literature 9695)",
         "title": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 · IGCSE English·A Level Literature(온라인 1:1)",
+        "head_title": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 · IGCSE English·A Level Literature",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브리티시 베트남 국제학교 하노이(BVIS) 영어과외 안내. IGCSE English First Language(0500)·Second Language(0510)·Literature in English(0475) 배정과 Cambridge AS & A Level English Literature(9695)에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 10~11 IGCSE 0500 · 0510", "Literature in English 0475", "AS & A Level English Literature 9695"],
         "answer": ("BVIS 하노이 영어과외는 학교가 학생을 어느 IGCSE 영어 과목에 배정했는지부터 확인해야 합니다. "
@@ -1261,6 +1263,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
         "title": "한국국제학교 제주(KIS Jeju) AP 수학과외 · AP Calculus AB/BC·AP Statistics(온라인 1:1)",
+        "head_title": "한국국제학교 제주(KIS Jeju) AP 수학과외 · AP Calculus AB/BC·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "한국국제학교 제주(KIS Jeju) 고등부 AP 수학과외. 2026–27 학교 안내서의 Algebra II, Pre-Calculus, AP Calculus AB/BC, AP Statistics와 수강 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 고등부 · AP","Grade 11 수학 4가지 선택지","AP Calculus AB/BC · AP Statistics"],
         "answer": "KIS 제주에서 10학년 Algebra II를 마치면, 11학년에 어떤 수학을 고를 수 있을까요? 학교의 2026–27 과목 안내서는 Pre-Calculus, AP Calculus AB, AP Calculus BC, AP Statistics를 11학년 수학 선택지로 안내합니다. AP 과목에는 수강 기준이 있고, 특히 11학년 BC는 별도 신청 절차가 있습니다. 과외에서는 최근 학교 시험과 풀이를 보고 지금 보완할 단원과 다음 과목을 함께 정리합니다.",
@@ -1320,6 +1323,7 @@ PAGES += [
         "subject": "영어",
         "subject_full": "영어(English 9~12·AP English Language and Composition·AP English Literature and Composition·EAL)",
         "title": "세인트존스베리 아카데미 제주(SJA Jeju) 영어과외 · English 9~12·AP English(온라인 1:1)",
+        "head_title": "세인트존스베리 아카데미 제주(SJA Jeju) 영어과외 · English 9~12·AP English",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "세인트존스베리 아카데미 제주(SJA Jeju) 영어과외. English 9~12의 읽기·에세이 과제, AP English Language·Literature의 분석 글쓰기, EAL English Foundations에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["고등부 Grade 9~12 · AP","English 9~12 · 영어 졸업 6학점","AP English Language·Literature · EAL"],
         "answer": "SJA Jeju에서 English 10을 듣는 아이가 AP 영어를 생각한다면, 지금부터 무엇을 준비해야 할까요? 학교의 2026–27 과목 안내서는 AP English Language and Composition과 AP English Literature and Composition 모두 English 10을 선수 과목으로 안내하고, 두 과목을 English 11 또는 English 12 대신 들을 수 있다고 설명합니다. AP English Language and Composition은 등록할 때 제한 시간 안에 샘플 에세이도 씁니다. 과외에서는 최근 영어 과제를 바탕으로 아이가 근거를 고르는 데 막히는지, 근거를 자기 말로 설명하는 데 막히는지부터 살펴봅니다.",
@@ -1603,6 +1607,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Integrated Math·AP Precalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "콩코디아 상하이(Concordia Shanghai) AP 수학과외 · AP Precalculus·AP Calculus(온라인 1:1)",
+        "head_title": "콩코디아 상하이(Concordia Shanghai) AP 수학과외 · AP Precalc·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "콩코디아 인터내셔널 스쿨 상하이 AP 수학과외. 2026–27 학교 안내서의 Integrated Math 일반·가속 과정부터 AP Precalculus, AP Calculus AB/BC, AP Statistics까지, 선수 조건과 현재 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 고등부 Grade 9~12", "Integrated Math 일반·가속", "AP Precalculus · Calculus AB/BC · Statistics"],
         "answer": "콩코디아 상하이에서 Integrated Math를 듣는 아이, 다음에 AP Precalculus와 AP Statistics 중 어느 쪽을 준비해야 할까요? AP Statistics는 학교 안내서에 Integrated Math 1A에서 A 이상 또는 Integrated Math 2에서 B 이상이 선수 조건으로 적혀 있어 AP Precalculus를 먼저 들을 필요는 없습니다. 반면 AP Calculus AB는 AP Precalculus에서 C 이상과 교사 추천이 필요하고, AP Calculus BC는 Integrated Math 2A를 거치는 경로도 있습니다. 과외에서는 최근 학교 풀이를 함께 보며 지금 수업에서 놓친 개념과 희망 과목에 필요한 준비를 나눠 봅니다.",
@@ -1665,6 +1670,7 @@ PAGES += [
         "columns": ["ykpao-shanghai-igcse-math-core-extended", "ofs-singapore-igcse-math-extended-core-to-ib", "scis-shanghai-ib-dp-subject-choice"],  # 2026-12-12 21:30 관련 칼럼 보강
         "subject": "IB 수학", "subject_full": "IB 수학(IGCSE Mathematics·DP Mathematics AA/AI)",
         "title": "덜위치 칼리지 상하이 푸동(Dulwich Pudong) IB 수학과외 · IGCSE·Math AA/AI(온라인 1:1)",
+        "head_title": "덜위치 칼리지 상하이 푸동(Dulwich Pudong) IB 수학과외 · IGCSE·Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "덜위치 칼리지 상하이 푸동 IB 수학과외. Year 10~11 IGCSE Mathematics부터 Year 12~13 IB DP의 Mathematics Analysis & Approaches와 Applications & Interpretation까지, 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["푸동 Year 10~11 IGCSE", "Year 12~13 IB Diploma", "Math AA·AI / HL·SL 상담"],
         "answer": "덜위치 푸동에서 IGCSE Mathematics를 공부하는 아이가 IB 수학을 고를 때, 지금 어떤 단원부터 챙기면 좋을까요? 푸동은 Year 10~11에 IGCSE를 운영하고 Year 12~13에는 IB Diploma 경로를 안내하며, 학교 소식에는 2023년 졸업생의 Maths AA SL 이수 사례가 있고, 교사 연수 과목으로 AA와 AI가 함께 소개됐습니다. 최신 수학 HL·SL 개설 조합과 선수 성적은 학교에 확인하고, 과외에서는 최근 풀이를 보며 함수·대수와 자료 해석 중 아이에게 먼저 필요한 연습을 정합니다.",
@@ -1788,6 +1794,7 @@ PAGES += [
         "subject": "영어",
         "subject_full": "영어(IGCSE English First Language·English Literature·English as a Second Language·IB DP English A·EAL)",
         "title": "브리티시 인터내셔널 스쿨 상하이 푸시(BISS) 영어과외 · IGCSE 영어·IB English A(온라인 1:1)",
+        "head_title": "브리티시 인터내셔널 스쿨 상하이 푸시(BISS) 영어과외 · IGCSE 영어·IB English A",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브리티시 인터내셔널 스쿨 상하이 푸시 영어과외. Years 10~11 IGCSE English First Language·English Literature부터 Years 12~13 IB English A까지, 학교 과목에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Years 10~11 · IGCSE 영어 세 경로","Years 12~13 · IB DP English A","Year 9 평가 · 전입생 OOPT"],
         "answer": "BISS 푸시에서 아이가 IGCSE 영어를 시작한다면, English First Language만 듣는 경우와 English Literature까지 함께 듣는 경우는 어떻게 다를까요? 학교는 Year 9 수업과 평가를 바탕으로 이 두 경로와 English as a Second Language 가운데 학생에게 맞는 경로를 정합니다. IGCSE English First Language에서 A*~C를 받고 IB에서도 영어를 고르면 보통 English A를 듣게 되며, 구체적인 과목과 레벨은 해당 학년도 선택표를 확인해야 합니다. 인터튜터는 아이가 지금 듣는 과목과 최근에 쓴 답안을 보고, 독해부터 다질지 근거를 들어 해석하는 글쓰기를 연습할지 정합니다.",
@@ -1913,6 +1920,7 @@ PAGES += [
         "school": "harrow-international-school-shanghai", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IGCSE Mathematics·A Level Mathematics·Further Mathematics)",
         "title": "해로우 상하이(Harrow Shanghai) A Level 수학과외 · IGCSE·Further Maths(온라인 1:1)",
+        "head_title": "해로우 상하이(Harrow Shanghai) A Level 수학과외 · IGCSE·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "해로우 상하이 A Level 수학과외. 2026–27 School Profile 기준 필수 IGCSE Mathematics·Year 10 조기 응시와 A Level Mathematics·Further Mathematics를 1:1 화상수업으로 준비, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE · A Level", "Year 10~11 IGCSE Mathematics 필수", "Year 12~13 A Level Mathematics · Further Mathematics"],
         "answer": ("해로우 상하이 IGCSE Mathematics에서 Sixth Form Further Mathematics까지 가려면 무엇을 준비해야 할까요? "
@@ -1976,6 +1984,7 @@ PAGES += [
         "school": "wellington-college-international-shanghai", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(IGCSE Mathematics·DP Mathematics AA/AI)",
         "title": "웰링턴 칼리지 인터내셔널 상하이(Wellington Shanghai) IB 수학과외 · IGCSE·Math AA/AI(온라인 1:1)",
+        "head_title": "웰링턴 칼리지 인터내셔널 상하이(Wellington Shanghai) IB 수학과외 · Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "웰링턴 상하이 IB 수학과외. Year 10~11 필수 IGCSE Mathematics부터 Year 12~13 IB Diploma Math AA·AI(SL/HL)까지 2026–27 School Profile 기준 학교 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 10~11 IGCSE · 수학 필수", "Year 12~13 IB Diploma · IB Certificates", "Math AA·AI / SL·HL"],
         "answer": "웰링턴 상하이에서 IGCSE 수학을 듣는 아이, Year 12에 Math AA와 AI 중 무엇을 골라야 할까요? 학교 2026–27 School Profile에 따르면 Mathematics는 모든 IGCSE 학생의 필수 과목이고, IB Diploma 수학(Group 5)은 Mathematics: Analysis & Approaches와 Mathematics: Applications & Interpretation 두 과목입니다. 학교 2025–26 대학 진학 안내서는 의학 지망생의 HL 과목으로 Math AA를 들고, 공학 지망생에게는 HL 수학을 가장 중요한 과목으로 꼽지만, HL 수학이 매우 어려운 과정이라 교과 교사와 상의해 정하라고 안내합니다.",
@@ -2408,6 +2417,7 @@ PAGES += [
         "school": "asia-pacific-international-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP 수학(Honors Geometry·Algebra II·Precalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "아시아퍼시픽국제외국인학교(APIS) AP 수학과외 · Honors Precalculus·AP Calculus(온라인 1:1)",
+        "head_title": "아시아퍼시픽국제외국인학교(APIS) AP 수학과외 · Honors Precalculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아시아퍼시픽국제외국인학교(APIS) 수학과외. 2026–27 고등부 개설 과목 Honors Geometry·Algebra II·Precalculus부터 AP Calculus AB/BC·AP Statistics까지 학교 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 대학 준비 교육과정 · AP", "고등부 수학 Honors·AP로만 개설", "AP Calculus AB/BC · AP Statistics"],
         "answer": "APIS 고등부 수학은 진도가 빠르다던데, 아이가 AP Calculus까지 무리 없이 갈 수 있을까요? APIS 2026–27 Academic Profile을 보면 고등부 수학은 Honors Geometry, Honors Algebra II, Honors Precalculus, Honors Statistics, Honors Calculus와 AP Calculus AB·BC, AP Statistics로 개설되고, 대학 준비 과목은 빠른 진도 때문에 모두 Honors로 분류됩니다. AP는 1년에 최대 3과목, 고등학교 전체 최대 7과목이며 엄격한 자격 기준으로 선발한다고 적혀 있습니다.",
@@ -2470,6 +2480,7 @@ PAGES += [
         "school": "korea-kent-foreign-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP 수학(Algebra 1·Geometry·Algebra II & Trigonometry·Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
         "title": "한국켄트외국인학교(KKFS) AP 수학과외 · Algebra II & Trigonometry·AP Calculus(온라인 1:1)",
+        "head_title": "한국켄트외국인학교(KKFS) AP 수학과외 · Algebra II & Trigonometry·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "한국켄트외국인학교(KKFS) 수학과외. Algebra 1·Geometry·Algebra II & Trigonometry·Pre-Calculus에서 AP Calculus AB/BC·AP Statistics로 이어지는 과정과 교사 추천 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정 · CCSS 기반 · AP", "졸업 수학 3학점", "AP Calculus AB/BC · AP Statistics"],
         "answer": "KKFS에 다니는 아이가 Algebra II & Trigonometry를 마치면 바로 AP 수학으로 갈 수 있을까요? 학교 졸업 요건 페이지에는 Algebra I, Geometry, Algebra II & Trigonometry, Pre-Calculus, AP Statistics, AP Calculus AB·BC 등이 수학 과목으로 올라 있고, 수학은 3학점이 필요합니다. 학교의 이전 과목 안내 페이지(2025년 11월 보관본)는 AP Statistics에 교사 추천과 Algebra II & Trig B 이상, AP Calculus BC에 Pre-Calculus A 평균과 교사 추천을 조건으로 적고 있었고, 지금 공식 사이트에는 이 안내가 없어 현재 기준은 학교 확인이 필요합니다.",
@@ -2533,6 +2544,7 @@ PAGES += [
         "school": "international-christian-school-pyeongtaek", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP·고등 수학(Algebra 1·Geometry·Algebra 2·Pre-Calculus·Statistics·AP Calculus AB/BC)",
         "title": "국제크리스천스쿨 평택(ICSP) AP 수학과외 · Algebra 2·Pre-Calculus·AP Calculus(온라인 1:1)",
+        "head_title": "국제크리스천스쿨 평택(ICSP) AP 수학과외 · Algebra 2·Pre-Calculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "국제크리스천스쿨 평택(ICSP) 수학과외. Grade 8 Algebra 1부터 Geometry·Algebra 2·Pre-Calculus·Statistics, Grade 10~12 AP Calculus AB/BC까지 학교 과목 순서에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정 · CCSS 수학 · AP", "Grade 6~8 Math Foundations → Pre-Algebra → Algebra 1", "AP Calculus AB/BC · Honors 졸업장 수학 4학점"],
         "answer": "평택 ICSP에 다니는 아이가 AP Calculus까지 가려면 지금 어떤 수학 과목을 어떻게 관리해야 할까요? 학교 중등부 안내에 따르면 수학은 Grade 6 Math Foundations, Grade 7 Pre-Algebra, Grade 8 Algebra 1로 이어지고, 2025–26 High School Profile의 고등부 수학 과목은 Algebra I·II, Geometry, Pre-Calculus, Statistics, AP Calculus AB & BC입니다. 2025–26 학부모·학생 핸드북은 AP 과목을 선수 과목 B- 이상과 승인을 거쳐 듣도록 하고, 고등부 안내 페이지는 AP 수강 가능 학년을 Grade 10~12로 적고 있습니다.",
@@ -2599,6 +2611,7 @@ PAGES += [
         "school": "singapore-international-school-hanoi", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Year 7~8 통합 수학·IGCSE Mathematics·Additional Mathematics·AS/A Level Mathematics)",
         "title": "싱가포르 국제학교 하노이(SIS) IGCSE 수학과외 · Mathematics·Additional Maths(온라인 1:1)",
+        "head_title": "싱가포르 국제학교 하노이(SIS) IGCSE 수학과외 · Mathematics·Additional Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "싱가포르 국제학교 하노이(SIS) IGCSE 수학과외. Year 7~8 Cambridge·Singapore 통합 수학, Year 9~10 IGCSE Mathematics·Additional Mathematics, AS/A Level까지 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Singapore·Cambridge 통합 → IGCSE → AS/A Level", "Year 9~10 IGCSE Mathematics · Additional Mathematics", "Year 11 AS → Year 12 A Level Mathematics"],
         "answer": "SIS 하노이에서 Year 8을 마치는 아이, IGCSE 수학을 앞두고 Additional Mathematics까지 함께 준비해야 할까요? 하노이 캠퍼스 공식 교육과정 페이지에 따르면 Year 7~8 Mathematics는 Cambridge와 Singapore 교육과정을 통합해 가르치고, Year 9~10의 2년 IGCSE 과목 목록에는 Mathematics와 Additional Mathematics가 따로 올라 있습니다. 이어서 Year 11에는 AS Level, Year 12에는 A Level Mathematics로 진행되므로, 지금 학년의 단원 이해와 다음 단계 과목 선택을 함께 봅니다.",
@@ -2660,6 +2673,7 @@ PAGES += [
         "school": "singapore-international-school-saigon-south", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IGCSE Mathematics·AS/A Level Mathematics)",
         "title": "싱가포르 국제학교 사이공 사우스(SIS) A Level 수학과외 · AS/A Level Mathematics(온라인 1:1)",
+        "head_title": "싱가포르 국제학교 사이공 사우스(SIS) A Level 수학과외 · AS/A Level Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "SIS @ SGS(싱가포르 국제학교 사이공 사우스) A Level 수학과외. Year 9~10 IGCSE Mathematics에서 Year 11 AS·Year 12 A Level Mathematics로 이어지는 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Cambridge·Singapore 통합 교육과정", "Year 9~10 IGCSE Mathematics", "Year 11 AS · Year 12 A Level Mathematics"],
         "answer": "사이공 사우스 SIS에서 IGCSE를 마친 아이가 AS·A Level Mathematics로 바로 넘어가도 괜찮을까요? 학교 공식 International Programme 안내에 따르면 Year 9~10에 2년 과정 IGCSE(공통 과목에 Mathematics 포함)를 듣고 Year 11에 Cambridge International AS Level, Year 12에 A Level로 이어지며, AS/A Level 개설 과목 목록에 Mathematics가 들어 있습니다. 그래서 IGCSE Mathematics에서 배운 대수·함수·삼각법이 AS 진입 전에 충분히 다져졌는지부터 점검하고, 학교가 정한 AS 응시 단원에 맞춰 준비 순서를 짭니다.",
@@ -2720,6 +2734,7 @@ PAGES += [
         "school": "renaissance-international-school-saigon", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Maths·IGCSE International/Additional Mathematics·DP Math AA/AI)",
         "title": "르네상스 국제학교 사이공(RISS) IB 수학과외 · Math AA·IGCSE Accelerated(온라인 1:1)",
+        "head_title": "르네상스 국제학교 사이공(RISS) IB 수학과외 · Math AA·IGCSE Accelerated",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "르네상스 국제학교 사이공(RISS) IB 수학과외. IGCSE International Mathematics(0607)·Accelerated Course(0606)부터 DP Math AA SL/HL·AI SL까지 학교 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Year 7~9) · IGCSE(Year 10~11) · IBDP(Year 12~13)", "IGCSE International / Accelerated Mathematics", "DP Math AA SL/HL · AI SL"],
         "answer": "르네상스 국제학교 사이공(RISS) Year 9 아이, IGCSE 수학을 International로 갈지 Accelerated로 갈지가 나중에 DP 수학 HL 선택과 이어질까요? 학교 IGCSE 교육과정 안내서는 International Mathematics(0607)를 IBDP SL 수학의 기초로, International Mathematics와 Additional Mathematics(0606)를 2년에 걸쳐 묶은 Accelerated Course Mathematics를 IBDP HL 수학 대비 과정으로 소개합니다. IBDP 교육과정 안내서 기준 DP 수학은 Mathematics: Analysis and Approaches(SL/HL)와 Applications and Interpretation(SL)만 개설되어 있어, 수학 HL을 생각한다면 AA HL을 목표로 Year 9~11 수학을 준비해야 합니다.",
@@ -2843,6 +2858,7 @@ PAGES += [
         "school": "abc-international-school", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IGCSE Mathematics·Additional Mathematics·AS & A Level Mathematics·Further Mathematics)",
         "title": "ABC 국제학교(ABCIS) A Level 수학과외 · Maths 9709·Further Maths 9231(온라인 1:1)",
+        "head_title": "ABC 국제학교(ABCIS) A Level 수학과외 · Maths 9709·Further Maths 9231",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "ABC 국제학교(ABCIS) A Level 수학과외. IGCSE Mathematics(0580)·Additional Maths(0606)부터 AS & A Level Mathematics(9709)·Further Maths(9231)까지 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 교육과정 · Cambridge IGCSE/A Level", "Year 10~11 IGCSE Mathematics 0580 · Additional Maths 0606", "Year 12~13 Mathematics 9709 · Further Maths 9231"],
         "answer": "ABC 국제학교(ABCIS) Year 11 아이가 A Level 수학, 더 나아가 Further Maths까지 하려면 지금 무엇을 챙겨야 할까요? 학교 옵션 안내서(Version 26.1)를 보면 Cambridge IGCSE Mathematics(0580)는 Year 10~11 필수 과목이고, Year 12~13에는 Cambridge AS & A Level Mathematics(9709)와 Further Mathematics(9231)가 있으며, Further Maths는 IGCSE 수학 고득점과 Additional Mathematics(0606) 이수를 염두에 둔 과목으로 소개됩니다. 같은 안내서는 IGCSE 과목을 AS로 이어 가려면 보통 B 이상을 기대한다고 적고 있어, 현재 IGCSE 성적 관리와 A Level 첫 학기 준비를 함께 봅니다.",
@@ -3037,6 +3053,7 @@ PAGES += [
         "school": "western-academy-of-beijing", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Standard/Extended·DP Math AA/AI·HS Essential Math)",
         "title": "웨스턴 아카데미 오브 베이징(WAB) IB 수학과외 · MYP Extended·DP Math AA/AI(온라인 1:1)",
+        "head_title": "웨스턴 아카데미 오브 베이징(WAB) IB 수학과외 · MYP Extended·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "베이징 WAB 수학과외. Grade 9~10 MYP Mathematics Standard·Extended에서 Grade 11~12 IB DP Math AA·AI SL/HL, HS Essential Math로 이어지는 학교 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Grade 9~10) · IB DP / WAB HS Diploma(Grade 11~12)", "MYP Mathematics Standard · Extended", "DP Math AA·AI SL/HL · HS Essential Math"],
         "answer": ("WAB 수학은 Grade 9~10에서 고른 Standard·Extended 레벨이 Grade 11 DP 수학 선택지를 어떻게 바꾸는지부터 봐야 합니다. "
@@ -3158,6 +3175,7 @@ PAGES += [
         "school": "dulwich-college-beijing", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Accelerated·Regular·Supported 트랙·Additional Maths → IB Math AA/AI·A Level)",
         "title": "덜위치 칼리지 베이징(DCB) IGCSE 수학과외 · Accelerated 트랙·IB Math AA/AI(온라인 1:1)",
+        "head_title": "덜위치 칼리지 베이징(DCB) IGCSE 수학과외 · Accelerated 트랙·IB Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "덜위치 칼리지 베이징(DCB) IGCSE 수학과외. Year 9부터 나뉘는 Accelerated·Regular·Supported 트랙, Year 11 추가 수학, IB Math AA·AI SL/HL·A Level 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE → IB Diploma / A Level", "Year 9~11 IGCSE 수학 3트랙 · Additional Maths", "IB Math AA·AI SL/HL · A Level Further Mathematics"],
         "answer": ("DCB는 Year 9부터 수학 트랙이 나뉜다는데, 지금 트랙이 나중에 IB 수학 레벨 선택까지 영향을 줄까요? "
@@ -3223,6 +3241,7 @@ PAGES += [
         "school": "harrow-international-school-beijing", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(i/GCSE Mathematics·i/GCSE Further Mathematics·모듈식 A Level Mathematics/Further Mathematics)",
         "title": "해로우 인터내셔널 스쿨 베이징 A Level 수학과외 · Mathematics·Further Maths(온라인 1:1)",
+        "head_title": "해로우 인터내셔널 스쿨 베이징 A Level 수학과외 · Mathematics·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "Harrow Beijing 수학과외. Year 10~11 i/GCSE Mathematics·Further Mathematics, Year 12~13 A Level Mathematics·Further Mathematics AS·A2 시험 일정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 i/GCSE → A Level", "Year 10~11 i/GCSE Mathematics · Further Mathematics", "Year 12~13 A Level Mathematics · Further Mathematics"],
         "answer": ("Harrow Beijing에서 A Level Mathematics에 Further Mathematics까지 더하려면 i/GCSE 때부터 무엇을 챙겨야 할까요? "
@@ -3344,6 +3363,7 @@ PAGES += [
         "school": "yew-chung-international-school-of-beijing", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(IGCSE Mathematics Core/Extended·Additional Mathematics·IB DP 수학 연계)",
         "title": "예청 국제학교 베이징(YCIS) IGCSE 수학과외 · Mathematics·Additional Maths(온라인 1:1)",
+        "head_title": "예청 국제학교 베이징(YCIS) IGCSE 수학과외 · Mathematics·Additional Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "예청 국제학교 베이징(YCIS Beijing) 수학과외. Years 10–11 IGCSE Mathematics(Core·Extended)·Additional Mathematics와 Years 12–13 IB DP 수학 준비에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Yew Chung Curriculum → IGCSE → IBDP", "Years 10–11 IGCSE Mathematics 필수", "Additional Mathematics 반 · IB DP 수학 준비"],
         "answer": ("YCIS Beijing에 Year 10으로 들어가 일반 Mathematics 반에 배정됐다면, 나중에 Additional Mathematics 반으로 옮길 수 있을까요? "
@@ -3406,6 +3426,7 @@ PAGES += [
         "school": "canadian-international-school-of-beijing", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics·DP Math AA/AI·캐나다 NB 수학)",
         "title": "캐나디안 인터내셔널 스쿨 오브 베이징(CISB) IB 수학과외 · MYP Math·DP Math AA/AI(온라인 1:1)",
+        "head_title": "캐나디안 인터내셔널 스쿨 오브 베이징(CISB) IB 수학과외 · MYP Math·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "베이징 량마차오 CISB 수학과외. MYP Mathematics 기준별 평가, IB DP Mathematics AA·AI SL/HL 진입 점수, 캐나다(NB) 졸업 필수 Geometry, Measurement, and Finance 10에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB PYP·MYP·DP + 캐나다 NB 졸업장", "Grade 9~10 MYP Mathematics (MYP 5 기준)", "Grade 11~12 DP Math AA·AI SL/HL"],
         "answer": ("CISB에서 Grade 10 MYP 수학 점수가 Grade 11 IB 수학 레벨 선택에 얼마나 영향을 주나요? "
@@ -3472,6 +3493,7 @@ PAGES += [
         "school": "the-british-school-of-beijing-shunyi", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Cambridge IGCSE Mathematics·Additional Mathematics·IB DP Math AA/AI)",
         "title": "브리티시 스쿨 오브 베이징 순이(BSB) IGCSE 수학과외 · Additional Maths·IB Math AA HL(온라인 1:1)",
+        "head_title": "브리티시 스쿨 오브 베이징 순이(BSB) IGCSE 수학과외 · Additional Maths·IB AA HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "BSB 순이 IGCSE 수학과외. Cambridge IGCSE Mathematics(Extended·Core)·Additional Mathematics와 Year 12~13 IB Math AA SL/HL·AI SL 선택에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 KS3 → Cambridge IGCSE → IB Diploma", "Year 10~11 IGCSE Mathematics · Additional Mathematics", "Year 12~13 IB Math AA SL/HL · AI SL"],
         "answer": ("BSB 순이에서 Year 10~11 IGCSE 수학을 Extended로 마무리하고 Year 12에 IB Math AA HL까지 이어 가려면 무엇부터 챙겨야 할까요? "
@@ -3540,6 +3562,7 @@ PAGES += [
         "school": "korea-foreign-school", "key": "a-level-math", "hub": "math",
         "subject": "IGCSE·A Level 수학", "subject_full": "수학(Cambridge Lower Secondary·IGCSE Mathematics·AS & A Level Mathematics 9709)",
         "title": "코리아외국인학교(KFS) 수학과외 · IGCSE Mathematics·A Level Mathematics 9709(온라인 1:1)",
+        "head_title": "코리아외국인학교(KFS) 수학과외 · IGCSE Mathematics·A Level Mathematics 9709",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "코리아외국인학교(KFS) 수학과외. Grade 9~10 Cambridge IGCSE 과정 Mathematics와 Grade 11~12 AS & A Level Mathematics(9709)·AICE Diploma 과정 순서에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Cambridge Grade 6~12 · AICE Diploma", "Grade 9~10 IGCSE 과정 Mathematics", "Grade 11~12 AS & A Level Mathematics(9709)"],
         "answer": ("코리아외국인학교(KFS) Grade 10인 아이가 IGCSE 수학 다음에 A Level Mathematics까지 이어 가려면 지금 무엇을 챙겨야 할까요? "
@@ -3602,6 +3625,7 @@ PAGES += [
         "school": "international-christian-school-uijeongbu", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "수학·AP 수학(Algebra I·고등 수학 3~4학점·AP Calculus AB·AP Statistics)",
         "title": "의정부 국제크리스쳔학교(ICSU) 수학과외 · Algebra I·AP Calculus AB·AP Statistics(온라인 1:1)",
+        "head_title": "의정부 국제크리스쳔학교(ICSU) 수학과외 · AP Calculus AB·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "의정부 국제크리스쳔학교(ICSU) 수학과외. 8학년 Algebra I부터 졸업 수학 3~4학점, AP Calculus AB·AP Statistics까지 Common Core 기반 학교 과정과 AP 수강 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정 · Common Core · AP", "Grade 8 Algebra I → 고등 수학 3~4학점", "AP Calculus AB · AP Statistics"],
         "answer": "의정부 국제크리스쳔학교(ICSU)에서 8학년 Algebra I을 듣는 아이, 고등학교 수학과 AP까지 어떻게 이어 가야 할까요? 학교 2026–27 High School Profile은 Algebra I을 보통 8학년에 듣고 고등학교 성적표에도 올라간다고 밝히며, 같은 자료의 AP 과목 목록에는 AP Calculus AB와 AP Statistics가 들어 있습니다. 그 사이 학년별 수학 과목명은 공개 자료에 따로 나오지 않으므로, 수업은 학생이 실제 배정받은 과목과 졸업 수학 학점(Standard 3학점·Honors 4학점)을 기준으로 계획합니다.",
@@ -3660,6 +3684,7 @@ PAGES += [
         "school": "atherton-international-school", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "수학(Years 7~9 영국 교육과정 수학·Cambridge IGCSE Mathematics·Cambridge AS/A Level Mathematics)",
         "title": "애서튼국제외국인학교(AIS) 수학과외 · Pearson Maths·Cambridge IGCSE·A Level(온라인 1:1)",
+        "head_title": "애서튼국제외국인학교(AIS) 수학과외 · Pearson Maths·Cambridge IGCSE·A Level",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "거제 애서튼국제외국인학교(AIS) 수학과외. Years 7~9 Pearson Maths Progress, Years 10~11 필수 Cambridge IGCSE 수학, Years 12~13 A Level Mathematics에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 학년제 · Cambridge IGCSE · AS/A Level", "Years 10~11 IGCSE 수학 필수", "Years 12~13 A Level Mathematics 선택"],
         "answer": ("거제 애서튼국제외국인학교(AIS) Year 9 아이가 곧 IGCSE를 시작하는데, 수학은 언제부터 따로 챙겨야 할까요? "
@@ -3719,6 +3744,7 @@ PAGES += [
         "school": "calvin-manitoba-international-school", "key": "math", "hub": "math",
         "subject": "매니토바 수학", "subject_full": "매니토바 수학(Mathematics 10F·Intro to Applied and Pre-Calculus 20S·Pre-Calculus 30S/40S·Applied/Essential·Calculus 42S AB/BC)",
         "title": "칼빈매니토바국제학교(CMIS) 수학과외 · Pre-Calculus 30S·40S·Calculus 42S(온라인 1:1)",
+        "head_title": "칼빈매니토바국제학교(CMIS) 수학과외 · Pre-Calculus 30S·40S·Calculus 42S",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "칼빈매니토바국제학교(CMIS) 수학과외. Mathematics 10F, Intro to Applied and Pre-Calculus 20S, Pre-Calculus 30S·40S, Calculus 42S AB로 이어지는 매니토바 수학 순서에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["캐나다 매니토바 교육과정 · Manitoba High School Diploma", "Grade 10 Intro to Applied and Pre-Calculus 20S", "Pre-Calculus 30S·40S · Calculus 42S AB/BC(AP Option)"],
         "answer": ("칼빈매니토바국제학교(CMIS) Grade 10 아이, Grade 11에 Pre-Calculus 30S와 Applied Mathematics 30S 중 무엇을 골라야 할까요? "
@@ -3846,6 +3872,7 @@ PAGES += [
         "school": "gyeonggi-global-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Geometry·Algebra II·Precalculus·Calculus)",
         "title": "경기글로벌스쿨(GGS) 수학과외 · Geometry·Algebra II·Precalculus·Calculus(온라인 1:1)",
+        "head_title": "경기글로벌스쿨(GGS) 수학과외 · Geometry·Algebra II·Precalculus·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "경기글로벌스쿨(GGS) 수학과외 안내. CCSS 기반 고등부 과목표의 G9 Geometry·G10 Algebra II·G11 Precalculus·G12 Calculus 순서와 AP 시험 준비 여부에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정 · CCSS 기반", "G9 Geometry → G12 Calculus", "College Board 학교 코드 682005"],
         "answer": "일산 경기글로벌스쿨(GGS)에 다니는 아이, 고등부 수학은 어떤 순서로 올라가고 AP 시험은 따로 준비해야 할까요? 학교 공식 고등부 교육과정 페이지의 과목표는 수학을 G9 Geometry, G10 Algebra II, G11 Precalculus, G12 Calculus로 한 해에 한 과목씩 배치하고 있고, 같은 표에서 AP가 붙은 과목은 AP Env. Science, AP Art History, AP Chinese입니다. 학교는 College Board 학교 코드를 받아 SAT·AP 시험 응시를 지원한다고 밝히고 있어, 학년별 수학 과목 성취와 AP 수학 시험 응시 여부를 나눠서 계획하는 것이 좋습니다.",
@@ -4040,6 +4067,7 @@ PAGES += [
         "school": "garden-international-school", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(IGCSE Mathematics Core·Extended·Additional Maths → A Level Mathematics·Further Mathematics)",
         "title": "가든 국제학교(GIS) IGCSE 수학과외 · Extended·Fast Track·Additional Maths(온라인 1:1)",
+        "head_title": "가든 국제학교(GIS) IGCSE 수학과외 · Extended·Fast Track·Additional Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "가든 국제학교(GIS) 수학과외. 교사가 배정하는 4개 수학 경로(Fast Track·Additional Maths·Extended·Core)와 A Level 진학 기준(Maths B, Further Maths A*)에 맞춘 IGCSE 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE → International A Level", "Year 10~11 수학 4개 경로 (Fast Track·Additional Maths 포함)", "Sixth Form: Pearson Edexcel IAL YMA01 · YFM01"],
         "answer": ("가든 국제학교(GIS)에서 우리 아이가 Year 10~11 수학을 어느 경로로 듣게 되는지, 그게 A Level 선택에 어떤 영향을 주는지 궁금하신가요? "
@@ -4166,6 +4194,7 @@ PAGES += [
         "school": "the-international-school-of-kuala-lumpur", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Integrated Math 9·10/Plus·IB Math AA/AI SL/HL·AP Calculus AB·AP Statistics)",
         "title": "쿠알라룸푸르 국제학교(ISKL) IB 수학과외 · Integrated Math·IB Math AA/AI(온라인 1:1)",
+        "head_title": "쿠알라룸푸르 국제학교(ISKL) IB 수학과외 · Integrated Math·IB Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "쿠알라룸푸르 국제학교(ISKL) 수학과외. Grade 9~10 Integrated Math 9·10과 Plus 과정, Grade 11~12 IB Math AA·AI SL/HL, AP Calculus AB·AP Statistics 수강 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB DP · AP · ISKL Diploma", "Grade 9~10 Integrated Math / Plus", "IB Math AA·AI SL/HL · AP Calculus AB · AP Statistics"],
         "answer": ("ISKL에서 Grade 9에 Integrated Math 9 Plus를 고를지, Grade 11에 IB Math Analysis & Approaches와 Applications & Interpretation 중 무엇을 고를지는 어떻게 정해야 할까요? "
@@ -4228,6 +4257,7 @@ PAGES += [
         "school": "the-alice-smith-school", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(Edexcel (I)GCSE Mathematics·CIE Additional Maths (I)GCSE·Edexcel 선형 A Level Mathematics/Further Mathematics)",
         "title": "앨리스 스미스 스쿨(KLASS) A Level 수학과외 · Edexcel Maths·Further Maths(온라인 1:1)",
+        "head_title": "앨리스 스미스 스쿨(KLASS) A Level 수학과외 · Edexcel Maths·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "앨리스 스미스 스쿨 수학과외. Edexcel (I)GCSE Mathematics·CIE Additional Maths부터 Edexcel 선형 A Level Mathematics·Further Mathematics까지 이어지는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 (I)GCSE → 선형 A Level", "Year 10~11 Edexcel (I)GCSE Mathematics · CIE Additional Maths", "Year 12~13 Edexcel A Level Mathematics · Further Mathematics"],
         "answer": ("Alice Smith에서 A Level Mathematics를 고르려면 (I)GCSE 수학 성적이 어느 정도 나와야 할까요? "
@@ -4291,6 +4321,7 @@ PAGES += [
         "school": "the-british-international-school-of-kuala-lumpur", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(Edexcel IGCSE Mathematics·Further Pure Mathematics·International A Level Mathematics/Further Mathematics)",
         "title": "영국 국제학교 쿠알라룸푸르(BSKL) A Level 수학과외 · IAL Maths·Further Maths(온라인 1:1)",
+        "head_title": "영국 국제학교 쿠알라룸푸르(BSKL) A Level 수학과외 · IAL Maths·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "BSKL 수학과외. IGCSE Mathematics(4MA1)·Further Pure Mathematics(4PM1)와 Edexcel IAL Mathematics·Further Mathematics 모듈 시험에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE → A Level (Nord Anglia)", "Year 10~11 Edexcel IGCSE Mathematics 4MA1 · Further Pure 4PM1", "Year 12~13 Edexcel IAL Mathematics · Further Mathematics"],
         "answer": ("BSKL에서 A Level Further Mathematics까지 들으려면 IGCSE 단계에서 무엇이 준비되어 있어야 할까요? "
@@ -4353,6 +4384,7 @@ PAGES += [
         "school": "taylor-s-international-school", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(KS3 Mathematics·IGCSE Mathematics·IGCSE Additional Mathematics)",
         "title": "테일러스 국제학교(TIS) IGCSE 수학과외 · Mathematics·Additional Maths(온라인 1:1)",
+        "head_title": "테일러스 국제학교(TIS) IGCSE 수학과외 · Mathematics·Additional Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "테일러스 국제학교(쿠알라룸푸르·푸총) 수학과외 안내. Year 7~9 Mathematics, Year 10~11 Cambridge IGCSE Mathematics와 선택 과목 Additional Mathematics 흐름에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 Year 7~11 · Cambridge IGCSE", "Year 10~11 IGCSE Mathematics", "선택 과목 Additional Mathematics (KL·푸총 공통)"],
         "answer": ("테일러스 국제학교에서 Year 9 과목 선택을 앞두고 있다면 수학은 무엇을 미리 정해 두어야 할까요? "
@@ -4418,6 +4450,7 @@ PAGES += [
         "school": "help-international-school", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IGCSE Mathematics·Additional Mathematics → Cambridge A Level Mathematics 9709·Further Mathematics 9231)",
         "title": "헬프 국제학교(HIS) A Level 수학과외 · Mathematics 9709·Further Maths 9231(온라인 1:1)",
+        "head_title": "헬프 국제학교(HIS) A Level 수학과외 · Mathematics 9709·Further Maths 9231",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "헬프 국제학교 수학과외. IGCSE Mathematics·Additional Mathematics부터 Sixth Form A Level Mathematics(9709)·Further Mathematics(9231) 조건과 Paper 구성에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 교육과정 · IGCSE → Cambridge A Level", "Year 10~11 IGCSE Mathematics · Additional Mathematics", "Sixth Form Mathematics 9709 · Further Mathematics 9231"],
         "answer": ("헬프 국제학교에서 Sixth Form 수학을 생각한다면 IGCSE 때 어떤 성적과 과목을 갖춰 둬야 할까요? "
@@ -4479,6 +4512,7 @@ PAGES += [
         "school": "st-joseph-s-institution-international-school-malaysia", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IGCSE Mathematics·Add Math·Cambridge A Level Mathematics/Further Mathematics)",
         "title": "SJI 인터내셔널 말레이시아(SJIIS) A Level 수학과외 · Mathematics·Further Maths(온라인 1:1)",
+        "head_title": "SJI 인터내셔널 말레이시아(SJIIS) A Level 수학과외 · Mathematics·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "SJIIS 말레이시아 수학과외. Year 10~11 IGCSE Mathematics·Add Math, Year 12~13 Cambridge A Level Mathematics·Further Mathematics 진학 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 Foundation IGCSE → Cambridge IGCSE → Cambridge A Level", "Year 10~11 IGCSE Mathematics 필수 · Add Math 선택", "Year 12~13 A Level Mathematics · Further Mathematics"],
         "answer": ("SJIIS 말레이시아에서 IGCSE 수학을 마친 뒤 A Level Mathematics나 Further Mathematics로 가려면 무엇을 준비해야 할까요? "
@@ -4545,6 +4579,7 @@ PAGES += [
         "school": "tenby-international-school-setia-eco-park", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Cambridge IGCSE Mathematics·Additional Mathematics → Cambridge AS & A Level Mathematics·Further Mathematics)",
         "title": "텐비 국제학교 세티아 에코 파크 IGCSE 수학과외 · Mathematics·Additional Maths(온라인 1:1)",
+        "head_title": "텐비 국제학교 세티아 에코 파크 IGCSE 수학과외 · Mathematics·Additional Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "텐비 세티아 에코 파크(Tenby SEP) 수학과외. 학교 핸드북의 IGCSE Mathematics 진도와 Additional Mathematics, A Level Mathematics(9709)·Further Maths 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["KS3(Year 7~9) → IGCSE 필수 Mathematics(Year 10~11) → AS & A Level(Year 12~13)", "Year 10 Accelerated Maths → Year 11 Additional Mathematics", "Sixth Form: Mathematics 9709 · Further Mathematics 9231"],
         "answer": ("텐비 국제학교 세티아 에코 파크에서 우리 아이가 IGCSE 수학을 어떤 순서로 배우고, Additional Maths나 A Level 수학으로 어떻게 넘어가는지 궁금하신가요? "
@@ -4675,6 +4710,7 @@ PAGES += [
         "school": "marlborough-college-malaysia", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Edexcel IGCSE Mathematics A 4MA1·Additional Mathematics 0606 → IB Mathematics AA·AI HL/SL)",
         "title": "말버러 칼리지 말레이시아(MCM) IB 수학과외 · Math AA·AI HL/SL·IGCSE 4MA1(온라인 1:1)",
+        "head_title": "말버러 칼리지 말레이시아(MCM) IB 수학과외 · Math AA·AI HL/SL·IGCSE 4MA1",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "말버러 칼리지 말레이시아(MCM) 수학과외. Edexcel IGCSE Mathematics A(4MA1)·Additional Maths(0606)와 Sixth Form IB Math AA·AI HL/SL 선택에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE(Year 10~11) → IB Diploma(Year 12~13)", "Edexcel IGCSE Mathematics A (4MA1) Higher Tier · 상위 반 0606", "IB Math AA·AI HL/SL · Year 11 편입 Pre-IB"],
         "answer": ("말버러 칼리지 말레이시아(MCM)에서 아이가 IGCSE 수학을 마친 뒤 Sixth Form에서 IB 수학 네 과목 중 무엇을 고르면 좋을지 고민되시나요? "
@@ -4867,6 +4903,7 @@ PAGES += [
         "school": "sri-kdu-international-school", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(KS3 Mathematics → Cambridge IGCSE Mathematics 0580 Core·Extended → Cambridge AS·A Level Mathematics·Further Mathematics)",
         "title": "스리 KDU 국제학교(Sri KDU) IGCSE 수학과외 · Cambridge 0580 Core·Extended(온라인 1:1)",
+        "head_title": "스리 KDU 국제학교(Sri KDU) IGCSE 수학과외 · Cambridge 0580 Core·Extended",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "스리 KDU 국제학교 수학과외. IGCSE Mathematics 0580 Core·Extended 시험지와 Year 10 말 모의고사, A Level Mathematics·Further Mathematics 진학에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 KS3 → Cambridge IGCSE → Cambridge AS·A Level", "Year 10~11 IGCSE Mathematics 0580 Core·Extended", "Sixth Form: A Level Mathematics · Further Mathematics"],
         "answer": ("스리 KDU 국제학교에서 Year 10에 올라가는 아이가 IGCSE 수학을 Core로 볼지 Extended로 볼지, 그리고 Year 12 A Level Mathematics·Further Mathematics까지 어떻게 이어지는지 궁금하신가요? "
@@ -4932,6 +4969,7 @@ PAGES += [
         "school": "international-school-manila", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Math Honors 1·2·Integrated Math 1·2·Math 1~4·IB Math Analysis/Applications SL·HL)",
         "title": "마닐라 국제학교(ISM) IB 수학과외 · Math Honors·IB Math Analysis/Applications(온라인 1:1)",
+        "head_title": "마닐라 국제학교(ISM) IB 수학과외 · IB Math Analysis/Applications",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "마닐라 국제학교(ISM) 수학과외. Grade 9~10 Math Honors·Integrated Math·Math 1·2 배정과 Grade 11~12 IB Math Analysis·Applications SL/HL 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB DP · ISM High School Diploma", "Grade 9~10 Honors / Integrated / Math 3단계", "IB Math Analysis·Applications SL/HL"],
         "answer": ("ISM에서 Grade 9 때 Math 1 Honors, Integrated Math 1, Math 1 중 어느 반에 들어가느냐가 Grade 11 IB 수학 레벨까지 영향을 주는지 궁금하신가요? "
@@ -4995,6 +5033,7 @@ PAGES += [
         "school": "british-school-manila", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(IGCSE Mathematics → IB Maths Analysis and Approaches·Applications and Interpretations HL/SL)",
         "title": "브리티시 스쿨 마닐라(BSM) IB 수학과외 · Maths AA·AI HL/SL·IGCSE Mathematics(온라인 1:1)",
+        "head_title": "브리티시 스쿨 마닐라(BSM) IB 수학과외 · Maths AA·AI HL/SL·IGCSE Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브리티시 스쿨 마닐라(BSM) 수학과외. Year 10~11 필수 Core 과목 IGCSE Mathematics와 Year 12~13 IB Maths AA·AI HL/SL, DP 초기 HL Maths 배치 점검에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 KS3·IGCSE → IB Diploma", "Year 10~11 IGCSE Mathematics (필수 Core)", "IB Maths AA·AI HL/SL"],
         "answer": ("브리티시 스쿨 마닐라(BSM)에서 IGCSE 수학을 마친 뒤 Year 12에 수학을 HL로 들을지, Analysis and Approaches와 Applications and Interpretations 중 무엇을 고를지 고민되시나요? "
@@ -5059,6 +5098,7 @@ PAGES += [
         "school": "gyeongnam-international-foreign-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics·DP Mathematics: Analysis and Approaches HL/SL)",
         "title": "경남국제외국인학교(GIFS) IB 수학과외 · MYP Mathematics·DP Math AA HL/SL(온라인 1:1)",
+        "head_title": "경남국제외국인학교(GIFS) IB 수학과외 · MYP Mathematics·DP Math AA HL/SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "경남국제외국인학교(GIFS) IB 수학과외. Grade 6~10 MYP Mathematics와 Grade 10 eAssessment, Grade 11~12 DP Mathematics: Analysis and Approaches HL·SL 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Grade 6~10) · DP(Grade 11~12)", "Grade 10 MYP eAssessment 수학", "DP Math: Analysis and Approaches HL/SL"],
         "answer": ("GIFS에서 MYP Mathematics를 듣는 아이가 Grade 11에 DP 수학 HL과 SL 중 무엇을 고를지는 언제부터 준비해야 할까요? "
@@ -5119,6 +5159,7 @@ PAGES += [
         "school": "hyundai-foreign-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(English National Curriculum·White Rose Maths, Year 1~9)",
         "title": "울산현대국제외국인학교(UHIS, 구 현대외국인학교) 수학과외 · White Rose Maths·Year 1~9(온라인 1:1)",
+        "head_title": "울산현대국제외국인학교(UHIS, 구 현대외국인학교) 수학과외 · White Rose Maths·Year 1~9",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "울산현대국제외국인학교(UHIS, 구 현대외국인학교) 수학과외 안내. 영국 국가 교육과정과 White Rose Maths, 단원 평가·학기말 평가, MAP Growth 수학 결과를 기준으로 Year 1~9 혼합 학년 반 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국 국가 교육과정 · IPC/IMYC", "Year 1~9 혼합 학년 4개 반", "White Rose Maths · MAP Growth"],
         "answer": ("Year 7/8/9 혼합 반에서 수학을 배우는 아이가 자기 학년 목표에 맞게 따라가고 있는지 어떻게 확인할 수 있을까요? "
@@ -5182,6 +5223,7 @@ PAGES += [
         "school": "bc-collegiate-upper-campus", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "수학·AP 수학(Pre-Algebra·Algebra I·Geometry·Pre-AP Geometry with Statistics·Pre-AP Algebra II·Algebra II·Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
         "title": "BC 콜리지에잇 어퍼캠퍼스(BCC) AP 수학과외 · Pre-AP Algebra II·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "BC 콜리지에잇 어퍼캠퍼스(BCC) AP 수학과외 · Pre-AP·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "BC 콜리지에잇 어퍼캠퍼스(BCC) 수학과외. Pre-AP Geometry with Statistics·Pre-AP Algebra II부터 Pre-Calculus·AP Calculus AB/BC·AP Statistics까지 학교 과목표에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Upper Campus Grade 7~12 · AP 과정", "Junior Level Pre-AP Geometry with Statistics · Pre-AP Algebra II", "High Level AP Calculus AB/BC · AP Statistics"],
         "answer": ("BC 콜리지에잇 어퍼캠퍼스(BCC) 수학 과목표는 Pre-AP 과목과 AP 과목이 나뉘어 있는데, 지금 Pre-AP 수학을 듣는 아이는 무엇부터 준비해야 할까요? "
@@ -5244,6 +5286,7 @@ PAGES += [
         "school": "saint-paul-preparatory-seoul", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "수학·AP 수학(Geometry·Algebra II·Pre-Calculus·AP Pre-Calculus·AP Calculus AB/BC·SUPA Math 397 Calculus III)",
         "title": "세인트폴 프렙 서울(SPPS) AP 수학과외 · AP Pre-Calculus·AP Calculus BC(온라인 1:1)",
+        "head_title": "세인트폴 프렙 서울(SPPS) AP 수학과외 · AP Pre-Calculus·AP Calculus BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "세인트폴 프렙 서울(SPPS) 수학과외. 학교 수학과 과목표의 Geometry·Algebra II·Pre-Calculus와 AP Pre-Calculus·AP Calculus AB/BC, SUPA Math 397: Calculus III 단계에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 Grade 9~12 · AP · SUPA", "Regular: Geometry · Algebra II · Pre-Calculus", "AP Pre-Calculus · AP Calculus AB/BC"],
         "answer": ("세인트폴 프렙 서울(SPPS) 수학과 표에는 Algebra I 없이 Algebra II부터 SUPA Calculus III까지 올라 있는데, 우리 아이는 지금 어느 칸에 있고 무엇을 채워야 할까요? "
@@ -5372,6 +5415,7 @@ PAGES += [
         "school": "fayston-preparatory-of-suji", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "수학·AP 수학(Geometry·Algebra 2·Functions, Trigonometry, and Statistics·AP Pre-Calculus·AP Calculus AB/BC·AP Statistics·Multivariable Calculus & Linear Algebra)",
         "title": "페이스튼 프렙 수지(FPS) AP 수학과외 · Algebra 2·AP Pre-Calculus·AP Calculus(온라인 1:1)",
+        "head_title": "페이스튼 프렙 수지(FPS) AP 수학과외 · Algebra 2·AP Pre-Calculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "페이스튼 프렙 수지(FPS) 수학과외. 2025–26 개설 Geometry·Algebra 2·AP Pre-Calculus·AP Calculus AB/BC·AP Statistics에서 Multivariable Calculus로 이어지는 경로 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 대학 준비 교육과정 · AP·Honors", "Geometry · Algebra 2 → AP Pre-Calculus", "AP Calculus AB/BC · Multivariable Calculus"],
         "answer": ("페이스튼 프렙 수지에서 Algebra 2를 듣는 아이는 다음 해에 AP Pre-Calculus와 AP Calculus 중 어디를 목표로 잡아야 할까요? "
@@ -5563,6 +5607,7 @@ PAGES += [
         "school": "amerasian-christian-academy", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Pre-Algebra·Algebra 1·Geometry·Algebra 2·Precalculus·Calculus)",
         "title": "아메라시안 크리스천 아카데미(ACA) 수학과외 · Algebra 2·Precalculus·Calculus(온라인 1:1)",
+        "head_title": "아메라시안 크리스천 아카데미(ACA) 수학과외 · Algebra 2·Precalculus·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아메라시안 크리스천 아카데미(ACA) 수학과외. 학교 공식 Academics 페이지의 Pre-Algebra·Algebra 1·Geometry·Algebra 2·Precalculus·Calculus 과목 순서와 영어 수업에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Grade 1~12 · 모든 수업 영어 진행", "미국식 교과서(BJU Press) 기반", "Pre-Algebra → Algebra 1 → Geometry → Algebra 2 → Precalculus → Calculus"],
         "answer": ("동두천 ACA에 다니는 아이가 영어로 배우는 Algebra 1이나 Geometry에서 막히면 어디서부터 다시 잡아야 할까요? "
@@ -5627,6 +5672,7 @@ PAGES += [
         "school": "brent-international-school-manila", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Mathematics 9·10·Advanced Mathematics 9·10·Foundations of Mathematics 10·IB Math AA/AI SL·HL·Math 1/2)",
         "title": "브렌트 국제학교 마닐라 IB 수학과외 · Advanced Mathematics·IB Math AA/AI(온라인 1:1)",
+        "head_title": "브렌트 국제학교 마닐라 IB 수학과외 · Advanced Mathematics·IB Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브렌트 국제학교 마닐라 IB 수학과외. Grade 9~10 Mathematics·Advanced Mathematics 반에서 Grade 11~12 IB Math AA·AI SL/HL로 가는 문자 등급 선수 조건을 기준으로 짠 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정 + IB Diploma", "Grade 9~10 Mathematics / Advanced Mathematics", "IB Math AA·AI SL/HL"],
         "answer": ("브렌트 마닐라에서 Grade 9에 Mathematics 9 반인지 Advanced Mathematics 9 반인지가 Grade 11 IB 수학 선택지까지 달라지게 하나요? "
@@ -5885,6 +5931,7 @@ PAGES += [
         "school": "singapore-american-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "수학·AP 수학(Integrated Math I~III·Precalculus with Statistics/Parametrics·AP Calculus AB/BC·AP Statistics·AT 수학)",
         "title": "싱가포르 아메리칸 스쿨(SAS) AP 수학과외 · Integrated Math·AP Calculus BC(온라인 1:1)",
+        "head_title": "싱가포르 아메리칸 스쿨(SAS) AP 수학과외 · Integrated Math·AP Calculus BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "싱가포르 아메리칸 스쿨(SAS) 수학과외. Integrated Math I~III 경로와 Precalculus with Parametrics, AP Calculus AB·BC·AP Statistics의 1학기 선수 성적 기준을 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정 · AP·AT(Advanced Topics)", "Integrated Math I~III 경로 (2026–27 완성)", "AP Calculus AB·BC · AP Statistics"],
         "answer": ("SAS에서 Integrated Math를 듣는 아이가 AP Calculus BC까지 가려면 어느 반을 거쳐야 할까요? "
@@ -5950,6 +5997,7 @@ PAGES += [
         "school": "united-world-college-of-south-east-asia-uwcsea", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(UWCSEA Mathematics·Mathematics Plus·IB Math Analysis and Approaches/Applications and Interpretation SL·HL)",
         "title": "UWC 동남아시아(UWCSEA) IB 수학과외 · Mathematics Plus·Math AA/AI HL(온라인 1:1)",
+        "head_title": "UWC 동남아시아(UWCSEA) IB 수학과외 · Mathematics Plus·Math AA/AI HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "UWC 동남아시아(UWCSEA) 수학과외. (I)GCSE 대신 운영하는 학교 자체 Grade 9~10 UWCSEA Mathematics·Mathematics Plus와 Grade 11~12 IB Math AA·AI SL/HL을 함께 준비하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["UWCSEA 자체 Grade 9~10 과정 · IB DP", "UWCSEA Mathematics / Mathematics Plus", "IB Math AA·AI SL/HL"],
         "answer": ("UWCSEA에서 Grade 9~10에 Mathematics Plus를 듣지 않으면 Grade 11에 IB 수학 HL을 고를 수 없을까요? "
@@ -6018,6 +6066,7 @@ PAGES += [
         "school": "dulwich-college-singapore", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(IGCSE Mathematics Extended/Core·Additional Mathematics·IB Math AA/AI·IAL Mathematics)",
         "title": "덜위치 칼리지 싱가포르(DCSG) IGCSE 수학과외 · IGCSE Mathematics·Additional Maths(온라인 1:1)",
+        "head_title": "덜위치 칼리지 싱가포르(DCSG) IGCSE 수학과외 · Mathematics·Additional Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "덜위치 칼리지 싱가포르(DCSG) IGCSE 수학과외. 3년제 IGCSE Mathematics의 Extended·Core 밴드와 OCR Additional Mathematics, Year 12 IB Math AA·AI·IAL 진학 기준을 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 교육과정 · 3년제 IGCSE(Year 9~11)", "IGCSE Mathematics Extended/Core · Additional Maths", "IB Math AA·AI SL/HL · IAL Mathematics"],
         "answer": ("덜위치 칼리지 싱가포르에서 아이가 Extended 반인지 Core 반인지, Additional Mathematics까지 하게 될지가 Year 12 수학 선택에 어떻게 이어질까요? "
@@ -6084,6 +6133,7 @@ PAGES += [
         "school": "stamford-american-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Integrated Mathematics 9·10 Standard/Extended·DP Mathematics AA/AI SL·HL·AP Precalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "스탬포드 아메리칸 국제학교(SAIS) IB 수학과외 · MYP Extended·Math AA/AI·AP Calculus(온라인 1:1)",
+        "head_title": "스탬포드 아메리칸 국제학교(SAIS) IB 수학과외 · Math AA/AI·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "스탬포드 아메리칸 국제학교(SAIS) 수학과외. MYP Integrated Mathematics Standard·Extended에서 DP Math AA·AI HL/SL, AP Precalculus·Calculus 선수 점수까지 학교 핸드북 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Grade 9~10) · IBDP·AP·BTEC 병행", "MYP Integrated Mathematics Standard / Extended", "DP Math AA·AI SL/HL · AP Precalculus·Calculus"],
         "answer": ("SAIS에서 Grade 11~12 수학을 DP AA·AI로 갈지 AP Precalculus·AP Calculus로 갈지는 Grade 10 MYP 점수로 어떻게 갈릴까요? "
@@ -6147,6 +6197,7 @@ PAGES += [
         "school": "canadian-international-school-singapore", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Standard·Extended·Bilingual Extended·IB Math Analysis & Approaches/Applications & Interpretation SL·HL·AP Pre-Calculus)",
         "title": "캐나다 국제학교 싱가포르(CIS) IB 수학과외 · MYP Math Extended·Math AA/AI HL(온라인 1:1)",
+        "head_title": "캐나다 국제학교 싱가포르(CIS) IB 수학과외 · MYP Math Extended·Math AA/AI HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "캐나다 국제학교 싱가포르(CIS) 수학과외. MYP Mathematics Standard·Extended·Bilingual Extended에서 IB Math AA·AI SL/HL, AP Pre-Calculus로 이어지는 2026–27 카탈로그 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Grade 7~10) · IB DP/Extended Pathway(Grade 11~12)", "MYP Mathematics Standard / Extended / Bilingual Extended", "IB Math AA·AI SL/HL · AP Pre-Calculus"],
         "answer": ("CIS에서 Grade 9~10에 MYP Mathematics Standard를 듣는 아이도 Grade 11에 IB 수학 AA나 AI를 고를 수 있을까요? "
@@ -6214,6 +6265,7 @@ PAGES += [
         "school": "tanglin-trust-school", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(Pearson Edexcel IGCSE Mathematics 4MA1·AQA Level 2 Further Mathematics·International A Level Mathematics YMA01·Further Mathematics)",
         "title": "탱글린 트러스트 스쿨(TTS) A Level 수학과외 · IAL Maths YMA01·Further Maths(온라인 1:1)",
+        "head_title": "탱글린 트러스트 스쿨(TTS) A Level 수학과외 · IAL Maths YMA01·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "탱글린 트러스트 스쿨 수학과외. IGCSE Mathematics(4MA1)·AQA Further Maths부터 A Level Mathematics(YMA01)·Further Mathematics 모듈 시험까지 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 · Sixth Form A Level 또는 IB 선택", "Year 10~11 IGCSE 4MA1 · AQA Further Maths", "International A Level Maths YMA01 · Further Maths"],
         "answer": ("탱글린에서 A Level Further Mathematics까지 하려면 Year 11 전에 무엇을 갖춰야 할까요? "
@@ -6276,6 +6328,7 @@ PAGES += [
         "school": "iss-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Standard·Extended·IB Math Analysis and Approaches SL/HL·Applications and Interpretations SL·ISS Mathematics)",
         "title": "싱가포르 ISS 국제학교 IB 수학과외 · MYP Standard/Extended·Math AA SL/HL(온라인 1:1)",
+        "head_title": "싱가포르 ISS 국제학교 IB 수학과외 · MYP Standard/Extended·Math AA SL/HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "싱가포르 ISS 국제학교 IB 수학과외. Grade 9~10 MYP Mathematics Standard·Extended, Grade 11~12 IB Math AA SL/HL·AI SL과 HSD의 ISS Mathematics에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Grade 6~10) · IB DP · ISS HSD", "Grade 9~10 Mathematics Standard / Extended", "IB Math AA SL/HL · AI SL · ISS Mathematics"],
         "answer": ("ISS 국제학교에서 Grade 9~10 수학 반이 Standard인지 Extended인지가 Grade 11 수학 선택과 어떻게 이어질까요? "
@@ -6406,6 +6459,7 @@ PAGES += [
         "school": "australian-international-school-singapore", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "수학(IGCSE Mathematics Core·Extended·International Mathematics·Additional Mathematics, IB Math AA·AI SL/HL, HSC Mathematics)",
         "title": "호주 국제학교 싱가포르(AIS) IB 수학과외 · IGCSE 0607·Math AA/AI·HSC Mathematics(온라인 1:1)",
+        "head_title": "호주 국제학교 싱가포르(AIS) IB 수학과외 · IGCSE 0607·Math AA/AI·HSC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "호주 국제학교 싱가포르(AIS) 수학과외. IGCSE Mathematics·International Mathematics·Additional Mathematics에서 IB Math AA·AI 또는 HSC Mathematics로 이어지는 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 9~10 IGCSE → Year 11~12 IBDP·HSC", "IGCSE 0580 · 0607 · 0606", "IB Math AA·AI / HSC Mathematics"],
         "answer": ("AIS에서 Year 10 IGCSE 수학 성적이 Year 11 IB 수학 HL 선택에 얼마나 영향을 줄까요? "
@@ -6472,6 +6526,7 @@ PAGES += [
         "school": "nexus-international-school-singapore", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(MYP Mathematics Standard·Extended · Edexcel IGCSE Mathematics A·Further Pure Mathematics · IBDP Math AA/AI)",
         "title": "넥서스 국제학교 싱가포르 IGCSE 수학과외 · Edexcel Mathematics A·Further Pure(온라인 1:1)",
+        "head_title": "넥서스 국제학교 싱가포르 IGCSE 수학과외 · Edexcel Mathematics A·Further Pure",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "넥서스 국제학교 싱가포르 IGCSE 수학과외. Year 9 MYP Standard·Extended, Edexcel Mathematics A Higher·Foundation, Further Pure, IBDP Math AA·AI 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Year 7~9) → IGCSE(Year 10~11) → IBDP", "Edexcel Mathematics A Higher·Foundation · Further Pure(4PM1)", "IBDP Math AA SL/HL · AI SL"],
         "answer": ("넥서스 국제학교 싱가포르에서 아이가 Year 10에 Further Pure Mathematics까지 들으려면 언제부터 준비해야 할까요? "
@@ -6535,6 +6590,7 @@ PAGES += [
         "school": "jakarta-intercultural-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB·AP 수학(Mathematics 1·2·Honors Mathematics 1·2·IB Math Analysis and Approaches/Applications and Interpretation SL·HL·AP Pre-Calculus·AP Calculus AB/BC)",
         "title": "자카르타 인터컬처럴 스쿨(JIS) IB 수학과외 · Honors Mathematics 2·Math AA/AI HL(온라인 1:1)",
+        "head_title": "자카르타 인터컬처럴 스쿨(JIS) IB 수학과외 · Honors Mathematics 2·Math AA/AI HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "자카르타 인터컬처럴 스쿨(JIS) 수학과외. Mathematics 2·Honors Mathematics 2에서 IB Math AA·AI SL/HL 또는 AP Pre-Calculus·AP Calculus로 이어지는 학교 경로 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 4년제 고등과정 · IB DP·AP 병행", "Grade 9~10 Foundations / Mathematics / Honors 3단계", "IB Math AA·AI SL/HL · AP Calculus AB/BC"],
         "answer": ("JIS에서 Grade 10 수학이 Mathematics 2인지 Honors Mathematics 2인지에 따라 Grade 11 IB 수학 HL 선택지가 어떻게 달라질까요? "
@@ -6605,6 +6661,7 @@ PAGES += [
         "school": "xavier-international-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Collège Mathématiques·2nde Mathématiques·Spécialité Mathématiques·Mathématiques expertes/complémentaires)",
         "title": "하비에르 국제학교(LIX) 수학과외 · Spécialité Mathématiques·Maths expertes(온라인 1:1)",
+        "head_title": "하비에르 국제학교(LIX) 수학과외 · Spécialité Mathématiques·Maths expertes",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "하비에르 국제학교(LIX) 수학과외. 프랑스 교육과정 Collège 수학, 2nde 수학 보충, 1re·Terminale Spécialité Mathématiques와 Maths expertes·complémentaires에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["프랑스 교육과정 · DNB · 바칼로레아", "2nde Mathématiques + 수학 보충 1h", "Spécialité Maths · Maths expertes/complémentaires"],
         "answer": ("하비에르 국제학교 2nde에 다니는 아이가 1re에서 수학 전공(Spécialité Mathématiques)을 계속 가져가야 할지 고민되시나요? "
@@ -6734,6 +6791,7 @@ PAGES += [
         "school": "british-school-jakarta", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Standard·Extended Mathematics·DP Mathematics AA/AI SL·HL)",
         "title": "브리티시 스쿨 자카르타(BSJ) IB 수학과외 · Extended Maths·Math AA/AI HL(온라인 1:1)",
+        "head_title": "브리티시 스쿨 자카르타(BSJ) IB 수학과외 · Extended Maths·Math AA/AI HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브리티시 스쿨 자카르타(BSJ) IB 수학과외. Year 10~11 MYP Standard·Extended Maths에서 Year 12~13 IB DP Math AA·AI SL/HL로 이어지는 학교 과정과 HL 진입 조건 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Year 7~11) · IB DP(Year 12~13)", "Year 10~11 Standard / Extended Maths", "DP Math AA·AI SL/HL"],
         "answer": ("BSJ Year 9 과목 선택에서 Extended Maths를 고르지 않으면 Year 12에 HL 수학을 들을 수 있을까요? "
@@ -6793,6 +6851,7 @@ PAGES += [
         "school": "acg-school-jakarta", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE·IB 수학(Cambridge Lower Secondary Mathematics·IGCSE Mathematics – International·Mathematics – Additional·IB Mathematics: Analysis and Approaches/Applications and Interpretation SL·HL)",
         "title": "ACG 스쿨 자카르타 IGCSE 수학과외 · Mathematics – International·Additional(온라인 1:1)",
+        "head_title": "ACG 스쿨 자카르타 IGCSE 수학과외 · Mathematics – International·Additional",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "ACG 스쿨 자카르타 수학과외. IGCSE Mathematics – International·Additional에서 IB Math AA·AI SL/HL로 이어지는 학교 경로 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Cambridge(Years 7~11) · IB Diploma(Years 12~13)", "IGCSE Mathematics – International · Additional", "IB Math AA·AI SL/HL"],
         "answer": ("ACG 스쿨 자카르타에서 Year 10에 시작하는 IGCSE 수학은 Year 12 IB 수학 과목 선택과 어떻게 이어질까요? "
@@ -6856,6 +6915,7 @@ PAGES += [
         "school": "north-jakarta-intercultural-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics·DP Mathematics: Analysis and Approaches/Applications and Interpretation HL·SL)",
         "title": "노스 자카르타 인터컬처럴 스쿨(NJIS) IB 수학과외 · MYP Math·DP Math AA/AI HL/SL(온라인 1:1)",
+        "head_title": "노스 자카르타 인터컬처럴 스쿨(NJIS) IB 수학과외 · MYP Math·DP Math AA/AI HL/SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "노스 자카르타 인터컬처럴 스쿨(NJIS, 켈라파 가딩) IB 수학과외. MYP 4~5 수학과 DP Mathematics: Analysis and Approaches·Applications and Interpretation HL/SL 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB Continuum (PYP·MYP·DP)", "Grade 9~10 = MYP 4~5 수학", "DP Math AA·AI HL/SL"],
         "answer": ("NJIS에서 Grade 9~10 MYP 수학을 듣는 아이가 Grade 11에 Mathematics: Analysis and Approaches와 Applications and Interpretation 중 어느 과목을, 어떤 레벨(HL·SL)로 고를지 어떻게 준비해야 할까요? "
@@ -6913,6 +6973,7 @@ PAGES += [
         "school": "sekolah-pelita-harapan-lippo-village", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Standard·Extended · DP Mathematics Analysis & Approaches/Applications & Interpretation SL·HL · SPH Diploma Pre-Calculus·Statistics·Advanced Math)",
         "title": "SPH 리포 빌리지 IB 수학과외 · MYP Standard·Extended·DP Math AA/AI(온라인 1:1)",
+        "head_title": "SPH 리포 빌리지 IB 수학과외 · MYP Standard·Extended·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "SPH 리포 빌리지 IB 수학과외. MYP Mathematics Standard·Extended와 DP Math Analysis & Approaches·Applications & Interpretation SL/HL, 배치 시험 준비에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB PYP·MYP·DP 전 과정 캠퍼스", "Grade 9~10 MYP Math Standard / Extended", "DP Math AA·AI SL/HL · SPH Diploma 수학"],
         "answer": ("SPH 리포 빌리지에서 Grade 10 수학을 Standard로 듣는지 Extended로 듣는지가 Grade 11 과목 선택에 어떤 차이를 만들까요? "
@@ -7038,6 +7099,7 @@ PAGES += [
         "school": "singapore-intercultural-school-jakarta", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "중등·IGCSE 수학(Secondary 1~2 Mathematics·IGCSE Mathematics·Additional Mathematics·JC Mathematics)",
         "title": "싱가포르 인터컬처럴 스쿨 자카르타(SIS) IGCSE 수학과외 · Checkpoint·Additional Math(온라인 1:1)",
+        "head_title": "싱가포르 인터컬처럴 스쿨 자카르타(SIS) IGCSE 수학과외 · Checkpoint·Additional Math",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "싱가포르 인터컬처럴 스쿨(SIS) 자카르타 수학과외. Secondary 1~2 Mathematics·Checkpoint, Secondary 3~4 IGCSE Mathematics·Additional Mathematics 단계에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["싱가포르식+Cambridge 중등 · JC IB DP(그룹 표기 IB/A Level)", "Secondary 1~2 Mathematics · Checkpoint", "IGCSE Mathematics · Additional Mathematics"],
         "answer": ("SIS 자카르타에서 Secondary 3에 올라가는 아이가 IGCSE Mathematics만 들을지, Additional Mathematics까지 함께 들을지는 어떻게 정해야 할까요? "
@@ -7170,6 +7232,7 @@ PAGES += [
         "school": "nist-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Extended·Standard·DP Mathematics AA/AI SL·HL·Integrated Mathematics)",
         "title": "NIST 국제학교(NIST 방콕) IB 수학과외 · MYP Extended Maths·Math AA/AI HL(온라인 1:1)",
+        "head_title": "NIST 국제학교(NIST 방콕) IB 수학과외 · MYP Extended Maths·Math AA/AI HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "방콕 NIST 국제학교 IB 수학과외. Year 7~11 MYP 수학 Extended·Standard 레벨부터 Year 12~13 Math AA·AI HL/SL과 Integrated Mathematics까지 NIST 안내서 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Year 7~11) · IB DP(Year 12~13)", "MYP Mathematics Extended / Standard", "DP Math AA·AI HL/SL · Integrated Mathematics"],
         "answer": ("NIST에서 Year 12 수학을 AA로 할지 AI로 할지, HL로 갈지는 무엇을 보고 정해질까요? "
@@ -7229,6 +7292,7 @@ PAGES += [
         "school": "bangkok-patana-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(IGCSE Mathematics Extended·Core·AS Mathematics·DP Mathematics AA/AI SL·HL·Further Mathematics)",
         "title": "방콕 파타나 스쿨(Patana) IB 수학과외 · IGCSE Extended·Math AA/AI HL(온라인 1:1)",
+        "head_title": "방콕 파타나 스쿨(Patana) IB 수학과외 · IGCSE Extended·Math AA/AI HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "방콕 파타나 스쿨 IB 수학과외. Year 10~11 IGCSE Mathematics(CIE 0580) Extended·Core와 Enriched 반 AS Mathematics, Year 12~13 IB Math AA·AI SL/HL 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IGCSE(Year 10~11) · IB DP·IBCP(Year 12~13)", "IGCSE Maths Extended·Core · Enriched AS Maths", "DP Math AA·AI SL/HL · A Level Further Maths"],
         "answer": ("파타나에서 IGCSE 수학 A를 예상하는 아이가 Year 12에 Math AA HL을 고를 수 있을까요? "
@@ -7293,6 +7357,7 @@ PAGES += [
         "school": "harrow-international-school-bangkok", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(Edexcel IAL Mathematics·Further Mathematics, IGCSE Mathematics·Additional Mathematics)",
         "title": "해로우 국제학교 방콕 A Level 수학과외 · Edexcel IAL Maths·Further Maths(온라인 1:1)",
+        "head_title": "해로우 국제학교 방콕 A Level 수학과외 · Edexcel IAL Maths·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "해로우 국제학교 방콕 A Level 수학과외. IGCSE Mathematics·Additional Mathematics에서 Edexcel IAL Mathematics·Further Mathematics로 이어지는 학교 과정과 진학 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE · International A Level", "Year 10~11 IGCSE Maths · Add Maths · L2 Further Maths", "Edexcel IAL Mathematics · Further Mathematics"],
         "answer": ("해로우 방콕에서 IGCSE 수학 A를 받으면 Sixth Form에서 Further Mathematics까지 함께 들을 수 있을까요? "
@@ -7359,6 +7424,7 @@ PAGES += [
         "subject": "A Level 수학",
         "subject_full": "A Level 수학(Mathematics·Further Mathematics) 및 IGCSE 수학",
         "title": "슈루즈베리 국제학교 방콕(SHR) A Level 수학과외 · Mathematics·Further Mathematics(온라인 1:1)",
+        "head_title": "슈루즈베리 국제학교 방콕(SHR) A Level 수학과외 · Mathematics·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "슈루즈베리 국제학교 방콕 리버사이드 수학과외. Year 10~11 IGCSE Mathematics부터 Year 12~13 A Level Mathematics·Further Mathematics까지, 재학 중인 과목과 시험 범위에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["리버사이드 Senior·Sixth Form","Year 10~11 필수 Maths · Core/extended","A Level Mathematics · Further Mathematics"],
         "answer": "슈루즈베리 방콕 리버사이드에서 Year 11 수학을 듣는 아이가 Sixth Form에서 A Level Mathematics만 들을지, Further Mathematics도 함께 들을지 무엇을 보고 정하면 좋을까요? 학교는 Year 10~11에 Mathematics를 필수로 두고, Sixth Form에서는 Mathematics와 Further Mathematics를 각각 운영합니다. 인터튜터 1:1 화상수업에서는 지금 듣는 Core·extended 수학에서 대수·함수 단원이 얼마나 탄탄한지 먼저 확인하고, 학교에서 받는 A Level 수강 조건과 시험 모듈 안내에 맞춰 Mathematics만 준비할 때와 두 과목을 함께 준비할 때의 순서를 나눠 잡습니다.",
@@ -7481,6 +7547,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "수학(IGCSE Mathematics·Further Mathematics·IB DP Mathematics AA/AI SL·HL)",
         "title": "세인트 앤드류스 국제학교 방콕(STA) IB 수학과외 · IGCSE Maths·DP Math AA/AI(온라인 1:1)",
+        "head_title": "세인트 앤드류스 국제학교 방콕(STA) IB 수학과외 · IGCSE Maths·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "세인트 앤드류스 국제학교 방콕(STA) 수학과외. Year 10~11 IGCSE Mathematics·Further Maths부터 Year 12~13 IB DP Mathematics AA·AI SL/HL까지, 학교 진도와 과목 선택을 함께 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": [
             "노드 앵글리아 · 프라카농 중등 캠퍼스",
@@ -7545,6 +7612,7 @@ PAGES += [
         "school": "brighton-college-bangkok", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "수학(IGCSE Mathematics·A Level Mathematics·Further Mathematics)",
         "title": "브라이튼 칼리지 방콕(BCB) A Level 수학과외 · Mathematics·Further Mathematics(온라인 1:1)",
+        "head_title": "브라이튼 칼리지 방콕(BCB) A Level 수학과외 · Mathematics·Further Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브라이튼 칼리지 방콕 크룽텝 크리타 캠퍼스 수학과외. Year 10~11 IGCSE Mathematics부터 Sixth Form A Level Mathematics·Further Mathematics까지 학교 진도와 응시 과목에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["크룽텝 크리타 캠퍼스", "Year 10~11 IGCSE Mathematics", "Sixth Form Mathematics·Further Mathematics"],
         "answer": ("브라이튼 칼리지 방콕에서 IGCSE Mathematics를 공부하는 아이가 Sixth Form에서 Further Mathematics만 골라도 될까요? "
@@ -7799,6 +7867,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics Standard·Extended, DP Mathematics AA·AI SL/HL)",
         "title": "칭다오 아메라시아 인터내셔널 스쿨(QAIS) IB 수학과외 · MYP Mathematics·DP Math AA·AI(온라인 1:1)",
+        "head_title": "칭다오 아메라시아 인터내셔널 스쿨(QAIS) IB 수학과외 · MYP·DP Math AA·AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "칭다오 아메라시아 인터내셔널 스쿨(QAIS) IB 수학과외. 2025–26 프로필의 MYP 4·5 Standard·Extended 수학과 DP 1·2 Mathematics AA·AI 경로에 맞춰 현재 과제와 과목 선택을 함께 점검하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Grade 6~10 IB MYP Mathematics", "Grade 9~10 Standard·Extended", "DP 1·2 Mathematics AA 또는 AI"],
         "answer": "QAIS에서 MYP Standard Mathematics를 듣는 아이가 Grade 11에 Math AA를 골라도 될까요? QAIS가 공개한 2025–26 프로필의 High School Pathways 표는 MYP 4·5 수학을 Standard 또는 Extended로, DP 1·2 수학을 AA 또는 AI로 나눠 적을 뿐, 어느 MYP 반에서 어느 DP 과목으로 갈 수 있는지는 밝히지 않습니다. 희망 과목과 SL·HL의 배정 조건은 학교에 확인하시고, 수업에서는 지금 푸는 문제로 다음 과정에서 보완할 부분을 살펴봅니다.",
@@ -7860,6 +7929,7 @@ PAGES += [
         "subject": "IGCSE 수학",
         "subject_full": "IGCSE 수학(Cambridge IGCSE·Pre A Level Mathematics)",
         "title": "예청 국제학교 칭다오(YCIS) IGCSE 수학과외 · Year 10~11 Cambridge IGCSE(온라인 1:1)",
+        "head_title": "예청 국제학교 칭다오(YCIS) IGCSE 수학과외 · Year 10~11 Cambridge IGCSE",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "예청 국제학교 칭다오(YCIS Qingdao) IGCSE 수학과외. Year 10~11 Cambridge IGCSE와 Pre A Level Mathematics, 이후 IB Diploma·A Level 준비를 위한 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 10~11 Cambridge IGCSE 수학", "Pre A Level Mathematics", "Year 12~13 IB DP·Cambridge A Level"],
         "answer": "칭다오 예청에서 IGCSE 수학을 듣는 아이는 다음 수학 과정을 어떻게 준비하면 좋을까요? 학교는 Year 12~13에 IB Diploma Programme과 Cambridge A Level을 안내하며, 현지·이중언어 교육과정에서 옮겨오는 학생을 위한 1년 Pre A Level에도 Mathematics가 있습니다. 먼저 현재 수학 과목의 시험 코드와 학교에서 안내한 응시 단계를 확인하고, 다음 과정에서 필요한 단원을 골라 보완합니다.",
@@ -7918,6 +7988,7 @@ PAGES += [
         "school": "malvern-college-qingdao", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Pearson Edexcel 모듈형 International GCSE Mathematics · International A Level·AP 수학 연계)",
         "title": "말번 칼리지 칭다오(MCQ) IGCSE 수학과외 · Edexcel 모듈형 IGCSE Mathematics(온라인 1:1)",
+        "head_title": "말번 칼리지 칭다오(MCQ) IGCSE 수학과외 · Edexcel 모듈형 IGCSE Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "말번 칼리지 칭다오(MCQ) IGCSE 수학과외. Lower 5 Unit 1, Upper 5 Unit 2로 나눠 보는 Edexcel 모듈형 International GCSE Mathematics와 A Level·AP Calculus 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["중국 의무교육 + IGCSE·International A Level + AP", "Lower 5~Upper 5 모듈형 International GCSE Mathematics", "AP Calculus AB/BC · AP Statistics"],
         "answer": ("말번 칼리지 칭다오에서는 IGCSE 수학 시험을 두 해에 나눠 본다는데, 무엇부터 준비해야 할까요? "
@@ -7984,6 +8055,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics Standard·Extended, DP Mathematics: Analysis and Approaches SL·HL)",
         "title": "톈진 국제학교(IST) IB 수학과외 · MYP Standard·Extended·DP Math AA(온라인 1:1)",
+        "head_title": "톈진 국제학교(IST) IB 수학과외 · MYP Standard·Extended·DP Math AA",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "톈진 국제학교(IST) IB 수학과외 안내. Grade 6~8 MYP 수학·Grade 9~10 Standard·Extended, Grade 11~12 DP Mathematics: Analysis and Approaches SL·HL. 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Grade 6~8 MYP 수학", "Grade 9~10 Standard·Extended", "Grade 11~12 DP Math AA SL·HL"],
         "answer": "톈진 국제학교(IST)에서 Grade 10 수학이 Standard인 아이도 Grade 11에 Mathematics: Analysis and Approaches HL을 들을 수 있을까요? 학교는 MYP4~5에서 Standard와 Extended를 나누고, 2026–27 과목표에 DP Mathematics: Analysis and Approaches(AA)를 SL·HL로 안내합니다. 공개 자료에는 AA HL의 구체적인 진입 기준이 나와 있지 않으므로, 학교에서 수강 요건을 확인하는 동안 과외에서는 최근 풀이를 보고 AA 준비에 필요한 부분부터 짚습니다.",
@@ -8042,6 +8114,7 @@ PAGES += [
         "school": "wellington-college-international-tianjin", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IGCSE 수학·AS/A Level Mathematics·Further Mathematics)",
         "title": "웰링턴 칼리지 인터내셔널 톈진 A Level 수학과외 · IGCSE·AS/A Level Mathematics(온라인 1:1)",
+        "head_title": "웰링턴 칼리지 인터내셔널 톈진 A Level 수학과외 · IGCSE·AS/A Level Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "웰링턴 칼리지 인터내셔널 톈진 A Level 수학과외. Year 10~11 IGCSE 수학에서 Year 12 AS Level, Year 13 A Level Mathematics와 Further Mathematics로 이어지는 학교 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 IGCSE · A Level", "Year 10~11 IGCSE · Year 12 AS · Year 13 A Level", "A Level Mathematics · Further Mathematics"],
         "answer": ("웰링턴 톈진에서 IGCSE를 마친 뒤 A Level 수학이나 Further Mathematics를 고르려면 무엇부터 준비해야 할까요? "
@@ -8169,6 +8242,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·DP Mathematics AA HL/SL·AI SL)",
         "title": "아메리칸 인터내셔널 스쿨 오브 광저우(AISG) IB 수학과외 · MYP·DP AA HL/SL·AI SL(온라인 1:1)",
+        "head_title": "아메리칸 인터내셔널 스쿨 오브 광저우(AISG) IB 수학과외 · MYP·DP AA HL/SL·AI SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아메리칸 인터내셔널 스쿨 오브 광저우(AISG) IB 수학과외. Grade 9~10 MYP Mathematics와 Extended, DP Math AA HL·SL 및 AI SL의 선택 기준을 살피고 학교 과제와 풀이에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Science Park 캠퍼스 · Grade 6~12","MYP Mathematics 9·10 / Extended","DP AA HL·SL / AI SL"],
         "answer": "AISG에서 DP 수학 AA HL을 생각한다면 Grade 10에 어떤 수학을 들어야 할까요? 학교의 2026–27 과목 안내서는 DP Mathematics Analysis and Approaches HL의 선수 조건으로 MYP Mathematics 10 Extended 이수와 교사 추천을 모두 명시합니다. 아직 레벨을 정하지 않았다면 AA SL과 DP Mathematics Applications and Interpretations SL도 함께 살펴보고, 최근 과제에서 함수의 식과 그래프를 얼마나 잘 연결하는지부터 확인해 보세요.",
@@ -8231,6 +8305,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·DP Mathematics AA/AI)",
         "title": "유타로이 국제학교 광저우(UISG) IB 수학과외 · MYP Mathematics·DP Math AA/AI(온라인 1:1)",
+        "head_title": "유타로이 국제학교 광저우(UISG) IB 수학과외 · MYP Mathematics·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "유타로이 국제학교 광저우(UISG) 바이윈 캠퍼스 IB 수학과외. MYP Mathematics 학교 과제와 Grade 10 eAssessment, Grade 11~12 DP Mathematics AA·AI 과목 선택과 레벨별 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["광저우 바이윈 · IB 과정","Grade 6~10 MYP Mathematics","Grade 11~12 DP Mathematics AA·AI"],
         "answer": "UISG Grade 10인데, MYP Mathematics 공부와 내년 DP 수학 선택을 어떻게 함께 준비할까요? 학교 DP 안내는 Analysis and Approaches(AA)와 Applications and Interpretation(AI)을 수학 과목으로 소개하고, 2026–27 핸드북은 Grade 10에서 Grade 11로 넘어갈 때 과목 선택 안내를 한다고 설명합니다. 과외에서는 지금 학교에서 쓰는 루브릭과 최근 풀이를 함께 보고, 희망 과목의 실제 SL·HL 개설과 배정 조건은 학교에 확인할 항목으로 정리합니다.",
@@ -8289,6 +8364,7 @@ PAGES += [
         "school": "the-british-school-of-guangzhou", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Edexcel International GCSE Mathematics 4MA1 · Higher/Foundation · Fast Track → Edexcel IAL Mathematics·Further Mathematics)",
         "title": "브리티시 스쿨 오브 광저우(BSG) IGCSE 수학과외 · Edexcel IGCSE Mathematics 4MA1(온라인 1:1)",
+        "head_title": "브리티시 스쿨 오브 광저우(BSG) IGCSE 수학과외 · Edexcel IGCSE Mathematics 4MA1",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브리티시 스쿨 오브 광저우(BSG) Year 10~11 수학과외. Edexcel IGCSE Mathematics(4MA1) Higher·Foundation과 Fast Track 반 진도, A Level 수학 권장 등급까지 이어 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 (I)GCSE(Year 10~11) → A Level(Year 12~13)", "Edexcel IGCSE Mathematics 4MA1 · Higher/Foundation", "Edexcel IAL Mathematics · Further Mathematics"],
         "answer": ("BSG에서 아이가 Year 10 수학 일반 반인지 Fast Track 반인지에 따라 과외 계획도 달라져야 할까요? "
@@ -8408,6 +8484,7 @@ PAGES += [
         "school": "shekou-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP 1~5 Mathematics·MYP 5 Standard/Extended·DP Math AA/AI SL/HL)",
         "title": "셔커우 인터내셔널 스쿨(SIS) IB 수학과외 · MYP 5 Extended·DP Math AA/AI HL/SL(온라인 1:1)",
+        "head_title": "셔커우 인터내셔널 스쿨(SIS) IB 수학과외 · MYP 5 Extended·DP Math AA/AI HL/SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "셔커우 인터내셔널 스쿨(SIS) IB 수학과외. Grade 10 MYP 5 Standard·Extended 반 수업과 Grade 11~12 IB Math AA·AI의 SL/HL 등록 기준, 계산기 금지 시험까지 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP 틀(Grade 6~10) · IB DP(Grade 11~12)", "Grade 10 MYP 5 Standard / Extended", "DP Math AA·AI SL/HL"],
         "answer": ("셔커우 인터내셔널 스쿨(SIS) Grade 10에서 MYP 5 Standard 반과 Extended 반 중 어디에 있느냐에 따라 Grade 11 DP 수학 과목과 레벨 선택이 달라질까요? "
@@ -8470,6 +8547,7 @@ PAGES += [
         "school": "shenzhen-college-of-international-education", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(Cambridge AS·A Level Mathematics 9709 · Further Mathematics 9231 · IGCSE Mathematics · AP Calculus BC/AP Statistics)",
         "title": "선전 SCIE A Level 수학과외 · Mathematics 9709·Further Mathematics 9231(온라인 1:1)",
+        "head_title": "선전 SCIE A Level 수학과외 · Mathematics 9709·Further Maths 9231",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "선전 SCIE A Level 수학과외 안내. 학교 안내상 G1부터 앞당기는 AS Mathematics 9709(P1·M1), A1의 P3·S1, Further Mathematics 9231, AP Calculus BC·Statistics에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["4년제 G1·G2 IGCSE → A1·A2 A Level 또는 AP", "AS Mathematics 9709 P1·M1 (G2 말 응시)", "Further Mathematics 9231 · AP Calculus BC/Statistics"],
         "answer": ("SCIE는 G2 끝에 벌써 AS 수학 시험을 본다던데, G1 때부터 무엇을 챙겨야 할까요? "
@@ -8539,6 +8617,7 @@ PAGES += [
         "subject": "A Level 수학",
         "subject_full": "A Level 수학(Mathematics·Further Mathematics) 및 IGCSE Mathematics·Additional Mathematics",
         "title": "해로우 선전 첸하이 A Level 수학과외 · Mathematics·Further Mathematics(온라인 1:1)",
+        "head_title": "해로우 선전 첸하이 A Level 수학과외 · Mathematics·Further Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "해로우 선전 첸하이 수학과외 안내. 2026–27 프로필의 필수 IGCSE Mathematics·선택 Additional Mathematics, Year 12~13 A Level Mathematics·Further Mathematics에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 10~11 · IGCSE Mathematics", "선택 과목 · Additional Mathematics", "Year 12~13 · A Level Mathematics·Further Mathematics"],
         "answer": "해로우 선전 첸하이에서 A Level Further Mathematics를 생각한다면, IGCSE 때 Additional Mathematics부터 꼭 들어야 할까요? 2026–27 학교 프로필은 Year 10~11의 필수 Mathematics와 선택 Additional Mathematics, Year 12~13의 A Level Mathematics와 Further Mathematics를 각각 구분해 싣고 있지만, Additional Mathematics를 필수 선수 과목으로 명시하지는 않습니다. 실제 수강 조건은 학교에 확인하고, 과외에서는 지금 배우는 대수와 함수로 어느 정도까지 스스로 풀이를 이어갈 수 있는지부터 살펴봅니다.",
@@ -8668,6 +8747,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Algebra I·Geometry·Algebra II·Pre-Calculus·AP Calculus AB·AP Statistics)",
         "title": "QSI 인터내셔널 스쿨 오브 선전(QSI Shenzhen) AP 수학과외 · Calculus AB·Statistics(온라인 1:1)",
+        "head_title": "QSI 인터내셔널 스쿨 오브 선전(QSI Shenzhen) AP 수학과외 · Calculus AB·Stats",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "QSI 인터내셔널 스쿨 오브 선전 AP 수학과외. Algebra I·Geometry·Algebra II·Pre-Calculus부터 AP Calculus AB와 AP Statistics까지, 학교 과목과 단원별 평가에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": [
             "미국식 Secondary I–IV · AP·IB",
@@ -8730,6 +8810,7 @@ PAGES += [
         "school": "international-school-of-nanshan-shenzhen", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Standard·Extended · DP Mathematics AA/AI HL·SL)",
         "title": "인터내셔널 스쿨 오브 난산 선전(ISNS) IB 수학과외 · MYP Extended Math·DP AA/AI HL·SL(온라인 1:1)",
+        "head_title": "인터내셔널 스쿨 오브 난산 선전(ISNS) IB 수학과외 · MYP Extended·DP AA/AI HL·SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "인터내셔널 스쿨 오브 난산 선전(ISNS) IB 수학과외. Grade 9~10 MYP 수학 단원, Grade 10 Standard·Extended Math에서 DP Mathematics AA HL/SL·AI HL/SL로 넘어가는 진입 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB PYP·MYP·DP + 뉴브런즈윅 고교 졸업장", "Grade 10 Standard / Extended Math", "DP Math AA·AI HL/SL"],
         "answer": ("ISNS Grade 10에서 Standard Math를 듣고 있다면 DP Mathematics: Analysis and Approaches HL을 고를 수 있을까요? "
@@ -8792,6 +8873,7 @@ PAGES += [
         "school": "basis-international-school-shenzhen", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP 수학(BASIS Curriculum 수학 · Algebra 2 · AP Calculus AB/BC · AP Statistics)",
         "title": "베이시스 인터내셔널 스쿨 선전(BISZ) AP 수학과외 · Algebra 2·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "베이시스 인터내셔널 스쿨 선전(BISZ) AP 수학과외 · Algebra 2·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "베이시스 인터내셔널 스쿨 선전(BISZ) 수학과외. BASIS Curriculum의 빠른 수학 진도 속 Algebra 2 단원부터 AP Calculus AB·BC, AP Statistics 준비까지 학생 현재 과목에 맞춰 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["BASIS Curriculum · PreK1~Grade 12", "Grade 9부터 Honors·AP", "AP Calculus AB·BC · AP Statistics"],
         "answer": ("BISZ 수학은 진도가 빠르다던데, 아이가 AP Calculus나 AP Statistics 단계까지 제때 따라갈 수 있을까요? "
@@ -8858,6 +8940,7 @@ PAGES += [
         "subject": "A Level 수학",
         "subject_full": "A Level 수학(Mathematics·Further Mathematics)과 IGCSE Mathematics",
         "title": "머치스턴 인터내셔널 스쿨 선전 A Level 수학과외 · Mathematics·Further Mathematics(온라인 1:1)",
+        "head_title": "머치스턴 인터내셔널 스쿨 선전 A Level 수학과외 · Mathematics·Further Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "머치스턴 인터내셔널 스쿨 선전(MIS) 룽화 캠퍼스 수학과외. KS4 IGCSE 핵심 과목 Mathematics와 식스폼 선택 과목 Mathematics·Further Mathematics를 룽화 과목 안내 기준으로 나눠 준비하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["선전 룽화 본교","Year 10~11 IGCSE 필수 수학","Year 12~13 Mathematics·Further Mathematics"],
         "answer": "MIS 룽화에서 Year 12로 올라갈 때 Mathematics와 Further Mathematics 중 무엇을 준비해야 할까요? 학교는 Year 10~11의 IGCSE에서 Mathematics를 핵심 과목으로, Year 12~13 A Level에서는 Mathematics와 Further Mathematics를 선택 과목으로 안내합니다. 희망 과목이 있다면 식스폼 면담 전에 최근 IGCSE 풀이를 살펴보고, 과목별 수강 조건과 시험 코드도 학교에 확인해 보세요.",
@@ -8917,6 +9000,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·DP Mathematics AA HL/SL·AI HL/SL)",
         "title": "ISA 사이언스시티 국제학교 광저우(ISASC) IB 수학과외 · MYP·DP AA/AI HL·SL(온라인 1:1)",
+        "head_title": "ISA 사이언스시티 국제학교 광저우(ISASC) IB 수학과외 · MYP·DP AA/AI HL·SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "ISA 사이언스시티 국제학교 광저우(ISASC) IB 수학과외. Grade 6~10 MYP Mathematics 분반과 Grade 11~12 DP Mathematics AA·AI의 HL·SL 선택을 살피고, 학생의 학교 과제와 풀이에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["광저우 Science City 캠퍼스 · IB 경로","MYP Mathematics · Standard/Higher/Honors","DP Mathematics AA·AI · HL/SL"],
         "answer": "ISA 사이언스시티에서 Grade 10 수학이 Honors가 아니어도 Grade 11에 AA HL을 선택할 수 있을까요? 학교의 2026–27 프로필은 IB DP Mathematics: Analysis and Approaches와 Applications and Interpretation을 모두 SL·HL로 안내하지만, Honors 이수나 특정 점수를 HL의 필수 조건으로 밝히지는 않습니다. 학교에 실제 등록 기준을 확인하는 동안, 지금 MYP Mathematics에서 아이가 혼자 풀고 설명할 수 있는 문제부터 살펴보면 과목과 수준을 고르기 한결 수월합니다.",
@@ -8975,6 +9059,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Integrated Math II·III → AP Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
         "title": "다롄 아메리칸 인터내셔널 스쿨(DAIS) AP 수학과외 · AP Calculus AB/BC·Statistics(온라인 1:1)",
+        "head_title": "다롄 아메리칸 인터내셔널 스쿨(DAIS) AP 수학과외 · AP Calculus AB/BC·Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "다롄 아메리칸 인터내셔널 스쿨(DAIS) 수학과외. Integrated Math II·III 진도와 AP Pre-Calculus, AP Calculus AB·BC, AP Statistics의 수강 조건을 살피고 학교 과제에 맞춰 진행하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 고교 졸업장 · AP", "Grade 9~10 Integrated Math II·III", "AP Calculus AB/BC · AP Statistics"],
         "answer": "DAIS에서 아이가 Integrated Math III를 듣고 있다면 다음 수학은 무엇을 고르면 좋을까요? 2026–27 학교 안내서에는 Pre-Calculus & Introduction to Statistics와 AP Pre-Calculus가 별도 과목으로 실려 있고, AP Calculus AB·BC와 AP Statistics는 각각 학교가 제시한 평가 조건을 충족해야 합니다. 과외에서는 지금 듣는 과목의 풀이를 보고, 다음 과목을 고르기 전에 함수와 그래프에서 어떤 부분을 더 연습해야 할지 정리합니다.",
@@ -9036,6 +9121,7 @@ PAGES += [
         "school": "dalian-maple-leaf-international-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Maple Leaf World School · Math 10·Pre-Calculus 11/12·Calculus 12·AP Calculus BC)",
         "title": "다롄 메이플리프 국제학교(MLIS-D) 수학과외 · World School 수학·AP Calculus BC(온라인 1:1)",
+        "head_title": "다롄 메이플리프 국제학교(MLIS-D) 수학과외 · World School 수학·AP Calculus BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "다롄 메이플리프 국제학교 진스탄 고등부 수학과외. Maple Leaf World School의 Math 10, Pre-Calculus 11·12, Calculus 12와 AP Calculus BC를 구분해 학교 진도에 맞추는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["진스탄 고등부 · Grade 10~12", "Maple Leaf World School · 그룹 공통평가", "Pre-Calculus 11·12 · Calculus 12 · AP Calculus BC"],
         "answer": "다롄 메이플리프에서 Pre-Calculus 12를 듣는 아이, Calculus 12와 AP Calculus BC 중 무엇을 준비해야 할까요? 진스탄 고등부 수학은 예전 캐나다 BC주 졸업과정이 아닌 Maple Leaf World School 과정으로 보고, 두 과목은 학교 자료에서 별도 이름으로 확인됩니다. 먼저 이번 학기 시간표와 최근 풀이를 보고, 다음 과목을 정하기 전에 함수와 삼각함수에서 보완할 부분을 짚습니다.",
@@ -9100,6 +9186,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·DP Mathematics AA/AI HL/SL)",
         "title": "선와이 국제학교(SWIS) IB 수학과외 · MYP Mathematics·DP Math AA/AI HL/SL(온라인 1:1)",
+        "head_title": "선와이 국제학교(SWIS) IB 수학과외 · MYP Mathematics·DP Math AA/AI HL/SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "선와이 국제학교(SWIS) IB 수학과외. Grade 6~10 MYP Mathematics와 DP Math Analysis and Approaches·Applications and Interpretation HL/SL 선택에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB PYP·MYP·DP 연속 학교 · Pre-K~Grade 12", "Grade 6~10 MYP Mathematics", "DP Math AA HL·SL / AI HL·SL"],
         "answer": ("SWIS에서 Grade 10 아이가 DP 수학을 AA로 갈지 AI로 갈지, HL로 들을지 SL로 들을지 고민이라면 무엇부터 봐야 할까요? "
@@ -9166,6 +9253,7 @@ PAGES += [
         "school": "the-american-school-in-japan", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "고등부 수학(Integrated Math 1·2·Algebra 2·Precalculus·Advanced Precalculus → AP Calculus AB/BC·AP Statistics)",
         "title": "아메리칸 스쿨 인 재팬(ASIJ) AP 수학과외 · Integrated Math·AP Calculus(온라인 1:1)",
+        "head_title": "아메리칸 스쿨 인 재팬(ASIJ) AP 수학과외 · Integrated Math·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "ASIJ 조후 캠퍼스 고등부 수학과외. Integrated Math 1·2, Algebra 2, Advanced Precalculus에서 AP Calculus AB·BC, AP Statistics로 이어지는 2026–27 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["조후 캠퍼스 고등부 · Grade 9~12", "Integrated Math 1·2 → Algebra 2 → (Advanced) Precalculus", "AP Calculus AB·BC · AP Statistics"],
         "answer": ("ASIJ에서 AP Calculus BC까지 가려면 Grade 10~11에 어떤 수학을 거쳐야 할까요? "
@@ -9349,6 +9437,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(Mathematics 6~10·Mathematics 9/10 Extended·DP AA/AI HL·SL)",
         "title": "세인트 메리즈 인터내셔널 스쿨(SMIS) IB 수학과외 · Mathematics 10 Extended·DP AA/AI(온라인 1:1)",
+        "head_title": "세인트 메리즈 인터내셔널 스쿨(SMIS) IB 수학과외 · Math 10 Extended·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "도쿄 세타가야 세인트 메리즈 인터내셔널 스쿨(SMIS) IB 수학과외. Mathematics 8의 함수부터 Mathematics 9·10 Extended, IB Mathematics AA·AI HL/SL의 선수 과목과 수학과 승인 기준까지 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["도쿄 세타가야 · Mathematics 6~8", "Grade 9·10 Mathematics / Extended", "IB AA·AI HL/SL · 수학과 승인"],
         "answer": "SMIS의 Grade 9·10 수학은 일반 반과 Extended 반으로 나뉘는데, 이 선택이 Grade 11 IB 수학 레벨과 어떻게 이어질까요? 2026–27 고등부 안내서는 Mathematics: Analysis and Approaches와 Mathematics: Applications and Interpretation 모두 HL을 들으려면 Mathematics 10 Extended를 먼저 이수하고 수학과 승인을 받아야 한다고 안내합니다. 아직 레벨을 정하지 않았다면 지금 배우는 함수 단원에서 식과 그래프를 얼마나 자연스럽게 오가는지부터 확인해 보세요.",
@@ -9410,6 +9499,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Algebra 1·Geometry·Algebra 2·Precalculus·AP Calculus·AP Statistics)",
         "title": "크리스천 아카데미 인 재팬(CAJ) AP 수학과외 · AP Calculus·AP Statistics(온라인 1:1)",
+        "head_title": "크리스천 아카데미 인 재팬(CAJ) AP 수학과외 · AP Calculus·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "크리스천 아카데미 인 재팬(CAJ) AP 수학과외. Algebra 2와 Precalculus부터 AP Calculus AB·AB/BC·BC, AP Statistics까지 학교 진도와 다음 과목 준비를 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["도쿄 히가시쿠루메 본교 · 고등부", "Algebra 1 → Geometry → Algebra 2 → Precalculus", "AP Calculus AB·AB/BC·BC / AP Statistics"],
         "answer": "CAJ에서 Algebra 2를 듣고 있는데, 다음에 Precalculus를 들어야 할까요, 아니면 AP Statistics를 골라도 될까요? 인터넷 아카이브에 남은 학교 과목 안내서(2026년 6월 캡처)에서 AP Statistics의 선수 과목은 Algebra 2이며, AP Calculus AB의 선수 과목은 Precalculus입니다. 미적분과 통계 중 어느 쪽을 생각하는지에 따라 지금 배우는 단원에서 다음 과목으로 이어지는 부분부터 점검합니다.",
@@ -9595,6 +9685,7 @@ PAGES += [
         "school": "yokohama-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Grade 6~10 · DP Mathematics AA·AI · YIS Diploma 내부평가 과정)",
         "title": "요코하마 인터내셔널 스쿨(YIS) IB 수학과외 · MYP 수학·DP AA/AI·YIS Diploma(온라인 1:1)",
+        "head_title": "요코하마 인터내셔널 스쿨(YIS) IB 수학과외 · MYP 수학·DP AA/AI·YIS Diploma",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "요코하마 인터내셔널 스쿨(YIS) IB 수학과외. 2026–2027 MYP 안내서의 Grade 9·10 수학 단원과 Grade 11~12 DP Mathematics AA·AI, YIS Diploma 내부평가 과정까지 학년별로 이어 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB 컨티뉴엄 · MYP(Grade 6~10) → DP 틀(Grade 11~12)", "Grade 9·10 MYP Mathematics", "DP Math AA·AI · YIS Diploma 경로"],
         "answer": ("YIS에서 Grade 10 수학을 마치면 Grade 11에는 어떤 수학을 듣게 될까요? "
@@ -9725,6 +9816,7 @@ PAGES += [
         "school": "saint-maur-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "중·고등 수학(Mathematics 6~8 · Cambridge IGCSE Mathematics 0580 Extended · IB DP Mathematics AA HL/SL·AI SL)",
         "title": "세인트 모어 인터내셔널 스쿨(Saint Maur) IB 수학과외 · IGCSE·DP Math AA/AI(온라인 1:1)",
+        "head_title": "세인트 모어 인터내셔널 스쿨(Saint Maur) IB 수학과외 · IGCSE·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "세인트 모어 인터내셔널 스쿨 수학과외. Mathematics 8A·8B 분반, IGCSE Mathematics 0580 Extended와 Grade 11 IB Math AA HL·SL, AI SL의 선수 과목을 함께 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["요코하마 · 중·고등부 Grade 6~12", "Mathematics 8A·8B → IGCSE 0580 Extended", "IB DP Math AA HL/SL · AI SL"],
         "answer": "세인트 모어의 Grade 9~10 수학은 일반반과 Accelerated로 나뉘는데, 이 배정이 Grade 11 IB 수학 AA HL 선택과 어떻게 이어질까요? 학교의 2026년 5월 과목 안내서에 따르면 IB HL Mathematics Analysis and Approaches I 11의 선수 조건은 IGCSE Mathematics 10 Accelerated와 수학과 추천입니다. 일반 IGCSE Mathematics 10도 같은 0580 Extended 시험으로 이어지며, Grade 11에는 AA SL과 AI SL도 선택지로 안내됩니다.",
@@ -9848,6 +9940,7 @@ PAGES += [
         "school": "international-school-of-the-sacred-heart", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "중·고등부 수학(Enriched·Standard, Algebra 2 / Statistics, Precalculus, AP Calculus AB·BC, AP Statistics)",
         "title": "인터내셔널 스쿨 오브 더 세이크리드 하트(ISSH) AP 수학과외 · Precalculus·AP Calculus(온라인 1:1)",
+        "head_title": "인터내셔널 스쿨 오브 더 세이크리드 하트(ISSH) AP 수학과외 · Precalculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "도쿄 히로오 ISSH 수학과외. Grade 9·10 Enriched·Standard부터 Grade 11 Algebra 2 / Statistics·Precalculus, AP Calculus AB·BC와 AP Statistics까지 학교 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["도쿄 히로오 · 자체 교육과정과 College Board AP","Grade 7~10 Enriched·Standard","AP Precalculus · AP Calculus AB·BC · AP Statistics"],
         "answer": "ISSH Grade 10 수학을 Enriched나 Standard 반에서 듣고 있다면, Grade 11 수학 과목은 무엇을 기준으로 정해질까요? 학교가 공개한 고등부 안내서(학년도 미표기)에는 교사 추천에 따라 Algebra 2 / Statistics 또는 Precalculus를 듣고, 이후 Senior Math나 AP Statistics, AP Calculus AB 같은 선택지로 이어지는 흐름이 나옵니다. 과외에서는 반 이름만 보고 진도를 정하지 않고, 최근 과제에서 연립방정식이나 삼각함수를 어디까지 풀고 설명하는지부터 봅니다.",
@@ -9909,6 +10002,7 @@ PAGES += [
         "school": "horizon-japan-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics · Standard/Extended Mathematics · DP Mathematics)",
         "title": "호라이즌 재팬 인터내셔널 스쿨(HJIS) IB 수학과외 · MYP Standard·Extended와 DP 수학(온라인 1:1)",
+        "head_title": "호라이즌 재팬 인터내셔널 스쿨(HJIS) IB 수학과외 · MYP Standard·Extended와 DP 수학",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "요코하마 호라이즌 재팬 인터내셔널 스쿨(HJIS) IB 수학과외. Grade 9·10 Standard Mathematics·Extended Mathematics의 과제와 Grade 11·12 DP Mathematics 준비를 돕는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["요코하마 HJIS · IB PYP·MYP·DP", "Grade 9·10 Standard / Extended Mathematics", "Grade 11·12 DP Mathematics"],
         "answer": "HJIS Grade 10에서 Standard Mathematics나 Extended Mathematics를 듣고 있다면, DP 수학을 앞두고 무엇부터 복습하면 좋을까요? 현재 공개된 학교의 2025–26 수학표에는 두 과정 모두 사인·코사인 그래프로 실제 주기 현상을 설명하는 과제가 나옵니다. 그래프가 반복된다는 사실만 찾는 데서 그치지 않고, 주기와 진폭이 문제 속 상황에서 무엇을 뜻하는지 학생이 말로 풀어 보게 합니다.",
@@ -9969,6 +10063,7 @@ PAGES += [
         "school": "hong-kong-international-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "고등부 수학(Advanced Algebra·Precalculus (Honors) → AP Calculus AB/BC·AP Statistics·Math Advanced Topics)",
         "title": "홍콩 인터내셔널 스쿨(HKIS) AP 수학과외 · Precalculus (Honors)·AP Calculus BC(온라인 1:1)",
+        "head_title": "홍콩 인터내셔널 스쿨(HKIS) AP 수학과외 · Precalculus (Honors)·AP Calculus BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "홍콩 인터내셔널 스쿨(HKIS) 수학과외. Advanced Algebra·Precalculus (Honors)에서 AP Calculus AB·BC, AP Statistics, Math Advanced Topics로 이어지는 핸드북 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 교육과정·AP · 타이탐 고등부 Grade 9~12", "Advanced Algebra → Precalculus (Honors)", "AP Calculus AB·BC · AP Statistics · Math Advanced Topics"],
         "answer": ("HKIS에서 Grade 12에 AP Calculus BC를 들으려면 Grade 11 수학을 어떻게 마쳐야 할까요? "
@@ -10103,6 +10198,7 @@ PAGES += [
         "school": "king-george-v-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Maths Year 7~9 · Edexcel International GCSE Mathematics A·Further Pure Mathematics Year 10~11 · DP Mathematics AA/AI SL·HL Year 12~13)",
         "title": "킹 조지 5세 스쿨(KGV) IB 수학과외 · Edexcel IGCSE 4MA1·DP Math AA/AI(온라인 1:1)",
+        "head_title": "킹 조지 5세 스쿨(KGV) IB 수학과외 · Edexcel IGCSE 4MA1·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "킹 조지 5세 스쿨(KGV) IB 수학과외. Edexcel IGCSE Mathematics A(4MA1)·Further Pure(4PM1)에서 DP Mathematics AA·AI SL/HL로 이어지는 Year 10~13 수학 과정에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["ESF 중등학교 · Year 7~13 (호만틴)", "Year 10~11 Edexcel IGCSE 4MA1 · Further Pure 4PM1", "Year 12~13 DP Math AA·AI SL/HL · IBCP"],
         "answer": ("KGV에서 Year 11 Edexcel IGCSE 수학을 마치면 Year 12에는 Math AA와 AI 중 무엇을, 어떤 레벨로 듣게 될까요? "
@@ -10173,6 +10269,7 @@ PAGES += [
         "school": "island-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Edexcel IGCSE Mathematics·Further Pure · DP Math AA/AI SL·HL)",
         "title": "아일랜드 스쿨(Island School) IB 수학과외 · IGCSE Further Pure·DP AA/AI(온라인 1:1)",
+        "head_title": "아일랜드 스쿨(Island School) IB 수학과외 · IGCSE Further Pure·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "홍콩 ESF 아일랜드 스쿨 IB 수학과외. Year 10~11 Edexcel IGCSE 수학 Foundation·Higher·Enriched(Further Pure) 경로와 Year 12~13 DP Math AA·AI SL/HL 선택 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Y7~9) → IGCSE(Y10~11) → IBDP·IBCP(Y12~13)", "Edexcel IGCSE Mathematics · Further Pure", "DP Math AA·AI SL/HL"],
         "answer": ("아일랜드 스쿨 Year 10에서 Further Pure를 함께 듣지 않으면 IB 수학 HL은 어려울까요? "
@@ -10235,6 +10332,7 @@ PAGES += [
         "school": "south-island-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Year 10~11 Edexcel IGCSE Mathematics A · Year 12~13 DP Mathematics AA·AI SL/HL)",
         "title": "사우스 아일랜드 스쿨(SIS) IB 수학과외 · IGCSE 4MA1에서 DP AA/AI SL·HL까지(온라인 1:1)",
+        "head_title": "사우스 아일랜드 스쿨(SIS) IB 수학과외 · IGCSE 4MA1에서 DP AA/AI SL·HL까지",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "사우스 아일랜드 스쿨(SIS, 홍콩 애버딘) IB 수학과외. Year 10~11 Edexcel IGCSE Mathematics A 티어·Further Pure와 Year 12~13 DP Mathematics AA·AI SL/HL 선택을 잇는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["ESF · 홍콩 애버딘 · MYP → IGCSE → IBDP/IBCP", "Year 10~11 Edexcel IGCSE Maths A (4MA1)", "DP Math AA·AI SL/HL"],
         "answer": ("SIS에서 Year 10~11 IGCSE 수학 성적이 Year 12 IB 수학 과목 선택을 얼마나 좌우할까요? "
@@ -10297,6 +10395,7 @@ PAGES += [
         "school": "west-island-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Year 10~11 Pearson Edexcel 4MA1·4PM1 → Year 12~13 DP Mathematics AA·AI SL/HL·IBCP)",
         "title": "웨스트 아일랜드 스쿨(WIS) IB 수학과외 · IGCSE Mathematics A·DP AA/AI(온라인 1:1)",
+        "head_title": "웨스트 아일랜드 스쿨(WIS) IB 수학과외 · IGCSE Mathematics A·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "웨스트 아일랜드 스쿨(WIS) IB 수학과외. Year 10~11 Edexcel 4MA1 티어와 Further Pure 선택, TI-84 Plus 계산기 활용부터 Year 12~13 DP 수학 AA·AI SL/HL 레벨 상담 준비까지 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 7~9 IB MYP → Year 10~11 IGCSE", "Edexcel 4MA1 · Further Pure 4PM1", "Year 12~13 DP Math AA·AI SL/HL"],
         "answer": "WIS에서 IGCSE Mathematics A를 듣고 있는데, IB 수학을 HL로 하려면 Further Pure도 들어야 하나요? 학교 Pre-16 안내는 Further Pure Mathematics를 추가 선택으로 두고, IB 수학 HL의 필수 선수 과목은 아니라고 밝힙니다. 수학 선생님과 Mathematics: Analysis and Approaches(AA) 또는 Mathematics: Applications and Interpretation(AI)의 과목·레벨을 상의하기 전에 최근 시험지에서 자신 있는 풀이와 막히는 유형을 구분해 보세요.",
@@ -10547,6 +10646,7 @@ PAGES += [
         "subject": "A Level 수학",
         "subject_full": "A Level 수학(Edexcel Mathematics·Further Mathematics 및 IGCSE Mathematics A)",
         "title": "해로우 인터내셔널 스쿨 홍콩(해로우 홍콩) A Level 수학과외 · Edexcel 9MA0·9FM0(온라인 1:1)",
+        "head_title": "해로우 인터내셔널 스쿨 홍콩(해로우 홍콩) A Level 수학과외 · Edexcel 9MA0·9FM0",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "해로우 인터내셔널 스쿨 홍콩 A Level 수학과외. Year 9부터 배우는 Edexcel IGCSE Mathematics A Higher와 A Level Mathematics·Further Mathematics 과목별 진입 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["튠문 캠퍼스 · Year 9~11 IGCSE → Year 12~13 A Level", "Edexcel IGCSE Mathematics A · Higher", "Edexcel GCE Mathematics 9MA0 · Further Mathematics 9FM0"],
         "answer": "해로우 홍콩에서 IGCSE Mathematics A를 마치고 A Level Further Mathematics까지 들으려면 무엇을 준비해야 할까요? 학교의 2026–27 안내서에서 A Level Mathematics는 GCSE 수학 Grade 8이 기준이고, Further Mathematics는 GCSE 수학·물리 각각 Grade 9에 Year 11 수학 모의시험과 Year 12 초반 시험 조건도 있습니다. 두 과목을 함께 듣고 싶다면 현재 수학 진도뿐 아니라 모의시험 시기와 다른 A Level 과목 조합까지 같이 살펴보세요.",
@@ -10606,6 +10706,7 @@ PAGES += [
         "subject": "IGCSE 수학",
         "subject_full": "IGCSE 수학(Cambridge International Mathematics·Additional Mathematics) / IB 수학 AA·AI",
         "title": "예청 국제학교 홍콩(YCIS HK) IGCSE 수학과외 · International Mathematics·선택 수학(온라인 1:1)",
+        "head_title": "예청 국제학교 홍콩(YCIS HK) IGCSE 수학과외 · International Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "예청 국제학교 홍콩(YCIS HK) IGCSE 수학과외. 필수 Cambridge International Mathematics, 선택 수학(Additional/Advanced Mathematics), Year 11 IB Pathway 수학까지 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Year 10~11 Cambridge IGCSE","필수 International Mathematics · 선택 Additional Mathematics","Year 12~13 IB 수학 AA·AI SL/HL"],
         "answer": "예청 국제학교 홍콩에서 Year 10이 되면 수학을 두 과목 다 들어야 하나요? 학교가 공개한 지난 학년도(2025–26) School Profile 과목표에서는 Cambridge International Mathematics가 필수, Additional Mathematics가 선택입니다(웹 안내는 선택 수학을 Advanced Mathematics로 표기). 우선 자녀의 필수 수학 진도와 응시 범위를 확인하고, 선택 수학이나 Year 12~13의 IB Mathematics AA·AI를 고민한다면 최근 풀이를 보며 어떤 단원을 더 다져야 할지 정합니다.",
@@ -10725,6 +10826,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(Secondary 3~4 IGCSE Dual Mathematics 0580·0606 · IBDP Mathematics AA·AI HL/SL)",
         "title": "싱가포르 인터내셔널 스쿨 홍콩(SISHK) IB 수학과외 · IGCSE Dual Maths·DP AA/AI(온라인 1:1)",
+        "head_title": "싱가포르 인터내셔널 스쿨 홍콩(SISHK) IB 수학과외 · IGCSE Dual Maths·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "싱가포르 인터내셔널 스쿨 홍콩(SISHK) IB 수학과외. Secondary 3~4 Dual Mathematics(IGCSE 0580·0606)에서 IBDP Math AA·AI HL/SL 선택으로 이어지는 흐름에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["싱가포르 교육과정 → IGCSE → IBDP", "Secondary 3~4 IGCSE Dual Mathematics 0580·0606", "IBDP Math AA·AI HL/SL"],
         "answer": ("SISHK에서 Secondary 4에 IGCSE 수학 두 과목을 마치고 나면, IBDP 수학은 어떤 과목과 레벨로 이어 가야 할까요? "
@@ -10860,6 +10962,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(DP Mathematics AA SL·AI HL/SL · Cambridge IGCSE Mathematics)",
         "title": "프렌치 인터내셔널 스쿨 홍콩(FIS) IB 수학과외 · Cambridge IGCSE·DP Math AA/AI(온라인 1:1)",
+        "head_title": "프렌치 인터내셔널 스쿨 홍콩(FIS) IB 수학과외 · Cambridge IGCSE·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "프렌치 인터내셔널 스쿨 홍콩(FIS) 국제(영어) 스트림 수학과외. Year 10~11 Cambridge IGCSE Mathematics부터 Year 12~13 IB Math AA SL·AI HL/SL 선택과 진도까지 돕는 한국어·영어 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["FIS 국제(영어) 스트림","Year 10~11 Cambridge IGCSE Mathematics","Year 12~13 DP Math AA SL · AI HL/SL"],
         "answer": "FIS에서 Year 11 IGCSE 수학을 준비하는 중인데, IB 수학은 언제 고르면 될까요? FIS 국제 스트림은 Year 11에 IB 과목을 선택하며, 공개 과목표의 수학은 Applications and Interpretation(AI) HL·SL과 Analysis and Approaches(AA) SL입니다. 인터튜터는 최근 Cambridge IGCSE Mathematics 문제에서 자녀가 어디서 막히는지 살펴보고, 다음 과목 선택과 현재 시험 준비를 함께 돕습니다.",
@@ -10987,6 +11090,7 @@ PAGES += [
         "subject": "A Level 수학",
         "subject_full": "A Level 수학(Edexcel IAL Mathematics·Further Mathematics 및 Year 10~11 IGCSE Maths)",
         "title": "켈렛 스쿨(Kellett) A Level 수학과외 · Edexcel IAL Maths·Further Maths(온라인 1:1)",
+        "head_title": "켈렛 스쿨(Kellett) A Level 수학과외 · Edexcel IAL Maths·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "홍콩 켈렛 스쿨 수학과외. Year 10~11 IGCSE Maths부터 Kowloon Bay Sixth Form의 Edexcel IAL Mathematics·Further Mathematics까지, 과목별 진입 기준과 학년별 모듈 순서를 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Kowloon Bay Senior · The Bay Hub Sixth Form","Edexcel IAL Mathematics · Further Mathematics","Further Mathematics 선택 시 Year 12에 Mathematics 6모듈"],
         "answer": "켈렛 스쿨에서 Further Mathematics를 고르면 Year 12부터 어떤 수학을 배우나요? 학교의 2026–2028 안내서에 따르면 Edexcel IAL Mathematics만 듣는 학생은 수학 모듈을 두 해에 나눠 배우지만, Edexcel IAL Further Mathematics를 함께 듣는 학생은 Year 12에 Mathematics의 여섯 모듈을 먼저 공부합니다. 같은 Year 12라도 진도가 다르므로, 학생의 선택 과목과 현재 시험 범위를 확인한 뒤 수업을 시작합니다.",
@@ -11048,6 +11152,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(IGCSE Mathematics Year 10~11 · DP Mathematics AA·AI SL/HL Year 12~13)",
         "title": "노드 앵글리아 인터내셔널 스쿨 홍콩(NAIS HK) IB 수학과외 · IGCSE 수학·DP Math AA/AI(온라인 1:1)",
+        "head_title": "노드 앵글리아 인터내셔널 스쿨 홍콩(NAIS HK) IB 수학과외 · IGCSE 수학·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "노드 앵글리아 홍콩(NAIS HK) IB 수학과외. IGCSE 수학 A 등급이 걸린 DP Math AA·AI HL 진입부터 Year 12~13 SL/HL 시험 대비까지, 학교 입학 정책과 과목 안내에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["English National Curriculum → IGCSE", "Year 12~13 IBDP · A Level · BTEC", "DP Math AA·AI SL/HL"],
         "answer": ("NAIS HK에서 IGCSE 수학을 마친 뒤 DP 수학을 HL로 들으려면 무엇을 준비해야 할까요? "
@@ -11373,6 +11478,7 @@ PAGES += [
         "school": "international-christian-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "고등부 수학(HS Algebra 1·Geometry·Algebra 2·Practical Mathematics·AP Precalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "홍콩 인터내셔널 크리스천 스쿨(ICS) AP 수학과외 · AP Precalculus·Calculus AB/BC(온라인 1:1)",
+        "head_title": "홍콩 인터내셔널 크리스천 스쿨(ICS) AP 수학과외 · AP Precalculus·Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "홍콩 샤틴 ICS 고등부 AP 수학과외. Geometry·Algebra 2부터 AP Precalculus, AP Calculus AB/BC, AP Statistics까지, 2026–27 과목 안내서의 선수 조건과 현재 진도를 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["홍콩 샤틴 · 북미식 고등부", "Grade 9 수학 두 과목 병행 경로", "Precalculus 성적·시험 점수로 정하는 Calculus 경로"],
         "answer": ("홍콩 ICS에서 Geometry와 Algebra 2를 듣고 나면 바로 AP Precalculus로 갈 수 있을까요? "
@@ -11549,6 +11655,7 @@ PAGES += [
         "subject": "IGCSE 수학",
         "subject_full": "IGCSE 수학(Pearson Edexcel 4MA1 Foundation·Higher → International A Level Mathematics·Further Mathematics)",
         "title": "디스커버리 베이 인터내셔널 스쿨(DBIS) IGCSE 수학과외 · 4MA1 Foundation·Higher(온라인 1:1)",
+        "head_title": "디스커버리 베이 인터내셔널 스쿨(DBIS) IGCSE 수학과외 · 4MA1 Foundation·Higher",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "란타우 디스커버리 베이 인터내셔널 스쿨(DBIS) IGCSE 수학과외. Pearson Edexcel 4MA1 Foundation·Higher 시험과 Sixth Form Mathematics·Further Mathematics 진입을 준비하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["란타우 DBIS · Years 9~11 (I)GCSE","Edexcel 4MA1 · Foundation / Higher","Sixth Form · Mathematics 7 / Further Mathematics 8"],
         "answer": "DBIS에서 지금 보는 IGCSE 수학 시험이 Sixth Form 수학 선택에 어떤 영향을 줄까요? Years 9~11의 필수 수학은 Pearson Edexcel IGCSE Mathematics(4MA1)이며, 2027–29 재학생 기준은 International A Level Mathematics에 IGCSE 수학 7, Further Mathematics에 8을 요구합니다. 학교가 이 두 과목으로 이어지는 경로로 안내한 Higher를 염두에 두고, 현재 시험지의 티어와 틀린 단원부터 확인합니다.",
@@ -11743,6 +11850,7 @@ PAGES += [
         "school": "american-international-school-hong-kong", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "고등부 수학(Algebra I·Geometry·Algebra II·Pre-Calculus·Statistics & Business Math·AP Calculus AB/BC·AP Statistics)",
         "title": "아메리칸 인터내셔널 스쿨 홍콩(AIS) AP 수학과외 · AP Calculus AB/BC·AP Statistics(온라인 1:1)",
+        "head_title": "아메리칸 인터내셔널 스쿨 홍콩(AIS) AP 수학과외 · AP Calculus AB/BC·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "홍콩 까우룽통 아메리칸 인터내셔널 스쿨(AIS) 고등부 수학과외. Algebra II와 Pre-Calculus의 함수 단원부터 AP Calculus AB·BC와 AP Statistics의 선수 조건과 학교 진도까지 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["까우룽통 AIS · Grade 9~12 미국식 고등부", "Algebra II 이후 Pre-Calculus·Statistics & Business Math", "AP Calculus AB·BC · AP Statistics"],
         "answer": "AIS에서 Algebra II를 마치면 AP Calculus와 AP Statistics는 각각 어떻게 준비해야 할까요? 2026–27 과목 안내서에서 AP Calculus AB와 BC는 모두 Pre-Calculus를 선수 과목으로 안내하지만 숙련도 기준이 다르고, AP Statistics에는 Statistics & Business Math를 거치는 길도 있습니다. 자녀가 지금 듣는 과목과 성취 수준을 먼저 보고, 다음 과목에 필요한 단원을 골라 보완합니다.",
@@ -11984,6 +12092,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(영어 스트림 IGCSE Mathematics 0607·Additional Mathematics 0606 · DP Mathematics AA·AI SL/HL)",
         "title": "저먼 스위스 인터내셔널 스쿨(GSIS) IB 수학과외 · IGCSE 0607·0606·DP AA/AI(온라인 1:1)",
+        "head_title": "저먼 스위스 인터내셔널 스쿨(GSIS) IB 수학과외 · IGCSE 0607·0606·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "저먼 스위스 인터내셔널 스쿨(GSIS) 영어 스트림 수학과외. IGCSE Mathematics 0607·X 반 Additional Mathematics 0606과 Year 12~13 DP Math AA·AI SL/HL 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영어 스트림(EIS) · Year 10~11 IGCSE → Year 12~13 IB DP", "IGCSE 0607 Extended · X 반 Additional Maths 0606", "DP Math AA·AI SL/HL"],
         "answer": ("독일어 스트림이 아닌 GSIS 영어 스트림에서 수학은 학년마다 어떤 과목과 반으로 운영될까요? "
@@ -12046,6 +12155,7 @@ PAGES += [
         "school": "american-school-of-dubai", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "고등부 수학(Algebra·Geometry·AP Pre-Calculus·AP Calculus AB/BC·AP Statistics)",
         "title": "아메리칸 스쿨 오브 두바이(ASD) AP 수학과외 · AP Calculus AB/BC·AP Statistics(온라인 1:1)",
+        "head_title": "아메리칸 스쿨 오브 두바이(ASD) AP 수학과외 · AP Calculus AB/BC·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아메리칸 스쿨 오브 두바이(ASD) 고등부 수학과외. Algebra II와 Geometry부터 AP Pre-Calculus, 한 해에 배우는 AP Calculus AB/BC, AP Statistics까지 과목 선택과 학교 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["알 바르샤 고등부 · 미국식 졸업장", "AP Calculus AB/BC · 1년 2학점", "Grade 10~12 AP Statistics"],
         "answer": "ASD에서 AP Calculus AB와 AP Calculus AB/BC 중 우리 아이에게 어느 쪽이 맞을까요? 학교 안내서에서 AB는 1년 1학점, AB/BC는 두 과정을 한 해에 다루는 2학점 과목이며, 선수 성적 기준은 두 과목이 같아 AP Pre-Calculus는 최소 B-, 일반 Pre-Calculus는 평균 B+ 이상입니다. 지금 푸는 함수 문제를 살펴보고, 수강 조건을 갖추는 데 필요한 공부와 실제로 빠른 진도를 따라가는 데 필요한 공부를 나눠 계획합니다.",
@@ -12107,6 +12217,7 @@ PAGES += [
         "school": "dubai-college", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(GCSE Mathematics → A Level Mathematics·Further Mathematics, Edexcel)",
         "title": "두바이 칼리지(DC) A Level 수학과외 · Mathematics·Further Mathematics(온라인 1:1)",
+        "head_title": "두바이 칼리지(DC) A Level 수학과외 · Mathematics·Further Mathematics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "두바이 칼리지(DC) A Level 수학과외. Edexcel GCSE Mathematics(1MA1)부터 A Level Mathematics(9MA0)·Further Mathematics(9FM0) 진입 기준까지 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 교육과정 · Year 7~13", "Year 10~11 Edexcel GCSE Mathematics", "A Level Mathematics·Further Mathematics (Edexcel)"],
         "answer": ("두바이 칼리지에서 GCSE 수학을 마치면 A Level Mathematics와 Further Mathematics를 바로 신청할 수 있을까요? "
@@ -12171,6 +12282,7 @@ PAGES += [
         "school": "gems-dubai-american-academy", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Integrated Math I/II·III Extended에서 DP Mathematics AA·AI SL/HL까지)",
         "title": "GEMS 두바이 아메리칸 아카데미(DAA) IB 수학과외 · III Extended에서 DP AA/AI 선수 조건(온라인 1:1)",
+        "head_title": "GEMS 두바이 아메리칸 아카데미(DAA) IB 수학과외 · III Extended에서 DP AA/AI 선수 조건",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "GEMS 두바이 아메리칸 아카데미(DAA) IB 수학과외. Integrated Math III Extended에서 DP Math AA·AI SL/HL로 이어지는 과목별 선수 조건을 살피고, 학교 진도에 맞춰 연습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["알 바르샤 고등부 · 미국식 Common Core 수학", "Grade 9~10 Integrated Math", "Grade 11~12 IB AA·AI SL/HL"],
         "answer": "DAA에서 Grade 10 Integrated Math를 듣고 있다면, 다음 해에 IB 수학 AA와 AI 중 무엇을 신청할 수 있을까요? 2026–27 과목표는 Grade 11~12에 IB Math Analysis & Approaches(AA)와 IB Math Application & Interpretation(AI)을 SL·HL로 각각 안내하며, Integrated Math III Extended나 AP Precalculus를 인정하는 범위가 과목마다 다릅니다. 지금 시간표에 적힌 수학 반 이름과 희망하는 IB 과목의 선수 조건을 나란히 놓고, 최근 평가에서 보완할 단원을 정합니다.",
@@ -12234,6 +12346,7 @@ PAGES += [
         "school": "gems-world-academy-dubai", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Grade 9~10 MYP Mathematics Standard·Extended·eAssessment / Grade 11~12 DP Mathematics AA·AI SL·HL)",
         "title": "GEMS 월드 아카데미 두바이(GWA) IB 수학과외 · Grade 10 화면 시험과 DP AA·AI(온라인 1:1)",
+        "head_title": "GEMS 월드 아카데미 두바이(GWA) IB 수학과외 · Grade 10 화면 시험과 DP AA·AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "알 바르샤 사우스 GEMS 월드 아카데미 두바이(GWA) IB 수학과외. MYP Mathematics Standard·Extended와 Grade 10 화면 시험, DP 수학 AA·AI SL·HL 선택과 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["알 바르샤 사우스 · IB MYP→DP/CP", "Grade 9~10 Mathematics Standard·Extended", "DP Mathematics AA·AI SL·HL"],
         "answer": ("GWA에서 Grade 10 수학 화면 시험과 Grade 11 DP 수학 과목 선택을 함께 앞두고 있다면 무엇부터 챙겨야 할까요? "
@@ -12292,6 +12405,7 @@ PAGES += [
         "school": "gems-wellington-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Edexcel IGCSE Mathematics·Further Pure Mathematics → IB DP Mathematics AA·AI HL/SL)",
         "title": "GEMS 웰링턴 인터내셔널 스쿨(WIS) IB 수학과외 · Further Pure·DP Math AA/AI(온라인 1:1)",
+        "head_title": "GEMS 웰링턴 인터내셔널 스쿨(WIS) IB 수학과외 · Further Pure·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "두바이 GEMS 웰링턴 인터내셔널 스쿨(WIS) IB 수학과외. Edexcel IGCSE Mathematics와 상위반 Further Pure Mathematics에서 DP Math AA·AI HL/SL 진입 기준까지 학교 안내서에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 Year 10~11 IGCSE → Post-16 IB·A Level", "Edexcel IGCSE Maths · Further Pure(상위반)", "DP Math AA·AI HL/SL 진입 기준"],
         "answer": ("WIS에서 Year 12에 IB 수학을 HL로 들으려면 IGCSE 단계에서 무엇을 갖춰야 할까요? "
@@ -12351,6 +12465,7 @@ PAGES += [
         "school": "jumeirah-college", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(IAL Mathematics · Further Mathematics · AS Mathematics, GCSE Mathematics 연계)",
         "title": "주메이라 칼리지(JC) A Level 수학과외 · IAL Mathematics·Further Maths(온라인 1:1)",
+        "head_title": "주메이라 칼리지(JC) A Level 수학과외 · IAL Mathematics·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "두바이 주메이라 칼리지(GEMS JC) A Level 수학과외. Sixth Form Prospectus 2027의 IAL Mathematics·Further Mathematics·AS Mathematics 단원 순서와 GCSE 진입 등급에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["두바이 · 잉글랜드 국가교육과정 Year 7~13", "GCSE 수학 8등급 → IAL Mathematics", "Further Mathematics · AS Mathematics"],
         "answer": ("주메이라 칼리지에서 A Level 수학을 들으려면 GCSE에서 몇 등급이 필요하고, 2년 동안 무엇을 배우게 될까요? "
@@ -12474,6 +12589,7 @@ PAGES += [
         "school": "dubai-english-speaking-college", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(GCSE Mathematics 1MA1 · A Level Mathematics 9MA0 · Further Mathematics · AS Mathematics)",
         "title": "두바이 잉글리시 스피킹 칼리지(DESC) A Level 수학과외 · Maths·Further Maths(온라인 1:1)",
+        "head_title": "두바이 잉글리시 스피킹 칼리지(DESC) A Level 수학과외 · Maths·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "두바이 잉글리시 스피킹 칼리지(DESC·DESS College) A Level 수학과외. 2027–28 진학 기준(Maths 7·Further 9·AS 6), Year 12 GCSE 대수 평가, Edexcel 1MA1·9MA0·8MA0에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["잉글랜드·웨일스 국가교육과정 · 11~18세(Years 7~13)", "GCSE 1MA1 Foundation·Higher 티어", "2027–28 진학 기준 Maths 7·Further 9·AS 6"],
         "answer": ("DESC에서 GCSE 수학 몇 등급을 받아야 Sixth Form에서 A Level Mathematics나 Further Mathematics를 들을 수 있을까요? "
@@ -12535,6 +12651,7 @@ PAGES += [
         "school": "dubai-international-academy", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Year 10~11 MYP Standard·Extended Mathematics · Year 12~13 DP Maths AA·AI HL/SL)",
         "title": "두바이 인터내셔널 아카데미(DIA) IB 수학과외 · Year 10 Extended 선택과 DP AA/AI(온라인 1:1)",
+        "head_title": "두바이 인터내셔널 아카데미(DIA) IB 수학과외 · Year 10 Extended 선택과 DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "두바이 인터내셔널 아카데미(DIA) 에미리트 힐스 IB 수학과외. Year 10 MYP Standard·Extended 배정 준비부터 Year 11 eAssessment와 Year 12 DP Mathematics AA·AI SL/HL 선택까지, 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["에미리트 힐스 · MYP Year 7~11","Year 10 Standard 시작 · Extended 선택","DP Year 12~13 · AA·AI SL/HL"],
         "answer": "DIA 에미리트 힐스 Year 10 수학은 언제 Standard와 Extended로 갈리고, 그 결과가 DP 수학 선택에 어떻게 이어질까요? 2025–26 MYP 안내서 기준으로 Year 10은 모두 Standard로 시작해 Term 1 성적표나 Term 2 초 추가 평가에서 27/32 이상이면 Extended를 고를 수 있고, 같은 해 과목 선택 안내서는 Maths AA·AI HL 진입 기준을 Standard 7 또는 Extended 6으로 적었습니다. 수업에서는 성적표의 기준별 점수와 MATH-10 Diagnostic 범위를 먼저 점검하고, Year 11 eAssessment와 희망하는 DP 과목 기준을 함께 놓고 보완할 단원을 정합니다.",
@@ -12848,6 +12965,7 @@ PAGES += [
         "school": "brighton-college-dubai", "key": "a-level-math", "hub": "math",
         "subject": "A Level 수학", "subject_full": "A Level 수학(Mathematics·Further Mathematics) 및 Year 10~11 (I)GCSE 수학",
         "title": "브라이튼 칼리지 두바이(BCD) A Level 수학과외 · Mathematics·Further Mathematics(온라인 1:1)",
+        "head_title": "브라이튼 칼리지 두바이(BCD) A Level 수학과외 · Mathematics·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브라이튼 칼리지 두바이 A Level 수학과외. 알 바르샤 사우스 캠퍼스의 Year 10~11 (I)GCSE 수학에서 Sixth Form Mathematics·Further Mathematics로 넘어갈 때 필요한 대수와 삼각법을 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["알 바르샤 사우스 · Year 10~11 (I)GCSE", "Sixth Form · Year 12~13", "Mathematics · Further Mathematics"],
         "answer": "브라이튼 칼리지 두바이 Sixth Form에서 Further Maths를 Maths와 함께 시간표에 넣을 수 있을까요? 학교가 공개한 2024–25 선택표에서는 Maths가 두 블록에, Further Maths가 한 블록에 있어 같은 시간대에 놓이는 과목을 확인해야 합니다. 이번 학년도 선택표는 학교에 확인하고, 수업에서는 최근 (I)GCSE 시험지로 식 변형과 삼각법이 얼마나 탄탄한지부터 봅니다.",
@@ -12906,6 +13024,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·Extended Mathematics / DP Mathematics AA·AI SL·HL)",
         "title": "노스 런던 컬리지엇 스쿨 두바이(NLCS Dubai) IB 수학과외 · MYP 수학·DP AA/AI(온라인 1:1)",
+        "head_title": "노스 런던 컬리지엇 스쿨 두바이(NLCS Dubai) IB 수학과외 · MYP 수학·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "노스 런던 컬리지엇 스쿨 두바이(NLCS Dubai) IB 수학과외. Grade 9~10 MYP Mathematics·Extended Mathematics부터 Grade 11~12 DP 수학 AA·AI SL/HL과 HL 적합성 시험 준비까지. 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["두바이 나드 알셰바 · IB MYP → DP", "Grade 10 Mathematics·Extended Mathematics", "DP AA·AI SL/HL · HL 적합성 시험"],
         "answer": "NLCS 두바이 Grade 10에서 일반 수학을 듣고 있어도 Grade 11에 수학 HL을 고를 수 있을까요? 학교 DP 안내서에는 Mathematics: Analysis and Approaches(AA)와 Mathematics: Applications and Interpretation(AI)가 모두 SL·HL로 나오지만, 두 HL의 MYP 기대 성적이 다르고 교내 적합성 시험도 봅니다. 먼저 자녀의 Mathematics 또는 Extended Mathematics 경로와 성적을 확인하고, 시험에서 보는 함수와 대수식 변형 중 어느 부분을 보완할지 정합니다.",
@@ -13022,6 +13141,7 @@ PAGES += [
         "school": "american-community-school-of-abu-dhabi", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Integrated Math · DP Mathematics AA SL·HL / AI SL)",
         "title": "아메리칸 커뮤니티 스쿨 오브 아부다비(ACS) IB 수학과외 · Integrated Math·DP AA/AI(온라인 1:1)",
+        "head_title": "아메리칸 커뮤니티 스쿨 오브 아부다비(ACS) IB 수학과외 · Integrated Math·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아메리칸 커뮤니티 스쿨 오브 아부다비(ACS) IB 수학과외. IM 2 뒤 AI SL로 갈지, IM 3을 거쳐 AA SL·HL이나 AP Statistics로 갈지 2026–27 과목 안내서의 조건으로 따져 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국식 고등부 · Grade 11~12 IB DP·AP", "Integrated Math 1·2·3", "DP 수학 선수: AI SL ← IM 2 · AA ← IM 3"],
         "answer": "ACS에서 Integrated Math 2를 마친 뒤 바로 IB 수학을 들을 수 있을까요? 2026–27 과목 안내서에서 Mathematics: Applications and Interpretation SL(AI SL)은 Integrated Math 2 또는 동등 과정, Mathematics: Analysis and Approaches(AA) SL·HL은 Integrated Math 3 또는 동등 과정이 선수 조건이며 두 경로 모두 교사 추천이 필요합니다. 과외에서는 현재 진도와 학생이 고려하는 경로를 놓고, 지금 보완할 단원과 학교에 확인할 수강 조건을 나눠 봅니다.",
@@ -13087,6 +13207,7 @@ PAGES += [
         "subject": "A Level 수학",
         "subject_full": "A Level 수학(Edexcel Mathematics·Further Mathematics) 및 IGCSE Mathematics A",
         "title": "브리티시 스쿨 알 쿠바이라트(BSAK) A Level 수학과외 · Maths·Further Maths(온라인 1:1)",
+        "head_title": "브리티시 스쿨 알 쿠바이라트(BSAK) A Level 수학과외 · Maths·Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아부다비 브리티시 스쿨 알 쿠바이라트(BSAK) 수학과외. IGCSE Mathematics A에서 A Level Mathematics·Further Mathematics로 이어지는 진입 기준과 Year 12 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["아부다비 BSAK · Year 10~11 IGCSE","IGCSE Mathematics A · AQA Level 2","Year 12~13 · Mathematics·Further Mathematics"],
         "answer": "BSAK에서 IGCSE Mathematics A를 공부 중인데, A Level Mathematics와 Further Mathematics 중 어디까지 준비해야 할까요? 2026–27 식스폼 안내서에서 A Level Mathematics는 수학 7등급이 기준이고, Further Mathematics는 Mathematics와 함께 듣는 네 번째 과목으로 수학 9등급과 별도 성적 조건이 붙습니다. 최근 수학 시험지로 이차식과 방정식 풀이를 점검하고, Further Mathematics를 생각한다면 Year 12에 기본 A Level 수학 전 범위를 다루는 진도도 함께 살펴봅니다.",
@@ -13205,6 +13326,7 @@ PAGES += [
         "school": "brighton-college-abu-dhabi", "key": "igcse-math", "hub": "math",
         "subject": "IGCSE 수학", "subject_full": "IGCSE 수학(Edexcel IGCSE Mathematics 4MA1 · AQA Level 2 Further Mathematics 8365 · A Level Mathematics/Further Mathematics 진학 준비)",
         "title": "브라이튼 칼리지 아부다비(BCAD) IGCSE 수학과외 · 4MA1·Level 2 Further Maths(온라인 1:1)",
+        "head_title": "브라이튼 칼리지 아부다비(BCAD) IGCSE 수학과외 · 4MA1·Level 2 Further Maths",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "브라이튼 칼리지 아부다비 IGCSE 수학과외. Edexcel 4MA1 Higher Tier, 선발제 AQA Level 2 Further Maths, A Level Maths·Further Maths 진학 기준에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영국식 교육과정 · IGCSE → A Level", "Year 10~11 Edexcel IGCSE Maths 4MA1", "AQA L2 Further Maths · A Level Maths/FM"],
         "answer": ("브라이튼 칼리지 아부다비에서 Year 10에 올라가면 수학은 어떤 시험을 준비하게 될까요? "
@@ -13333,6 +13455,7 @@ PAGES += [
         "school": "taipei-american-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP 수학(Geometry·Algebra 2·Precalculus 일반/Honors → AP Calculus AB·BC·AP Statistics)",
         "title": "타이베이 아메리칸 스쿨(TAS) AP 수학과외 · Honors Precalculus·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "타이베이 아메리칸 스쿨(TAS) AP 수학과외 · Honors Precalc·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "타이베이 아메리칸 스쿨(TAS) AP 수학과외. 2026–27 Upper School Course Catalog 흐름도의 일반/Honors 두 갈래와 허가 필요 점선 경로, AP Calculus AB·BC·AP Statistics 조건을 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Upper School Grade 9~12 · AP·IB 선택", "일반/Honors 두 갈래 수학 흐름도", "AP Calculus AB·BC · AP Statistics"],
         "answer": ("TAS에서 Honors Geometry를 듣는 아이가 AP Calculus까지 가려면 어떤 순서를 밟게 될까요? "
@@ -13458,6 +13581,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(타이베이 캠퍼스 Algebra 1·Geometry·Algebra 2 → Pre-Calculus → AP Calculus AB / AP Statistics)",
         "title": "모리슨 아카데미 타이베이(MAT) AP 수학과외 · AP Calculus AB·AP Statistics(온라인 1:1)",
+        "head_title": "모리슨 아카데미 타이베이(MAT) AP 수학과외 · AP Calculus AB·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "모리슨 아카데미 타이베이(MAT) AP 수학과외. 린커우 캠퍼스 과목 안내서의 B- 선수 조건과 2026–27 프로필의 AP Calculus AB·AP Statistics, 학년별 AP 수강 상한에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["린커우 타이베이 캠퍼스 · 미국식 교육과정", "B- 성적·교사 추천 기준 선수 조건", "AP Calculus AB·AP Statistics"],
         "answer": "타이베이 캠퍼스에서 Algebra 2를 마치면 AP Statistics로 갈 수 있을까요? 학교 과목표는 AP Statistics에 Geometry와 Algebra 2 성적 조건 또는 교사 추천을, AP Calculus AB에는 Pre-Calculus B- 이상 및/또는 교사 추천을 안내합니다. 같은 AP 수학이라도 준비 순서가 다르니, 지금 듣는 과목과 Geometry 이수 여부부터 살펴보세요.",
@@ -13518,6 +13642,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(AP Precalculus · AP Calculus AB · AP Calculus BC)",
         "title": "아메리칸 스쿨 인 타이중(AST) AP 수학과외 · AP Precalculus·Calculus AB·감독형 BC(온라인 1:1)",
+        "head_title": "아메리칸 스쿨 인 타이중(AST) AP 수학과외 · AP Precalculus·Calculus AB·감독형 BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아메리칸 스쿨 인 타이중(AST) AP 수학과외. AP Precalculus와 AP Calculus AB, 학교 감독 아래 온라인으로 이수하는 AP Calculus BC를 구분해 현재 과목과 다음 수강 계획을 함께 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["타이중 다컹 · 고등부 Grade 9~12", "AP Precalculus · AP Calculus AB", "AP Calculus BC · 학교 감독 온라인 이수"],
         "answer": "AST에서 AP Precalculus를 듣고 있는데, 다음에 AP Calculus AB와 BC 중 무엇을 확인해야 할까요? 2026–27 학교 개설표에는 AP Calculus AB가 올라 있고, AP Calculus BC는 학교 감독 아래 외부 온라인 과정으로 이수하는 과목입니다. 과외에서는 최근 함수·삼각법 풀이를 먼저 살펴보고, 과목별 선수 조건과 실제 수강 가능 여부는 학교에 확인할 수 있도록 질문을 정리합니다.",
@@ -13634,6 +13759,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Geometry·Algebra II·Pre-Calculus·Calculus·AP Calculus AB·BC·AP Statistics)",
         "title": "도미니칸 인터내셔널 스쿨(DIS) AP 수학과외 · AP Calculus AB·BC·AP Statistics(온라인 1:1)",
+        "head_title": "도미니칸 인터내셔널 스쿨(DIS) AP 수학과외 · AP Calculus AB·BC·AP Statistics",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "타이베이 도미니칸 인터내셔널 스쿨(DIS) AP 수학과외. Grade 11 Pre-Calculus 항등식 증명부터 Grade 12 AP Calculus AB·BC, Grade 11~12 AP Statistics 프로젝트까지 강의계획서 기준 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["DIS 타이베이 · 미국식 교육과정·AP","Grade 12 Calculus와 AP Calculus AB·BC","Grade 11~12 AP Statistics"],
         "answer": "DIS 타이베이 Grade 11에서 Pre-Calculus를 듣는 중인데, AP 수학은 언제 준비하면 좋을까요? 학교의 2026–27 강의계획서에는 Grade 11~12에 AP Statistics, Grade 12에 일반 Calculus와 AP Calculus AB·BC가 각각 올라 있습니다. 미적분을 생각 중이라면 지금 배우는 삼각함수 그래프와 항등식부터, 통계에 관심이 있다면 자료로 결론을 뒷받침하는 설명부터 점검해 보세요.",
@@ -13705,6 +13831,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(타이중 본교 Algebra 1·Geometry·Algebra 2/Honors → Pre-Calculus/Honors → AP Calculus AB·AP Statistics)",
         "title": "모리슨 아카데미 타이중(MAC) AP 수학과외 · Honors Algebra 2·AP Calculus AB(온라인 1:1)",
+        "head_title": "모리슨 아카데미 타이중(MAC) AP 수학과외 · Honors Algebra 2·AP Calculus AB",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "모리슨 아카데미 타이중(MAC) AP 수학과외. 2026–27 Course Listing의 Honors Algebra 2·Honors Pre-Calculus·AP Statistics·AP Calculus와 핸드북 진도 차트, 성적 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["타이중 본교(중심 캠퍼스) · 미국식 Grade 9~12", "Honors Algebra 2 · Honors Pre-Calculus", "AP Calculus AB · AP Statistics"],
         "answer": ("모리슨 타이중에서 Honors Algebra 2나 Honors Pre-Calculus 반에 들어가려면 어떤 성적이 필요할까요? "
@@ -13892,6 +14019,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Pre-AP Geometry with Statistics · Algebra II · AP Precalculus · AP Calculus · AP Statistics)",
         "title": "신주 홀랜드 인터내셔널 스쿨(HIS) AP 수학과외 · Pre-AP Geometry·AP Calculus(온라인 1:1)",
+        "head_title": "신주 홀랜드 인터내셔널 스쿨(HIS) AP 수학과외 · Pre-AP Geometry·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "신주 인터내셔널 스쿨(HIS) AP 수학과외. Grade 9 Pre-AP Geometry with Statistics, Algebra II Core·Honors부터 AP Precalculus와 AP Calculus AB+BC까지 과목별 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["영어로 배우는 미국식 국제 교육과정","Grade 9 Pre-AP Geometry with Statistics","Algebra II Core·Honors 및 AP 수학"],
         "answer": "HIS Grade 9에서 Pre-AP Geometry with Statistics를 배우고 나면, Algebra II나 AP 수학은 어떻게 준비하면 될까요? 2026–27 학교 안내서는 Algebra II Core와 Pre-AP Algebra II Honors를 구분하고, Grade 10~12 대상 AP 과목으로 AP Precalculus, AP Calculus AB·BC, AP Statistics를 안내합니다. 과외에서는 최근 과제와 시험지를 보고 함수 그래프, 영어 풀이 설명, 자료 해석 중 지금 과목에서 먼저 보완할 부분을 정합니다.",
@@ -13951,6 +14079,7 @@ PAGES += [
         "school": "hsinchu-county-american-school", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "고등부 수학(Pre-AP · Precalculus · AP Calculus AB/BC · AP Statistics)",
         "title": "신주현 아메리칸 스쿨(HCAS) AP 수학과외 · Pre-AP Algebra 2·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "신주현 아메리칸 스쿨(HCAS) AP 수학과외 · Pre-AP Algebra 2·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "신주현 아메리칸 스쿨(HCAS) 고등부 수학과외. 2026–27 학교 프로필에 실린 Pre-AP Honors Algebra 2·Honors Precalculus와 AP Calculus AB·BC, AP Statistics 중 지금 듣는 과목에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["주베이 캠퍼스 · 미국식 Pre-AP/AP", "Pre-AP Algebra 2 · Honors Precalculus", "AP Calculus AB/BC · AP Statistics"],
         "answer": "HCAS에서 Precalculus를 듣고 있는데, 다음 수학으로 무엇을 고르면 좋을까요? 2026–27 학교 프로필의 수학 목록에는 미적분 쪽으로 AP Calculus AB와 BC가, 통계 쪽으로 AP Statistics와 일반 Statistics가 함께 실려 있습니다. 공개 과목표에는 과목별 선수 조건이 없으니, 학교에 신청 요건을 확인하는 동안 현재 시험지에서 함수 풀이와 자료 해석 중 무엇을 먼저 보완할지 살펴보세요.",
@@ -14273,6 +14402,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·DP Mathematics AA/AI SL·HL) · Cambridge IGCSE 수학(0580·0607)",
         "title": "랜서스 인터내셔널 스쿨(LIS) IB 수학과외 · IGCSE 0580·0607에서 DP AA/AI까지(온라인 1:1)",
+        "head_title": "랜서스 인터내셔널 스쿨(LIS) IB 수학과외 · IGCSE 0580·0607에서 DP AA/AI까지",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "DLF Phase 5 랜서스 인터내셔널 스쿨(LIS) IB 수학과외. Grade 9~10에 MYP 수학과 IGCSE 0580·0607 중 무엇을 듣는지부터 확인하고, DP Mathematics AA·AI SL/HL 선택까지 잇는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["구르가온 DLF Phase 5 · 중등 국제과정", "MYP 수학 또는 Grade 9~10 IGCSE 0580·0607", "Grade 11~12 DP AA·AI SL/HL"],
         "answer": "랜서스는 Grade 9~10에 MYP와 Cambridge IGCSE를 함께 안내하는데, 자녀가 듣는 수학이 어느 쪽이냐에 따라 DP 수학 준비가 달라질까요? IGCSE 쪽 수학은 0580(Mathematics)과 0607(Cambridge International Mathematics)으로 나뉘고, 학교 IBDP 과목표에는 Mathematics: Analysis and Approaches(AA)와 Applications and Interpretation(AI)이 모두 SL·HL로 올라 있으며, 2025–26 입학정책은 IGCSE Mathematics (Core) 다음 과정으로 AI SL을 적고 있습니다. 그래서 먼저 시간표와 시험지에서 과정명과 Core·Extended 표기를 확인한 뒤, DP 과목 상담에 가져갈 질문을 정리합니다.",
@@ -14333,6 +14463,7 @@ PAGES += [
         "school": "american-school-of-bombay", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(Grade 9~10 Integrated Math 2·3 · Grade 11~12 IBDP Mathematics AA SL/HL·AI SL)",
         "title": "아메리칸 스쿨 오브 봄베이(ASB) IB 수학과외 · Integrated Math 2·3·DP Math AA/AI(온라인 1:1)",
+        "head_title": "아메리칸 스쿨 오브 봄베이(ASB) IB 수학과외 · Integrated Math 2·3·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "아메리칸 스쿨 오브 봄베이(ASB) IB 수학과외. 2026–2027 Program of Studies의 Integrated Math 2·3(Essentials 반 포함)과 IBDP Mathematics AA SL/HL·AI SL 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["ASB High School Diploma + IB DP(Grade 11~12)", "Grade 9·10 Integrated Math 2·3 / Essentials", "IBDP Math: AA SL/HL, AI는 SL만"],
         "answer": ("아이가 ASB에서 Grade 10 Integrated Math 3을 듣고 있는데, 11학년에 AA HL까지 갈 수 있을까요? "
@@ -14397,6 +14528,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(Cambridge IGCSE Mathematics·Additional Mathematics, IB DP Mathematics AA·AI SL/HL)",
         "title": "디루바이 암바니 인터내셔널 스쿨(DAIS) IB 수학과외 · IGCSE 수학·DP Math AA/AI(온라인 1:1)",
+        "head_title": "디루바이 암바니 인터내셔널 스쿨(DAIS) IB 수학과외 · IGCSE 수학·DP Math AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "뭄바이 디루바이 암바니 인터내셔널 스쿨(DAIS) 수학과외. Class IX~X의 필수 IGCSE Mathematics와 선택 Additional Mathematics, Class XI~XII의 IB DP 수학 AA·AI SL/HL에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Class VIII 수학 Checkpoint","Class IX~X IGCSE 필수 수학·Additional Mathematics","Class XI~XII IB DP Math AA·AI SL/HL"],
         "answer": "DAIS 국제 과정의 수학은 Class VIII 준비 학년을 지나 Class IX~X에 Cambridge IGCSE Mathematics를 필수로 듣고 Additional Mathematics를 열 번째 선택 과목으로 더할 수 있으며, Class XI~XII IB DP에서는 Group 5의 AA(Analysis and Approaches)와 AI(Applications and Interpretation)가 각각 HL·SL로 열려 있습니다. 공개 자료에는 Additional Mathematics나 특정 성적을 DP 수학 HL의 조건으로 정한 문구가 없어, 레벨은 Grade 10 카운슬러 상담에서 그해 학교 기준을 확인하고 정하게 됩니다. 수업은 학생의 최근 학교 시험지와 과제를 기준으로 지금 학년에서 막히는 단원부터 다룹니다.",
@@ -14521,6 +14653,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics·Extended Math · DP Mathematics AA·AI HL/SL · 2028–29 IGCSE·AP 전환)",
         "title": "우드스톡 스쿨(Woodstock) IB 수학과외 · DP Math AA·AI HL/SL·AP 전환 대비(온라인 1:1)",
+        "head_title": "우드스톡 스쿨(Woodstock) IB 수학과외 · DP Math AA·AI HL/SL·AP 전환 대비",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "우드스톡 스쿨(무수리) IB 수학과외. Grade 9~10 MYP Mathematics·Extended Math, Grade 11~12 DP Math AA·AI HL/SL, 2028–29부터 도입되는 IGCSE·AP 수학 경로까지 학년별로 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB MYP(Grade 6~10) → IB DP(Grade 11~12)", "DP Math AA·AI HL/SL", "2028–29부터 WSD·IGCSE·AP 단계 전환"],
         "answer": ("우리 아이 학년이면 우드스톡에서 IB DP 수학을 듣게 될까요, 2028–29학년도부터 Grade 11에 들어오는 AP 수학을 듣게 될까요? "
@@ -14723,6 +14856,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(MYP Mathematics · DP Mathematics)",
         "title": "인더스 인터내셔널 스쿨 방갈로르(IISB) IB 수학과외 · MYP Mathematics·DP 수학(온라인 1:1)",
+        "head_title": "인더스 인터내셔널 스쿨 방갈로르(IISB) IB 수학과외 · MYP Mathematics·DP 수학",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "인더스 인터내셔널 스쿨 방갈로르(IISB) IB 수학과외. Grade 6~8 Mathematics Bridge Courses부터 Grade 10 MYP 수학 복습, Grade 11 DP 수학 AA·AI 과목 선택 상담까지 돕는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["사르자푸라 캠퍼스 · IB MYP·DP","Grade 6~8 Mathematics Bridge Courses","2026–27 Grade 11 수업 체험 후 과목 확정"],
         "answer": "IISB에서 DP 수학 과목은 언제 정하고, 그 전에 무엇을 해 두면 좋을까요? IB 학교 디렉터리에는 IISB의 DP 수학 등록 과목으로 AA(MATH ANALYSIS)와 AI(MATH APPS)가 나오고, 학교는 2026년 1월 Grade 10 학생·학부모 설명회에서 과목 경로를 안내한 뒤 2026–27 Grade 11에게 여러 수업을 체험하고 과목을 확정하게 했습니다. 1:1 수업에서는 지금 받는 MYP 수학 과제로 약한 단원을 찾고, 희망 과목의 레벨과 배정 조건을 학교에 물어볼 목록으로 정리합니다.",
@@ -15028,6 +15162,7 @@ PAGES += [
         "school": "mercedes-benz-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics · DP Mathematics AA·AI SL/HL)",
         "title": "마힌드라 인터내셔널 스쿨(옛 메르세데스-벤츠 인터내셔널 스쿨) IB 수학과외 · MYP·DP AA/AI(온라인 1:1)",
+        "head_title": "마힌드라 인터내셔널 스쿨(옛 메르세데스-벤츠 인터내셔널 스쿨) IB 수학과외 · MYP·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "마힌드라 인터내셔널 스쿨(MIS, 옛 메르세데스-벤츠 인터내셔널 스쿨 MBIS) 푸네 IB 수학과외. MYP Mathematics·MYP5 화면 시험과 DP AA·AI SL/HL 선택에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["푸네 힌자와디 · 현 MIS(옛 MBIS)", "MYP5 수학 화면 시험", "DP AA·AI SL/HL · 시간표 Group E"],
         "answer": "푸네의 마힌드라 인터내셔널 스쿨(MIS, 2019년까지 메르세데스-벤츠 인터내셔널 스쿨 MBIS)에서 MYP5를 마치면 DP 수학은 어떻게 고르나요? 학교의 2026–27 프로필에 실린 Class of 2027 과목표를 보면 AA와 AI는 둘 다 HL·SL로 열려 있지만 모두 시간표 Group E에 묶여 있어 두 과목 중 하나만 들을 수 있습니다. 과외에서는 먼저 MYP5 수학 화면 시험과 DP 과목 선택 중 어떤 준비가 필요한지 나누어 봅니다.",
@@ -15152,6 +15287,7 @@ PAGES += [
         "school": "northbridge-international-school-cambodia", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Grade 6~8 · Standard/Extended Mathematics Grade 9~10 · DP Mathematics AA·AI SL/HL)",
         "title": "노스브리지 국제학교 캄보디아(NISC) IB 수학과외 · Extended Math·e-Assessment·DP AA/AI(온라인 1:1)",
+        "head_title": "노스브리지 국제학교 캄보디아(NISC) IB 수학과외 · Extended Math·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "노스브리지 국제학교 캄보디아(NISC) IB 수학과외. 학교 MYP 단원표에 따른 Standard·Extended 반 수업, Grade 10 말 e-Assessment 레벨 결정, DP 진급 권장 점수와 AA·AI HL/SL 선택까지 1:1 화상수업과 20분 무료 테스트로 준비합니다.",
         "chips": ["Grade 10 말 Extended·Standard e-Assessment", "Grade 9~10 Standard / Extended Mathematics", "DP Math AA·AI SL/HL"],
         "answer": ("NISC Grade 9~10 수학이 Standard Mathematics와 Extended Mathematics로 나뉜다는데, 우리 아이는 어느 쪽에 맞춰 준비해야 할까요? "
@@ -15214,6 +15350,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(DP Mathematics AA·AI SL/HL · Alberta Mathematics 10C·20-1·20-2·30-1·30-2)",
         "title": "캐나다 국제학교 프놈펜(CIS) IB 수학과외 · Alberta Mathematics 10C·DP AA/AI(온라인 1:1)",
+        "head_title": "캐나다 국제학교 프놈펜(CIS) IB 수학과외 · Alberta Mathematics 10C·DP AA/AI",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "캐나다 국제학교 프놈펜(CIS) IB 수학과외. Grade 10 Mathematics 10C부터 앨버타 20-1·20-2와 Grade 11~12 DP Mathematics AA·AI SL/HL 선택까지, 학교 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["코피치 캠퍼스 · Grade 10~12","Alberta Mathematics 10C·20-1·20-2","IB DP Mathematics AA·AI SL/HL"],
         "answer": "CIS에서는 IB를 생각하는 학생도 Grade 10 수학을 앨버타 Mathematics 10C로 듣고, 그 학년 성적을 바탕으로 Grade 11 졸업 경로를 정합니다. 2026–27 학교 과목표에는 앨버타 Mathematics 20-1·20-2와 IB DP Mathematics AA·AI의 SL·HL이 나란히 올라 있습니다. 최근 10C 시험지에서 막힌 단원을 찾고, 학교와 정할 졸업 경로에 맞춰 다음 과목 준비 범위를 잡습니다.",
@@ -15388,6 +15525,7 @@ PAGES += [
         "subject": "초등 수학",
         "subject_full": "초등 수학(Primary Maths · Milepost 1~3 · Year 1~6)",
         "title": "아이캔 브리티시 국제학교 프놈펜(iCAN) 초등 수학과외 · Primary Maths·Number Talk(온라인 1:1)",
+        "head_title": "아이캔 브리티시 국제학교 프놈펜(iCAN) 초등 수학과외 · Primary Maths·Number Talk",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "프놈펜 아이캔 브리티시 국제학교(iCAN) 초등 수학과외. Year 1~6의 Primary Maths(Milepost 1~3)에 맞춰 암산과 필산을 점검하고, Number Talk식 풀이 설명과 영어 문장제를 연습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Primary Maths · Year 1~6","Milepost 1~3 · KS1·KS2","Number Talk · Maths Day"],
         "answer": "iCAN Primary Maths에서 답은 맞는데 풀이 방법을 설명하라면 막히나요? 학교의 2026–27 가족 안내서는 Milepost 1~3 Maths에서 암산과 필산을 모두 익히고, Number Talk에서는 같은 문제를 여러 방법으로 풀어 보도록 이끈다고 안내합니다. 과외에서는 최근 학교 문제 하나를 골라 아이가 쓴 풀이와 말로 설명한 풀이를 비교하며 어디서 막히는지 살펴봅니다.",
@@ -15439,6 +15577,7 @@ PAGES += [
         "school": "international-school-of-ulaanbaatar", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP Mathematics Grade 6~10 · DP Mathematics AA·AI SL/HL)",
         "title": "인터내셔널 스쿨 오브 울란바토르(ISU) IB 수학과외 · MYP 수학·DP Math AA/AI SL·HL(온라인 1:1)",
+        "head_title": "인터내셔널 스쿨 오브 울란바토르(ISU) IB 수학과외 · MYP 수학·DP Math AA/AI SL·HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "인터내셔널 스쿨 오브 울란바토르(ISU) IB 수학과외. 네 갈래 통합 MYP Mathematics(Grade 6~10), Grade 10부터 쓰는 TI-Nspire CX II, DP Math AA·AI SL/HL에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB 컨티뉴엄 · MYP(Grade 6~10) → DP(Grade 11~12)", "MYP Mathematics 네 갈래 통합", "DP Math AA·AI · SL/HL"],
         "answer": ("ISU에서 MYP 수학을 마치고 DP 수학으로 넘어가기 전, 무엇을 미리 챙겨야 할까요? "
@@ -15506,6 +15645,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "AP 수학(Algebra I·II, Geometry, AP Precalculus·Calculus AB/BC·Statistics)",
         "title": "아메리칸 스쿨 오브 울란바토르(ASU) AP 수학과외 · AP Precalculus·Calculus·Statistics(온라인 1:1)",
+        "head_title": "아메리칸 스쿨 오브 울란바토르(ASU) AP 수학과외 · AP Precalculus·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "울란바토르 ASU AP 수학과외. 매사추세츠 기준 공개 과목표의 AP Precalculus(Grade 10~12), AP Calculus AB·BC·AP Statistics(Grade 11~12)를 TI-84 계산기 풀이까지 맞춰 준비하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": [
             "미국 매사추세츠 교육과정 · Common Core",
@@ -15580,6 +15720,7 @@ PAGES += [
         "subject": "IGCSE 수학",
         "subject_full": "IGCSE 수학(KS3 Mathematics · IGCSE Mathematics 0580 · Additional Mathematics 0606 · A Level 9709/9231)",
         "title": "브리티시 스쿨 오브 울란바토르(BSU) IGCSE 수학과외 · 0580·Additional Maths 0606(온라인 1:1)",
+        "head_title": "브리티시 스쿨 오브 울란바토르(BSU) IGCSE 수학과외 · 0580·Additional Maths 0606",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "BSU(울란바토르) IGCSE 수학과외. 필수 Mathematics 0580 Core/Extended, Year 11 Additional Maths 0606, A Level 9709·Further Maths 9231 순서에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Cambridge IGCSE · AS/A Level", "Year 10~11 Mathematics 0580 필수", "Additional Maths 0606 · A Level 9709/9231"],
         "answer": ("BSU에서 Year 10에 올라가면 수학은 무엇을 듣고, Additional Maths까지 고를 수 있을까요? "
@@ -15642,6 +15783,7 @@ PAGES += [
         "school": "osaka-international-school-of-kwansei-gakuin", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP 나선형 통합 Mathematics Grade 6~10 · DP Mathematics AA·AI 각 HL/SL)",
         "title": "오사카 인터내셔널 스쿨(OIS) IB 수학과외 · 간세이가쿠인 MYP 나선형 수학·DP AA/AI HL·SL(온라인 1:1)",
+        "head_title": "오사카 인터내셔널 스쿨(OIS) IB 수학과외 · 간세이가쿠인 MYP 나선형 수학·DP AA/AI HL·SL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "오사카 인터내셔널 스쿨(OIS, 간세이가쿠인) IB 수학과외. 나선형 MYP 수학 Grade 8~10 단원과 계산기 사용, Grade 11 DP Math AA·AI의 HL·SL 선택을 학교 자료로 준비하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["IB PYP·MYP·DP · MYP는 Grade 6~10", "MYP 나선형 통합 수학 · Grade 10 함수·로그·확률분포", "DP Math AA·AI HL/SL"],
         "answer": ("OIS Grade 10 수학을 마친 아이가 DP에서 AA와 AI, HL과 SL 중 무엇을 고를 준비가 되어 있는지 궁금하신가요? "
@@ -15703,6 +15845,7 @@ PAGES += [
         "school": "osaka-ymca-international-school", "key": "ib-math", "hub": "math",
         "subject": "IB 수학", "subject_full": "IB 수학(MYP 2·3 Mathematics → Standard·Extended · DP Math AA HL·SL, AI SL)",
         "title": "오사카 YMCA 인터내셔널 스쿨(OYIS) IB 수학과외 · MYP 2·3에서 DP AA HL·AI SL까지(온라인 1:1)",
+        "head_title": "오사카 YMCA 인터내셔널 스쿨(OYIS) IB 수학과외 · MYP 2·3에서 DP AA HL·AI SL까지",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "오사카 YMCA 인터내셔널 스쿨(OYIS) IB 수학과외. MYP Standard·Extended 수학의 학교 과제와 Grade 9부터 쓰는 그래프 계산기, Grade 11~12 DP Mathematics AA HL·SL과 AI SL까지 준비하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["나카쓰 Grade 7~8 · 도사보리 Grade 9~10","MYP Mathematics Standard·Extended","DP Math AA HL·SL / AI SL"],
         "answer": "Grade 9에 도사보리 캠퍼스로 옮기는 OYIS 학생은 수학에서 무엇부터 챙겨야 할까요? 학교 자료를 보면 Grade 7~8은 MYP 2·3 Mathematics, Grade 9~10은 Standard·Extended 두 과정(2025년 설명회 도표)이고, 계산기는 Grade 9부터 TI‑Nspire CX II로 바뀌며, 2026–27 DP 수학에서 HL은 AA에만 열립니다. 그래서 반 이동 근거가 되는 총괄평가(주로 기준 A) 풀이와 새 그래프 계산기 사용을 먼저 점검하고, Grade 10부터는 AA HL·SL과 AI SL 가운데 맞는 레벨을 학생 답안으로 가늠합니다.",
@@ -15827,6 +15970,7 @@ PAGES += [
         "school": "phillips-academy-andover", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP 수학(MTH225~360 필수 순서 · AP Calculus AB/BC · AP Statistics · Multivariable·Linear Algebra)",
         "title": "필립스 아카데미 앤도버(Andover) AP 수학과외 · Precalculus·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "필립스 아카데미 앤도버(Andover) AP 수학과외 · Precalculus·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "필립스 아카데미 앤도버(미국 보딩스쿨) AP 수학과외. 2026–27 Course of Study의 MTH320~360 Precalculus, AP Calculus AB·BC(MTH560~595), AP Statistics 성적 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · Junior~Senior", "T1~T3 3학기제 · MTH320~360 Precalculus", "AP Calculus AB/BC · AP Statistics"],
         "answer": ("앤도버에서 수학 배치를 받은 뒤 AP Calculus까지는 어떤 순서로 올라가게 될까요? "
@@ -15897,6 +16041,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra I·II·Geometry·Precalculus·Calculus AB/BC, Honors)",
         "title": "초트 로즈마리 홀(Choate) 수학과외 · Algebra II·Precalculus·Calculus(온라인 1:1)",
+        "head_title": "초트 로즈마리 홀(Choate) 수학과외 · Algebra II·Precalculus·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "초트 로즈마리 홀 수학과외. Algebra II의 일반·Accelerated·Honors 과정부터 Fundamentals of Precalculus와 Calculus AB·BC, Honors까지, 배정 과목과 다음 선수 조건을 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · Third~Sixth Form","Algebra II 일반·Accelerated·Honors","Precalculus에서 미적분·통계로"],
         "answer": "초트 수학은 Algebra II 다음에 Fundamentals of Precalculus(MA421), Precalculus, Advanced(MA435AD), Precalculus, Honors(MA450HO) 중 어디에 배정되는지가 이후 Calculus AB·BC, Honors 진입을 가릅니다. MA421은 미적분으로 바로 이어지지 않아, 학교는 다음 과정으로 Data Science(MA441)나 수학과 허가를 받은 MA435AD를 안내하고, Calculus BC, Honors는 MA450HO를 기본 선수 과정으로 둡니다. 초트는 여름에 학교 과목을 미리 배워 건너뛰기보다 캠퍼스에서 정규 과정을 듣기를 권하므로, 과외는 지금 듣는 MA 코드의 개념을 다지는 데 맞춥니다.",
@@ -15957,6 +16102,7 @@ PAGES += [
         "school": "deerfield-academy", "key": "ap-math", "hub": "math",
         "subject": "AP 수학", "subject_full": "AP 수학(Algebra I~Precalculus 레벨별 반 · AP Calculus AB/BC · AP Statistics · 미적분 이후 과정)",
         "title": "디어필드 아카데미(Deerfield) AP 수학과외 · Honors Precalculus·AP Calculus BC(온라인 1:1)",
+        "head_title": "디어필드 아카데미(Deerfield) AP 수학과외 · Honors Precalc·AP Calculus BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "디어필드 아카데미(미국 보딩스쿨) 수학과외. 2026–2027 카탈로그의 MAT309·MAT409 Honors 경로와 AP Calculus AB(MAT509)·BC(MAT519)·AP Statistics(MAT529)에 맞춘 입학 전·방학 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · 3학기제", "MAT100~MAT699 레벨 번호 체계", "AP Calculus AB/BC · AP Statistics"],
         "answer": ("디어필드에서 AP 과목이 줄었다는데 수학은 AP Calculus를 들을 수 있을까요? "
@@ -16028,6 +16174,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra II and Trigonometry·Honors Precalculus·Honors Calculus·Further Math)",
         "title": "하치키스 스쿨(Hotchkiss) 수학과외 · Honors Precalculus·Honors Calculus(온라인 1:1)",
+        "head_title": "하치키스 스쿨(Hotchkiss) 수학과외 · Honors Precalculus·Honors Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 하치키스 스쿨 수학과외. Algebra II and Trigonometry에서 Honors Precalculus와 Honors Calculus로 이어지는 과목별 선수 조건과 자녀의 진도를 함께 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Prep~Senior","Geometry 인정 여부와 300번대 배치","Honors Calculus·Further Math"],
         "answer": "하치키스 수학은 신입생 배치시험과 Geometry 확인 양식으로 첫 과목이 정해지고, 300번대 Algebra II and Trigonometry 다음 Precalculus 수준이 이후 미적분 경로를 가릅니다. 2026–27 카탈로그는 Honors Precalculus(MA450Y)를 Honors Calculus(MA551Y)의 준비 과정으로, Honors Advanced Precalculus(MA480Y)를 Honors Advanced Calculus(MA581Y)의 준비 과정으로 설명합니다. 인터튜터에서는 학교가 추천한 과목을 기준으로 함수와 삼각법에서 먼저 보완할 부분을 찾습니다.",
@@ -16093,6 +16240,7 @@ PAGES += [
         "school": "the-lawrenceville-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Algebra with Geometry·Algebra II → Precalculus·Precalculus BC → Calculus·Honors Calculus AB/BC·Honors Statistics)",
         "title": "로렌스빌 스쿨(Lawrenceville) 수학과외 · Precalculus BC·Honors Calculus(온라인 1:1)",
+        "head_title": "로렌스빌 스쿨(Lawrenceville) 수학과외 · Precalculus BC·Honors Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "로렌스빌 스쿨 수학과외. 2026–27 Course Catalog의 Algebra II, Precalculus·Precalculus BC, Honors Calculus AB/BC·Honors Statistics 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 뉴저지 보딩스쿨(기숙·통학) · 9~12학년·PG", "Second~Fifth Form · Fall/Winter/Spring 3학기", "Honors Calculus AB/BC · Honors Statistics"],
         "answer": ("로렌스빌에서 우리 아이가 Precalculus와 Precalculus BC 중 어느 쪽을 들어야 Honors Calculus BC까지 갈 수 있을까요? "
@@ -16225,6 +16373,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra 2 with Quadratics/Trigonometry·Precalculus 4개 경로·AP Calculus AB/BC·AP Statistics)",
         "title": "그로턴 스쿨(Groton) 수학과외 · Algebra 2·Precalculus·AP Calculus(온라인 1:1)",
+        "head_title": "그로턴 스쿨(Groton) 수학과외 · Algebra 2·Precalculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 사립 보딩스쿨 그로턴 스쿨 수학과외. Algebra 2 with Trigonometry부터 AP Calculus AB·BC와 AP Statistics까지 입학 전·방학 대비 1:1 화상수업, 20분 무료 테스트. 재학생 학기 중 외부 과외는 안내하지 않습니다.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12(Form III~VI)", "Precalculus 세부 경로 · 봄 배치 시험", "AP Calculus AB/BC · AP Statistics"],
         "answer": "그로턴에서 Precalculus with Trigonometry를 들으면 AP Calculus BC로 바로 갈 수 있을까요? 2026–27 과정표에서 이 과목의 다음 단계는 Applied Calculus 또는 AP Calculus AB이며, BC로 가려면 추가 여름 학습을 마친 뒤 수학과의 판단을 받아야 합니다. 학교는 학기 중 외부 과외를 지원하지 않으므로, 이 안내는 입학 전 또는 학교 방침을 확인한 방학 중 준비에만 해당합니다.",
@@ -16288,6 +16437,7 @@ PAGES += [
         "school": "milton-academy", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Proof & Problem Solving·Algebra 2·Precalculus·Calculus·Statistics)",
         "title": "밀턴 아카데미(Milton Academy) 수학과외 · Proof & Problem Solving·Calculus(온라인 1:1)",
+        "head_title": "밀턴 아카데미(Milton Academy) 수학과외 · Proof & Problem Solving·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "밀턴 아카데미 수학과외 안내. 2026–2027 Upper School 과목 안내서의 Proof & Problem Solving, Algebra 2, Precalculus, Calculus, Statistics 순서와 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · Upper School 9~12학년", "졸업 필수: Proof & Problem Solving · Algebra 2", "AP 표기 수학 과목 없음 · Calculus (Accelerated)·Multivariable"],
         "answer": ("밀턴 아카데미에 Class IV(9학년)로 들어가면 수학은 어디서 시작하고, AP 수학 수업은 있을까요? "
@@ -16419,6 +16569,7 @@ PAGES += [
         "school": "the-loomis-chaffee-school", "key": "math", "hub": "math",
         "subject": "수학", "subject_full": "수학(Algebra II·Precalculus 3단계·CL Calculus AB/BC·CL Statistics·CL Multivariable Calculus)",
         "title": "루미스 채피 스쿨(Loomis Chaffee) 수학과외 · Advanced Precalculus·CL Calculus(온라인 1:1)",
+        "head_title": "루미스 채피 스쿨(Loomis Chaffee) 수학과외 · Advanced Precalc·CL Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "루미스 채피 스쿨 수학과외. 2026–27 과목 안내서의 Advanced Algebra II, 세 갈래 Precalculus, CL Calculus AB/BC·CL Statistics 선수 조건과 핸드북 튜터 안내를 반영한 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · 9~12학년·PG", "3학기(trimester)제 · CL·Advanced 등급", "CL Calculus AB/BC · CL Statistics"],
         "answer": ("루미스 채피에는 AP Calculus라는 과목이 없다는데, 미적분은 어떤 과목으로 듣게 되나요? "
@@ -16622,6 +16773,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Problem Solving MPS 1·2·Pre-Calculus 3개 수준·AP Calculus AB/BC·AP Statistics)",
         "title": "페디 스쿨(Peddie) 수학과외 · MPS·Honors Pre-Calculus·AP Calculus(온라인 1:1)",
+        "head_title": "페디 스쿨(Peddie) 수학과외 · MPS·Honors Pre-Calculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 페디 스쿨 수학과외. 대수와 기하를 묶은 Problem Solving(MPS) 2년 과정에서 Pre-Calculus 세 수준, AP Calculus AB·BC와 AP Statistics로 이어지는 2026–27 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12·PG", "MPS 1·2 (Core·Advanced·Honors)", "AP Calculus AB/BC · AP Statistics"],
         "answer": "다른 학교에서 Honors Algebra 2를 마쳤다면 페디 스쿨에서 바로 Honors Pre-Calculus를 들을 수 있을까요? 페디 2026–27 Fall Course Catalog는 다른 학교의 Honors Algebra 2가 대개 Problem Solving: Honors Algebra 2 & Geometry(MPS2 Honors)를 대신할 만큼의 배경을 다루지 않으며, 특히 9학년은 배치시험 결과와 수학과 학과장 면담에 따라 Honors Pre-Calculus 준비 여부가 정해진다고 적고 있습니다. 인터튜터는 페디가 보내는 온라인 배치시험에는 관여하지 않고, 카탈로그가 Honors Pre-Calculus의 배경으로 꼽은 삼각·지수·로그 함수 가운데 이전 학교에서 이미 배운 단원을 입학 전이나 방학에 점검합니다.",
@@ -16691,6 +16843,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Geometry Honors·Algebra 2 Honors·Precalculus Honors·Advanced Seminar/Advanced Survey 미적분·Statistics)",
         "title": "블레어 아카데미(Blair) 수학과외 · Precalculus Honors·Advanced Survey 미적분(온라인 1:1)",
+        "head_title": "블레어 아카데미(Blair) 수학과외 · Precalculus Honors·Advanced Survey 미적분",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 블레어 아카데미 수학과외. Algebra 2 Honors·Precalculus Honors에서 Advanced Survey 미적분으로 이어지는 경로와 6.0 성적 기준을 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12", "두 학기제 · 최종 성적으로 다음 과목 배치", "AP 대신 AdvSem·AdvSur 미적분"],
         "answer": "블레어 아카데미에서 Algebra 2를 듣는 자녀도 나중에 Advanced Survey 미적분까지 갈 수 있을까요? 2026–27 Course Catalog에서 재학생의 다음 해 수학 배치는 지금 과목의 최종 성적으로 정해지고, Precalculus Honors 진입 기준도 Algebra 2 5.5 또는 Algebra 2H 4.5처럼 학교의 6.0 척도 점수로 적혀 있습니다. 인터튜터는 성적표의 6.0 척도 점수와 이 진입 기준을 나란히 놓고 이미 배운 단원의 개념 복습 범위를 정하며, 학교가 채점하는 과제·퀴즈·시험은 수업에서 다루지 않습니다.",
@@ -16758,6 +16911,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Integrated Mathematics·AP Calculus AB/BC·AP Statistics)",
         "title": "힐 스쿨(The Hill School) 수학과외 · Integrated Mathematics·AP Calculus(온라인 1:1)",
+        "head_title": "힐 스쿨(The Hill School) 수학과외 · Integrated Mathematics·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 펜실베이니아 사립 기숙학교 힐 스쿨 수학과외. Integrated Math 11~43 배정과 AP Calculus AB·BC, Statistics AP 선수 조건을 살피는 1:1 화상수업, 20분 무료 테스트. 재학생은 Academic Office 승인이 먼저입니다.",
         "chips": ["미국 사립 기숙학교 · 3rd~6th Form", "Integrated Mathematics · 학과 배정", "AP Calculus AB·BC · Statistics AP"],
         "answer": "힐 스쿨에서 Calculus BC (AP)를 듣기 전에 Calculus AB AP를 꼭 거쳐야 하나요? 수학과 과정표는 Integrated Mathematics 41 또는 42 (Honors)를 마친 학생도 담당 교사 추천과 학과 승인을 받으면 BC를 들을 수 있다고 안내합니다. 2025–26 핸드북 기준 힐은 재학생의 학교 밖 과외에 Academic Office 사전 승인을 요구하고 지도 가능한 튜터 명단을 따로 관리하므로, 수업은 입학 예정 학생의 Algebra 1·Geometry 점검을 중심으로 하고 재학생은 학교 승인을 받은 경우에만 진행합니다.",
@@ -16828,6 +16982,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra II·Accelerated Precalculus·Advanced Studies Precalculus/Calculus AB·BC·Statistics)",
         "title": "머서스버그 아카데미(Mercersburg) 수학과외 · Advanced Studies Calculus AB·BC(온라인 1:1)",
+        "head_title": "머서스버그 아카데미(Mercersburg) 수학과외 · Advanced Studies Calculus AB·BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 펜실베이니아 사립 기숙학교 머서스버그 아카데미 수학과외. Algebra II에서 Accelerated Precalculus, Advanced Studies Calculus AB·BC로 이어지는 경로에 맞춰 배운 개념을 복습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12·PG", "3학기제 · Algebra II까지 졸업 요건", "Advanced Studies Calculus AB·BC"],
         "answer": "머서스버그에서는 Algebra II까지만 들으면 수학 요건이 끝나는 건가요? 학교 공식 졸업 요건은 Algebra I·Geometry·Algebra II(또는 동등 과정)를 마칠 때까지 해마다 수학을 듣는 것이고, 그다음 과목은 학년도 표기가 없는 학교 Course Catalog 기준으로 Precalculus, Accelerated Precalculus, Advanced Studies: Precalculus AB 가운데 학과 추천·허가에 따라 정해지며, 2026–27 School Profile의 AS 수학 목록에는 Precalculus C & Calculus A와 Calculus AB·BC가 실려 있습니다. 인터튜터에서는 학교가 배정한 현재 과목을 기준으로 이미 배운 단원을 다지고, 다음 과목의 선수 내용을 함께 점검합니다.",
@@ -16895,6 +17050,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra II·Honors Precalculus·Advanced Calculus I/I and II·Advanced Statistics·600번대 Advanced Mathematics II)",
         "title": "노스필드 마운트 허먼(NMH) 수학과외 · Honors Precalculus·Advanced Calculus(온라인 1:1)",
+        "head_title": "노스필드 마운트 허먼(NMH) 수학과외 · Honors Precalculus·Advanced Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 노스필드 마운트 허먼(NMH) 수학과외. MAT 311 Algebra II, MAT 421 Honors Precalculus, MAT 515·525 Advanced Calculus까지 학교 배치 규정에 맞춰 배운 개념을 다지는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["매사추세츠 보딩스쿨(기숙·통학) · 9~12학년과 PG", "2학기 블록제 · 학기당 주요 과목 3개", "Advanced Calculus I·I and II · 600번대"],
         "answer": "NMH에서 Advanced Calculus I and II(MAT 525)를 들으려면 Honors Precalculus를 거쳐야 하나요? 2026–27 Curriculum Guide에서 MAT 525의 선수 과목은 MAT 421 Honors Precalculus(또는 동등 과정)이고, MAT 411 Precalculus를 마친 학생은 MAT 431 Calculus나 MAT 515 Advanced Calculus I로 이어집니다. 학교는 배치시험을 혼자 치르게 하고 학기 중 외부 기관 과목 수강을 강하게 만류하므로, 인터튜터 수업은 이미 배운 단원 복습과 방학 중 개념 정리에 맞춥니다.",
@@ -17033,6 +17189,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Integrated Mathematics I·II·Honors Precalculus·Advanced Studies Calculus I·II)",
         "title": "웹 스쿨스(Webb) 수학과외 · Integrated Math·Advanced Studies Calculus(온라인 1:1)",
+        "head_title": "웹 스쿨스(Webb) 수학과외 · Integrated Math·Advanced Studies Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 캘리포니아 사립 보딩스쿨 웹 스쿨스 수학과외. Integrated Mathematics I·II의 기하·대수부터 Honors Precalculus, Advanced Studies Calculus까지 배운 개념을 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": [
             "미국 사립 보딩스쿨 · 9~12학년",
@@ -17100,6 +17257,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Geometry·Precalculus·Introduction to Calculus·Advanced Studies)",
         "title": "켄트 스쿨(Kent) 수학과외 · Precalculus·Advanced Studies in Calculus(온라인 1:1)",
+        "head_title": "켄트 스쿨(Kent) 수학과외 · Precalculus·Advanced Studies in Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 코네티컷 사립 기숙학교 켄트 스쿨 수학과외. Geometry부터 Precalculus, Introduction to Calculus, Advanced Studies in Calculus까지 과목별로 필요한 개념을 복습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Third~Sixth Form", "Introduction to Calculus · Honors Calculus", "Advanced Studies · 미적분·통계"],
         "answer": "켄트 스쿨에서 Precalculus를 마치면 바로 Calculus를 듣나요? 2026–27 교과 안내서에서 일반 Calculus의 선수 과목은 Introduction to Calculus이고, Honors Calculus와 Advanced Studies in Calculus의 선수 과목은 각각 Honors Precalculus와 Accelerated PreCalculus입니다. 켄트의 공개 자료에서 학기 중 외부 과외 규정은 확인되지 않아, 인터튜터 수업은 입학 전이나 학교에 확인한 방학에 Algebra 2 & Trigonometry·Precalculus처럼 이미 마친 과목을 점검하는 데 두고 켄트 배치시험과 텀 성적 과제는 다루지 않습니다.",
@@ -17234,6 +17392,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra 2/Trigonometry·Honors Precalculus·Advanced Calculus AB/BC·Advanced Statistics)",
         "title": "에피스코팔 하이스쿨(EHS) 수학과외 · Honors Precalculus·Advanced Calculus AB/BC(온라인 1:1)",
+        "head_title": "에피스코팔 하이스쿨(EHS) 수학과외 · Honors Precalc·Advanced Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 에피스코팔 하이스쿨(버지니아 알렉산드리아) 수학과외. 신입생 배치 후 Algebra 2/Trigonometry, Honors Precalculus, Advanced Calculus AB·BC로 이어지는 학교 과목 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · 9~12학년 · 학기제", "신입생 수학 배치시험 · 학과 승인", "Advanced Calculus AB/BC · Advanced Statistics"],
         "answer": "에피스코팔 하이스쿨에서는 AP Calculus 대신 어떤 과목을 듣게 되나요? 2026–27 Course Catalog의 미적분 과목은 Calculus, Advanced Calculus AB, Advanced Calculus BC이며, BC는 AP Calculus BC 시험 대비를 명시하고 AB는 AP 시험을 보려면 추가 준비를 권합니다. 어느 과목으로 갈지는 Algebra 2/Trigonometry 다음에 Precalculus와 Honors Precalculus 중 어디에 배정되는지, 그리고 수학과 승인에 달려 있어 인터튜터는 지금 듣는 과목의 함수·삼각법 이해부터 확인합니다.",
@@ -17365,6 +17524,7 @@ PAGES += [
         "subject": "수학",
         "subject_full": "수학(Algebra 2·Advanced Algebra·Precalculus·AP Precalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "헌 스쿨 오브 프린스턴(Hun) 수학과외 · AP Precalculus·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "헌 스쿨 오브 프린스턴(Hun) 수학과외 · AP Precalculus·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 헌 스쿨 오브 프린스턴 수학과외. Algebra 2·Advanced Algebra에서 Precalculus·AP Precalculus를 거쳐 AP Calculus AB/BC로 이어지는 점수 기준과 trimester 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 보딩스쿨 · 보딩·통학 병행 · Grade 9~12·PG", "3 trimester · 수학 9학점 졸업 요건", "AP Precalculus·AP Calculus AB/BC·AP Statistics"],
         "answer": "헌 스쿨에서 Algebra 2 다음 해에 AP Precalculus를 들으려면 몇 점이 필요할까요? 2026–27 교육과정 안내서는 Algebra 2 93점과 배치시험 93점 또는 Algebra 2 Honors 85점 중 하나에 더해 현재 담당 교사의 추천을 조건으로 적고, AP Calculus BC는 AP Precalculus 93점과 그 AP 시험 4점 이상을 요구합니다. 인터튜터는 학교 배치시험과 점수가 매겨지는 과제는 돕지 않고, 이미 배운 단원을 다시 다져 다음 과목 기준을 준비하도록 돕습니다.",
@@ -17429,6 +17589,7 @@ PAGES += [
         "subject": "IB 수학",
         "subject_full": "IB 수학(Integrated Math I~III·IB Math AA SL/HL·AI SL·AP Statistics)",
         "title": "체셔 아카데미(Cheshire) IB 수학과외 · Integrated Math (A)/(D)·IB Math AA HL(온라인 1:1)",
+        "head_title": "체셔 아카데미(Cheshire) IB 수학과외 · Integrated Math·IB Math AA HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 체셔 아카데미 IB 수학과외. Integrated Math I~III (A)·(D) 레벨과 11~12학년 IB Math AA SL/HL·AI SL, AP Statistics 과목 구성에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨 · 보딩·통학 병행 · 9~12학년+PG", "Integrated Math I~III · (A)/(D) 레벨", "IB Math AA SL/HL · AI SL · AP Statistics"],
         "answer": "체셔 아카데미 10학년인데 다음 해 IB Math AA HL을 들을 수 있을까요? 학교의 2025–26 Curriculum Guide(2024년 8월 작성)에서 MTH 400-IB Analysis & Approaches HL1/HL2는 학과장과 IB 코디네이터의 승인이 있어야 배정되고, 그 앞 단계는 Precalculus 내용까지 다루는 MTH 300/310/320 Integrated Math III입니다. 그래서 지금 듣는 Integrated Math 레벨에서 함수와 삼각법 이해를 먼저 점검하고, 수업 시간은 학교 핸드북의 Professional Tutors 규정(2.9.4)에 맞춰 잡습니다.",
@@ -17742,6 +17903,7 @@ PAGES += [
         "subject": "AP 수학",
         "subject_full": "수학(Algebra II·Statistics I·PreCalculus·Advanced PreCalculus·AP Calculus AB/BC·AP Statistics)",
         "title": "컬버 아카데미(Culver) 수학과외 · Advanced PreCalculus·AP Calculus AB/BC(온라인 1:1)",
+        "head_title": "컬버 아카데미(Culver) 수학과외 · Advanced PreCalculus·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 컬버 아카데미 수학과외. College Prep 트랙의 Statistics I·PreCalculus 세 과목, Advanced PreCalculus와 AP Calculus AB·BC·AP Statistics 수강 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · CMA·CGA", "4개 Term 학기제 · 수학 7학점", "AP Calculus AB/BC · AP Statistics"],
         "answer": ("컬버 아카데미에서 아이가 Advanced 트랙인지 College Prep 트랙인지에 따라 수학 준비가 어떻게 달라질까요? "
