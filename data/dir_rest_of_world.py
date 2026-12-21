@@ -248,8 +248,8 @@ SCHOOLS = [
     {"name": "세인트 켄티건 칼리지", "name_en": "Saint Kentigern College", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["ibdp"], "note": "NCEA·IB 병행"},
 
     # ---------------- 캐나다 ----------------
-    {"name": "토론토 프렌치 스쿨 (TFS)", "name_en": "TFS - Canada's International School", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "영어-프랑스어 이중언어"},
-    {"name": "어퍼 캐나다 칼리지 (UCC)", "name_en": "Upper Canada College", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "남학교, 기숙 가능"},
+    {"name": "토론토 프렌치 스쿨 (TFS)", "name_en": "TFS - Canada's International School", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP, 온타리오 졸업장(OSSD) 병행, 영어-프랑스어 이중언어"},
+    {"name": "어퍼 캐나다 칼리지 (UCC)", "name_en": "Upper Canada College", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP, 온타리오 졸업장(OSSD) 병행, 남학교, 기숙 가능"},
     {"name": "브랭섬 홀", "name_en": "Branksome Hall", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "여학교, IB 연속과정 운영"},
     {"name": "멀그레이브 스쿨", "name_en": "Mulgrave School", "country": "캐나다", "city": "밴쿠버", "curricula": ["ibdp"], "note": "IB 연속과정 운영"},
     {"name": "세인트 조지스 스쿨 밴쿠버", "name_en": "St. George's School", "country": "캐나다", "city": "밴쿠버", "curricula": ["ap"], "note": "남학교, 기숙 가능"},
@@ -280,13 +280,13 @@ SCHOOLS = [
     {"name": "웹 스쿨스", "name_en": "The Webb Schools", "country": "미국", "city": "캘리포니아 클레어몬트", "curricula": [], "note": "보딩스쿨"},
     {"name": "켄트 스쿨", "name_en": "Kent School", "country": "미국", "city": "코네티컷 켄트", "curricula": [], "other_curriculum": "미국식 커리큘럼·학교 자체 Advanced Studies 과정", "note": "보딩스쿨"},
     {"name": "미들섹스 스쿨", "name_en": "Middlesex School", "country": "미국", "city": "매사추세츠 콩코드", "curricula": [], "note": "보딩스쿨"},
-    {"name": "에피스코팔 하이스쿨", "name_en": "Episcopal High School", "country": "미국", "city": "버지니아 알렉산드리아", "curricula": [], "note": "전원 기숙 보딩스쿨"},
-    {"name": "콩코드 아카데미", "name_en": "Concord Academy", "country": "미국", "city": "매사추세츠 콩코드", "curricula": [], "note": "보딩·통학 병행"},
+    {"name": "에피스코팔 하이스쿨", "name_en": "Episcopal High School", "country": "미국", "city": "버지니아 알렉산드리아", "curricula": [], "other_curriculum": "미국식 커리큘럼·학교 자체 Advanced 과정", "note": "전원 기숙 보딩스쿨"},
+    {"name": "콩코드 아카데미", "name_en": "Concord Academy", "country": "미국", "city": "매사추세츠 콩코드", "curricula": [], "other_curriculum": "미국식 커리큘럼·학교 자체 심화 과정", "note": "보딩·통학 병행"},
     {"name": "헌 스쿨 오브 프린스턴", "name_en": "The Hun School of Princeton", "country": "미국", "city": "뉴저지 프린스턴", "curricula": ["ap"], "note": "보딩·통학 병행"},
     {"name": "체셔 아카데미", "name_en": "Cheshire Academy", "country": "미국", "city": "코네티컷 체셔", "curricula": ["ibdp"], "note": "보딩·통학 병행"},
     {"name": "웨스트민스터 스쿨 (코네티컷)", "name_en": "Westminster School", "country": "미국", "city": "코네티컷 심스버리", "curricula": ["ap"], "note": "보딩스쿨"},
-    {"name": "엠마 윌라드 스쿨", "name_en": "Emma Willard School", "country": "미국", "city": "뉴욕 트로이", "curricula": [], "note": "여학교 보딩스쿨"},
-    {"name": "미스 포터스 스쿨", "name_en": "Miss Porter's School", "country": "미국", "city": "코네티컷 파밍턴", "curricula": [], "note": "여학교 보딩스쿨"},
+    {"name": "엠마 윌라드 스쿨", "name_en": "Emma Willard School", "country": "미국", "city": "뉴욕 트로이", "curricula": [], "other_curriculum": "미국식 커리큘럼·학교 자체 Advanced Studies 과정", "note": "여학교 보딩스쿨"},
+    {"name": "미스 포터스 스쿨", "name_en": "Miss Porter's School", "country": "미국", "city": "코네티컷 파밍턴", "curricula": [], "other_curriculum": "미국식 커리큘럼·학교 자체 AIS 과정", "note": "여학교 보딩스쿨"},
     {"name": "인터로켄 아츠 아카데미", "name_en": "Interlochen Arts Academy", "country": "미국", "city": "미시간 인터로켄", "curricula": ["ap"], "note": "예술 전문 보딩스쿨"},
     {"name": "컬버 아카데미", "name_en": "Culver Academies", "country": "미국", "city": "인디애나 컬버", "curricula": ["ap"], "note": "보딩스쿨"},
 

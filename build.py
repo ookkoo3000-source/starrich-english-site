@@ -1042,6 +1042,8 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
                  if legal else "")
     facts = "".join(f"<span>{f}</span>" for f in [s["country"] + " · " + s["city"], curr_names] + ([inst] if inst else []) + ([s["note"]] if s["note"] else []))
     title = f"{s['name']} 과외 | {curr_names if has_curr else s['city'] + ' 국제학교'} 1:1 화상과외 {BRAND}"
+    if len(title) > 70:  # Bing 권장 70자 이내 (2026-12-21 사용자 승인): 긴 교육과정 표기 학교만 '1:1 ' 생략, 앞부분 유지
+        title = title.replace(" 1:1 화상과외 ", " 화상과외 ", 1)
     desc = f"{s['city']} {s['name']}({s['name_en']}) 학생을 위한 1:1 화상과외 안내. {curr_names} 기준 수학·영어·과학·입학 준비, 현지 시간대 맞춤, 무료 상담 신청."
     guide = GUIDES.get(s["slug"])
     heading = f"{s['name']} 과외"
@@ -1229,7 +1231,8 @@ def build_school_subjects(schools, countries, city_pages, posts):
         cslug = s["cslug"]
         city_slug_ = city_pages[(s["country"], s["city"])][0]
         srcs = p["sources"]
-        title = f"{p['title']} | {BRAND}"
+        # <title>·og:title·WebPage name은 head_title(있으면), 화면 H1은 title 그대로 (2026-12-21 사용자 승인: Bing 70자 이내)
+        title = f"{p.get('head_title') or p['title']} | {BRAND}"
         name_subj = f"{s['name']} {p['subject']} 과외"
         price = (f"{BRAND} 수업은 선생님 1명과 학생 1명의 화상수업이며, 수업료는 {tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 "
                  f"{_won(tf['low'])}원부터이고 정규 수업 전 약 20분 무료 테스트를 신청할 수 있습니다.")
