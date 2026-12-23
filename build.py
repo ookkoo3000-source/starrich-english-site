@@ -323,14 +323,40 @@ def is_us_boarding(s):
     return s.get("country") == "미국" and "보딩" in (s.get("note") or "")
 
 
+# 나라별 학교 유형 표기 (2026-12-23 09:49 사용자 승인, PR #79 미국 보딩스쿨 규칙 확장).
+# 캐나다·호주·뉴질랜드 학교는 실제 학교 유형으로 쓴다. 사립(independent)이 기본이고,
+# 공립·선발제 학교와 스스로 국제학교로 소개하는 학교만 SCHOOL_KIND_OVERRIDE에 slug로 적는다(공식 자료 근거: starrich-ops runs 2026-12-23).
+# 이 규칙도 구조화 데이터(Service serviceType)와 학교+과목 페이지의 과목 안내 링크 문구에만 쓰고, 화면 title·description은 바꾸지 않는다.
+COUNTRY_SCHOOL_KIND = {"캐나다": "캐나다 사립학교", "호주": "호주 사립학교", "뉴질랜드": "뉴질랜드 사립학교"}
+SCHOOL_KIND_OVERRIDE = {
+    "queensland-academy-for-science-mathematics-and-technology": "호주 공립 선발제 학교",
+    "tfs-canada-s-international-school": "국제학교",
+    "mulgrave-school": "국제학교",  # 학교 소개 "The International School of Vancouver"
+    "international-school-of-western-australia": "국제학교",
+    "auckland-international-college": "국제학교",
+}
+
+
 def school_kind(s):
-    """serviceType 등에 쓰는 학교 유형 표기: 미국 보딩스쿨이면 '미국 보딩스쿨', 아니면 '국제학교'."""
-    return "미국 보딩스쿨" if is_us_boarding(s) else "국제학교"
+    """serviceType 등에 쓰는 학교 유형 표기(판별은 이 함수 한 곳): 미국 보딩스쿨 → '미국 보딩스쿨',
+    캐나다·호주·뉴질랜드 → 나라별 실제 학교 유형(SCHOOL_KIND_OVERRIDE 우선), 그 밖의 나라 → '국제학교'."""
+    if is_us_boarding(s):
+        return "미국 보딩스쿨"
+    if s.get("slug") in SCHOOL_KIND_OVERRIDE:
+        return SCHOOL_KIND_OVERRIDE[s["slug"]]
+    return COUNTRY_SCHOOL_KIND.get(s.get("country"), "국제학교")
 
 
 def hub_link_label(hub, s):
-    """학교+과목 페이지의 과목 허브 링크 문구. 미국 보딩스쿨만 '국제학교 수학과외' → '미국 보딩스쿨 수학과외'(링크 대상 URL은 그대로)."""
-    return hub["title"].replace("국제학교", "미국 보딩스쿨", 1) if is_us_boarding(s) else hub["title"]
+    """학교+과목 페이지의 과목 허브 링크 문구. '국제학교 수학과외'의 '국제학교'를 school_kind() 표기로 바꾼다
+    (예: '미국 보딩스쿨 수학과외', '캐나다 사립학교 수학과외'). 링크 대상 URL은 그대로."""
+    k = school_kind(s)
+    return hub["title"].replace("국제학교", k, 1) if k != "국제학교" else hub["title"]
+
+
+def closed_mark(s):
+    """폐교 학교의 목록 표기 (2026-12-23 사용자 승인): 학교명 옆 '(2023 폐교)'."""
+    return f" ({s['closed']['year']} 폐교)" if s.get("closed") else ""
 
 
 def curr_text(s):
@@ -340,6 +366,13 @@ def curr_text(s):
 
 
 def school_card(s, rel):
+    if s.get("closed"):
+        c = s["closed"]
+        return f"""<a class="card school-card" href="{rel}school/{s['slug']}.html">
+  <span class="badge">{c['year']} 폐교</span><span class="badge region">{s['city']}</span>
+  <h3 style="margin-top:10px">{s['name']}{closed_mark(s)}</h3>
+  <p>{s['name_en']} · {c['date_ko']} 폐교<br>폐교 안내와 {s['city']} 다른 학교 보기 →</p>
+</a>"""
     badge = f'<span class="badge curr">{curr_text(s)}</span>' if (s["curricula"] or _generic_curr(s)) else '<span class="badge">교육과정 상담 때 확인</span>'
     v = ' <span class="badge region">공식 출처 확인</span>' if s["verified"] else ""
     inst_b = f' <span class="badge">{esc(s["inst_type"])}</span>' if s.get("inst_type") else ""
@@ -653,7 +686,7 @@ def build_schools_index(schools, countries, by_country):
         blocks += f'<h2 data-h style="font-size:20px;margin:28px 0 10px"><a href="region/{cs}.html">{c}</a> <span style="color:var(--mute);font-weight:500;font-size:14px">{len(rows)}곳</span></h2>'
         for s in rows:
             key = f"{s['name']} {s['name_en']} {s['city']} {s['country']}".lower()
-            blocks += f'<a data-s="{esc(key)}" class="card school-card" style="padding:12px 16px;margin-bottom:8px" href="school/{s["slug"]}.html"><b>{s["name"]}</b> <span style="color:var(--mute);font-size:13px">{s["name_en"]} · {s["city"]} · {curr_text(s)}</span></a>'
+            blocks += f'<a data-s="{esc(key)}" class="card school-card" style="padding:12px 16px;margin-bottom:8px" href="school/{s["slug"]}.html"><b>{s["name"]}{closed_mark(s)}</b> <span style="color:var(--mute);font-size:13px">{s["name_en"]} · {s["city"]} · {(s["closed"]["date_ko"] + " 폐교") if s.get("closed") else curr_text(s)}</span></a>'
     body = head(f"전체 학교 목록 {len(schools)}곳 | {BRAND}", f"국내·해외 국제학교 {len(schools)}곳 학교별 1:1 화상과외 안내 페이지 목록. 학교 이름으로 검색하세요.", "schools.html", rel)
     body += header(rel)
     body += f"""
@@ -983,7 +1016,104 @@ def add_school_graph(body, s, title, has_curr, curr_names):
     return add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
 
 
+def build_closed_school(s, all_rows, countries, city_pages):
+    """폐교 학교 페이지 (2026-12-23 사용자 승인). 기존 주소·canonical 유지, noindex 없음, sitemap 유지.
+    맨 위 폐교 안내(공식 출처·확인일) → 같은 도시 다른 학교 안내 → FAQ → 근거. 재학생·입학 과외 안내 문구는 쓰지 않는다."""
+    rel = "../"
+    tf = tuition_facts()
+    c = s["closed"]
+    path = f"school/{s['slug']}.html"
+    url = f"{DOMAIN}/{path}"
+    home, org = DOMAIN + "/", DOMAIN + "/#organization"
+    cslug = s["cslug"]
+    city_slug_ = city_pages[(s["country"], s["city"])][0]
+    same_city = [o for o in all_rows if o["country"] == s["country"] and o["city"] == s["city"]
+                 and o["slug"] != s["slug"] and not o.get("closed")]
+    names = "·".join(o["name"].split(" (")[0] for o in same_city)
+    title = f"{s['name']} {c['year']}년 폐교 안내 | {s['city']} 다른 학교 과외 {BRAND}"
+    desc = (f"{s['name']}({s['name_en']})는 {c['date_ko']} 폐교했습니다(학교 발표문·{s['country']} 교육부 폐교 목록 기준, "
+            f"확인일 {c['checked']}). {s['city']}의 {names} 과외 안내로 이어집니다.")
+    src_items = "".join(
+        f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["label"])}</a> · 확인일 {c["checked"]}<q>{esc(x["quote"])}</q></li>'
+        for x in c["sources"])
+    cards = "".join(school_card(o, rel) for o in same_city)
+    ss_links = "".join(f'<a href="{rel}{ss_path(p)}">{esc(o["name"])} {esc(p["subject"])} 과외</a>'
+                       for o in same_city for p in ss_pages_for(o["slug"]))
+    curr_list = "; ".join(f"{o['name']}: {curr_text(o)}{(' (' + o['note'] + ')') if o['note'] else ''}" for o in same_city)
+    faq = [
+        (f"{s['name']}는 지금도 운영하나요?",
+         f"아니요. 학교 이사회는 2021년 11월 1일 발표문에서 당시 Year 12·13 학생이 2년 과정 IB Diploma를 마칠 수 있도록 2023년 6월까지 운영한 뒤 문을 닫겠다고 밝혔고, "
+         f"{s['country']} 교육부 폐교 학교 목록에는 폐교일이 {c['date_ko']}로 적혀 있습니다. 지금은 입학하거나 재학할 수 없습니다."),
+        (f"{s['city']}에서 다른 학교를 찾는다면 어디를 보면 되나요?",
+         f"{BRAND} 목록에 있는 {s['city']} 학교는 {curr_list}입니다. 교육과정 표기는 각 학교 페이지의 공식 출처·확인일 기준이며, 입학·전학 조건은 각 학교 공식 안내로 확인해 주세요."),
+        (f"{BRAND} 수업은 어느 학교 학생이 신청할 수 있나요?",
+         f"학교와 관계없이 학생이 실제로 듣는 과목과 학교 자료를 기준으로 1:1 화상수업을 합니다. {tf['weeks']}주 기준 수업료는 {tf['faq_combo']}이며, 정규 수업 전 약 20분 무료 테스트를 신청할 수 있습니다."),
+    ]
+    faqs = "".join(f"<details{' open' if i == 0 else ''}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for i, (q, a) in enumerate(faq))
+    body = head(title, desc, path, rel, og=og_image_url(s))
+    body += header(rel)
+    body += f"""
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="{rel}index.html">홈</a> › <a href="{rel}region/{cslug}.html">{s['country']}</a> › <a href="{rel}city/{city_slug_}.html">{s['city']}</a> › {s['name']}</div>
+  <h1>{esc(s['name'])} 폐교 안내</h1>
+  <p>{s['name_en']} · {s['city']} · {c['date_ko']} 폐교</p>
+  <div class="facts"><span>{s['country']} · {s['city']}</span><span>{c['year']} 폐교</span><span>옛 IB DP 전문 고등학교</span></div>
+  <div class="cta"><a class="btn btn-p" href="#nearby">{s['city']} 다른 학교 보기</a> <a class="btn btn-o" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
+</div></section>
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">{esc(s['name'])}는 {c['date_ko']} 폐교했습니다</b>
+  <p>학교 이사회(AIC Council)는 2021년 11월 1일 발표문에서 당시 Year 12·13 학생이 2년 과정 IB Diploma를 마칠 수 있도록 2023년 6월까지 운영한 뒤 문을 닫겠다고 밝혔고, {s['country']} 교육부 폐교 학교 목록에는 폐교일이 {c['date_ko']}로 적혀 있습니다. 지금은 이 학교에 입학하거나 재학할 수 없으므로 {BRAND}는 이 학교 재학생·입학 준비 과외를 안내하지 않습니다. {s['city']}의 다른 학교에 다니거나 진학을 준비한다면 아래 학교별 안내를 보세요.</p>
+  <dl class="answer-list">
+    <div><dt>폐교일</dt><dd>{c['date_ko']} ({s['country']} 교육부 폐교 학교 목록 기준)</dd></div>
+    <div><dt>확인일</dt><dd>{c['checked']}</dd></div>
+    <div><dt>{s['city']} 다른 학교</dt><dd>{esc(names)}</dd></div>
+  </dl>
+  <p class="answer-cta"><a class="btn btn-d" href="#nearby">{s['city']} 다른 학교 안내 보기</a> <a href="#evidence">폐교 근거 보기</a></p>
+</div></div></section>
+
+<section id="nearby"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">{s['city']}</span><h2>{s['city']} 다른 학교 과외 안내</h2><p>{BRAND} 목록에 있는 {s['city']} 학교입니다. 교육과정은 각 학교 페이지에 공식 출처·확인일과 함께 적었습니다. <a href="{rel}city/{city_slug_}.html">{s['city']} 전체 보기 →</a> · <a href="{rel}region/{cslug}.html">{s['country']} 전체 보기 →</a></p></div>
+  <div class="grid g3">{cards}</div>
+  {('<h3 style="margin-top:22px">' + s['city'] + ' 학교 과목별 전용 안내</h3><div class="region-list">' + ss_links + '</div>') if ss_links else ''}
+</div></section>
+
+<section id="faq" style="background:#fff"><div class="wrap faq">
+  <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{esc(s['name'])} 폐교 자주 묻는 질문</h2></div>
+  {faqs}
+</div></section>
+
+<section id="evidence"><div class="wrap"><div class="evidence-box">
+  <h2>이 페이지의 근거</h2>
+  <dl class="evidence-list">
+    <div><dt>공식 출처</dt><dd><ul class="evidence-src">{src_items}</ul></dd></div>
+    <div><dt>확인 내용</dt><dd>2021년 발표문은 2023년 6월까지 운영한다고 했고, 교육부 목록의 폐교일은 {c['date_ko']}입니다. 이 페이지는 교육부 목록의 날짜를 따릅니다. 학교 홈페이지는 확인일 기준 정상적으로 열리지 않았습니다.</dd></div>
+    <div><dt>수업료·테스트</dt><dd>{BRAND} 공개 수업료표(<a href="{rel}index.html#tuition">홈 수업료</a>)와 약 20분 무료 테스트 운영 기준입니다. 학교와의 제휴는 없습니다.</dd></div>
+    <div><dt>최종 업데이트</dt><dd><time datetime="{PAGE_UPDATED_TOKEN}">{PAGE_UPDATED_TOKEN}</time> · 이 페이지 내용이 마지막으로 바뀐 날</dd></div>
+    <div><dt>정정 요청</dt><dd>학교 정보가 다르거나 바뀌었다면 페이지 주소와 공식 자료 링크를 <a href="#contact">상담 신청서</a>의 ‘남기실 말씀’이나 카카오톡으로 보내 주세요. <a href="{rel}about.html#editorial">작성·검수 기준</a></dd></div>
+  </dl>
+</div></div></section>
+"""
+    body += contact_form(rel)  # 폐교 학교라 학교 기본값을 넣지 않는다(검수 FIX)
+    body += footer(rel, countries)
+    body = add_breadcrumb(body, [("홈", ""), (s["country"], f"region/{cslug}.html"), (s["city"], f"city/{city_slug_}.html"), (s["name"], path)])
+    graph = [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "inLanguage": "ko",
+         "isPartOf": {"@id": home + "#website"}, "publisher": {"@id": org},
+         "dateModified": PAGE_UPDATED_TOKEN, "isBasedOn": [x["url"] for x in c["sources"]],
+         "about": {"@type": "School", "name": s["name_en"], "alternateName": s["name"], "dissolutionDate": c["date"],
+                   "address": {"@type": "PostalAddress", "addressLocality": s["city"], "addressCountry": s["country"]}}},
+        {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+        {"@type": "Organization", "@id": org, "name": BRAND, "url": home},
+    ]
+    body = add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
+    body = page_updated(path, body)
+    write(path, body)
+
+
 def build_school(s, all_rows, countries, city_pages, posts=()):
+    if s.get("closed"):
+        return build_closed_school(s, all_rows, countries, city_pages)
     rel = "../"
     tf = tuition_facts()
     generic = _generic_curr(s)

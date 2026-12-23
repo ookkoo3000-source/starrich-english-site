@@ -15909,7 +15909,7 @@ PAGES += [
         "title": "필립스 엑서터 아카데미(PEA) 수학과외 · 통합수학·미적분(온라인 1:1)",
         "desc": "필립스 엑서터 아카데미 수학과외. 신입생의 Transition Mathematics 배정부터 Advanced Integrated Mathematics, MAT410 미적분과 Statistics 선택까지 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["뉴햄프셔 미국 보딩스쿨 · Grade 9~12","수학 배정 시험 · Transition Mathematics","MAT330 이후 미적분·통계 선택"],
-        "answer": "엑서터 신입생은 수학 배정 시험과 이전 이수 내용을 바탕으로 Transition Mathematics나 Integrated Mathematics(MAT210~400) 등 첫 과목을 배정받고, 이후 Introduction to Calculus(MAT410)나 Statistics로 나아갑니다. 학교는 외부 튜터 고용을 권하지 않으며, 튜터와 공부한다면 매 학기 담당 교사와 학업 담당 학장(dean of academic affairs)에게 튜터 이름과 연락처를 알려야 합니다. 인터튜터 수업은 이 절차를 지킨다는 전제로, 학교가 배정한 과목 코드에 맞춰 이미 배운 개념을 학생이 스스로 설명할 수 있게 다지는 데 집중합니다.",
+        "answer": "엑서터 신입생은 수학 배정 시험과 이전 이수 내용을 바탕으로 Transition Mathematics나 Integrated Mathematics(MAT210~400) 등 첫 과목을 배정받고, 이후 Introduction to Calculus(MAT410)나 Statistics로 나아갑니다. 학교는 외부 튜터 고용을 권하지 않으며, 튜터와 공부한다면 매 학기 담당 교사와 학업 담당 학장(dean of academic affairs)에게 튜터 이름과 연락처를 알려야 합니다. 인터튜터 수업은 이 절차를 지킨다는 전제로, 학교가 배정한 과목 코드에 맞춰 이미 배운 개념을 학생이 스스로 설명할 수 있게 다지는 데 집중합니다. 입학 전이나 방학 동안에는 한국어 설명으로 개념을 먼저 붙잡고, 이어서 Transition Mathematics·Integrated Mathematics 수준의 영어 문장제로 같은 내용을 풀어 봅니다.",
         "curr_line": "미국 사립 기숙학교 Grade 9~12 · 10학년 Lower, 11학년 Upper, 12학년 Senior · 가을·겨울·봄 3학기 (2026–27 공식 과목 안내서 기준)",
         "facts": [
             ("신입생 수학 배정 시험", "신입생은 수학 배정 시험을 봅니다. 채점이 끝나면 교무등록처(Registrar’s Office)가 알맞은 과목에 학생을 등록합니다.", 1),
@@ -15941,6 +15941,7 @@ PAGES += [
         "lesson": [
             "입학을 앞둔 학생의 배정 시험 풀이는 돕지 않으며, 이전 학교에서 이미 배운 대수·기하 개념을 영어 문장제로 다시 설명해 보는 데서 시작합니다. 입학 후에는 엑서터가 배정한 Transition Mathematics 코드와 다음 학기 과목에 맞춰 수업 범위를 정합니다.",
             "MAT210~330 진도에서는 영어 문제의 조건을 그림과 식으로 각각 옮기고, 좌표나 벡터를 택한 이유를 학생이 자기 말로 설명하도록 연습합니다.",
+            "Introduction to Calculus(MAT410)를 앞둔 방학에는 변화율이 무엇을 뜻하는지 한국어로 충분히 이야기한 다음, 같은 내용을 담은 영어 문장제를 학생이 소리 내어 읽고 식을 세운 근거를 짧은 영어 문장으로 남겨 봅니다.",
             "MAT410이나 MAT41C를 듣는 학생은 제출 과제가 아닌 별도 연습 문제로 같은 변화율을 식·그래프·수치로 풀어 봅니다. 학교 과제에 대한 도움 범위는 담당 교사가 정한 기준을 따릅니다.",
             "MAT42S 추론 통계에서는 신뢰구간을 계산하는 일과 결과를 문장으로 해석하는 일을 나눠 연습하고, 수업 뒤 학부모님께 혼자 설명할 수 있게 된 부분을 전합니다.",
         ],
@@ -15973,9 +15974,7 @@ PAGES += [
         "head_title": "필립스 아카데미 앤도버(Andover) AP 수학과외 · Precalculus·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "필립스 아카데미 앤도버(미국 보딩스쿨) AP 수학과외. 2026–27 Course of Study의 MTH320~360 Precalculus, AP Calculus AB·BC(MTH560~595), AP Statistics 성적 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · Junior~Senior", "T1~T3 3학기제 · MTH320~360 Precalculus", "AP Calculus AB/BC · AP Statistics"],
-        "answer": ("앤도버에서 수학 배치를 받은 뒤 AP Calculus까지는 어떤 순서로 올라가게 될까요? "
-                   "학교의 2026–27 Course of Study에 따르면 수학은 학년이 아니라 배치 결과로 시작 과목이 정해지고, MTH320~360 Precalculus를 거쳐 AP AB Calculus(MTH560~578)나 AP BC Calculus(MTH580~590), 또는 1년 집중형 MTH575·MTH595로 이어집니다. "
-                   "AP 과정마다 MTH340·350·360 성적 기준이 다르므로, 지금 듣는 과목 번호와 학기 성적부터 함께 확인합니다."),
+        "answer": "앤도버에서 수학 배치를 받은 뒤 AP Calculus까지는 어떤 순서로 올라가게 될까요? 학교의 2026–27 Course of Study에 따르면 수학은 학년이 아니라 배치 결과로 시작 과목이 정해지고, MTH320~360 Precalculus를 거쳐 AP AB Calculus(MTH560~578)나 AP BC Calculus(MTH580~590), 또는 1년 집중형 MTH575·MTH595로 이어집니다. AP 과정마다 MTH340·350·360 성적 기준이 다르므로, 지금 듣는 과목 번호와 학기 성적부터 함께 확인합니다. 방학 수업에서 함수 변환이나 지수·로그의 원리는 한국어로 풀어 설명하고, 문제 연습은 MTH330·MTH340 같은 앤도버 Precalculus 과목 범위의 영어 문항으로 합니다.",
         "curr_line": "미국 보딩스쿨(사립 기숙학교) · T1~T3 3학기제 · 학교 자체 과목 번호와 AP 표기 과목 병행 (2026–27 Course of Study 기준)",
         "facts": [
             ("학년 명칭과 수학 배치", "2026–27 Course of Study는 9학년을 Junior, 10학년을 Lower, 11학년을 Upper, 12학년과 PG를 Senior라고 부릅니다. 영어는 학년에 따라 과목이 정해지지만, 수학은 이전 학습과 배치 시험 결과로 시작 과목이 정해진다고 적고 있습니다.", 0),
@@ -16012,6 +16011,7 @@ PAGES += [
         "lesson": [
             "첫 상담에서 학생이 배정된 과목 번호(예: MTH330, MTH575)와 지난 학기 숫자 성적, 최근 시험지를 받아 학교 Course of Study의 선수 조건과 나란히 놓고 봅니다.",
             "앤도버 Precalculus는 MTH330·340·350·360이 학기마다 한 과목씩 바뀌므로, 방학이나 학기 사이에 지난 과목에서 흔들린 단원(함수 변환, 지수·로그, 삼각함수 등)을 짚고, 학기 중 질문은 먼저 담당 교사에게 가져가도록 안내합니다.",
+            "방학에 MTH340·350·360에서 흔들린 단원을 다시 볼 때, 삼각함수 그래프가 왜 그렇게 움직이는지는 한국어로 짚고 영어로 된 문제 지시문은 학생이 직접 해석해 무엇을 답해야 하는지 말해 보게 합니다.",
             "MTH340·350·360 성적이 AP AB·BC 진입 기준이 되는 만큼 Precalculus 단계에서는 학기 시험 대비를 중심에 두고, 학과 시험에서 쓰는 TI-84 그래핑 계산기 활용도 함께 연습합니다.",
             "학교가 여름 학습을 과정 건너뛰기가 아닌 심화로 보라고 안내하므로, 방학 수업은 다음 과목 선행이 아니라 약한 단원 보완과 이해 심화로 구성하고 수업 후 학부모님께 진행 상황을 전합니다.",
         ],
@@ -16044,7 +16044,7 @@ PAGES += [
         "head_title": "초트 로즈마리 홀(Choate) 수학과외 · Algebra II·Precalculus·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "초트 로즈마리 홀 수학과외. Algebra II의 일반·Accelerated·Honors 과정부터 Fundamentals of Precalculus와 Calculus AB·BC, Honors까지, 배정 과목과 다음 선수 조건을 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · Third~Sixth Form","Algebra II 일반·Accelerated·Honors","Precalculus에서 미적분·통계로"],
-        "answer": "초트 수학은 Algebra II 다음에 Fundamentals of Precalculus(MA421), Precalculus, Advanced(MA435AD), Precalculus, Honors(MA450HO) 중 어디에 배정되는지가 이후 Calculus AB·BC, Honors 진입을 가릅니다. MA421은 미적분으로 바로 이어지지 않아, 학교는 다음 과정으로 Data Science(MA441)나 수학과 허가를 받은 MA435AD를 안내하고, Calculus BC, Honors는 MA450HO를 기본 선수 과정으로 둡니다. 초트는 여름에 학교 과목을 미리 배워 건너뛰기보다 캠퍼스에서 정규 과정을 듣기를 권하므로, 과외는 지금 듣는 MA 코드의 개념을 다지는 데 맞춥니다.",
+        "answer": "초트 수학은 Algebra II 다음에 Fundamentals of Precalculus(MA421), Precalculus, Advanced(MA435AD), Precalculus, Honors(MA450HO) 중 어디에 배정되는지가 이후 Calculus AB·BC, Honors 진입을 가릅니다. MA421은 미적분으로 바로 이어지지 않아, 학교는 다음 과정으로 Data Science(MA441)나 수학과 허가를 받은 MA435AD를 안내하고, Calculus BC, Honors는 MA450HO를 기본 선수 과정으로 둡니다. 초트는 여름에 학교 과목을 미리 배워 건너뛰기보다 캠퍼스에서 정규 과정을 듣기를 권하므로, 과외는 지금 듣는 MA 코드의 개념을 다지는 데 맞춥니다. MA 코드별 개념은 한국어로 차근차근 짚어 드리고, 연습은 Precalculus, Honors(MA450HO)처럼 학생이 실제로 듣는 과목의 영어 문제로 이어 갑니다.",
         "curr_line": "미국 보딩스쿨(사립 기숙학교) · Third~Sixth Form(Grade 9~12), 3학기제 · 2026–27 공식 과목 안내서 기준",
         "facts": [
             ("학년과 학기", "초트는 9·10·11·12학년을 각각 Third·Fourth·Fifth·Sixth Form이라 부르며 3학기제로 운영합니다.", 0),
@@ -16076,6 +16076,7 @@ PAGES += [
         "lesson": [
             "첫 화상수업에서는 초트 시간표의 MA 코드와 이전에 배운 단원을 나란히 놓고, 이미 익숙한 내용과 새 반에서 바로 필요한 내용을 구분합니다.",
             "MA250HO나 MA351HO를 듣는 학생은 도형 성질을 증명하거나 함수 그래프가 달라지는 이유를 영어로 설명해 보고, 어느 줄에서 근거가 빠지는지 찾아 고칩니다.",
+            "MA421이나 MA435AD 학생이 함수의 정의역과 치역에서 헷갈릴 때는 원리를 한국어로 먼저 정리해 주고, 그다음 영어 지문을 학생 스스로 읽으며 조건 하나하나를 식으로 바꾸는 과정을 연습합니다.",
             "MA421 수강생은 함수식과 그래프를 오가며 설명해 본 뒤, 미적분 쪽을 알아보는 학생은 삼각함수와 극한을, 데이터를 더 다루고 싶은 학생은 표와 그래프 해석을 연습합니다.",
             "Calculus AB·BC는 학생 시간표의 시작 코드와 이번 학기 진도를 맞춰 확인하고, 수업 뒤에는 혼자 다시 풀 문제와 학교에 물어볼 선수 조건을 짧게 정리해 드립니다.",
         ],
@@ -16105,9 +16106,7 @@ PAGES += [
         "head_title": "디어필드 아카데미(Deerfield) AP 수학과외 · Honors Precalc·AP Calculus BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "디어필드 아카데미(미국 보딩스쿨) 수학과외. 2026–2027 카탈로그의 MAT309·MAT409 Honors 경로와 AP Calculus AB(MAT509)·BC(MAT519)·AP Statistics(MAT529)에 맞춘 입학 전·방학 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · 3학기제", "MAT100~MAT699 레벨 번호 체계", "AP Calculus AB/BC · AP Statistics"],
-        "answer": ("디어필드에서 AP 과목이 줄었다는데 수학은 AP Calculus를 들을 수 있을까요? "
-                   "학교의 2026–2027 School Profile은 현재 공식 AP 과목을 수학·예술과 AP Seminar에만 둔다고 밝히고, 같은 해 과목 카탈로그에는 AP Calculus AB(MAT509), AP Calculus BC(MAT519), AP Statistics(MAT529)가 올라 있습니다. "
-                   "다만 BC로 가는 길은 Honors Algebra II(MAT309)와 Honors Precalculus(MAT409)를 거치는 구조라, 지금 듣는 반의 번호와 다음 해 배정 조건부터 함께 확인해 보세요."),
+        "answer": "디어필드에서 AP 과목이 줄었다는데 수학은 AP Calculus를 들을 수 있을까요? 학교의 2026–2027 School Profile은 현재 공식 AP 과목을 수학·예술과 AP Seminar에만 둔다고 밝히고, 같은 해 과목 카탈로그에는 AP Calculus AB(MAT509), AP Calculus BC(MAT519), AP Statistics(MAT529)가 올라 있습니다. 다만 BC로 가는 길은 Honors Algebra II(MAT309)와 Honors Precalculus(MAT409)를 거치는 구조라, 지금 듣는 반의 번호와 다음 해 배정 조건부터 함께 확인해 보세요. 입학 전이나 학교 방침을 확인한 방학 동안 함수 개념의 뼈대는 한국어로 설명해 드리고, 문제는 Honors Algebra II·Honors Precalculus 수준의 영어 지문으로 풀어 봅니다.",
         "curr_line": "미국 보딩스쿨(사립 기숙학교) 자체 교육과정 · 수학은 공식 AP 과목 개설 (2026–2027 Course Catalog·School Profile 기준)",
         "facts": [
             ("AP 과목에 대한 학교 입장", "2026–2027 School Profile(1쪽)은 디어필드가 지난 몇 년 동안 AP 과목 수업을 줄여 왔고, 지금은 공식 AP 과목을 수학과 예술, AP Seminar에서만 연다고 적고 있습니다. 같은 자료(2쪽)는 AP 과목을 듣지 않은 과목도 학생이 원하면 AP 시험을 볼 수 있다고 덧붙입니다.", 1),
@@ -16141,6 +16140,7 @@ PAGES += [
             "첫 상담에서 학생의 현재 과목 번호(예: MAT305, MAT309, MAT405)와 최근 평가지를 보고, 디어필드 카탈로그의 다음 단계 과목과 그 선수 조건을 표로 정리합니다.",
             "입학 예정 학생은 지금 다니는 학교에서 마치는 과목의 빈틈을 진단해 보완하되, 배치고사는 학생이 혼자 실력대로 치르도록 하고 시험 문제 자체는 다루지 않습니다.",
             "MAT409에 배정된 입학 예정 학생은, 이 반이 MAT405 범위를 겨울 학기 말까지 끝낸다는 점에 맞춰 입학 전 여름에 Algebra II의 함수 단원을 먼저 점검합니다.",
+            "입학 전 여름에 Algebra II 함수 단원을 점검할 때는 그래프 변형의 원리를 한국어로 대화하듯 정리하고, 영어로 된 연습 문제를 학생이 읽어 핵심 조건을 표시한 뒤 자기 말로 다시 풀어 말하게 합니다.",
             "방학 중 수업은 학교 방침을 확인한 경우에만 진행하며, 학교 과제나 평가는 다루지 않고 지난 학기 단원의 개념과 영어 서술 연습에 집중한 뒤 학부모님께 다룬 내용을 정리해 드립니다.",
         ],
         "faq": [
@@ -16177,7 +16177,7 @@ PAGES += [
         "head_title": "하치키스 스쿨(Hotchkiss) 수학과외 · Honors Precalculus·Honors Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 하치키스 스쿨 수학과외. Algebra II and Trigonometry에서 Honors Precalculus와 Honors Calculus로 이어지는 과목별 선수 조건과 자녀의 진도를 함께 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Prep~Senior","Geometry 인정 여부와 300번대 배치","Honors Calculus·Further Math"],
-        "answer": "하치키스 수학은 신입생 배치시험과 Geometry 확인 양식으로 첫 과목이 정해지고, 300번대 Algebra II and Trigonometry 다음 Precalculus 수준이 이후 미적분 경로를 가릅니다. 2026–27 카탈로그는 Honors Precalculus(MA450Y)를 Honors Calculus(MA551Y)의 준비 과정으로, Honors Advanced Precalculus(MA480Y)를 Honors Advanced Calculus(MA581Y)의 준비 과정으로 설명합니다. 인터튜터에서는 학교가 추천한 과목을 기준으로 함수와 삼각법에서 먼저 보완할 부분을 찾습니다.",
+        "answer": "하치키스 수학은 신입생 배치시험과 Geometry 확인 양식으로 첫 과목이 정해지고, 300번대 Algebra II and Trigonometry 다음 Precalculus 수준이 이후 미적분 경로를 가릅니다. 2026–27 카탈로그는 Honors Precalculus(MA450Y)를 Honors Calculus(MA551Y)의 준비 과정으로, Honors Advanced Precalculus(MA480Y)를 Honors Advanced Calculus(MA581Y)의 준비 과정으로 설명합니다. 인터튜터에서는 학교가 추천한 과목을 기준으로 함수와 삼각법에서 먼저 보완할 부분을 찾습니다. 수업에서는 함수와 삼각법의 원리를 한국어로 이해하도록 돕고, Algebra II and Trigonometry나 Honors Precalculus에서 보게 될 영어 표현으로 문제를 풀어 봅니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨) · Prep(9학년)~Senior(12학년) · 가을/봄 학기 및 연간 과목 (공식 2026–27 자료 기준)",
         "facts": [
             ("학년과 학기 코드", "2026–27 School Profile의 학년 표기는 Prep(9학년)·Lower Mid(10학년)·Upper Mid(11학년)·Senior(12학년, PG 포함)입니다. 과목 코드 끝의 F는 가을 학기, S는 봄 학기, Y는 연간 과목을 뜻합니다.", 1),
@@ -16210,6 +16210,7 @@ PAGES += [
         "lesson": [
             "배치시험은 계산기·책·인터넷 없이 학생 혼자 치러야 하므로 시험 풀이는 돕지 않습니다. 시험 전에는 학교 안내대로 이미 배운 대수 단원만 복습하고 처음 보는 내용은 미리 가르치지 않으며, Geometry는 성적표와 학교에 낼 확인 양식으로 따로 살펴봅니다.",
             "MA250Y 과제를 화면에 띄워 도형의 변환을 좌표로 적어 본 뒤, 합동이나 닮음이 성립하는 근거를 학생이 자기 말로 설명해 봅니다.",
+            "MA350Y·MA380Y 학생이 역함수 문제에서 막히면 왜 그 순서로 식을 바꾸는지 한국어로 하나씩 묻고 답하며 짚은 뒤, 같은 유형의 영어 문제를 다시 내어 풀이 근거를 학생이 영어 한 문장으로 적어 보게 합니다.",
             "MA350Y나 MA380Y를 듣고 있다면 최근 풀이에서 그래프·역함수·삼각함수를 다룬 부분을 골라, 다음 Precalculus에서 다시 쓰일 개념을 짚습니다.",
             "MA551Y나 MA581Y를 듣는 학생과는 학교 진도에 맞춰 미분·적분 풀이를 검토하고, 필요하면 희망하는 Further Math 과목에 앞서 다시 볼 단원을 정리합니다.",
         ],
@@ -16243,9 +16244,7 @@ PAGES += [
         "head_title": "로렌스빌 스쿨(Lawrenceville) 수학과외 · Precalculus BC·Honors Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "로렌스빌 스쿨 수학과외. 2026–27 Course Catalog의 Algebra II, Precalculus·Precalculus BC, Honors Calculus AB/BC·Honors Statistics 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 뉴저지 보딩스쿨(기숙·통학) · 9~12학년·PG", "Second~Fifth Form · Fall/Winter/Spring 3학기", "Honors Calculus AB/BC · Honors Statistics"],
-        "answer": ("로렌스빌에서 우리 아이가 Precalculus와 Precalculus BC 중 어느 쪽을 들어야 Honors Calculus BC까지 갈 수 있을까요? "
-                   "학교의 2026–27 Course Catalog를 보면 Honors Calculus BC(MA521)의 선수 과목은 Precalculus BC(MA421) 하나이고, Precalculus BC는 겨울·봄 학기에 극한·연속·도함수를 먼저 다룹니다. "
-                   "그래서 지금 듣는 Algebra II 또는 Advanced Algebra II 단계에서부터 다음 해 과목 배정과 졸업 요건(400·500 레벨 수학 1년 이수)을 함께 놓고 수업 계획을 잡습니다."),
+        "answer": "로렌스빌에서 우리 아이가 Precalculus와 Precalculus BC 중 어느 쪽을 들어야 Honors Calculus BC까지 갈 수 있을까요? 학교의 2026–27 Course Catalog를 보면 Honors Calculus BC(MA521)의 선수 과목은 Precalculus BC(MA421) 하나이고, Precalculus BC는 겨울·봄 학기에 극한·연속·도함수를 먼저 다룹니다. 그래서 지금 듣는 Algebra II 또는 Advanced Algebra II 단계에서부터 다음 해 과목 배정과 졸업 요건(400·500 레벨 수학 1년 이수)을 함께 놓고 수업 계획을 잡습니다. 로그·삼각함수의 원리는 한국어로 설명하고, 연습 문제와 풀이 서술은 Precalculus BC 수업에서 쓰는 영어 용어로 진행합니다.",
         "curr_line": "미국 보딩스쿨 자체 교육과정 · AP 표기 과목 없음, 일부 Honors 과목은 AP 시험 응시 필수 (2026–27 Course Catalog, 2025–26 Student Handbook 기준)",
         "facts": [
             ("Form과 학년", "학교 입학 지원 안내 페이지는 Second Form을 9학년, Third Form을 10학년, Fourth Form을 11학년, Fifth Form을 12학년(Post-Graduate 포함)으로 구분합니다.", 4),
@@ -16278,6 +16277,7 @@ PAGES += [
         "lesson": [
             "첫 상담에서 학생이 지금 듣는 과목 번호(예: MA325, MA421)와 Form을 확인하고, 채점이 끝나 돌려받은 과제·시험지를 보며 함수 해석·증명 서술·계산 정확도 가운데 어디서 점수가 새는지 짚습니다.",
             "Algebra II나 Advanced Algebra II 단계 학생은 다음 해 Precalculus와 Precalculus BC 중 어느 쪽을 목표로 할지 정하고, 그 선택에 필요한 로그·삼각함수·원뿔곡선 단원을 학교 진도에 맞춰 다집니다.",
+            "Precalculus BC에서 극한·연속을 처음 접하는 학생에게는 그 뜻을 한국어 예시로 먼저 풀어 드리고, 영어로 된 연습 문항을 읽으며 조건 문장과 묻는 문장을 구분하는 습관부터 들입니다.",
             "Honors Calculus AB·BC나 Honors Statistics 수강생은 학교 수업을 따라가는 단원 복습과, 수강생 전원이 치르는 5월 AP 시험의 서술형 연습을 학기 흐름에 맞춰 나눠 배치합니다.",
             "여름 학습으로 레벨을 건너뛸 수 없다는 학교 규정에 맞춰 방학 수업은 선행이 아니라 직전 과목의 약점 보완과 새 과목 첫 단원 준비에 쓰고, 매 수업 뒤 학부모님께 진행 내용과 다음 과제를 전합니다. 학기 중에는 핸드북의 contract cheating 규정에 따라 제출할 과제를 대신 풀거나 고쳐 주지 않고, 학교 과제에 대한 피드백은 담당 교사가 허락한 범위에서만 줍니다.",
         ],
@@ -16312,7 +16312,7 @@ PAGES += [
         "title": "세인트 폴스 스쿨(SPS) 수학과외 · Precalculus·Calculus Honors(온라인 1:1)",
         "desc": "세인트 폴스 스쿨(SPS, 미국 뉴햄프셔) 수학과외. Third~Sixth Form의 Geometry·Algebra 2 배치부터 Precalculus Honors와 Calculus 1–2 Honors 진입까지, 학생의 과목과 학교 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 뉴햄프셔 사립 기숙학교 · Grades 9–12","수학 배치 · 성적표·교사 평가·배치 시험","Precalculus Honors · Calculus 1–2 Honors"],
-        "answer": "세인트 폴스 스쿨에서 Algebra 2 Honors를 듣고 있다면, 다음 과목은 Precalculus일까요, Precalculus Honors일까요? 2026–27 과목표는 Precalculus Honors의 기준을 Algebra 2 Honors B- 이상 또는 수학과 책임자 허가로 안내합니다. 최근 함수 문제를 함께 풀어 보면서 현재 과목에서 놓친 부분과 다음 과정에서 필요한 내용을 나눠 살펴봅니다.",
+        "answer": "세인트 폴스 스쿨에서 Algebra 2 Honors를 듣고 있다면, 다음 과목은 Precalculus일까요, Precalculus Honors일까요? 2026–27 과목표는 Precalculus Honors의 기준을 Algebra 2 Honors B- 이상 또는 수학과 책임자 허가로 안내합니다. 최근 함수 문제를 함께 풀어 보면서 현재 과목에서 놓친 부분과 다음 과정에서 필요한 내용을 나눠 살펴봅니다. 막힌 지점의 원리는 한국어로 풀어 드리고, 연습은 Algebra 2 Honors나 Precalculus Honors 단원명을 그대로 딴 영어 연습 문제로 이어 갑니다.",
         "curr_line": "미국 사립 기숙학교 고등과정 · Third~Sixth Form(9~12학년) · 연 3텀 · SPS 2026–27 과목표 및 학교 프로필 기준",
         "facts": [
             ("SPS의 Form 표기", "학교 핸드북은 9학년을 Third Form, 10학년을 Fourth Form, 11학년을 Fifth Form, 12학년을 Sixth Form이라고 부릅니다.", 2),
@@ -16344,6 +16344,7 @@ PAGES += [
         "lesson": [
             "첫 화상수업에는 SPS 시간표의 과목명과 최근 풀이를 펼쳐 놓고, Algebra 1에서 배운 식 변형이 Geometry의 증명이나 Algebra 2의 함수 문제에서 어디서 막히는지 찾아봅니다.",
             "MA300을 듣는 학생은 지수·로그나 삼각함수에서 되짚을 내용을 고르고, MA350을 듣는 학생은 벡터·극좌표처럼 자기 진도에 들어온 단원을 식과 그래프로 번갈아 설명해 봅니다.",
+            "MA300·MA350의 지수·로그 단원에서는 로그 성질이 왜 성립하는지 한국어로 끝까지 따져 본 뒤, 영어 지시문이 붙은 새 문제를 풀며 계산 단계마다 이유를 짧은 영어 구절로 옆에 적게 합니다.",
             "Calculus 1–2 Honors에서는 학교 진도에 맞춰 적분법을 고른 이유부터 말해 보고, 급수 단원에 들어가면 어떤 조건 때문에 그 수렴 판정법을 썼는지 풀이에 남깁니다.",
             "Statistics를 듣는 학생과는 수업 자료의 그래프를 보며 데이터가 뒷받침하는 결론을 영어로 써 보고, 수업 뒤에는 스스로 설명한 부분과 더 연습할 부분을 학부모님께 전합니다. 핸드북 안내대로 과외 사실은 담당 교사와 먼저 공유하도록 권하고, 학점이 걸린 과제는 대신 풀거나 고쳐 주지 않으며, SPS 일과와 겹치지 않는 시간에만 수업합니다.",
         ],
@@ -16376,7 +16377,7 @@ PAGES += [
         "head_title": "그로턴 스쿨(Groton) 수학과외 · Algebra 2·Precalculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 사립 보딩스쿨 그로턴 스쿨 수학과외. Algebra 2 with Trigonometry부터 AP Calculus AB·BC와 AP Statistics까지 입학 전·방학 대비 1:1 화상수업, 20분 무료 테스트. 재학생 학기 중 외부 과외는 안내하지 않습니다.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12(Form III~VI)", "Precalculus 세부 경로 · 봄 배치 시험", "AP Calculus AB/BC · AP Statistics"],
-        "answer": "그로턴에서 Precalculus with Trigonometry를 들으면 AP Calculus BC로 바로 갈 수 있을까요? 2026–27 과정표에서 이 과목의 다음 단계는 Applied Calculus 또는 AP Calculus AB이며, BC로 가려면 추가 여름 학습을 마친 뒤 수학과의 판단을 받아야 합니다. 학교는 학기 중 외부 과외를 지원하지 않으므로, 이 안내는 입학 전 또는 학교 방침을 확인한 방학 중 준비에만 해당합니다.",
+        "answer": "그로턴에서 Precalculus with Trigonometry를 들으면 AP Calculus BC로 바로 갈 수 있을까요? 2026–27 과정표에서 이 과목의 다음 단계는 Applied Calculus 또는 AP Calculus AB이며, BC로 가려면 추가 여름 학습을 마친 뒤 수학과의 판단을 받아야 합니다. 학교는 학기 중 외부 과외를 지원하지 않으므로, 이 안내는 입학 전 또는 학교 방침을 확인한 방학 중 준비에만 해당합니다. 입학 전이나 학교 방침을 확인한 방학 수업에서는 개념을 한국어로 설명하고, Algebra 2 with Trigonometry·Precalculus with Trigonometry 단원에 맞춘 영어 문제로 연습합니다.",
         "curr_line": "미국 사립 보딩스쿨 · Grade 9~12(Form III~VI), Second Form은 Grade 8 · 2026–27 Academic Policies and Course Catalog 기준",
         "facts": [
             ("Form과 학년", "그로턴은 Grade 8을 Second Form, Grade 9를 Third Form, Grade 10~12를 Fourth~Sixth Form이라고 부릅니다. 이 글은 고등 과정인 Grade 9~12의 수학에 초점을 맞춥니다.", 1),
@@ -16410,6 +16411,7 @@ PAGES += [
         "lesson": [
             "입학 전이나 학교 방침을 확인한 방학 중 첫 화상수업에서는 이수 과목을 확인하고, 별도 진단 문제로 이차함수와 기하 풀이를 살펴봅니다.",
             "Algebra 2 with Quadratics와 with Trigonometry 사이에서 준비 범위를 고민한다면, 이차함수의 그래프를 스스로 설명할 수 있는지 확인한 뒤 삼각함수 문제로 넘어갑니다.",
+            "Algebra 2 with Trigonometry를 마친 여름에는 단위원과 삼각비의 관계를 한국어 그림 설명으로 다진 다음, 영어 문장으로 주어진 각도·길이 조건을 학생이 직접 읽어 그림으로 옮기는 연습을 합니다.",
             "Precalculus를 마치고 다음 학년 AP Calculus를 앞둔 여름에는 삼각함수·수열·급수를 먼저 점검하고, BC를 염두에 둔다면 극좌표나 매개변수 문제를 더합니다. 학교가 BC 진입 조건으로 내 주는 여름 과제는 학생이 스스로 해야 하므로, 수업에서 그 과제를 대신 풀거나 고쳐 주지 않습니다.",
             "AP Statistics를 수강하기 전 방학에는 공개 자료로 그래프를 해석하고 통계적 결론을 영어로 써 보는 연습을 하며, 학기 중 학생이 혼자 이어 갈 연습 항목을 학부모님께 정리해 드립니다.",
         ],
@@ -16440,9 +16442,7 @@ PAGES += [
         "head_title": "밀턴 아카데미(Milton Academy) 수학과외 · Proof & Problem Solving·Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "밀턴 아카데미 수학과외 안내. 2026–2027 Upper School 과목 안내서의 Proof & Problem Solving, Algebra 2, Precalculus, Calculus, Statistics 순서와 선수 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · Upper School 9~12학년", "졸업 필수: Proof & Problem Solving · Algebra 2", "AP 표기 수학 과목 없음 · Calculus (Accelerated)·Multivariable"],
-        "answer": ("밀턴 아카데미에 Class IV(9학년)로 들어가면 수학은 어디서 시작하고, AP 수학 수업은 있을까요? "
-                   "학교의 2026–2027 Upper School Course Catalog에 따르면 Class IV 학생 대부분이 Proof & Problem Solving을 듣고 Algebra 2까지가 졸업 필수이며, 그 뒤 Precalculus·Calculus·Statistics는 일반·Honors 수준으로 나뉘고 미적분에는 진도가 빠른 Calculus (Accelerated)도 있습니다. "
-                   "2026–27 School Profile 기준 AP 표기 과목은 Latin Literature 하나뿐이라 수학에는 AP 과목이 없고, 과목 안내서는 외부 학습을 선행이 아닌 심화 목적으로만 권하므로 과외도 지금 듣는 밀턴 과목의 복습과 심화에 맞춰 준비합니다."),
+        "answer": "밀턴 아카데미에 Class IV(9학년)로 들어가면 수학은 어디서 시작하고, AP 수학 수업은 있을까요? 학교의 2026–2027 Upper School Course Catalog에 따르면 Class IV 학생 대부분이 Proof & Problem Solving을 듣고 Algebra 2까지가 졸업 필수이며, 그 뒤 Precalculus·Calculus·Statistics는 일반·Honors 수준으로 나뉘고 미적분에는 진도가 빠른 Calculus (Accelerated)도 있습니다. 2026–27 School Profile 기준 AP 표기 과목은 Latin Literature 하나뿐이라 수학에는 AP 과목이 없고, 과목 안내서는 외부 학습을 선행이 아닌 심화 목적으로만 권하므로 과외도 지금 듣는 밀턴 과목의 복습과 심화에 맞춰 준비합니다. 개념 설명은 한국어로 드리되, 풀이 연습은 Proof & Problem Solving이나 Algebra 2 (Honors)처럼 학생이 수강 중인 밀턴 과목의 영어 문제로 진행합니다.",
         "curr_line": "미국 사립 보딩스쿨 자체 교육과정 · Upper School Class IV~I(9~12학년) (2026–2027 Upper School Course Catalog 기준)",
         "facts": [
             ("졸업 필수 수학", "2026–2027 Upper School Course Catalog(3쪽)는 Proof & Problem Solving과 Algebra 2를 모두 필수로 두고, 대부분의 학생이 매년 1년짜리 수학 과목을 듣는다고 안내합니다. 과목을 고를 때는 입학 전에 배운 내용을 고려하라고 적고 있습니다.", 0),
@@ -16476,6 +16476,7 @@ PAGES += [
         "lesson": [
             "상담 때 학생의 현재 Class(학년), 듣고 있는 밀턴 수학 과목명과 수준(일반·Honors·Accelerated), 최근 과제와 시험지를 받아 과목 안내서의 단원 목록과 맞춰 봅니다.",
             "Proof & Problem Solving이나 Algebra 2 학생은 증명 서술, 영어 문장제 해석, 식 변형 정확도를 나눠 점검하고, 학교 과제를 대신 풀지 않고 학생이 직접 풀이를 설명하게 합니다.",
+            "Statistics나 Statistics (Honors)를 듣는 학생과는 표본과 모집단의 차이처럼 헷갈리기 쉬운 개념을 한국어로 먼저 구분해 두고, 영어로 쓰인 자료 설명을 읽으며 그 구분을 실제 문제에 적용해 봅니다.",
             "Calculus (Accelerated)처럼 진도가 빨라 수업 중 복습 시간이 적은 과목은 지난주 단원을 짧게 다시 정리하고 연습 문제로 빈틈을 확인하는 방식으로 보충합니다.",
             "다음 해 Calculus (Accelerated)·Multivariable Calculus처럼 학과 허가가 필요한 과목을 고민한다면 지금 과목의 이해도를 점검해 학교 상담 때 참고할 수 있게 정리하되, 외부 학습으로 과목을 건너뛸 수 없다는 학교 방침에 따라 다음 과목 진도를 미리 끝내는 선행은 하지 않고, 수업 뒤 학부모님께 진행 상황을 전합니다.",
         ],
@@ -16507,7 +16508,7 @@ PAGES += [
         "title": "태프트 스쿨(Taft) 수학과외 · Honors Precalculus·Calculus(온라인 1:1)",
         "desc": "태프트 스쿨 수학과외. 미국 보딩스쿨 태프트의 Algebra II & Trigonometry, Honors Precalculus·Calculus, Honors Statistics를 현재 과목과 다음 과목 선수 조건에 맞춰 살피는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 보딩스쿨 · 9~12학년","Algebra II & Trigonometry 졸업 요건","Honors Precalculus · Honors Calculus"],
-        "answer": "지금 MA320과 MA330 중 어느 반에 있느냐에 따라 태프트 스쿨의 다음 해 Precalculus 반도 달라질까요? MA320 Accelerated Algebra II & Trigonometry에서는 MA425 Honors Precalculus, MA330 Honors Algebra II & Trigonometry에서는 MA430 Honors Accelerated Precalculus로 이어지는 선수 조건을 먼저 살펴볼 수 있습니다. 지금 듣는 과목 번호부터 확인하고, 다음 수업에 앞서 보완할 함수와 삼각법 단원을 정합니다.",
+        "answer": "지금 MA320과 MA330 중 어느 반에 있느냐에 따라 태프트 스쿨의 다음 해 Precalculus 반도 달라질까요? MA320 Accelerated Algebra II & Trigonometry에서는 MA425 Honors Precalculus, MA330 Honors Algebra II & Trigonometry에서는 MA430 Honors Accelerated Precalculus로 이어지는 선수 조건을 먼저 살펴볼 수 있습니다. 지금 듣는 과목 번호부터 확인하고, 다음 수업에 앞서 보완할 함수와 삼각법 단원을 정합니다. 함수와 삼각법의 원리는 한국어로 짚어 드리고, MA320·MA330 과목에서 마주치는 영어 문제로 같은 원리를 확인합니다.",
         "curr_line": "미국 사립 보딩스쿨 9~12학년 · 한 학년 두 학기 · 2026–27 School Profile 및 수학 과목표 기준",
         "facts": [
             ("AP 대신 어떤 과목이 있나요?", "태프트 수학과 과목표(2026–27 미개설 표기 포함, 2026년 12월 20일 확인)에서 과목명에 AP가 들어간 수학 과목은 찾을 수 없습니다. 미적분과 통계의 심화 과정은 Honors Calculus(MA530), Honors Accelerated Calculus(MA540), Honors Statistics(MA500)로 올라 있습니다.", 0),
@@ -16539,6 +16540,7 @@ PAGES += [
         "lesson": [
             "첫 화상수업에서는 MA 과목 코드와 채점이 끝난 최근 풀이를 놓고 보완할 단원을 고릅니다. 학점이 걸린 과제는 Honor Code에 따라 대신 풀거나 고쳐 주지 않고, 과외에서 도움받은 내용은 학교 기준대로 학생이 밝히도록 안내합니다.",
             "학과 허가를 받아 10학년에 Geometry와 Algebra II를 한 해에 함께 듣는 경우에는, 증명의 근거 쓰기와 다항·유리함수 식 정리 가운데 먼저 흔들리는 쪽을 찾아 주간 복습 분량을 나눕니다.",
+            "MA320이나 MA330 학생에게는 삼각 항등식의 근거를 한국어로 단계별로 보여 드리고, 학생은 영어 문제를 읽고 풀이를 쓸 때 각 줄의 이유를 영어 단어 몇 개로 덧붙이는 연습을 합니다.",
             "MA425·MA430 학생은 역함수와 삼각함수를 그래프로 설명한 뒤 극한·미분 문제로 옮겨, 다음 단원에서 다시 필요한 개념을 찾아냅니다.",
             "MA500 학생은 통계 결과를 영어 문장으로 설명하고, MA540 학생은 급수와 극좌표에서 조건을 쓰는 연습을 하며, 수업 뒤에는 과목별로 다음에 풀 문제를 남깁니다.",
         ],
@@ -16572,9 +16574,7 @@ PAGES += [
         "head_title": "루미스 채피 스쿨(Loomis Chaffee) 수학과외 · Advanced Precalc·CL Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "루미스 채피 스쿨 수학과외. 2026–27 과목 안내서의 Advanced Algebra II, 세 갈래 Precalculus, CL Calculus AB/BC·CL Statistics 선수 조건과 핸드북 튜터 안내를 반영한 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨(사립 기숙학교) · 9~12학년·PG", "3학기(trimester)제 · CL·Advanced 등급", "CL Calculus AB/BC · CL Statistics"],
-        "answer": ("루미스 채피에는 AP Calculus라는 과목이 없다는데, 미적분은 어떤 과목으로 듣게 되나요? "
-                   "학교의 2026–27 과목 안내서에는 AP라는 이름의 수학 과목이 없고 최상위 과목은 CL Calculus AB·CL Calculus BC·CL Statistics처럼 CL(College Level)로 표기되며, 대학 제출용 2026–27 프로필은 이 CL 과목을 AP 수준 이상으로 본다고 밝힙니다. "
-                   "어느 CL 과목으로 이어질지는 지금 Precalculus, Advanced Precalculus, Advanced Precalculus with Differential Calculus 가운데 어느 반에 있는지에 따라 갈리므로, 현재 과목 이해도와 다음 해 선수 조건을 함께 점검하는 것이 출발점이며, 학교 핸드북에 따라 튜터 이용은 과목 교사·어드바이저와 먼저 상의하는 것을 전제로 합니다."),
+        "answer": "루미스 채피에는 AP Calculus라는 과목이 없다는데, 미적분은 어떤 과목으로 듣게 되나요? 학교의 2026–27 과목 안내서에는 AP라는 이름의 수학 과목이 없고 최상위 과목은 CL Calculus AB·CL Calculus BC·CL Statistics처럼 CL(College Level)로 표기되며, 대학 제출용 2026–27 프로필은 이 CL 과목을 AP 수준 이상으로 본다고 밝힙니다. 어느 CL 과목으로 이어질지는 지금 Precalculus, Advanced Precalculus, Advanced Precalculus with Differential Calculus 가운데 어느 반에 있는지에 따라 갈리므로, 현재 과목 이해도와 다음 해 선수 조건을 함께 점검하는 것이 출발점이며, 학교 핸드북에 따라 튜터 이용은 과목 교사·어드바이저와 먼저 상의하는 것을 전제로 합니다. 수업은 개념을 한국어로 풀어 설명하는 데서 출발해, Advanced Precalculus나 CL Calculus AB 같은 학교 과목명에 맞춘 영어 문제 풀이로 넘어갑니다.",
         "curr_line": "미국 사립 보딩스쿨 자체 교육과정 · CL(College Level)·Advanced 과목 등급, 3학기제 (2026–27 Course Offerings & Descriptions·College Admission Profile 기준)",
         "facts": [
             ("CL·Advanced 표기", "학교의 2026–27 College Admission Profile은 가장 높은 단계의 과목을 성적표에 CL(College Level)로 표기하고 학교가 이를 AP 수준 이상으로 여긴다고 설명합니다. 속도가 빠르고 정규 범위를 넘어서며 과제가 긴 과목은 Advanced로 따로 구분합니다.", 1),
@@ -16606,6 +16606,7 @@ PAGES += [
         "lesson": [
             "수업을 시작하기 전에 학생의 현재 수학 반 이름과 trimester 성적, 채점이 끝난 테스트를 보고, 2026–27 과목 안내서에 적힌 다음 해 선수 조건 가운데 어떤 단원이 비어 있는지 표시합니다.",
             "세 학기로 나뉜 일정에 맞춰 학기마다 남은 단원을 정리하고, 특히 Advanced Precalculus with Differential Calculus처럼 봄 학기에 미분이 시작되는 반은 그 전에 함수·삼각 단원을 단단히 다집니다.",
+            "Advanced Precalculus with Differential Calculus 학생이 수업에서 미분을 배운 뒤에는 순간변화율의 의미를 한국어 비유로 다시 정리하고, 영어로 적힌 정의 문장을 함께 읽으며 낯선 표현을 하나씩 풀어 봅니다.",
             "학교 핸드북에 따라 과외 시작 전 과목 교사·어드바이저와 상의하도록 안내하고, 채점 중인 과제·테스트와 EduCompass 배치고사, 여름 가속 숙련도 시험은 다루지 않습니다. 9·10학년 기숙 학생은 저녁 자습 시간을 피해 수업 시간을 잡고, 신입생은 지금까지 배운 대수·함수 단원의 빈틈 점검에 집중합니다.",
             "풀이 과정을 영어로 설명하는 연습과 계산 실수 점검을 나눠 진행하고, 매 수업 뒤 학부모님께 다룬 단원과 다음 과제를 짧게 전해 드립니다.",
         ],
@@ -16643,7 +16644,7 @@ PAGES += [
         "title": "케이트 스쿨(Cate) 수학과외 · Math 2·Advanced Calculus(온라인 1:1)",
         "desc": "미국 사립 기숙학교 케이트 스쿨 수학과외. Math 2의 이차함수부터 Math 4와 Advanced Calculus 1로 이어지는 함수 복습까지, 입학 전 또는 어드바이저와 상의한 방학에 문제 중심 방식으로 진행하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · 9~12학년","Math 3·Math 3H 졸업 기준","Math 4·Advanced Math 4/5"],
-        "answer": "Math 2를 듣는 아이는 어느 과목을 거쳐 미적분으로 가나요? 학교가 공개한 2025–26 안내서에는 Math 3 다음 Math 4를 거쳐 학과 승인 후 Advanced Calculus 1로 가는 길과, Honors Math 3/4 뒤 학과 승인을 받아 Advanced Math 4/5에서 미적분을 배우는 길이 나옵니다. 케이트 수학은 학생이 문제를 먼저 풀고 토론하는 문제 중심 수업이라, 인터튜터는 입학 전이나 재학생이 어드바이저와 상의한 방학에 이미 배운 개념을 새 문제로 다시 풀어 보게 하고 학교 숙제·시험은 다루지 않습니다.",
+        "answer": "Math 2를 듣는 아이는 어느 과목을 거쳐 미적분으로 가나요? 학교가 공개한 2025–26 안내서에는 Math 3 다음 Math 4를 거쳐 학과 승인 후 Advanced Calculus 1로 가는 길과, Honors Math 3/4 뒤 학과 승인을 받아 Advanced Math 4/5에서 미적분을 배우는 길이 나옵니다. 케이트 수학은 학생이 문제를 먼저 풀고 토론하는 문제 중심 수업이라, 인터튜터는 입학 전이나 재학생이 어드바이저와 상의한 방학에 이미 배운 개념을 새 문제로 다시 풀어 보게 하고 학교 숙제·시험은 다루지 않습니다. 입학 전이나 어드바이저와 상의한 방학 수업에서 원리 설명은 한국어로 하고, 새 문제는 Math 2·Math 3처럼 케이트 과목 이름에 맞춘 영어 문항으로 냅니다.",
         "curr_line": "미국 사립 기숙학교 · 9~12학년 · 가을·겨울·봄 트라이메스터 | 최신 공개 상세 수강등록 안내서 2025–26, School Profile 2026–27",
         "facts": [
             ("9~12학년과 트라이메스터", "캘리포니아 카핀테리아의 케이트 스쿨은 9~12학년 미국 사립 기숙학교입니다. 2026–27 School Profile은 트라이메스터마다 교과 5과목을 듣고 별도의 예술 요건을 충족해야 한다고 안내합니다.", 1),
@@ -16676,6 +16677,7 @@ PAGES += [
         "lesson": [
             "첫 화상수업에서는 케이트가 배정한 과목명(예: Math 2, Honors Math 3/4)을 확인한 뒤, 학생이 처음 보는 문제를 소리 내어 풀게 해 어느 단계에서 접근이 멈추는지 봅니다. 케이트 수업이 설명보다 문제 풀이와 토론으로 진행되므로, 정답보다 풀이를 시작하는 방법을 먼저 점검합니다.",
             "Math 2를 배운 학생과는 이차식을 인수분해형과 꼭짓점형으로 바꿔 가며 최댓값·최솟값을 찾는 최적화 문제를 풀고, 포물선을 초점과 준선으로 정의했을 때 식이 어떻게 나오는지 영어로 설명해 봅니다.",
+            "Honors Math 3/4를 마친 학생과 방학에 복습할 때는, 처음 보는 영어 문제를 학생이 읽고 어디서부터 손댈지 영어로 먼저 말해 보게 한 뒤 막힌 개념만 한국어로 짚어 줍니다.",
             "Math 4를 마친 학생은 조수 높이나 인구 증가처럼 Math 4 설명에 나오는 상황을 함수식으로 세워 보고, 합성·역함수 표기를 Advanced Calculus 1에서 쓰는 극한·도함수 기호와 연결해 둡니다.",
             "재학생에게는 학기 중 질문을 담당 교사의 주간 오피스아워와 저녁 Learning Lab으로 먼저 가져가도록 권하고, 인터튜터 수업은 어드바이저와 상의를 마친 방학에 Advanced Math 4/5의 복소수·극좌표처럼 이미 지난 단원만 골라 진행합니다. 채점되는 숙제나 시험지는 수업에 가져오지 않도록 안내합니다.",
         ],
@@ -16710,7 +16712,7 @@ PAGES += [
         "title": "대처 스쿨(Thacher) 수학과외 · Math II·Math IV Honors·Calculus(온라인 1:1)",
         "desc": "미국 사립 기숙학교 대처 스쿨 수학과외. 대수와 기하를 함께 배우는 Math II, 극한을 시작하는 Math IV Honors, Calculus I-II Honors 등 자녀가 듣는 과목의 개념을 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 보딩스쿨 · 9~12학년","Math II~IV · 200·300레벨","Calculus I-II Honors · Linear Algebra Honors"],
-        "answer": "대처 스쿨에서 Math IV Honors 다음에는 어떤 미적분을 듣게 될까요? 공개된 2025–26 상세 과목표에는 Math IV Honors 이수와 교사 추천을 조건으로 Calculus I Honors와 Calculus I-II Honors가 나란히 실려 있고, 2026–27 School Profile에도 두 과목이 모두 나옵니다. 대처는 Honor Code에 따라 11·12학년에게 무감독 시험을 맡기고 재학생 외부 과외 규정은 공개하지 않으므로, 수업은 입학 예정 학생의 Algebra 1(이차방정식 포함) 점검을 중심으로 하고 재학생은 학교에 확인한 범위에서만 진행합니다.",
+        "answer": "대처 스쿨에서 Math IV Honors 다음에는 어떤 미적분을 듣게 될까요? 공개된 2025–26 상세 과목표에는 Math IV Honors 이수와 교사 추천을 조건으로 Calculus I Honors와 Calculus I-II Honors가 나란히 실려 있고, 2026–27 School Profile에도 두 과목이 모두 나옵니다. 대처는 Honor Code에 따라 11·12학년에게 무감독 시험을 맡기고 재학생 외부 과외 규정은 공개하지 않으므로, 수업은 입학 예정 학생의 Algebra 1(이차방정식 포함) 점검을 중심으로 하고 재학생은 학교에 확인한 범위에서만 진행합니다. 입학 예정 학생에게는 Algebra 1 개념을 한국어로 풀어 설명하고, 입학 후 Math II로 이어질 것을 생각해 같은 내용을 영어 문제로 다시 풀어 보게 합니다.",
         "curr_line": "미국 캘리포니아주 오하이 소재 사립 기숙학교 · 9~12학년 · 3학기제 (개설: 2026–27 School Profile, 상세 선수 조건: 공개 2025–26 과목표)",
         "facts": [
             ("9학년 입학 전 대수", "학교의 입학 안내는 9학년 신입생이 이차방정식을 포함한 Algebra 1을 마쳤을 것으로 봅니다. 기초 대수만 들어 유리식·무리수·이차방정식을 충분히 다루지 않았다면 입학 전 봄이나 여름에 해당 내용을 보충해야 합니다.", 2),
@@ -16740,6 +16742,7 @@ PAGES += [
         ],
         "lesson": [
             "9학년 입학 전에는 기존 Algebra 1에서 어디까지 배웠는지 살펴보고, 학교가 보충하라고 안내하는 유리식·무리수·이차방정식 중 필요한 단원을 별도 예제로 정리합니다.",
+            "입학 전 이차방정식·유리식을 정리할 때는 근의 공식이 어디서 나오는지 한국어로 함께 유도해 본 다음, 영어로 쓰인 문장제를 읽고 미지수를 무엇으로 둘지 학생이 정하게 합니다.",
             "Math II를 복습할 때는 한 문제를 좌표 그림과 방정식으로 각각 풀어 보고 두 풀이가 같은 결론을 내는 이유를 학생이 설명합니다.",
             "Math IV Honors에서 극한을 이미 배웠다면 새 연습용 그래프를 놓고 함수값과 극한값을 구분한 뒤, 평균변화율에서 도함수로 이어지는 과정을 짚습니다.",
             "학교가 허용하는 범위에서 수업하며, 대처가 Honor Code에서 소개하는 11·12학년 무감독 시험을 포함해 학교 시험과 채점 대상 과제는 다루지 않습니다.",
@@ -16776,7 +16779,7 @@ PAGES += [
         "head_title": "페디 스쿨(Peddie) 수학과외 · MPS·Honors Pre-Calculus·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 페디 스쿨 수학과외. 대수와 기하를 묶은 Problem Solving(MPS) 2년 과정에서 Pre-Calculus 세 수준, AP Calculus AB·BC와 AP Statistics로 이어지는 2026–27 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12·PG", "MPS 1·2 (Core·Advanced·Honors)", "AP Calculus AB/BC · AP Statistics"],
-        "answer": "다른 학교에서 Honors Algebra 2를 마쳤다면 페디 스쿨에서 바로 Honors Pre-Calculus를 들을 수 있을까요? 페디 2026–27 Fall Course Catalog는 다른 학교의 Honors Algebra 2가 대개 Problem Solving: Honors Algebra 2 & Geometry(MPS2 Honors)를 대신할 만큼의 배경을 다루지 않으며, 특히 9학년은 배치시험 결과와 수학과 학과장 면담에 따라 Honors Pre-Calculus 준비 여부가 정해진다고 적고 있습니다. 인터튜터는 페디가 보내는 온라인 배치시험에는 관여하지 않고, 카탈로그가 Honors Pre-Calculus의 배경으로 꼽은 삼각·지수·로그 함수 가운데 이전 학교에서 이미 배운 단원을 입학 전이나 방학에 점검합니다.",
+        "answer": "다른 학교에서 Honors Algebra 2를 마쳤다면 페디 스쿨에서 바로 Honors Pre-Calculus를 들을 수 있을까요? 페디 2026–27 Fall Course Catalog는 다른 학교의 Honors Algebra 2가 대개 Problem Solving: Honors Algebra 2 & Geometry(MPS2 Honors)를 대신할 만큼의 배경을 다루지 않으며, 특히 9학년은 배치시험 결과와 수학과 학과장 면담에 따라 Honors Pre-Calculus 준비 여부가 정해진다고 적고 있습니다. 인터튜터는 페디가 보내는 온라인 배치시험에는 관여하지 않고, 카탈로그가 Honors Pre-Calculus의 배경으로 꼽은 삼각·지수·로그 함수 가운데 이전 학교에서 이미 배운 단원을 입학 전이나 방학에 점검합니다. 입학 전이나 방학 점검에서는 삼각·지수·로그 함수의 원리를 한국어로 설명하고, Honors Pre-Calculus 과목명에 걸맞은 영어 문제로 이해를 확인합니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨) · Grade 9~12와 PG · 3학기(trimester)제 · 2026–27 Fall Course Catalog·Math Curriculum Pathways 기준",
         "facts": [
             ("학년 구성과 학기제", "2026–27 School Profile에 따르면 페디는 Grade 9~12와 PG(졸업 후 1년 과정) 학생이 다니는 학교이고, 3학기(trimester) 학사력과 7교시 블록 시간표로 운영되며 수업은 월~토요일에 있습니다. 같은 자료는 수학 과목이 Core·Advanced·Honors 세 수준으로 나뉘어 Calculus 단계까지 이어진다고 설명합니다.", 2),
@@ -16809,6 +16812,7 @@ PAGES += [
         ],
         "lesson": [
             "입학 예정 학생은 배치시험 전에 이전 학교에서 이미 배운 대수·함수 단원만 복습합니다. 페디의 온라인 배치시험 문제나 응시는 돕지 않고, 배정 결과가 나오면 그 과목에 맞춰 계획을 다시 세웁니다.",
+            "입학을 앞둔 학생이 이전 학교 교재로 배운 지수·로그를 복습할 때는 로그의 정의를 한국어로 다시 세워 주고, 튜터가 만든 영어 문제를 소리 내어 읽으며 낯선 수학 표현을 정리합니다.",
             "MPS 1·2 과정은 대수와 기하가 한 과목 안에 엮여 있으므로, 방학 동안 이미 수업에서 다룬 문제 유형을 골라 좌표·도형·이차함수가 어떻게 연결되는지 다시 정리하고 풀이 근거를 영어 문장으로 쓰는 연습을 합니다. 학교에 제출할 과제와 평가는 이 연습의 자료로 쓰지 않습니다.",
             "Honors Pre-Calculus 학생은 봄 학기에 BC 미분 단원이 시작되므로, 학기 사이 방학에 가을·겨울 학기에 배운 함수·극좌표·수열 단원을 묶어 복습합니다.",
             "AP Calculus AB·BC나 AP Statistics 수강생에게는 학기 중 질문을 수학과 교사가 낮·저녁에 운영하는 Math Center와 교사 면담 시간에 먼저 가져가도록 권합니다. 페디의 외부 과외 규정은 공개 자료에서 찾지 못했으므로, 인터튜터 수업은 학기 사이 방학에 이미 배운 단원의 서술형 근거 쓰기를 다시 점검하는 데 쓰고, 재학생은 학기 중 외부 수업 전에 어드바이저나 Academic Support Office에 먼저 확인하도록 안내합니다.",
@@ -16846,7 +16850,7 @@ PAGES += [
         "head_title": "블레어 아카데미(Blair) 수학과외 · Precalculus Honors·Advanced Survey 미적분",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 블레어 아카데미 수학과외. Algebra 2 Honors·Precalculus Honors에서 Advanced Survey 미적분으로 이어지는 경로와 6.0 성적 기준을 함께 보는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12", "두 학기제 · 최종 성적으로 다음 과목 배치", "AP 대신 AdvSem·AdvSur 미적분"],
-        "answer": "블레어 아카데미에서 Algebra 2를 듣는 자녀도 나중에 Advanced Survey 미적분까지 갈 수 있을까요? 2026–27 Course Catalog에서 재학생의 다음 해 수학 배치는 지금 과목의 최종 성적으로 정해지고, Precalculus Honors 진입 기준도 Algebra 2 5.5 또는 Algebra 2H 4.5처럼 학교의 6.0 척도 점수로 적혀 있습니다. 인터튜터는 성적표의 6.0 척도 점수와 이 진입 기준을 나란히 놓고 이미 배운 단원의 개념 복습 범위를 정하며, 학교가 채점하는 과제·퀴즈·시험은 수업에서 다루지 않습니다.",
+        "answer": "블레어 아카데미에서 Algebra 2를 듣는 자녀도 나중에 Advanced Survey 미적분까지 갈 수 있을까요? 2026–27 Course Catalog에서 재학생의 다음 해 수학 배치는 지금 과목의 최종 성적으로 정해지고, Precalculus Honors 진입 기준도 Algebra 2 5.5 또는 Algebra 2H 4.5처럼 학교의 6.0 척도 점수로 적혀 있습니다. 인터튜터는 성적표의 6.0 척도 점수와 이 진입 기준을 나란히 놓고 이미 배운 단원의 개념 복습 범위를 정하며, 학교가 채점하는 과제·퀴즈·시험은 수업에서 다루지 않습니다. 개념은 한국어로 이해하도록 설명하고, 연습 문제는 Algebra 2H·Precalculus Honors 같은 블레어 과목 이름에 맞는 영어 지문으로 풉니다.",
         "curr_line": "미국 보딩스쿨(사립 기숙학교) · Grade 9~12 · 두 학기제(semester), 연간 과목 3 units (2026–27 Course Catalog 기준)",
         "facts": [
             ("학기 구조와 수학 졸업 요건", "2026–27 Course Catalog에 따르면 한 학년은 두 학기로 나뉘고, 한 학기 과목은 1.5 units, 연간 과목은 3 units입니다. 졸업에 필요한 수학은 9 units로, Algebra I·Geometry·Algebra II 또는 이에 준하는 과정입니다.", 0),
@@ -16882,6 +16886,7 @@ PAGES += [
             "첫 상담에서는 성적표에 적힌 6.0 척도 점수와 지금 듣는 과목명(예: Geometry Honors, Algebra 2H)을 함께 보고, 카탈로그가 정한 다음 과목 진입 점수와 어느 정도 차이가 있는지부터 정리합니다.",
             "학기 중에는 Blair 핸드북이 권하는 대로 담당 교사·어드바이저에게 먼저 도움을 청하도록 하고, 과외는 이미 배운 단원의 개념 복습에 한정합니다. Academic Honor Code는 제출물에서 본인 지식과 외부 자료를 구분하고 완성까지의 학습 과정이 드러나야 한다고 요구하므로, 과외에서 익힌 풀이를 과제에 썼다면 학생이 그 사실을 밝히도록 하고 채점 대상 과제·퀴즈·시험은 수업에 가져오지 않게 합니다.",
             "여름 방학 수업은 4.0을 받아 학교가 여름 학습을 권한 과목의 기초를 다지는 데 맞춥니다. 3.5를 받아 학교가 요구하는 여름 보충(remediation)이 있다면 그 내용과 확인 방법은 학교 안내를 따르며 인터튜터 수업이 이를 대신하지 않습니다. 진도를 앞당기는 선행은 학과장 승인 사항이고 Algebra 2 여름 학습은 인정되지 않으므로, 진도 계획은 학교와 먼저 상의하도록 권합니다.",
+            "Geometry Honors나 Algebra 2H 단원을 다시 볼 때는 각 공식의 뜻을 한국어로 확인한 뒤, 영어 문제의 질문 문장을 학생이 우리말로 옮겨 보고 답을 다시 영어로 적는 왕복 연습을 합니다.",
             "Precalculus Honors나 AdvSem Precalculus H/Calculus A 학생과는 그래프를 보고 극한과 연속을 말로 설명하는 연습을, Statistics 1·2 학생과는 자료 수집 방식과 신뢰구간 해석을 문장으로 쓰는 연습을 합니다.",
         ],
         "faq": [
@@ -16914,7 +16919,7 @@ PAGES += [
         "head_title": "힐 스쿨(The Hill School) 수학과외 · Integrated Mathematics·AP Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 펜실베이니아 사립 기숙학교 힐 스쿨 수학과외. Integrated Math 11~43 배정과 AP Calculus AB·BC, Statistics AP 선수 조건을 살피는 1:1 화상수업, 20분 무료 테스트. 재학생은 Academic Office 승인이 먼저입니다.",
         "chips": ["미국 사립 기숙학교 · 3rd~6th Form", "Integrated Mathematics · 학과 배정", "AP Calculus AB·BC · Statistics AP"],
-        "answer": "힐 스쿨에서 Calculus BC (AP)를 듣기 전에 Calculus AB AP를 꼭 거쳐야 하나요? 수학과 과정표는 Integrated Mathematics 41 또는 42 (Honors)를 마친 학생도 담당 교사 추천과 학과 승인을 받으면 BC를 들을 수 있다고 안내합니다. 2025–26 핸드북 기준 힐은 재학생의 학교 밖 과외에 Academic Office 사전 승인을 요구하고 지도 가능한 튜터 명단을 따로 관리하므로, 수업은 입학 예정 학생의 Algebra 1·Geometry 점검을 중심으로 하고 재학생은 학교 승인을 받은 경우에만 진행합니다.",
+        "answer": "힐 스쿨에서 Calculus BC (AP)를 듣기 전에 Calculus AB AP를 꼭 거쳐야 하나요? 수학과 과정표는 Integrated Mathematics 41 또는 42 (Honors)를 마친 학생도 담당 교사 추천과 학과 승인을 받으면 BC를 들을 수 있다고 안내합니다. 2025–26 핸드북 기준 힐은 재학생의 학교 밖 과외에 Academic Office 사전 승인을 요구하고 지도 가능한 튜터 명단을 따로 관리하므로, 수업은 입학 예정 학생의 Algebra 1·Geometry 점검을 중심으로 하고 재학생은 학교 승인을 받은 경우에만 진행합니다. 입학 전 점검에서는 Integrated Mathematics 31·41 배정 전에 필요한 Algebra 1·Geometry 개념을 한국어로 설명하고, 튜터가 만든 영어 문항으로 풀이를 연습합니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨) · 3rd Form(9학년)~6th Form(12학년) · 3텀제(2026–27 School Profile) · 통합수학·Honors·AP·College Level",
         "facts": [
             ("Form과 학기 구조", "2026–27 School Profile은 9~12학년을 3rd~6th Form으로 부르고, 학년을 세 텀으로 운영한다고 안내합니다.", 0),
@@ -16947,6 +16952,7 @@ PAGES += [
         ],
         "lesson": [
             "3rd·4th Form 입학 예정 학생은 IM 31·41 배정 조건에 나오는 Algebra 1과 Geometry 가운데 이전 학교에서 이미 배운 단원을 튜터가 만든 문제로 점검하며, 힐의 수학 배치시험 문항이나 응시는 돕지 않습니다.",
+            "입학 예정 학생이 Geometry 증명을 다시 볼 때는 합동 조건의 의미를 한국어로 정리해 두고, 튜터가 만든 영어 증명 문제를 읽으며 가정과 결론에 해당하는 문장을 학생이 직접 골라냅니다.",
             "IM 22·32의 Algebra 2 단원을 배운 학생은 지수함수 식을 표와 그래프로 바꿔 보고, 밑이 1보다 클 때와 작을 때 그래프 모양이 왜 달라지는지 말로 설명해 봅니다.",
             "IM 41·42에서 삼각함수를 배웠다면 학교 과제 대신 새로 만든 예제로 그래프와 역함수 풀이를 비교하며, 어느 단원부터 다시 볼지 정합니다.",
             "IM 31 이상을 마치고 Statistics AP를 앞둔 학생은 튜터가 만든 두 변수 자료로 산점도와 회귀직선을 그려 기울기의 뜻을 말해 보며, 학교 과제나 학과장 사전 승인이 필요한 여름 학점 과정은 대신하지 않습니다.",
@@ -16985,7 +16991,7 @@ PAGES += [
         "head_title": "머서스버그 아카데미(Mercersburg) 수학과외 · Advanced Studies Calculus AB·BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 펜실베이니아 사립 기숙학교 머서스버그 아카데미 수학과외. Algebra II에서 Accelerated Precalculus, Advanced Studies Calculus AB·BC로 이어지는 경로에 맞춰 배운 개념을 복습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Grade 9~12·PG", "3학기제 · Algebra II까지 졸업 요건", "Advanced Studies Calculus AB·BC"],
-        "answer": "머서스버그에서는 Algebra II까지만 들으면 수학 요건이 끝나는 건가요? 학교 공식 졸업 요건은 Algebra I·Geometry·Algebra II(또는 동등 과정)를 마칠 때까지 해마다 수학을 듣는 것이고, 그다음 과목은 학년도 표기가 없는 학교 Course Catalog 기준으로 Precalculus, Accelerated Precalculus, Advanced Studies: Precalculus AB 가운데 학과 추천·허가에 따라 정해지며, 2026–27 School Profile의 AS 수학 목록에는 Precalculus C & Calculus A와 Calculus AB·BC가 실려 있습니다. 인터튜터에서는 학교가 배정한 현재 과목을 기준으로 이미 배운 단원을 다지고, 다음 과목의 선수 내용을 함께 점검합니다.",
+        "answer": "머서스버그에서는 Algebra II까지만 들으면 수학 요건이 끝나는 건가요? 학교 공식 졸업 요건은 Algebra I·Geometry·Algebra II(또는 동등 과정)를 마칠 때까지 해마다 수학을 듣는 것이고, 그다음 과목은 학년도 표기가 없는 학교 Course Catalog 기준으로 Precalculus, Accelerated Precalculus, Advanced Studies: Precalculus AB 가운데 학과 추천·허가에 따라 정해지며, 2026–27 School Profile의 AS 수학 목록에는 Precalculus C & Calculus A와 Calculus AB·BC가 실려 있습니다. 인터튜터에서는 학교가 배정한 현재 과목을 기준으로 이미 배운 단원을 다지고, 다음 과목의 선수 내용을 함께 점검합니다. 원리 설명은 한국어로 드리고, 확인 문제는 Accelerated Precalculus나 Advanced Studies: Precalculus AB처럼 배정된 과목에 맞춰 영어로 냅니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨) · Grade 9~12 및 PG · 3학기제(trimester) · 2026–27 School Profile과 학교 공식 Course Catalog(학년도 표기 없음) 기준",
         "facts": [
             ("학년 구성과 3학기제", "2026–27 School Profile에 따르면 머서스버그는 Grade 9~12와 졸업 후 1년 과정(PG)을 둔 남녀공학 기숙·통학 학교이며, 과목별 성적은 세 학기(trimester)가 끝날 때마다 확정됩니다. 표준 수강량은 9·10학년이 학기당 5~6학점, 11·12학년이 학기당 5학점입니다.", 2),
@@ -17019,6 +17025,7 @@ PAGES += [
         "lesson": [
             "첫 상담에서는 학생이 배정받은 과목명(예: Accelerated Precalculus, Advanced Studies: Precalculus AB)과 최근 학기 성적, 수업 노트를 함께 보며 지금 과목의 어느 단원이 다음 과목의 선수 내용과 이어지는지 표시해 둡니다.",
             "Advanced Studies: Precalculus C and Calculus A처럼 극좌표·벡터·행렬·원뿔곡선·급수를 한 해에 이어서 배우는 과목은, 학교 수업에서 이미 다룬 단원을 골라 개념을 다시 풀어 설명하고 비슷한 연습 문제로 이해를 확인합니다.",
+            "Advanced Studies: Precalculus C and Calculus A에서 행렬·원뿔곡선처럼 처음 듣는 용어가 몰려 나오면, 각 개념의 뜻을 한국어로 정리한 짧은 메모를 만들고 영어 연습 문제에서 그 단어가 나올 때마다 메모와 대조해 읽습니다.",
             "머서스버그의 텀 성적에 들어가는 숙제·퀴즈·시험은 수업 자료로 쓰지 않습니다. 공개된 Blue Book 페이지에서는 외부 수업 조항을 확인할 수 없으므로, 텀 중 수업은 어드바이저나 Learning Services의 확인을 받은 뒤에 시작합니다.",
             "입학 전 여름이나 방학에는 Geometry와 Algebra II에서 이미 배운 내용 중 비어 있는 곳을 찾고, 텀 중 막히는 부분은 저녁 자습 시간의 교내 Help Center에 먼저 가져가도록 권합니다.",
         ],
@@ -17053,7 +17060,7 @@ PAGES += [
         "head_title": "노스필드 마운트 허먼(NMH) 수학과외 · Honors Precalculus·Advanced Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 노스필드 마운트 허먼(NMH) 수학과외. MAT 311 Algebra II, MAT 421 Honors Precalculus, MAT 515·525 Advanced Calculus까지 학교 배치 규정에 맞춰 배운 개념을 다지는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["매사추세츠 보딩스쿨(기숙·통학) · 9~12학년과 PG", "2학기 블록제 · 학기당 주요 과목 3개", "Advanced Calculus I·I and II · 600번대"],
-        "answer": "NMH에서 Advanced Calculus I and II(MAT 525)를 들으려면 Honors Precalculus를 거쳐야 하나요? 2026–27 Curriculum Guide에서 MAT 525의 선수 과목은 MAT 421 Honors Precalculus(또는 동등 과정)이고, MAT 411 Precalculus를 마친 학생은 MAT 431 Calculus나 MAT 515 Advanced Calculus I로 이어집니다. 학교는 배치시험을 혼자 치르게 하고 학기 중 외부 기관 과목 수강을 강하게 만류하므로, 인터튜터 수업은 이미 배운 단원 복습과 방학 중 개념 정리에 맞춥니다.",
+        "answer": "NMH에서 Advanced Calculus I and II(MAT 525)를 들으려면 Honors Precalculus를 거쳐야 하나요? 2026–27 Curriculum Guide에서 MAT 525의 선수 과목은 MAT 421 Honors Precalculus(또는 동등 과정)이고, MAT 411 Precalculus를 마친 학생은 MAT 431 Calculus나 MAT 515 Advanced Calculus I로 이어집니다. 학교는 배치시험을 혼자 치르게 하고 학기 중 외부 기관 과목 수강을 강하게 만류하므로, 인터튜터 수업은 이미 배운 단원 복습과 방학 중 개념 정리에 맞춥니다. 방학 중 수업에서는 지난 단원의 원리를 한국어로 다시 세워 드리고, MAT 411·421 같은 과목 범위의 영어 문제로 정리합니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨) · 9~12학년과 PG · 2학기 블록제(학기당 주요 과목 3개) · 2026–27 Curriculum Guide·School Profile 기준",
         "facts": [
             ("학기 블록제와 학점", "2026–27 School Profile에 따르면 NMH는 학기 블록 일정을 쓰고, 학생은 학기마다 주요 과목 3개씩 1년에 6학점을 이수합니다. 한 학기 과목 대부분은 1년 과정에 해당하는 1학점으로 인정됩니다.", 2),
@@ -17088,6 +17095,7 @@ PAGES += [
             "입학 전 수업은 학생이 이전 학교에서 이미 배운 단원만 복습하고, NMH 배치시험 문제나 응시 과정에는 관여하지 않습니다. 학교가 새 내용을 미리 배우지 말라고 안내하므로 다음 과목 선행도 하지 않습니다.",
             "재학생이라면 공개된 2023–24 핸드북 규정대로 담당 교사에게 튜터와 공부한다는 사실을 먼저 알리도록 하고, 이미 수업에서 다룬 MAT 311·321의 함수 단원이나 MAT 411·421의 삼각함수를 다시 짚습니다.",
             "한 학기 동안 1년 분량을 마치는 블록 수업이라 진도가 빠르므로, 겨울방학이나 봄방학에는 지난 학기 노트에서 틀린 유형을 골라 개념을 다시 세우는 데 집중합니다.",
+            "겨울방학에 MAT 321 Honors Algebra II의 함수 단원을 되짚는 학생은 틀린 이유를 한국어로 차근차근 분석한 뒤 비슷한 영어 문항을 새로 풀며 요구하는 형태에 맞게 답을 영어로 마무리합니다.",
             "혼자 해야 하는 과제·시험·Canvas 배치 자료는 풀어 주거나 검토하지 않으며, MAT 515·525 수강생이 개인적으로 AP 시험을 준비할 때는 학교 과제와 분리된 공개 기출로만 연습합니다.",
         ],
         "faq": [
@@ -17121,9 +17129,7 @@ PAGES += [
         "title": "크랜브룩 스쿨(미국 미시간) 수학과외 · AP Calculus·Advanced Topics(온라인 1:1)",
         "desc": "미국 미시간의 보딩스쿨 크랜브룩 스쿨 수학과외. Pre-Analysis H·Pre-Calculus H에서 AP Calculus AB/BC와 Advanced Topics로 이어지는 학교 수학과 배정 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미시간 사립 기숙·통학학교 · Cranbrook Kingswood 9~12학년", "수학과 배정 · 다섯 가지 대표 경로", "AP Calculus AB/BC · Advanced Topics"],
-        "answer": ("크랜브룩에서 우리 아이 수학은 어떤 순서로 올라가나요? "
-                   "2026–27 Curriculum Guide와 학교 안내 자료를 보면 다음 해 수학 반은 수학과가 정하고, Essentials 경로, Pre-Calculus H를 거쳐 AP Calculus AB로 가는 경로, Pre-Analysis H에서 Advanced Topics: Analysis와 Advanced Topics: Calculus II/III로 올라가는 경로가 나뉩니다. "
-                   "인터튜터 1:1 수업은 수학과가 정한 올해 반의 지난 단원을 복습하고, 예를 들어 Pre-Calculus H 학생이라면 AP Calculus AB에 필요한 함수·삼각함수 기초에 빈틈이 없는지 확인합니다."),
+        "answer": "크랜브룩에서 우리 아이 수학은 어떤 순서로 올라가나요? 2026–27 Curriculum Guide와 학교 안내 자료를 보면 다음 해 수학 반은 수학과가 정하고, Essentials 경로, Pre-Calculus H를 거쳐 AP Calculus AB로 가는 경로, Pre-Analysis H에서 Advanced Topics: Analysis와 Advanced Topics: Calculus II/III로 올라가는 경로가 나뉩니다. 인터튜터 1:1 수업은 수학과가 정한 올해 반의 지난 단원을 복습하고, 예를 들어 Pre-Calculus H 학생이라면 AP Calculus AB에 필요한 함수·삼각함수 기초에 빈틈이 없는지 확인합니다. 설명은 한국어로 하되, 확인 문제는 Pre-Calculus H나 Algebra II처럼 학생 반의 과목명 그대로인 영어 문항을 씁니다.",
         "curr_line": "미국 보딩스쿨(사립 기숙·통학) · Cranbrook Kingswood Upper School 9~12학년 · 학기제 · AP와 학교 자체 Advanced Topics(AT) 병행 (2026–27 Curriculum Guide 기준)",
         "facts": [
             ("수학 졸업 요건", "2026–27 Curriculum Guide는 수학 졸업 요건을 매년 1학점씩 이수하고 Algebra I·Geometry·Algebra II 순서 또는 그에 준하는 과정을 마치는 것으로 적습니다. 같은 안내서의 학과별 최소 학점표에서도 수학은 9~10학년 2학점, 11~12학년 2학점입니다.", 0),
@@ -17160,6 +17166,7 @@ PAGES += [
         "lesson": [
             "상담 때 학교가 배정한 올해 과목(예: Algebra II, Pre-Analysis H, Pre-Calculus H)과 성적표, 이미 돌려받은 시험지를 함께 보고 학교 안내 자료의 다섯 경로 중 어디에 있는지부터 정리합니다.",
             "학교 배치시험과 채점 대상 과제·시험은 돕지 않습니다. Upper School의 외부 튜터 관련 규정은 공개 자료에서 찾지 못했으므로 과제 도움 범위는 담당 교사 안내를 먼저 따르고, 수업은 이미 배운 단원의 개념 정리와 별도로 준비한 연습 문제로 진행합니다.",
+            "Pre-Analysis H 학생과는 함수의 개념을 한국어로 깊이 있게 다진 뒤, 영어로 서술된 문제의 긴 조건을 학생이 문장 단위로 나눠 읽고 각 문장이 식의 어느 부분이 되는지 표시하는 연습을 합니다.",
             "AT: Analysis나 AT: Calculus II/III를 듣는 학생과는 학기마다 바뀌는 진도에 맞춰 삼각함수·급수·극좌표처럼 다음 미적분 단계에서 다시 쓰이는 단원을 골라 점검합니다.",
             "여름에 한 단계를 건너뛰려는 경우에는 Summer Work Proposal 승인 여부와 학과장이 제시한 기대치를 먼저 확인하고 그 범위 안에서만 학습 계획을 세우며, 개학 후 학과장 평가 자체는 돕지 않습니다.",
         ],
@@ -17196,7 +17203,7 @@ PAGES += [
             "Integrated Mathematics I·II",
             "AP 대신 Advanced Studies",
         ],
-        "answer": "웹 스쿨스에서 Integrated Mathematics I을 듣는다면 기하와 대수를 어떻게 함께 복습해야 할까요? 학교 과정표에서 이 과목은 Integrated Mathematics II로 이어지며, Precalculus 뒤에는 Calculus와 Advanced Studies Calculus I이라는 선택지가 있습니다. 인터튜터 수업은 입학 전이나 학교에 확인한 방학에 Integrated Mathematics의 좌표기하·변환처럼 이미 마친 단원을 새 예제로 점검하는 데 쓰며, 웹 스쿨스의 배치 진단이나 제출·채점 대상 과제에는 손대지 않습니다.",
+        "answer": "웹 스쿨스에서 Integrated Mathematics I을 듣는다면 기하와 대수를 어떻게 함께 복습해야 할까요? 학교 과정표에서 이 과목은 Integrated Mathematics II로 이어지며, Precalculus 뒤에는 Calculus와 Advanced Studies Calculus I이라는 선택지가 있습니다. 인터튜터 수업은 입학 전이나 학교에 확인한 방학에 Integrated Mathematics의 좌표기하·변환처럼 이미 마친 단원을 새 예제로 점검하는 데 쓰며, 웹 스쿨스의 배치 진단이나 제출·채점 대상 과제에는 손대지 않습니다. 입학 전이나 학교에 확인한 방학 점검에서는 개념 풀이를 한국어로 해 드리고, 새 예제는 Integrated Mathematics I·II 단원을 바탕으로 영어로 준비합니다.",
         "curr_line": "캘리포니아 클레어몬트의 미국 사립 기숙학교(보딩스쿨) · 9~12학년 · 2학기제 · 2026–27 공식 과정표 기준",
         "facts": [
             ("9~12학년 사립 보딩스쿨", "2026–27 학교 프로필에 따르면 웹 스쿨스는 캘리포니아 클레어몬트에서 9~12학년 기숙생과 통학생을 가르치는 미국 사립학교입니다.", 2),
@@ -17227,6 +17234,7 @@ PAGES += [
         "lesson": [
             "수업 범위는 학생이 웹 스쿨스에서 이미 마친 학기 단원으로 한정하고, 학과 진단이나 배정 자료 대신 인터튜터가 새로 만든 예제 몇 문제로 학생이 혼자 설명할 수 있는 지점부터 확인합니다.",
             "Integrated Mathematics I을 공부했다면 좌표를 바꾸어 만든 새 문제로 도형의 닮음이나 변환을 설명하고, Integrated Mathematics II를 공부했다면 원운동 그림에서 삼각함수 그래프를 그려 봅니다.",
+            "Precalculus를 앞둔 방학에는 Integrated Mathematics에서 배운 좌표기하를 한국어로 짚어 정리하고, 영어 지문에서 거리나 기울기를 묻는 표현을 학생이 직접 찾아 식으로 바꾸게 합니다.",
             "Advanced Studies Calculus I 과목 설명이 식·수치·그래프·문장 표현의 연결을 강조하므로, 이미 배운 도함수 하나를 네 방식으로 옮겨 적고 서로 어긋나는 곳이 없는지 영어 수학 용어로 짚어 봅니다.",
             "수업에서 다시 다뤄야 할 개념은 짧게 정리해 드리되, 학교가 내준 숙제·제출용 과제·채점되는 작업·시험 문제는 함께 풀거나 고쳐 주지 않습니다.",
         ],
@@ -17260,7 +17268,7 @@ PAGES += [
         "head_title": "켄트 스쿨(Kent) 수학과외 · Precalculus·Advanced Studies in Calculus",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 코네티컷 사립 기숙학교 켄트 스쿨 수학과외. Geometry부터 Precalculus, Introduction to Calculus, Advanced Studies in Calculus까지 과목별로 필요한 개념을 복습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · Third~Sixth Form", "Introduction to Calculus · Honors Calculus", "Advanced Studies · 미적분·통계"],
-        "answer": "켄트 스쿨에서 Precalculus를 마치면 바로 Calculus를 듣나요? 2026–27 교과 안내서에서 일반 Calculus의 선수 과목은 Introduction to Calculus이고, Honors Calculus와 Advanced Studies in Calculus의 선수 과목은 각각 Honors Precalculus와 Accelerated PreCalculus입니다. 켄트의 공개 자료에서 학기 중 외부 과외 규정은 확인되지 않아, 인터튜터 수업은 입학 전이나 학교에 확인한 방학에 Algebra 2 & Trigonometry·Precalculus처럼 이미 마친 과목을 점검하는 데 두고 켄트 배치시험과 텀 성적 과제는 다루지 않습니다.",
+        "answer": "켄트 스쿨에서 Precalculus를 마치면 바로 Calculus를 듣나요? 2026–27 교과 안내서에서 일반 Calculus의 선수 과목은 Introduction to Calculus이고, Honors Calculus와 Advanced Studies in Calculus의 선수 과목은 각각 Honors Precalculus와 Accelerated PreCalculus입니다. 켄트의 공개 자료에서 학기 중 외부 과외 규정은 확인되지 않아, 인터튜터 수업은 입학 전이나 학교에 확인한 방학에 Algebra 2 & Trigonometry·Precalculus처럼 이미 마친 과목을 점검하는 데 두고 켄트 배치시험과 텀 성적 과제는 다루지 않습니다. 입학 전이나 학교에 확인한 방학에 이미 마친 과목을 점검할 때는 막힌 원리를 한국어로 풀어 드리고, Honors Algebra 2 & Trigonometry 수준의 영어 지문은 학생이 직접 읽게 합니다.",
         "curr_line": "미국 코네티컷주 켄트의 사립 기숙학교(보딩스쿨) · Third~Sixth Form(9~12학년) · 3텀제 · 2026–27 Course Catalog 기준",
         "facts": [
             ("학년 명칭과 텀", "켄트 스쿨은 9~12학년을 Third Form부터 Sixth Form까지로 부릅니다. 1년은 세 텀으로 나뉘며 연간 과목은 3학점, 한 텀 과목은 1학점입니다.", 1),
@@ -17292,6 +17300,7 @@ PAGES += [
         ],
         "lesson": [
             "켄트는 배치시험·이전 성적표·교사 추천으로 첫 과목을 정하므로, 수업에서는 그 결과를 바꾸려 하지 않고 이미 이수한 Geometry나 Algebra 2 단원 중 학생이 증명 근거를 말로 설명하지 못하는 부분을 골라 다시 봅니다.",
+            "Geometry 증명을 복습하는 방학 수업에서는 보조선을 긋는 이유를 한국어로 충분히 설명한 뒤, 학생이 영어 지문에서 주어진 조건을 골라 증명 첫 줄을 영어로 시작해 보도록 이끕니다.",
             "Accelerated Algebra 2 & Trigonometry를 듣고 있다면 이미 배운 삼각함수에서 식을 그래프로 옮겨 보고, 처음 보는 별도 예제에서도 같은 근거로 풀이할 수 있는지 점검합니다.",
             "Precalculus를 마치고 Introduction to Calculus로 넘어가는 학생은 이미 배운 함수 하나를 골라 식과 그래프 사이에서 대칭성과 점근선을 오가며 확인하고, 그 근거를 영어 수학 용어로 짧게 적어 봅니다.",
             "Statistics를 듣는 학생과는 학교 과제가 아닌 공개 데이터로 산점도와 회귀선을 해석하고, 수치에서 말할 수 있는 결론과 말할 수 없는 결론을 나눠 적어 봅니다.",
@@ -17325,7 +17334,7 @@ PAGES += [
         "title": "미들섹스 스쿨(MX) 수학과외 · Pre-calculus·AP Calculus(온라인 1:1)",
         "desc": "미국 보딩스쿨 미들섹스 스쿨의 Math 32 Pre-calculus: Trigonometry부터 Math 62·65 AP Calculus AB·BC, Math 61 AP Statistics까지. 입학 전·방학 개념 복습 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["Grade 9~12 · 가을·봄 학기","Math 32 수학 졸업 기준","Math 61·62·65 AP 수학"],
-        "answer": "미들섹스 스쿨에서 Math 32 Pre-calculus: Trigonometry를 마치면 바로 AP 미적분을 듣나요? 2026–27 과정표에는 Math 49 Advanced Pre-calculus with Limits 이후 미분 과목을 거쳐 Math 62 AP Calculus AB 또는 Math 65 AP Calculus BC로 가는 선수 조건이 따로 있습니다. 미들섹스는 배치시험에 계산기 외 도움을 허용하지 않고 과제도 과목별 교사 기준에 따라 본인이 책임지게 하므로, 수업은 입학 예정 학생의 대수 복습과 학교에 확인한 방학 중 Math 31·32 개념 정리로 한정합니다.",
+        "answer": "미들섹스 스쿨에서 Math 32 Pre-calculus: Trigonometry를 마치면 바로 AP 미적분을 듣나요? 2026–27 과정표에는 Math 49 Advanced Pre-calculus with Limits 이후 미분 과목을 거쳐 Math 62 AP Calculus AB 또는 Math 65 AP Calculus BC로 가는 선수 조건이 따로 있습니다. 미들섹스는 배치시험에 계산기 외 도움을 허용하지 않고 과제도 과목별 교사 기준에 따라 본인이 책임지게 하므로, 수업은 입학 예정 학생의 대수 복습과 학교에 확인한 방학 중 Math 31·32 개념 정리로 한정합니다. 입학 전에는 Math 12·Math 21 범위를, 학교에 확인한 방학에는 Math 31 Advanced Algebra·Math 32 단원을 기준으로 원리는 한국어로 설명하고 확인 문제는 영어로 냅니다.",
         "curr_line": "미국 매사추세츠주 콩코드 사립 기숙학교 · Grade 9~12 · 가을·봄 2학기 (2026–27 공식 과정표 기준)",
         "facts": [
             ("신입생 수학 배치", "온라인 배치시험의 Algebra Foundations는 모든 신입생이 응시합니다. 학교는 계산기만 허용하며 교재·노트·온라인 자료나 다른 사람의 도움 없이 혼자 풀도록 안내합니다.", 1),
@@ -17356,6 +17365,7 @@ PAGES += [
         ],
         "lesson": [
             "입학 예정 학생은 Math 12에서 다시 다루는 일차방정식·지수와 근호·연립방정식, Math 21의 유리식·무리식·이차함수 가운데 이전 학교에서 배운 단원만 새 예제로 풀어 보며, 계산기 외 도움이 금지된 온라인 배치시험은 응시 전후 모두 함께 보지 않습니다.",
+            "입학 예정 학생이 Math 21 범위의 유리식·이차함수를 복습할 때는 계산 규칙의 이유를 한국어로 설명한 뒤, 영어 문장제를 학생이 끊어 읽으며 수량 관계를 표로 먼저 정리하고 식을 세우게 합니다.",
             "Math 31에서 배운 로그함수와 역함수, Math 32에서 배운 삼각함수는 별도 그래프 문제를 풀며 식과 그래프가 어떻게 연결되는지 설명해 봅니다.",
             "Math 52·53에서 related rates를 배웠다면 부풀어 오르는 풍선처럼 새 상황을 놓고 시간에 따라 변하는 양부터 적은 뒤 식을 세워 보고, Math 49를 마친 학생은 수열과 급수가 수렴하는지 그래프로 먼저 확인합니다.",
             "Math 51을 돌아볼 때는 학교 과제 대신 수업용 표본 자료로 수집 방식과 결과 해석을 구분해 설명하며, 채점되는 과제나 시험은 다루지 않습니다.",
@@ -17395,7 +17405,7 @@ PAGES += [
         "head_title": "에피스코팔 하이스쿨(EHS) 수학과외 · Honors Precalc·Advanced Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 에피스코팔 하이스쿨(버지니아 알렉산드리아) 수학과외. 신입생 배치 후 Algebra 2/Trigonometry, Honors Precalculus, Advanced Calculus AB·BC로 이어지는 학교 과목 경로에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · 9~12학년 · 학기제", "신입생 수학 배치시험 · 학과 승인", "Advanced Calculus AB/BC · Advanced Statistics"],
-        "answer": "에피스코팔 하이스쿨에서는 AP Calculus 대신 어떤 과목을 듣게 되나요? 2026–27 Course Catalog의 미적분 과목은 Calculus, Advanced Calculus AB, Advanced Calculus BC이며, BC는 AP Calculus BC 시험 대비를 명시하고 AB는 AP 시험을 보려면 추가 준비를 권합니다. 어느 과목으로 갈지는 Algebra 2/Trigonometry 다음에 Precalculus와 Honors Precalculus 중 어디에 배정되는지, 그리고 수학과 승인에 달려 있어 인터튜터는 지금 듣는 과목의 함수·삼각법 이해부터 확인합니다.",
+        "answer": "에피스코팔 하이스쿨에서는 AP Calculus 대신 어떤 과목을 듣게 되나요? 2026–27 Course Catalog의 미적분 과목은 Calculus, Advanced Calculus AB, Advanced Calculus BC이며, BC는 AP Calculus BC 시험 대비를 명시하고 AB는 AP 시험을 보려면 추가 준비를 권합니다. 어느 과목으로 갈지는 Algebra 2/Trigonometry 다음에 Precalculus와 Honors Precalculus 중 어디에 배정되는지, 그리고 수학과 승인에 달려 있어 인터튜터는 지금 듣는 과목의 함수·삼각법 이해부터 확인합니다. 함수·삼각법 개념은 한국어로 풀어 드리고, Precalculus·Honors Precalculus를 염두에 둔 영어 문제로 학생이 직접 풀어 보게 합니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨, 버지니아주 알렉산드리아) · 9~12학년 · 1·2학기(S1/S2)제 · 2026–27 Course Catalog·Student Handbook 기준",
         "facts": [
             ("수학 졸업 요건", "2026–27 Course Catalog(2026년 3월 기준 졸업 요건)는 수학 최소 3학점과 함께 Precalculus 과목 하나를 통과해야 졸업할 수 있다고 적고 있습니다. 11학년은 1년 내내 수학을 들어야 하고, 학교는 매 학기 수학 수강을 강하게 권합니다.", 0),
@@ -17431,6 +17441,7 @@ PAGES += [
         "lesson": [
             "입학 전 상담에서는 이전 학교 성적표와 교재 목차로 Algebra 1, Geometry, Algebra 2/Trig 중 어디까지 마쳤는지 정리합니다. 수학과장이 학생의 실제 수준을 보려고 치르는 배치시험이므로 시험 대비 문제풀이는 하지 않고, 이미 배운 단원 가운데 흐릿한 부분만 다시 짚습니다.",
             "Algebra 2/Trigonometry를 듣는 학생과는 학교에서 이미 배운 함수 그래프와 2학기 삼각법 단원을 학생이 직접 설명하게 하면서, Precalculus나 Honors Precalculus로 넘어갈 때 걸림돌이 될 개념을 찾습니다.",
+            "Algebra 2/Trigonometry의 삼각법 단원에서 공식이 헷갈릴 때는 공식이 나오는 과정을 한국어로 그림과 함께 보여 드리고, 학생은 영어로 적힌 연습 문제를 다시 풀며 단계마다 쓴 공식 이름을 영어로 말합니다.",
             "Honors Precalculus를 마치고 Advanced Calculus BC를 앞둔 방학에는 벡터, 매개변수·극좌표 함수, 극한처럼 BC에서 다시 쓰이는 개념을 정리하고, Advanced Statistics를 앞둔 학생은 자료 해석 문장을 영어로 써 보는 연습을 합니다.",
             "EHS Honor Code와 Pledge를 지키기 위해 성적에 들어가는 숙제·테스트는 풀이를 대신 쓰거나 답을 확인해 주지 않습니다. 대신 학생이 담당 교사의 office hours나 Math/Science Center에 가져갈 질문을 스스로 정리하도록 돕고, 학부모님께는 다룬 개념과 혼자 이어 갈 연습을 알려 드립니다.",
         ],
@@ -17462,7 +17473,7 @@ PAGES += [
         "title": "콩코드 아카데미(CA) 수학과외 · Algebra 2·Calculus: Part A–C(온라인 1:1)",
         "desc": "미국 보딩·통학 병행 사립학교 콩코드 아카데미 수학과외. Algebra 2에서 Statistics and Probability로 이어지는 단원과 Calculus: Part A·B·C의 기초 개념을 복습하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 보딩·통학 학교 · 9~12학년","Algebra 2~Precalculus · 4학기·3학기 경로","Calculus: Part A·B·C · AP 정규 수업 미개설"],
-        "answer": "콩코드 아카데미에서 가을에 Algebra 2를 들었는데 지수와 로그를 아직 안 배웠다면, 놓친 걸까요? 2026–27 과목 안내서에 따르면 가을 Algebra 2(MAT203)의 지수·로그 단원은 이듬해 봄 Statistics and Probability(MAT301)의 첫 단원으로 이어집니다. 과목 안내서는 허용되는 도움이 불분명하면 담당 교사에게 먼저 묻도록 정하고 있어, 인터튜터 수업은 가을 MAT203에서 이미 다룬 함수 단원을 봄 MAT301 첫 단원과 이어 정리하는 데 씁니다.",
+        "answer": "콩코드 아카데미에서 가을에 Algebra 2를 들었는데 지수와 로그를 아직 안 배웠다면, 놓친 걸까요? 2026–27 과목 안내서에 따르면 가을 Algebra 2(MAT203)의 지수·로그 단원은 이듬해 봄 Statistics and Probability(MAT301)의 첫 단원으로 이어집니다. 과목 안내서는 허용되는 도움이 불분명하면 담당 교사에게 먼저 묻도록 정하고 있어, 인터튜터 수업은 가을 MAT203에서 이미 다룬 함수 단원을 봄 MAT301 첫 단원과 이어 정리하는 데 씁니다. 지수·로그의 원리는 한국어로 차분히 설명하고, MAT203과 MAT301 단원을 다룬 영어 문제로 연습을 이어 갑니다.",
         "curr_line": "미국 매사추세츠 사립 보딩스쿨(기숙·통학 병행) · 9~12학년 · 1·2학기 편성 (2026–27 학교 자료 기준)",
         "facts": [
             ("학기별 수학 편성", "수학과 개요는 MAT104와 MAT208을 뺀 수학 과목이 한 학기 과목이라고 적지만, 개별 과목표에서는 Standard Algebra 1(MAT104)과 Standard Algebra 2(MAT310)가 연간 6학점, Standard Statistics(MAT208)가 2학기 3학점으로 나와 신청 전 학교 확인이 필요합니다.", 0),
@@ -17497,6 +17508,7 @@ PAGES += [
         "lesson": [
             "가을 MAT203에서 봄 MAT301로 넘어가는 학생과는 학교 제출물 대신 새로 만든 예제로 지수식, 로그식, 그래프가 서로 어떻게 연결되는지 복습합니다.",
             "비속진과 속진 경로 중 어느 쪽이 맞을지 고민할 때는 학생이 이미 배운 함수나 삼각 단원의 풀이 근거를 말해 보게 하고, 학교 어드바이저에게 물어볼 항목을 정리합니다.",
+            "Calculus: Part A(MAT403)에서 극한을 이미 배운 학생에게는 극한의 직관을 한국어로 다시 설명해 드리고, 영어 문장으로 표현된 그래프 설명을 읽으며 그것이 어떤 수식 조건에 해당하는지 학생이 짝지어 봅니다.",
             "MAT403과 MAT404에서 배운 내용을 다시 볼 때는 하나의 그래프로 순간 변화율과 누적량을 각각 설명해 보고, 계산과 개념 중 어디에서 막히는지 나눠 봅니다.",
             "재학생은 ASC나 담당 교사와 먼저 도움 범위를 확인합니다. 1:1 수업 자료는 학교 과제와 겹치지 않게 따로 준비하며, 수강 면제용 시험이나 신입생 배치시험, 집에서 치르는 평가, 제출·채점용 과제는 다루지 않습니다.",
         ],
@@ -17527,7 +17539,7 @@ PAGES += [
         "head_title": "헌 스쿨 오브 프린스턴(Hun) 수학과외 · AP Precalculus·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 헌 스쿨 오브 프린스턴 수학과외. Algebra 2·Advanced Algebra에서 Precalculus·AP Precalculus를 거쳐 AP Calculus AB/BC로 이어지는 점수 기준과 trimester 진도에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 보딩스쿨 · 보딩·통학 병행 · Grade 9~12·PG", "3 trimester · 수학 9학점 졸업 요건", "AP Precalculus·AP Calculus AB/BC·AP Statistics"],
-        "answer": "헌 스쿨에서 Algebra 2 다음 해에 AP Precalculus를 들으려면 몇 점이 필요할까요? 2026–27 교육과정 안내서는 Algebra 2 93점과 배치시험 93점 또는 Algebra 2 Honors 85점 중 하나에 더해 현재 담당 교사의 추천을 조건으로 적고, AP Calculus BC는 AP Precalculus 93점과 그 AP 시험 4점 이상을 요구합니다. 인터튜터는 학교 배치시험과 점수가 매겨지는 과제는 돕지 않고, 이미 배운 단원을 다시 다져 다음 과목 기준을 준비하도록 돕습니다.",
+        "answer": "헌 스쿨에서 Algebra 2 다음 해에 AP Precalculus를 들으려면 몇 점이 필요할까요? 2026–27 교육과정 안내서는 Algebra 2 93점과 배치시험 93점 또는 Algebra 2 Honors 85점 중 하나에 더해 현재 담당 교사의 추천을 조건으로 적고, AP Calculus BC는 AP Precalculus 93점과 그 AP 시험 4점 이상을 요구합니다. 인터튜터는 학교 배치시험과 점수가 매겨지는 과제는 돕지 않고, 이미 배운 단원을 다시 다져 다음 과목 기준을 준비하도록 돕습니다. 원리는 한국어로 이야기하며 정리하고, 문제 풀이는 Algebra 2 Honors·AP Precalculus 단원에 맞춘 영어 원문으로 연습합니다.",
         "curr_line": "미국 사립 보딩스쿨(보딩·통학 병행) · Upper School Grade 9~12·PG · 3 trimester + NextTerm · 2026–27 교육과정 안내서·학생 핸드북 기준",
         "facts": [
             ("학교 형태와 AP 수강 시기", "2026–27 학년도 대학 제출용 Class of 2027 Profile은 헌 스쿨을 Grade 6~12와 PG(고교 졸업 후 1년 과정) 학생이 다니는 남녀공학 통학·기숙 사립학교로 소개합니다. 같은 자료는 선수 조건 때문에 대부분의 학생이 AP 과목을 11·12학년에 듣는다고 적고 있습니다.", 2),
@@ -17561,6 +17573,7 @@ PAGES += [
         "lesson": [
             "첫 상담에서는 최근 trimester 성적표와 지금 듣는 과목(예: Algebra 2, Advanced Algebra, Algebra 2 Honors)을 보고, 안내서에 적힌 다음 과목 기준 점수(80·85·93점)와 비교해 어느 경로를 목표로 할지 정리합니다.",
             "학교 배치시험과 점수가 매겨지는 숙제·퀴즈는 Honor Code상 외부 도움을 받을 수 없으므로 수업에서 다루지 않고, 해당 숙제가 채점 대상인지 학생이 먼저 교사에게 확인한 뒤 학습용 연습과 이미 배운 개념 복습만 함께 합니다.",
+            "AP Precalculus 학생이 지수·로그 모델링 문제에서 막히면 증가율과 감소율의 의미를 한국어로 다시 짚고, 영어 지문 속 수치와 단위를 학생이 먼저 뽑아 정리한 뒤 식으로 옮기는 순서를 연습합니다.",
             "AP Precalculus를 듣는 학생은 학년 말 AP 시험 점수가 AP Calculus AB(3점)·BC(4점) 진입 조건에 들어가므로, 지수·로그와 삼각·극좌표 단원을 학교 진도보다 앞서지 않는 범위에서 다시 짚습니다.",
             "막히는 부분은 학교의 Teacher Access 시간과 Peer Tutoring Center에서 먼저 묻도록 권하고, 수업 후에는 학부모님께 다룬 단원과 다음 trimester 전까지 학생 스스로 점검할 항목을 정리해 드립니다.",
         ],
@@ -17592,7 +17605,7 @@ PAGES += [
         "head_title": "체셔 아카데미(Cheshire) IB 수학과외 · Integrated Math·IB Math AA HL",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 체셔 아카데미 IB 수학과외. Integrated Math I~III (A)·(D) 레벨과 11~12학년 IB Math AA SL/HL·AI SL, AP Statistics 과목 구성에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 보딩스쿨 · 보딩·통학 병행 · 9~12학년+PG", "Integrated Math I~III · (A)/(D) 레벨", "IB Math AA SL/HL · AI SL · AP Statistics"],
-        "answer": "체셔 아카데미 10학년인데 다음 해 IB Math AA HL을 들을 수 있을까요? 학교의 2025–26 Curriculum Guide(2024년 8월 작성)에서 MTH 400-IB Analysis & Approaches HL1/HL2는 학과장과 IB 코디네이터의 승인이 있어야 배정되고, 그 앞 단계는 Precalculus 내용까지 다루는 MTH 300/310/320 Integrated Math III입니다. 그래서 지금 듣는 Integrated Math 레벨에서 함수와 삼각법 이해를 먼저 점검하고, 수업 시간은 학교 핸드북의 Professional Tutors 규정(2.9.4)에 맞춰 잡습니다.",
+        "answer": "체셔 아카데미 10학년인데 다음 해 IB Math AA HL을 들을 수 있을까요? 학교의 2025–26 Curriculum Guide(2024년 8월 작성)에서 MTH 400-IB Analysis & Approaches HL1/HL2는 학과장과 IB 코디네이터의 승인이 있어야 배정되고, 그 앞 단계는 Precalculus 내용까지 다루는 MTH 300/310/320 Integrated Math III입니다. 그래서 지금 듣는 Integrated Math 레벨에서 함수와 삼각법 이해를 먼저 점검하고, 수업 시간은 학교 핸드북의 Professional Tutors 규정(2.9.4)에 맞춰 잡습니다. 함수·삼각법 개념은 한국어로 설명하고, Integrated Math III나 Analysis & Approaches 과목명에 맞춘 영어 문제로 풀이를 다집니다.",
         "curr_line": "미국 보딩스쿨(사립, 보딩·통학 병행) · 9~12학년+PG · 2학기제 · 11~12학년 IB Diploma Programme 또는 개별 IB 과목 선택 (2026–27 School Profile·Student & Family Handbook 기준)",
         "facts": [
             ("학교 형태와 학기제", "2026–27 School Profile은 체셔 아카데미를 9~12학년과 Postgraduate(PG) 과정을 둔 남녀공학 보딩·통학 병행 사립학교로 소개합니다. 학사 운영은 2학기(semester)제입니다.", 2),
@@ -17625,6 +17638,7 @@ PAGES += [
         "lesson": [
             "상담에서는 학생이 지금 MTH 200·210·220이나 300·310·320 중 어느 반에 있는지와 학기 중간 성적, 최근 과제를 함께 보고 11학년 IB 수학 과목 선택에 앞서 메울 단원을 고릅니다.",
             "Integrated Math 학생은 학교 교재(Haese, (A)·(D)반은 Larson's Precalculus)의 단원 순서를 따라 함수 변환·지수로그·삼각함수를 정리하고, 학교가 쓰는 TI-Nspire 계산기 조작을 화면으로 같이 연습합니다.",
+            "MTH 300·310·320 Integrated Math III 학생에게는 Precalculus 범위의 개념을 한국어로 정리해 드리고, 영어 교재 문제를 풀 때 계산기 결과를 어떻게 해석할지 영어로 짧게 써 보는 연습을 덧붙입니다.",
             "MTH 370-IB나 400-IB 학생과는 수업에서 이미 다룬 개념을 다시 풀어 보고 서술형 답안을 다듬지만, 수학 탐구 보고서(IA)와 채점 과제는 핸드북 2.8의 학업 정직성 기준상 학생 본인의 작업이어야 하므로 주제 선정부터 문장까지 대신 정하거나 손보지 않습니다.",
             "학기 중 화상수업은 핸드북 2.9.4·2.9.5에 맞춰 수업·체크인·오후 활동과 겹치지 않고 기숙사 소등 전인 시간에만 잡으며, 막히는 문제는 먼저 담당 교사의 Extra Help나 Math Lab에 가져가도록 권합니다.",
         ],
@@ -17656,7 +17670,7 @@ PAGES += [
         "title": "웨스트민스터 스쿨 (코네티컷) 수학과외 · PCCH·AP Calculus AB/BC(온라인 1:1)",
         "desc": "웨스트민스터 스쿨 (코네티컷) 수학과외. Geometry와 Algebra 2부터 Pre-Calculus/Calculus Honors, AP Calculus AB·BC와 AP Statistics까지 자녀가 배운 단원을 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 보딩스쿨 · 통학 병행", "Third~Sixth Form · 가을·겨울·봄", "PCCH · AP Calculus AB/BC · AP Statistics"],
-        "answer": "Algebra 2 Honors를 마치면 AP Calculus AB를 건너뛸 수 있나요? 2026–27 공식 과정표는 Pre-Calculus/Calculus Honors(PCCH)를 AP Calculus BC의 선수 과정으로 인정하며 등록에는 수학과 승인이 필요합니다. 학교가 교사의 extra help와 또래 튜터링 Martlets Educating Martlets를 먼저 안내하므로, 인터튜터는 과목 배정이나 채점 과제에 관여하지 않고 Algebra 2 Honors·PCCH에서 이미 배운 단원만 새 연습 문제로 다집니다.",
+        "answer": "Algebra 2 Honors를 마치면 AP Calculus AB를 건너뛸 수 있나요? 2026–27 공식 과정표는 Pre-Calculus/Calculus Honors(PCCH)를 AP Calculus BC의 선수 과정으로 인정하며 등록에는 수학과 승인이 필요합니다. 학교가 교사의 extra help와 또래 튜터링 Martlets Educating Martlets를 먼저 안내하므로, 인터튜터는 과목 배정이나 채점 과제에 관여하지 않고 Algebra 2 Honors·PCCH에서 이미 배운 단원만 새 연습 문제로 다집니다. 새 연습 문제는 Algebra 2 Honors·PCCH 단원에 맞춰 영어로 내고, 막히는 개념은 한국어로 풀어 설명해 드립니다.",
         "curr_line": "미국 코네티컷 심스버리 사립 보딩·통학 학교 · 9~12학년(Third~Sixth Form) · 3텀과 5~6월 시험 기간 · 2026–27 Curriculum Guide 기준",
         "facts": [
             ("Third~Sixth Form과 학년", "입학 안내는 시험 제출 기준을 설명하면서 Third·Fourth Form 지원자를 9·10학년, Fifth·Sixth Form 지원자를 11·12학년으로 나눕니다.", 1),
@@ -17688,6 +17702,7 @@ PAGES += [
         ],
         "lesson": [
             "Geometry를 복습할 때는 새 도형 하나를 놓고, 두 열로 나누어 쓴 주장과 근거가 서로 맞는지 학생이 소리 내어 확인해 봅니다.",
+            "Pre-Calculus Honors에서 함수 변환을 복습하는 학생과는 그래프가 이동하는 원리를 한국어로 대화하며 확인하고, 영어로 주어진 변환 조건을 학생이 소리 내어 읽은 뒤 결과 그래프를 직접 그려 보게 합니다.",
             "PCCH에서 극좌표나 매개변수 방정식을 이미 배웠다면, 같은 곡선을 두 가지 방식으로 그려 보고 어떤 표현에서 움직임이 더 잘 보이는지 비교합니다.",
             "Sixth Form Statistics나 AP Statistics를 듣는 학생과는 작은 표본을 직접 만들어 보고, 계산한 숫자가 실제로 어떤 질문에 답하는지 한 문장으로 써 봅니다.",
             "웨스트민스터 재학생이 제출할 과제나 집에서 치르는 평가에 막히면 먼저 담당 교사나 Study Hall Support에 문의하도록 안내하며, 인터튜터는 배치시험이나 채점 대상 문항이 아닌 자체 연습 문제로 개념만 복습합니다.",
@@ -17720,7 +17735,7 @@ PAGES += [
         "title": "엠마 윌라드 스쿨(Emma Willard) 수학과외 · Precalculus·AS Calculus(온라인 1:1)",
         "desc": "미국 여자 보딩스쿨(통학 병행) 엠마 윌라드 스쿨 수학과외. Algebra II and Trigonometry부터 Precalculus with Non-Routine Problems, AS Calculus AB까지 배운 개념을 연결하는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 여자 사립학교 · 보딩·통학 병행", "M-326·M-460 Non-Routine 경로", "AS Calculus AB·C / AS Statistics"],
-        "answer": "엠마 윌라드에서 Advanced Studies Calculus AB를 목표로 하면 어느 수학 과목부터 살펴봐야 할까요? 수학과는 Algebra II and Trigonometry with Non-Routine Problems(M-326)와 Precalculus with Non-Routine Problems(M-460)를 권장하며, 수강 자체는 Precalculus M-450 또는 M-460 이수와 학과 추천이 조건입니다. Fine Print는 담당 교사가 금지하지 않는 한 튜터와 평가를 대비해 공부하는 것을 허용하므로, 화상수업은 M-326·M-460에서 배운 함수·모델링 개념 정리에 쓰고 숙련도 시험이나 채점 대상 과제는 다루지 않습니다.",
+        "answer": "엠마 윌라드에서 Advanced Studies Calculus AB를 목표로 하면 어느 수학 과목부터 살펴봐야 할까요? 수학과는 Algebra II and Trigonometry with Non-Routine Problems(M-326)와 Precalculus with Non-Routine Problems(M-460)를 권장하며, 수강 자체는 Precalculus M-450 또는 M-460 이수와 학과 추천이 조건입니다. Fine Print는 담당 교사가 금지하지 않는 한 튜터와 평가를 대비해 공부하는 것을 허용하므로, 화상수업은 M-326·M-460에서 배운 함수·모델링 개념 정리에 쓰고 숙련도 시험이나 채점 대상 과제는 다루지 않습니다. Non-Routine Problems가 붙은 M-326·M-460의 문제는 영어 원문 그대로 다루고, 그 밑에 깔린 함수·모델링 개념은 한국어로 짚어 드립니다.",
         "curr_line": "뉴욕주 트로이 소재 미국 여자 사립 보딩스쿨(통학 병행) · Grade 9~12 · 가을·봄 학기 및 연간 과목 · 2026–27 공식 자료 기준",
         "facts": [
             ("학점으로 보는 과목 길이", "2026–27 School Profile의 과목표는 .25·.5·.75학점을 한 학기 과목, 1.0학점을 연간 과목, 1.5학점을 AS 연간 과목으로 구분하며, 수학의 AS Calculus AB, AS Calculus C with an Introduction to Multivariable Calculus, AS Statistics는 모두 1.5학점입니다.", 1),
@@ -17750,6 +17765,7 @@ PAGES += [
         "lesson": [
             "첫 화상수업에서는 학생이 이수한 과목명과 배운 범위를 듣고, 학교 배치 문항이 아닌 자체 진단으로 함수식과 그래프를 서로 바꿔 설명할 수 있는지 살펴봅니다.",
             "M-326을 듣는 학생에게는 새로 만든 자료를 주고, 회귀식의 계수가 상황에서 뜻하는 바를 짧은 영어 문장으로 적어 보게 합니다.",
+            "M-460에서 함수 모델링 문제를 복습할 때는 식의 각 항이 상황에서 무엇을 뜻하는지 한국어로 먼저 이야기하고, 영어로 길게 서술된 문제를 학생이 단락별로 요약하며 풀이 계획을 세우게 합니다.",
             "M-460에서 다룬 극좌표를 복습할 때는 같은 점을 직교좌표와 극좌표로 표현하고, 새 곡선을 해석할 때 어느 표기가 편한지 비교합니다.",
             "교사가 허용하는 범위에서 개념만 복습하며, M-450·M-460 학교 여름 과제와 상위 배정용 90분 숙련도 시험은 학교 안내에 따라 학생이 스스로 준비하도록 수업 범위에서 뺍니다.",
         ],
@@ -17781,7 +17797,7 @@ PAGES += [
         "title": "미스 포터스 스쿨(MPS) 수학과외 · Precalculus·AIS Calculus(온라인 1:1)",
         "desc": "미국 여자 보딩스쿨 미스 포터스 스쿨의 수학은 10주 텀 단위로 편성됩니다. Geometry·Algebra 2에서 Precalculus와 AIS Calculus로 이어지는 흐름을 살피고, 이미 배운 개념부터 짚는 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 여자 사립 보딩스쿨 · 통학 병행","Grade 9~12 · 10주씩 3텀","AIS Calculus·Statistics · Math REPS"],
-        "answer": "미스 포터스 스쿨에서 Geometry와 Algebra 2를 서로 다른 텀에 듣는다면 무엇을 먼저 복습하면 좋을까요? 학교 시간표 예시는 10학년 가을에 Geometry, 겨울에 Algebra 2, 11학년 가을에 Precalculus를 배치하지만 자녀의 실제 시간표는 다를 수 있습니다. 재학생은 수학이 없는 텀에 학교의 Math REPS를 먼저 활용하고, 외부 수업은 학교 방침을 확인한 뒤 이미 배운 내용의 복습이 필요한 경우에만 안내합니다.",
+        "answer": "미스 포터스 스쿨에서 Geometry와 Algebra 2를 서로 다른 텀에 듣는다면 무엇을 먼저 복습하면 좋을까요? 학교 시간표 예시는 10학년 가을에 Geometry, 겨울에 Algebra 2, 11학년 가을에 Precalculus를 배치하지만 자녀의 실제 시간표는 다를 수 있습니다. 재학생은 수학이 없는 텀에 학교의 Math REPS를 먼저 활용하고, 외부 수업은 학교 방침을 확인한 뒤 이미 배운 내용의 복습이 필요한 경우에만 안내합니다. 복습이 필요한 경우에는 Geometry·Algebra 2에서 배운 내용을 한국어로 다시 풀어 드리고, 학생은 영어로 된 예제로 그 이해를 확인합니다.",
         "curr_line": "미국 코네티컷주 파밍턴의 여자 사립 보딩스쿨(통학 병행) · Grade 9~12 · 가을·겨울·봄 3텀 · 2026년 9월 기준 학교 발행 Curriculum Guide와 학년도 표기 없는 공식 웹 안내 기준",
         "facts": [
             ("10주 단위 수학 시간표", "학년은 가을·겨울·봄, 각 10주인 세 텀으로 나뉩니다. 텀마다 듣는 과목이 달라지고, 수업은 거의 매일 90분 블록으로 진행됩니다.", 1),
@@ -17812,6 +17828,7 @@ PAGES += [
             "수학이 없는 텀에는 학교의 Math REPS를 먼저 활용하도록 안내하고, 학교에서 허용하는 범위를 확인한 뒤 Geometry에서 배운 좌표·닮음 중 다음 텀에도 쓰일 부분을 별도 예제로 다시 봅니다.",
             "Algebra 2에서 다룬 함수를 그래프·표·식으로 바꿔 설명해 보면서 Precalculus 전에 다시 볼 개념을 찾습니다.",
             "AIS Calculus에서 이미 배운 극좌표나 매개변수를 헷갈리면 교내 문제 대신 새 예제를 그려 같은 곡선을 두 표현으로 읽어 봅니다.",
+            "AIS Statistics의 추론 개념을 복습할 때는 결론이 무엇을 근거로 하는지 한국어로 차근차근 이야기하고, 영어로 된 자료 설명을 학생이 읽어 결론을 어디까지 말할 수 있는지 영어 문장으로 적어 봅니다.",
             "AIS Statistics의 추론 개념은 수업용 자료로 복습하며, 학교가 내준 숙제·배치나 평가 시험·채점 대상 프로젝트의 문제나 제출물은 다루지 않습니다.",
         ],
         "faq": [
@@ -17843,7 +17860,7 @@ PAGES += [
         "title": "인터로켄 아츠 아카데미(IAA) 수학과외 · Precalculus·AP Calculus AB/BC(온라인 1:1)",
         "desc": "미시간 예술 보딩스쿨 인터로켄 아츠 아카데미 수학과외. Geometry·Algebra II에서 Precalculus·AP Calculus AB/BC 또는 AP Statistics로 이어지는 과정에 맞춘 개념 복습을 돕습니다. 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 미시간 사립 예술 보딩스쿨 · 통학 가능","9~12학년 · 수학 졸업 2학점","AP Calculus AB/BC · AP Statistics"],
-        "answer": "예술 전공 일정과 병행하면서 Precalculus 다음에 어떤 수학을 들으면 될까요? 학교의 2025–26 문서판에는 AP Calculus AB 다음이 BC이고, AP Statistics는 Algebra II에서 이어지는 별도 선택지로 나옵니다. 재학생은 ACE의 Math Center와 교사 Office Hours를 먼저 활용하고, 외부 수업이 필요하면 학교에 허용 범위를 확인한 뒤 학교 평가와 겹치지 않는 예제로 개념을 복습합니다.",
+        "answer": "예술 전공 일정과 병행하면서 Precalculus 다음에 어떤 수학을 들으면 될까요? 학교의 2025–26 문서판에는 AP Calculus AB 다음이 BC이고, AP Statistics는 Algebra II에서 이어지는 별도 선택지로 나옵니다. 재학생은 ACE의 Math Center와 교사 Office Hours를 먼저 활용하고, 외부 수업이 필요하면 학교에 허용 범위를 확인한 뒤 학교 평가와 겹치지 않는 예제로 개념을 복습합니다. 예제를 풀 때 개념의 원리는 한국어로 설명하고, Precalculus나 AP Calculus AB처럼 학생이 이어 갈 과목을 기준으로 영어 문제를 씁니다.",
         "curr_line": "미국 미시간 사립 예술 보딩스쿨(기숙·통학 병행) · Grade 9~12 · 가을·봄 2학기 (AP 과목명은 현행 웹 목록, 선수 조건은 공개 2025–26 문서판 기준)",
         "facts": [
             ("예술 전공과 함께 짜는 9학년 수학", "공식 시간표 예시는 9학년 수학으로 Algebra I·Geometry·Algebra II 중 하나를, 예술 전공 필수·선택 과목은 2~4개를 보여 줍니다. 매년 상담교사와 이전 이수 과목, 졸업 요건, 학생 목표를 고려해 시간표를 짭니다.", 0),
@@ -17872,6 +17889,7 @@ PAGES += [
         "lesson": [
             "Geometry를 듣는 학생은 무대 평면도처럼 축척이 있는 별도 도면에서 닮음비와 넓이비를 비교하며, 각 비가 달라지는 이유를 직접 설명합니다.",
             "Algebra II에서는 짧은 연습용 데이터에 일차함수와 지수함수를 각각 맞춰 보고, Precalculus에서도 쓸 그래프 해석을 익힙니다.",
+            "Precalculus(MTH450)를 복습하는 학생과는 함수 그래프 해석을 한국어로 정리한 뒤, 영어로 쓰인 짧은 연습 문제를 학생이 읽고 풀이의 이유를 한두 문장의 영어로 답해 보게 합니다.",
             "AB를 이미 수강한 학생은 미분이나 적분에서 다시 볼 부분을 가려 짧게 복습하고, Statistics를 듣는 학생은 별도의 표본 자료로 추론을 연습합니다.",
             "재학 중에는 Math Center나 교사 Office Hours에서 먼저 확인할 질문을 정리하고, 학교가 허용한 범위에서 저희가 만든 예제만 사용하며 수강 전 시험이나 채점되는 학교 과제는 다루지 않습니다.",
         ],
@@ -17906,9 +17924,7 @@ PAGES += [
         "head_title": "컬버 아카데미(Culver) 수학과외 · Advanced PreCalculus·AP Calculus AB/BC",  # Bing 70자 이내 축약(2026-12-21 사용자 승인), H1은 title 유지
         "desc": "미국 보딩스쿨 컬버 아카데미 수학과외. College Prep 트랙의 Statistics I·PreCalculus 세 과목, Advanced PreCalculus와 AP Calculus AB·BC·AP Statistics 수강 조건에 맞춘 1:1 화상수업, 20분 무료 테스트.",
         "chips": ["미국 사립 기숙학교 · CMA·CGA", "4개 Term 학기제 · 수학 7학점", "AP Calculus AB/BC · AP Statistics"],
-        "answer": ("컬버 아카데미에서 아이가 Advanced 트랙인지 College Prep 트랙인지에 따라 수학 준비가 어떻게 달라질까요? "
-                   "학교 수학 과목 안내와 경로표에 따르면 Advanced 트랙은 Advanced Geometry → Advanced Algebra II → Advanced PreCalculus로, College Prep 트랙은 Algebra II 다음 Statistics I과 한 Term짜리 PreCalculus 세 과목(College Algebra I·Trigonometry·College Algebra II)으로 이어지며, AP Calculus AB와 AP Statistics는 앞 과목 성적과 PSAT 점수로, AP Calculus BC는 Advanced PreCalculus A/A- 성적으로 수강 자격이 정해집니다. "
-                   "인터튜터는 학생이 지금 듣는 과목과 다음 과목의 성적 조건을 확인한 뒤, 학교 일정과 겹치지 않는 시간에 이미 배운 개념을 다시 다지는 수업을 합니다."),
+        "answer": "컬버 아카데미에서 아이가 Advanced 트랙인지 College Prep 트랙인지에 따라 수학 준비가 어떻게 달라질까요? 학교 수학 과목 안내와 경로표에 따르면 Advanced 트랙은 Advanced Geometry → Advanced Algebra II → Advanced PreCalculus로, College Prep 트랙은 Algebra II 다음 Statistics I과 한 Term짜리 PreCalculus 세 과목(College Algebra I·Trigonometry·College Algebra II)으로 이어지며, AP Calculus AB와 AP Statistics는 앞 과목 성적과 PSAT 점수로, AP Calculus BC는 Advanced PreCalculus A/A- 성적으로 수강 자격이 정해집니다. 인터튜터는 학생이 지금 듣는 과목과 다음 과목의 성적 조건을 확인한 뒤, 학교 일정과 겹치지 않는 시간에 이미 배운 개념을 다시 다지는 수업을 합니다. 다지는 과정에서 원리는 한국어로 풀어 드리고, 문제는 Advanced Algebra II나 College Algebra I처럼 컬버 과목명에 맞춘 영어로 냅니다.",
         "curr_line": "미국 사립 기숙학교(보딩스쿨, Culver Military Academy·Culver Girls Academy) · 9~12학년 · 연 4개 Term · AP 수학 개설 (2026–27 Student and Parent Handbook·학교 Course Catalog 기준)",
         "facts": [
             ("Term 구성과 학년 표기", "2026–27 Student and Parent Handbook의 학사 일정은 한 해를 Term 1~4 네 학기로 나눕니다. 같은 자료의 용어 설명에서 CMA는 10학년을 Third Classman, 11학년을 Second Classman으로 부르고, 12학년은 1st Classmen으로 적습니다.", 1),
@@ -17939,6 +17955,7 @@ PAGES += [
         "lesson": [
             "첫 상담에서 학생의 트랙(Advanced 또는 College Prep)과 지금 듣는 과목의 Level 번호를 확인하고, 다음 Term에 이어질 과목과 그 과목이 요구하는 성적 조건을 표로 정리해 둡니다.",
             "PreCalculus를 College Algebra I·Trigonometry·College Algebra II로 나눠 듣는 학생은 끝난 Term의 단원을 묶어 복습하고, 다음 Term 과목에서 다시 나오는 함수 변환과 삼각 항등식을 미리 짚어 둡니다.",
+            "College Algebra I이나 College Algebra II를 들은 Term이 끝나면 함수 변환의 규칙을 한국어로 다시 묶어 설명하고, 학생은 영어 문제에서 변환을 가리키는 동사와 수치를 찾아 그래프에 옮겨 봅니다.",
             "Advanced PreCalculus 학생이 AP Calculus BC나 AP Statistics를 바라본다면 학교가 적어 둔 조건(BC는 Advanced PreCalculus A/A-, AP Statistics는 B 이상과 PSAT 총점 1150점)을 먼저 확인한 뒤, 수업에서 이미 다룬 벡터·함수·해석기하 개념을 정확히 설명하는 연습에 집중합니다.",
             "컬버 Handbook은 외부 과외를 이유로 수업·공동 활동·CQ 자습 같은 학교 일정에서 빠질 수 없다고 하므로, 화상수업은 Term 사이 방학이나 학교 일정과 겹치지 않는 시간에만 잡고 Term 중 질문은 Math Help Center(Dicke 208)와 Office Hours로 먼저 가져가게 합니다. 입학 배치시험 준비나 Term 성적에 들어가는 숙제·퀴즈 풀이는 맡지 않습니다.",
         ],
