@@ -227,8 +227,8 @@ SCHOOLS = [
     {"name": "인터내셔널 스쿨 오브 헬싱키 (ISH)", "name_en": "International School of Helsinki", "country": "핀란드", "city": "헬싱키", "curricula": ["ibdp"], "note": ""},
 
     # ---------------- 호주 ----------------
-    {"name": "인터내셔널 그래머 스쿨 (IGS)", "name_en": "International Grammar School", "country": "호주", "city": "시드니", "curricula": [], "note": "이중언어 교육"},
-    {"name": "레드랜즈 (시드니)", "name_en": "Redlands (Sydney Church of England Coeducational Grammar School)", "country": "호주", "city": "시드니", "curricula": ["ibdp"], "note": "HSC·IB 병행"},
+    {"name": "인터내셔널 그래머 스쿨 (IGS)", "name_en": "International Grammar School", "country": "호주", "city": "시드니", "curricula": [], "other_curriculum": "NSW HSC 과정", "note": "이중언어 교육, IB 미운영"},
+    {"name": "레드랜즈 시드니", "name_en": "Redlands (Sydney Church of England Coeducational Grammar School)", "country": "호주", "city": "시드니", "curricula": ["ibdp"], "note": "HSC·IB 병행"},
     {"name": "크랜브룩 스쿨 시드니", "name_en": "Cranbrook School", "country": "호주", "city": "시드니", "curricula": ["ibdp"], "note": "HSC·IB 병행"},
     {"name": "MLC 스쿨 시드니", "name_en": "MLC School", "country": "호주", "city": "시드니", "curricula": ["ibdp"], "note": "여학교, HSC·IB 병행"},
     {"name": "트리니티 그래머 스쿨 시드니", "name_en": "Trinity Grammar School", "country": "호주", "city": "시드니", "curricula": ["ibdp"], "note": "HSC·IB 병행"},
@@ -237,25 +237,36 @@ SCHOOLS = [
     {"name": "캐리 뱁티스트 그래머 스쿨", "name_en": "Carey Baptist Grammar School", "country": "호주", "city": "멜버른", "curricula": ["ibdp"], "note": "VCE·IB 병행"},
     {"name": "메소디스트 레이디스 칼리지 (MLC 멜버른)", "name_en": "Methodist Ladies' College", "country": "호주", "city": "멜버른", "curricula": ["ibdp"], "note": "여학교, VCE·IB 병행"},
     {"name": "퀸즐랜드 아카데미 과학수학기술 (QASMT)", "name_en": "Queensland Academy for Science, Mathematics and Technology", "country": "호주", "city": "브리즈번", "curricula": ["ibdp"], "note": "공립 IB 전문학교"},
-    {"name": "인터내셔널 스쿨 오브 웨스턴 오스트레일리아 (ISWA)", "name_en": "International School of Western Australia", "country": "호주", "city": "퍼스", "curricula": ["ibdp"], "note": ""},
+    {"name": "인터내셔널 스쿨 오브 웨스턴 오스트레일리아 (ISWA)", "name_en": "International School of Western Australia", "country": "호주", "city": "퍼스", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP 연속과정"},
     {"name": "프레스비테리언 레이디스 칼리지 퍼스 (PLC)", "name_en": "Presbyterian Ladies' College", "country": "호주", "city": "퍼스", "curricula": ["ibdp"], "note": "여학교, WACE·IB 병행"},
 
     # ---------------- 뉴질랜드 ----------------
     {"name": "ACG 파넬 칼리지", "name_en": "ACG Parnell College", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["igcse", "alevel"], "note": "케임브리지 과정"},
     {"name": "크리스틴 스쿨", "name_en": "Kristin School", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["ibdp"], "note": "NCEA·IB 병행"},
-    {"name": "오클랜드 인터내셔널 칼리지 (AIC)", "name_en": "Auckland International College", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["ibdp"], "note": "IB DP 전문 고등학교"},
+    # 2023-05-31 폐교 (2026-12-23 사용자 승인): 주소 유지·noindex 없음·sitemap 유지, 학교 페이지는 폐교 안내 + 오클랜드 다른 학교 안내로 만든다(build.py build_closed_school).
+    {"name": "오클랜드 인터내셔널 칼리지 (AIC)", "name_en": "Auckland International College", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["ibdp"], "note": "2023년 5월 31일 폐교, 옛 IB DP 전문 고등학교",
+     "closed": {"date": "2023-05-31", "date_ko": "2023년 5월 31일", "year": 2023, "checked": "2026-12-23",
+                "sources": [
+                    {"url": "https://www.aic.ac.nz/072621aicacnz/uploads/2021/10/Media-release.pdf",
+                     "label": "AIC 학교 발표문(Media release, 2021-11-01) PDF",
+                     "quote": "The AIC Council said that the school would remain open until June 2023 to enable current Year 12 and 13 students to complete the two-year IBDP."},
+                    {"url": "https://web-assets.education.govt.nz/s3fs-public/2025-06/OIA1346521%20-%20Appendix%20A.xlsx",
+                     "label": "뉴질랜드 교육부 폐교 학교 목록(OIA1346521 Appendix A) 학교번호(School Number) 473",
+                     "quote": "473 | Auckland International College | Secondary (Year 9-15) | 2003-07-21 | 2023-05-31 | Closure - Voluntary of State or Private school"},
+                ]}},
     {"name": "다이오시전 스쿨 포 걸스", "name_en": "Diocesan School for Girls", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["ibdp"], "note": "여학교, NCEA·IB 병행"},
     {"name": "세인트 켄티건 칼리지", "name_en": "Saint Kentigern College", "country": "뉴질랜드", "city": "오클랜드", "curricula": ["ibdp"], "note": "NCEA·IB 병행"},
 
     # ---------------- 캐나다 ----------------
+    # 2026-12-23 사용자 승인 정정(세인트 조지스·WPGA·브랭섬 홀·IGS·ISWA): 공식 자료 2026-12-23 확인, 근거 starrich-ops runs/2026-12-23.json
     {"name": "토론토 프렌치 스쿨 (TFS)", "name_en": "TFS - Canada's International School", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP, 온타리오 졸업장(OSSD) 병행, 영어-프랑스어 이중언어"},
     {"name": "어퍼 캐나다 칼리지 (UCC)", "name_en": "Upper Canada College", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP, 온타리오 졸업장(OSSD) 병행, 남학교, 기숙 가능"},
-    {"name": "브랭섬 홀", "name_en": "Branksome Hall", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "여학교, IB 연속과정 운영"},
+    {"name": "브랭섬 홀", "name_en": "Branksome Hall", "country": "캐나다", "city": "토론토", "curricula": ["ibdp"], "note": "IB PYP·MYP·DP, 온타리오 졸업장(OSSD) 병행, 여학교, 기숙 가능"},
     {"name": "멀그레이브 스쿨", "name_en": "Mulgrave School", "country": "캐나다", "city": "밴쿠버", "curricula": ["ibdp"], "note": "IB 연속과정 운영"},
-    {"name": "세인트 조지스 스쿨 밴쿠버", "name_en": "St. George's School", "country": "캐나다", "city": "밴쿠버", "curricula": ["ap"], "note": "남학교, 기숙 가능"},
+    {"name": "세인트 조지스 스쿨 밴쿠버", "name_en": "St. George's School", "country": "캐나다", "city": "밴쿠버", "curricula": [], "other_curriculum": "BC주 졸업과정(Dogwood) 중심·AP 일부", "note": "남학교, 기숙 가능"},
     {"name": "스트랫퍼드 홀", "name_en": "Stratford Hall", "country": "캐나다", "city": "밴쿠버", "curricula": ["ibdp"], "note": "IB 연속과정 운영"},
     {"name": "메도우리지 스쿨", "name_en": "Meadowridge School", "country": "캐나다", "city": "밴쿠버(메이플리지)", "curricula": ["ibdp"], "note": "IB 연속과정 운영"},
-    {"name": "웨스트 포인트 그레이 아카데미 (WPGA)", "name_en": "West Point Grey Academy", "country": "캐나다", "city": "밴쿠버", "curricula": ["ap"], "note": ""},
+    {"name": "웨스트 포인트 그레이 아카데미 (WPGA)", "name_en": "West Point Grey Academy", "country": "캐나다", "city": "밴쿠버", "curricula": [], "other_curriculum": "BC주 졸업과정(Dogwood) 중심·AP 일부", "note": ""},
 
     # ---------------- 미국 (보딩스쿨) ----------------
     {"name": "필립스 엑서터 아카데미", "name_en": "Phillips Exeter Academy", "country": "미국", "city": "뉴햄프셔 엑서터", "curricula": [], "note": "보딩스쿨"},
