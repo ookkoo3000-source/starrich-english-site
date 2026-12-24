@@ -334,6 +334,9 @@ SCHOOL_KIND_OVERRIDE = {
     "mulgrave-school": "국제학교",  # 학교 소개 "The International School of Vancouver"
     "international-school-of-western-australia": "국제학교",
     "auckland-international-college": "국제학교",
+    # 영국(2026-12-24 확장 루틴): 등록 11곳 중 10곳은 공식 사이트에서 스스로 국제학교로 소개 → 기본값 "국제학교" 유지.
+    # ASL은 "independent, college-preparatory, preK-12 day school, providing an exceptional American education"으로 소개(국제학교 표현 없음).
+    "the-american-school-in-london": "미국식 사립학교",
 }
 
 
