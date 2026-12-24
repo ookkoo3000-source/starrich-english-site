@@ -45,5 +45,5 @@
 
 /* 상담폼 메일 전송(2026-12-24): 상담 신청을 ookkoo12@naver.com 으로 바로 보내는 스크립트를 불러옵니다. */
 (function () { try { if (window.__fml) return; window.__fml = 1; var s = document.createElement('script'); s.async = true;
-  s.src = '/js/form-mail.js?v=20261224b';
+  s.src = '/js/form-mail.js?v=20261224c';
   document.head.appendChild(s); } catch (e) {} })();

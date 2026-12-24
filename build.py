@@ -16,8 +16,8 @@ import verified
 
 BRAND = "인터튜터"            # 가칭
 DOMAIN = "https://starrichenglish.co.kr"
-PHONE_DISPLAY = "010-3131-5305"
-PHONE_TEL = "01031315305"
+PHONE_DISPLAY = "010-2068-5776"
+PHONE_TEL = "01020685776"
 KAKAO = "https://open.kakao.com/o/sX9no5Ki"
 LEAD_EMAIL = "ookkoo12@naver.com"
 CHANNEL_KEY = "35873858-3bd8-4943-a38a-cb837a0eedfb"   # 채널톡 플러그인 키 (실시간 상담하기)

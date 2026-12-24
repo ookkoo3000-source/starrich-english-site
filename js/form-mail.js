@@ -79,6 +79,18 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhanceAll); else enhanceAll();
 
+  /* 상담 전화번호 (2026-12-24 사용자 정정): 혹시 옛 번호가 남은 페이지가 있으면 화면에서 새 번호로 바꿉니다. */
+  function fixPhone() {
+    try {
+      var OLD = /010-?3131-?5305/g, NEW_D = '010-2068-5776', NEW_T = '01020685776';
+      var as = document.querySelectorAll('a[href^="tel:"], a[href^="sms:"]');
+      for (var i = 0; i < as.length; i++) { var h = as[i].getAttribute('href'); if (/3131-?5305/.test(h)) as[i].setAttribute('href', h.replace(/(\+82-?10|0?10)-?3131-?5305/, NEW_T)); }
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), nd;
+      while ((nd = w.nextNode())) if (/3131-?5305/.test(nd.nodeValue)) nd.nodeValue = nd.nodeValue.replace(OLD, NEW_D);
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fixPhone); else fixPhone();
+
   var EP = 'https://script.google.com/macros/s/AKfycbwHKeh8SSMG_OVjsxUdVPVXlvIu8TEyXSfhIK3csPTvXHNQxGCIkFcRa98wDHmcVA/exec';
 
   function msg(form, text, ok) {

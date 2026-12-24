@@ -34,7 +34,7 @@ ok(all(f'name="{n}"' in new for n in ("이름", "연락처", "학교", "학년",
 ok("<option>IB DP</option>" in new, "교육과정 select 에 IB 옵션")
 ok("35873858-3bd8-4943-a38a-cb837a0eedfb" in new and "showMessenger" in new and new.count("ch-open") >= 4, "채널톡 키·열기 버튼")
 ok("https://open.kakao.com/o/sX9no5Ki" in new, "카카오톡 상담 주소")
-ok('href="tel:01031315305"' in new, "전화 상담 링크")
+ok('href="tel:01020685776"' in new, "전화 상담 링크")
 ok('js/vr.js' in new and 'js/home.js' in new and 'css/home.css' in new and 'css/style.css' not in new, "방문 추적 vr.js·home.js·home.css 로드, 공통 style.css 미로드")
 ok("#contact" in new and 'id="contact"' in new and all(f'id="{i}"' in new for i in ("schools", "subjects", "how", "faq", "column", "tuition", "curriculum")), "앵커 대상 id")
 # 이미지
