@@ -4,6 +4,81 @@
 (function () {
   if (window.__fm) return;
   window.__fm = 1;
+
+  /* 상담폼 칸 정리 (2026-12-24 사용자 요청): 이름 칸은 '학생 이름'만, 주소(시·구·동까지) 필수 칸을 연락처 바로 아래에 둡니다. */
+  var ADDR_LABEL = '주소 (시·구·동까지)';
+  var ADDR_PH = '예: 강남구 대치동 / 싱가포르';
+  function setLabelText(label, text) {
+    for (var i = 0; i < label.childNodes.length; i++) {
+      var nd = label.childNodes[i];
+      if (nd.nodeType === 3 && nd.nodeValue.trim()) { nd.nodeValue = text; return; }
+    }
+    label.insertBefore(document.createTextNode(text), label.firstChild);
+  }
+  function fieldBox(input) {
+    var wrap = input.closest('label');
+    if (wrap && wrap.contains(input)) return { el: wrap, wrapped: true };
+    return { el: input.parentNode, wrapped: false };
+  }
+  function enhance(form) {
+    if (form.__fmEnh) return;
+    form.__fmEnh = 1;
+    try {
+      var n = form.querySelector('[name="이름"]');
+      if (n) {
+        n.name = '학생 이름';
+        n.placeholder = '학생 이름';
+        var nb = fieldBox(n);
+        if (nb.wrapped) setLabelText(nb.el, '학생 이름');
+        else { var nl = nb.el.querySelector('label'); if (nl) nl.textContent = '학생 이름'; }
+      }
+      var c = form.querySelector('[name="연락처"]');
+      if (!c || form.querySelector('[name="주소"]')) return;
+      var a = form.querySelector('[name="거주지"]');
+      var cb = fieldBox(c);
+      if (a) {
+        var ab = fieldBox(a);
+        a.name = '주소';
+        a.placeholder = ADDR_PH;
+        a.required = true;
+        if (ab.wrapped) {
+          setLabelText(ab.el, ADDR_LABEL);
+          cb.el.parentNode.insertBefore(ab.el, cb.el.nextSibling);
+        } else {
+          var al = ab.el.querySelector('label');
+          if (al) { al.textContent = ADDR_LABEL; al.className = 'req'; }
+          var oldRow = ab.el.parentNode;
+          var row = document.createElement('div');
+          row.className = oldRow.className || 'row';
+          ab.el.style.gridColumn = '1 / -1';
+          row.appendChild(ab.el);
+          var cRow = cb.el.parentNode;
+          cRow.parentNode.insertBefore(row, cRow.nextSibling);
+          for (var k = 0; k < oldRow.children.length; k++) oldRow.children[k].style.gridColumn = '1 / -1';
+        }
+      } else {
+        var inp = document.createElement('input');
+        inp.name = '주소'; inp.placeholder = ADDR_PH; inp.required = true;
+        if (cb.wrapped) {
+          var L = document.createElement('label');
+          L.appendChild(document.createTextNode(ADDR_LABEL)); L.appendChild(inp);
+          cb.el.parentNode.insertBefore(L, cb.el.nextSibling);
+        } else {
+          var r2 = document.createElement('div'); r2.className = 'row';
+          var d2 = document.createElement('div'); d2.style.gridColumn = '1 / -1';
+          var l2 = document.createElement('label'); l2.className = 'req'; l2.textContent = ADDR_LABEL;
+          d2.appendChild(l2); d2.appendChild(inp); r2.appendChild(d2);
+          var cr = cb.el.parentNode; cr.parentNode.insertBefore(r2, cr.nextSibling);
+        }
+      }
+    } catch (err) {}
+  }
+  function enhanceAll() {
+    var fs = document.querySelectorAll('form[action*="formsubmit.co"]');
+    for (var i = 0; i < fs.length; i++) enhance(fs[i]);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enhanceAll); else enhanceAll();
+
   var EP = 'https://script.google.com/macros/s/AKfycbwHKeh8SSMG_OVjsxUdVPVXlvIu8TEyXSfhIK3csPTvXHNQxGCIkFcRa98wDHmcVA/exec';
 
   function msg(form, text, ok) {
