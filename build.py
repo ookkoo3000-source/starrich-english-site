@@ -337,6 +337,9 @@ SCHOOL_KIND_OVERRIDE = {
     # 영국(2026-12-24 확장 루틴): 등록 11곳 중 10곳은 공식 사이트에서 스스로 국제학교로 소개 → 기본값 "국제학교" 유지.
     # ASL은 "independent, college-preparatory, preK-12 day school, providing an exceptional American education"으로 소개(국제학교 표현 없음).
     "the-american-school-in-london": "미국식 사립학교",
+    # 독일(2026-12-25 확장 루틴): 등록 10곳 중 9곳은 공식 사이트에서 스스로 international school / IB World School로 소개 → 기본값 "국제학교" 유지.
+    # JFKS는 "a unique public school ... German-American bicultural, bilingual education"(jfks.de)으로 소개, IB 미운영.
+    "john-f-kennedy-school-berlin": "독일-미국 이중언어 공립학교",
 }
 
 
