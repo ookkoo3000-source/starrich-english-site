@@ -436,7 +436,7 @@ def tuition_plans_html(t):
         saving = (f"{round(p['discount']*100)}% 할인 · {_won(base-price)}원 절약" if p["discount"] else "기본 수업료")
         out.append(
             f'<article class="plan{" feature" if rec else ""}" data-months="{m}"><small>{label}</small><h3>{m}개월 과정</h3>'
-            f'<p class="plan-meta">{m*t["weeks_per_month"]}주 · 총 <span data-sessions>{f*t["weeks_per_month"]*m}</span>회</p>'
+            f'<p class="plan-meta">{m*t["weeks_per_month"]}주 · 총 <span data-sessions>{f*t["weeks_per_month"]*m}</span>회 · 시간당 {_won(round(t["rate_per_minute"] * 60 * (1 - p["discount"])))}원</p>'
             f'<p class="plan-original" data-original>{(_won(base)+"원") if p["discount"] else ""}</p>'
             f'<p class="plan-price"><b data-price>{_won(price)}</b><span>원</span></p><p class="plan-save" data-saving>{saving}</p><hr>'
             f'<a class="btn{"" if rec else " out"}" href="#contact" data-plan-select="{m}">이 과정 상담하기 ↗</a></article>')
@@ -452,7 +452,7 @@ def tuition_table_html(t):
             rows += f"<tr><td>주 {f}회 {d}분</td>{cells}</tr>"
     pct = max(round(p["discount"] * 100) for p in t["plans"])
     return (f'<details class="tuition-table"><summary>수업 구성별 기본 수업료 전체표 보기</summary><table>'
-            f'<caption>4주 기준 기본 수업 구성의 수업료입니다. 3개월·6개월은 {pct}% 할인이 적용된 금액입니다. 그 밖의 횟수·시간 구성은 상담으로 안내합니다.</caption>'
+            f'<caption>4주 기준 기본 수업 구성의 수업료입니다. 3개월·6개월은 {pct}% 할인이 적용된 금액입니다. 시간당으로 환산하면 모든 구성이 {_won(t["rate_per_minute"] * 60)}원, 3개월·6개월은 {_won(round(t["rate_per_minute"] * 60 * (1 - pct / 100)))}원입니다. 그 밖의 횟수·시간 구성은 상담으로 안내합니다.</caption>'
             f'<thead><tr><th scope="col">수업 구성</th>{heads}</tr></thead><tbody>{rows}</tbody></table></details>')
 
 
@@ -1759,7 +1759,7 @@ def build_about(schools, countries):
     <div><dt>서비스</dt><dd>국제학교 학생 1:1 화상과외 (선생님 1명 · 학생 1명)</dd></div>
     <div><dt>교육과정</dt><dd>IB(PYP·MYP·DP) · AP · IGCSE · A-Level</dd></div>
     <div><dt>과목</dt><dd>수학 · 영어·에세이 · 과학 · 입학 준비 · SAT 병행</dd></div>
-    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · {tf['months_txt']} 등록 시 {tf['pct']}% 할인 · <a href="price.html">수강료 안내 보기</a></dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 (시간당 {_won(t["rate_per_minute"] * 60)}원, {tf['months_txt']} 등록 시 시간당 {_won(round(t["rate_per_minute"] * 60 * (1 - tf['pct'] / 100)))}원) · {tf['months_txt']} 등록 시 {tf['pct']}% 할인 · <a href="price.html">수강료 안내 보기</a></dd></div>
     <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분</dd></div>
     <div><dt>안내 학교</dt><dd>{len(schools):,}곳 · {len(countries)}개 국가·지역 · {n_cities}개 도시 (안내 자료 기준, 제휴 학교 수 아님)</dd></div>
   </dl>
@@ -1933,7 +1933,7 @@ def build_price(countries):
     for f in t["frequencies"]:
         for d in t["durations"]:
             rows += (f"<tr><th scope=\"row\">주 {f}회 {d}분</th><td>{f * t['weeks_per_month']}회</td>"
-                     + "".join(f"<td>{_won(tuition_price(t, f, d, p['months'])[1])}원</td>" for p in t["plans"]) + "</tr>")
+                     + "".join(f"<td>{_won(tuition_price(t, f, d, p['months'])[1])}원</td>" for p in t["plans"]) + f"<td>{_won(hourly)}원 / {_won(hourly_disc)}원</td></tr>")
     combos_txt = ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in tf["combos"])
     included = [
         ("1:1 화상수업", "선생님 1명과 학생 1명이 화상으로 수업합니다. 학교 syllabus·과제·시험 범위를 기준으로 수업 방향을 정합니다."),
@@ -1972,7 +1972,7 @@ def build_price(countries):
   <div class="crumb"><a href="index.html">홈</a> › 수강료 안내</div>
   <h1>국제학교 과외 수강료 안내</h1>
   <p>{BRAND} 국제학교 1:1 화상과외의 수업 구성별 수강료, 장기 등록 할인과 중도 해지 조건, 20분 무료 테스트를 한 페이지에 정리했습니다.</p>
-  <div class="facts"><span>{tf['weeks']}주 기준 {_won(tf['low'])}원부터</span><span>{tf['months_txt']} {tf['pct']}% 할인</span><span>중도 해지 위약금 없음</span><span>20분 무료 테스트</span></div>
+  <div class="facts"><span>{tf['weeks']}주 기준 {_won(tf['low'])}원부터</span><span>시간당 {_won(hourly)}원 (장기 {_won(hourly_disc)}원)</span><span>{tf['months_txt']} {tf['pct']}% 할인</span><span>중도 해지 위약금 없음</span><span>20분 무료 테스트</span></div>
   <div class="cta"><a class="btn btn-p" href="#contact">무료 상담·테스트 신청</a></div>
 </div></section>
 
@@ -1981,6 +1981,7 @@ def build_price(countries):
   <p>{BRAND}의 국제학교 1:1 화상과외 수강료는 {tf['weeks']}주(1개월) 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터입니다. 구성별로는 {combos_txt}이며, {tf['months_txt']} 등록 시 {tf['pct']}% 할인이 적용됩니다. 중도 해지 시 별도 위약금이 없고, 정규 수업 전 약 20분 무료 테스트를 신청할 수 있습니다.</p>
   <dl class="answer-list">
     <div><dt>수강료</dt><dd>{tf['weeks']}주 기준 {_won(tf['low'])}원~{_won(tf['high'])}원 (주 {tf['f0']}~{tf['f1']}회, 회당 {'·'.join(str(d) for d in t['durations'])}분)</dd></div>
+    <div><dt>시간당 환산</dt><dd>모든 구성 시간당 {_won(hourly)}원 · {tf['months_txt']} 등록 시 시간당 {_won(hourly_disc)}원</dd></div>
     <div><dt>장기 등록</dt><dd>{tf['months_txt']} 등록 시 {tf['pct']}% 할인 · 중도 해지 위약금 없음</dd></div>
     <div><dt>무료 테스트</dt><dd>정규 수업 전 약 20분, 상담 신청 무료</dd></div>
     <div><dt>수업 방식</dt><dd>선생님 1명과 학생 1명의 화상수업, 현지 시간대에 맞춰 일정 조율</dd></div>
@@ -1992,7 +1993,7 @@ def build_price(countries):
 <section id="price-table"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">수강료표</span><h2>수업 구성별 국제학교 과외 수강료</h2>
   <p>{tf['weeks']}주 기준 기본 수업 구성의 수강료입니다. {tf['months_txt']}은 {tf['pct']}% 할인이 적용된 총액입니다.</p></div>
-  <div class="about-table-wrap"><table class="about-table"><thead><tr><th scope="col">수업 구성</th><th scope="col">{tf['weeks']}주 수업 횟수</th>{heads}</tr></thead><tbody>{rows}</tbody></table></div>
+  <div class="about-table-wrap"><table class="about-table"><thead><tr><th scope="col">수업 구성</th><th scope="col">{tf['weeks']}주 수업 횟수</th>{heads}<th scope="col">시간당 (1개월 / {tf['months_txt']})</th></tr></thead><tbody>{rows}</tbody></table></div>
   <p class="about-note">그 밖의 수업 횟수·시간 구성은 학교 일정과 현지 시간에 맞춰 조율하며, 수업료는 상담으로 안내합니다. <a href="index.html#tuition">홈페이지 수업료 계산기 보기 →</a></p>
 </div></section>
 
@@ -2084,7 +2085,7 @@ def build_llms(schools, countries, by_country, posts):
     L = [f"# {BRAND} (INTERTUTOR)", "",
          f"> 국내·해외 국제학교·외국인학교 학생을 위한 학교별 1:1 화상과외 서비스. IB(PYP·MYP·DP)·AP·IGCSE·A-Level 교육과정의 수학·영어(에세이)·과학 수업과 입학 준비 상담을 안내합니다. 학교와의 제휴·협약은 없습니다.", "",
          f"- 수업 방식: 선생님 1명과 학생 1명의 화상수업, 영어·한국어 혼합/영어 중심/100% 영어 중 선택, 해외 거주 학생은 현지 시간에 맞춰 일정 조율",
-         f"- 수업료: {tf['weeks']}주 기준 " + ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in tf["combos"]) + f" (1개월). {tf['months_txt']} 등록 시 {tf['pct']}% 할인",
+         f"- 수업료: {tf['weeks']}주 기준 " + ", ".join(f"주 {f}회 {d}분 {_won(p)}원" for f, d, p in tf["combos"]) + f" (1개월). {tf['months_txt']} 등록 시 {tf['pct']}% 할인. 시간당 환산 {tf['low'] * 60 // (tf['weeks'] * tf['f0'] * tf['d0']):,}원({tf['months_txt']} 등록 시 {round(tf['low'] * 60 / (tf['weeks'] * tf['f0'] * tf['d0']) * (1 - tf['pct'] / 100)):,}원)",
          "- 정규 수업 전 약 20분 무료 테스트, 상담 신청 무료",
          f"- 안내 학교: {len(schools):,}곳, {len(countries)}개 국가·지역, {n_cities}개 도시 (안내 자료 기준이며 제휴 학교 수가 아님)",
          "- 학교 정보: 교육과정·개설 과목·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기", "",
