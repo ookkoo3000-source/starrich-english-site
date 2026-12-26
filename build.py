@@ -675,12 +675,14 @@ def build_subject_hubs(schools, countries):
   <h2>수업 상담을 시작하려면</h2><p>학교·학년·현재 과목명·최근 학습 자료·희망 수업 언어·현지 가능 시간을 알려주세요. 조건에 맞는 선생님을 찾아 안내하며, 배정 가능 여부와 수업료는 상담 때 확인합니다. 상담 신청은 무료입니다.</p>
   <p>인터튜터는 학교와 별개의 과외 상담 서비스이며 성적 향상이나 교사 배정을 보장하지 않습니다.</p>
 </div></section>
-<section style="background:#fff"><div class="wrap faq"><h2>자주 묻는 질문</h2>{faqs}</div></section>
-<section><div class="wrap"><h2>다른 과목별 안내</h2><div class="region-list">{hub_links(h["slug"])}</div></div></section>
+{boost_qa_html(path, rel)}<section style="background:#fff"><div class="wrap faq"><h2>자주 묻는 질문</h2>{faqs}</div></section>
+{boost_columns_html(path, rel)}{boost_evidence_html(path, rel)}<section><div class="wrap"><h2>다른 과목별 안내</h2><div class="region-list">{hub_links(h["slug"])}</div></div></section>
 """
         body += contact_form(rel)
         body += footer(rel, countries)
         body = add_breadcrumb(body, [("홈", ""), (h["title"], path)])
+        if path in BOOST:
+            body = page_updated(path, body)
         write(path, body)
 
 
@@ -804,10 +806,15 @@ def build_city(country, city, slug, rows, countries, cslug):
   </div>
 </div></section>
 """
+    cpath = f"city/{slug}.html"
+    if cpath in BOOST:
+        body += boost_qa_html(cpath, rel) + boost_columns_html(cpath, rel) + boost_evidence_html(cpath, rel)
     body += contact_form(rel)
     body += footer(rel, countries)
     body = add_breadcrumb(body, [("홈", ""), ("국가·도시별", "regions.html"), (country, f"region/{cslug}.html"), (city, f"city/{slug}.html")])
-    write(f"city/{slug}.html", body)
+    if cpath in BOOST:
+        body = page_updated(cpath, body)
+    write(cpath, body)
 
 
 GENERIC_DESC = {
@@ -909,6 +916,95 @@ def save_page_updates():
         f.write(text)
 
 
+# ---------------- 기존 상위 페이지 보강 (확장 루틴 2-1, 2026-12-26~) ----------------
+# data/page_boost.json: {경로: {"qa": [{"q", "a", "src": [{url, label, checked, quote}]}], "columns": [칼럼 slug], "scope": 확인 범위 문장}}
+# 학부모 실제 질문(지식인 키워드) 답변은 공식 출처·확인일이 있는 사실만 쓰고, 출처가 없는 답은 인터튜터 운영 기준(서비스 사실)만 쓴다.
+# 경로가 이 파일에 있을 때만 페이지에 '학부모 질문'·'관련 칼럼'·(근거 블록이 없는 페이지는) '이 페이지의 근거'를 더한다. 그 밖의 페이지 출력은 그대로.
+BOOST_FILE = os.path.join(ROOT, "data", "page_boost.json")
+BOOST = _json.load(open(BOOST_FILE, encoding="utf-8")) if os.path.exists(BOOST_FILE) else {}
+_POSTS_BY_SLUG = {}
+
+
+def boost_sources(path):
+    """보강 답변에 쓴 출처 [(url, 표시명, 확인일)] (같은 주소는 한 번만)."""
+    out, seen = [], set()
+    for x in BOOST.get(path, {}).get("qa", []):
+        for s in x.get("src", []):
+            k = s["url"].rstrip("/")
+            if k in seen:
+                continue
+            seen.add(k)
+            out.append((s["url"], s["label"], s.get("checked", "")))
+    return out
+
+
+def boost_qa_html(path, rel):
+    b = BOOST.get(path)
+    if not b or not b.get("qa"):
+        return ""
+    cards = ""
+    for x in b["qa"]:
+        lis = "".join(
+            f'<li><a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["label"])}</a> · 확인일 {esc(s.get("checked", ""))}'
+            + (f'<q>{esc(s["quote"])}</q>' if s.get("quote") else "") + "</li>"
+            for s in x.get("src", []))
+        foot = (f'<ul class="evidence-src" style="margin-top:8px;font-size:13.5px">{lis}</ul>' if lis else
+                f'<p class="about-note" style="margin-top:8px">{BRAND} 수업 운영 기준입니다.</p>')
+        cards += f'<div class="card"><h3>{esc(x["q"])}</h3><p>{esc(x["a"])}</p>{foot}</div>'
+    return f"""
+<section id="parent-qa"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">학부모 질문</span><h2>{esc(b.get("qa_title") or "학부모님이 실제로 묻는 질문")}</h2><p>답 아래에 공식 출처와 확인일을 적었습니다. 출처가 없는 답은 {BRAND} 수업 운영 기준입니다. 학교·시험 기관 안내는 바뀔 수 있으니 최종 판단 전에는 공식 안내를 다시 확인해 주세요.</p></div>
+  <div class="grid g2">{cards}</div>
+</div></section>
+"""
+
+
+def boost_columns_html(path, rel, exclude=()):
+    b = BOOST.get(path)
+    if not b or not b.get("columns"):
+        return ""
+    for slug in b["columns"]:
+        assert slug in _POSTS_BY_SLUG, f"page_boost.json 칼럼 slug 없음: {path} {slug}"
+    ps = [_POSTS_BY_SLUG[slug] for slug in b["columns"] if slug not in exclude]
+    if not ps:
+        return ""
+    return f"""
+<section id="related-columns" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">관련 칼럼</span><h2>함께 읽으면 좋은 칼럼</h2><p>학교·정부·시험 기관 공식 출처를 바탕으로 쓴 글입니다.</p></div>
+  <div class="grid g3">{"".join(post_card(p, rel) for p in ps)}</div>
+</div></section>
+"""
+
+
+def boost_evidence_html(path, rel, base_sources=()):
+    """근거 블록이 없던 페이지(수강료·과목 허브·도시)에 붙이는 '이 페이지의 근거'."""
+    b = BOOST.get(path)
+    if not b:
+        return ""
+    srcs, seen = [], set()
+    for u, lb, d in list(base_sources) + boost_sources(path):
+        if u.rstrip("/") in seen:
+            continue
+        seen.add(u.rstrip("/"))
+        srcs.append((u, lb, d))
+    items = "".join(
+        f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(lb)}</a>' + (f" · 확인일 {d}" if d else "") + "</li>"
+        for u, lb, d in srcs)
+    official = f'<ul class="evidence-src">{items}</ul>' if items else "이 페이지에 연결한 외부 공식 출처는 없습니다."
+    return f"""
+<section id="evidence"><div class="wrap"><div class="evidence-box">
+  <h2>이 페이지의 근거</h2>
+  <dl class="evidence-list">
+    <div><dt>공식 출처</dt><dd>{official}</dd></div>
+    <div><dt>확인 범위</dt><dd>{esc(b.get("scope", ""))}</dd></div>
+    <div><dt>수업료·테스트</dt><dd>{BRAND} 공개 수업료표(<a href="{rel}price.html">수강료 안내</a>)와 정규 수업 전 약 20분 무료 테스트 운영 기준입니다. 학교와의 제휴는 없습니다.</dd></div>
+    <div><dt>최종 업데이트</dt><dd><time datetime="{PAGE_UPDATED_TOKEN}">{PAGE_UPDATED_TOKEN}</time> · 이 페이지 내용이 마지막으로 바뀐 날</dd></div>
+    <div><dt>정정 요청</dt><dd>내용이 다르거나 바뀌었다면 페이지 주소와 공식 안내 링크를 <a href="#contact">상담 신청서</a>의 ‘남기실 말씀’이나 카카오톡으로 보내 주세요. <a href="{rel}about.html#editorial">작성·검수 기준</a></dd></div>
+  </dl>
+</div></div></section>
+"""
+
+
 def school_evidence_sources(s, guide):
     """학교 공식 출처 목록 [(url, 표시명, 확인일)] — verified(학교 공식 홈페이지 인용)와 학교별 과목 안내 출처를 합친다."""
     out, idx = [], {}
@@ -945,15 +1041,17 @@ def school_evidence_sources(s, guide):
     return out
 
 
-def school_evidence_html(s, guide, has_curr, curr_names, rel):
+def school_evidence_html(s, guide, has_curr, curr_names, rel, extra=()):
     """학교 페이지 '이 페이지의 근거' 블록: 공식 출처·확인일, 공식 확인 범위와 일반 설명 구분, 수업료 근거, 최종 업데이트일, 정정 요청."""
     srcs = school_evidence_sources(s, guide)
+    _have = {u.rstrip("/") for u, _, _ in srcs}
+    srcs += [x for x in extra if x[0].rstrip("/") not in _have]
     if srcs:
         items = "".join(
             f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(lb)}</a>' + (f" · 확인일 {d}" if d else " · 확인일 기록 없음") + "</li>"
             for u, lb, d in srcs)
         official = f'<ul class="evidence-src">{items}</ul>'
-        where = (["‘학교 과목과 상담 준비’"] if guide else []) + (["‘학교 정보 출처’ 상자"] if s["sources"] else [])
+        where = (["‘학교 과목과 상담 준비’"] if guide else []) + (["‘학교 정보 출처’ 상자"] if s["sources"] else []) + (["‘학부모 질문’ 답변"] if extra else [])
         scope = (f"위 출처에서 확인한 학교 정보는 {'와 '.join(where)}에 적었고, 출처에 없는 진도·평가 방식은 추측하지 않았습니다. "
                  "등록 형태 안내 등 다른 학교 정보는 해당 문장에 적힌 확인일·기준을 따릅니다. 학교 자료는 바뀔 수 있으니 최종 판단 전에는 학교 공식 안내를 다시 확인해 주세요.")
     else:
@@ -1254,8 +1352,8 @@ def build_school(s, all_rows, countries, city_pages, posts=()):
   <details><summary>수업료는 얼마인가요?</summary><p>{tf['weeks']}주 기준 수업료는 {tf['faq_combo']}이며 {tf['months_txt']} 등록 시 {tf['pct']}% 할인됩니다. 그 밖의 수업 구성은 상담 때 안내하며, 상담 신청과 약 20분 무료 테스트는 무료입니다.</p></details>
   <details><summary>입학 준비도 도와주나요?</summary><p>학교 공식 입학 안내에 적힌 전형을 기준으로 준비 방향을 상담합니다. 내부 기출이나 학교와의 제휴는 없으며 합격을 보장하지 않습니다.</p></details>
 </div></section>
-{school_evidence_html(s, guide, has_curr, curr_names, rel)}
-{school_posts_html(s, posts, rel)}
+{boost_qa_html(f"school/{s['slug']}.html", rel)}{school_evidence_html(s, guide, has_curr, curr_names, rel, extra=boost_sources(f"school/{s['slug']}.html"))}
+{school_posts_html(s, posts, rel)}{boost_columns_html(f"school/{s['slug']}.html", rel, exclude=[p["slug"] for p in posts if p["school"] and p["school"]["slug"] == s["slug"]][:6])}
 <section><div class="wrap">
   <div class="sec-head"><span class="eyebrow">{s['city']}</span><h2>{s['city']} 다른 국제학교</h2><p><a href="{rel}city/{city_slug_}.html">{s['city']} 전체 보기 →</a> · <a href="{rel}region/{cslug}.html">{s['country']} 전체 보기 →</a></p></div>
   <div class="grid g3">{others if others else '<p style="color:var(--mute)">같은 도시에 등록된 다른 학교가 아직 없습니다.</p>'}</div>
@@ -2043,6 +2141,7 @@ def build_price(countries):
   {faq_html}
 </div></section>
 
+{boost_qa_html(path, rel)}{boost_columns_html(path, rel)}{boost_evidence_html(path, rel)}
 <section id="links" style="background:#fff"><div class="wrap">
   <h2>더 알아보기</h2>
   <div class="region-list"><a href="about.html">{BRAND} 소개</a><a href="schools.html">학교 찾기</a><a href="regions.html">국가·도시별 학교</a>{hub_links()}<a href="column.html">교육 칼럼</a><a href="index.html#faq">자주 묻는 질문</a></div>
@@ -2166,6 +2265,7 @@ def main():
             n = sum(1 for s in by_country[c] if s["city"] == city)
             city_pages[(c, city)] = (f"{cs}-{i+1}", n)
     posts = load_posts(schools)
+    _POSTS_BY_SLUG.update({p["slug"]: p for p in posts})
     for d in ("school", "region", "city", "column"):
         for f in glob.glob(os.path.join(ROOT, d, "*.html")):
             os.remove(f)
@@ -2181,7 +2281,6 @@ def main():
     build_school_subjects(schools, countries, city_pages, posts)
     build_removed_notices(schools, countries, city_pages)
     build_price(countries)
-    save_page_updates()
     build_column_index(posts, countries)
     for p in posts:
         build_post(p, posts, countries, city_pages)
@@ -2190,6 +2289,7 @@ def main():
     build_about(schools, countries)
     build_llms(schools, countries, by_country, posts)
     build_rss(posts)
+    save_page_updates()   # 보강한 과목 허브(page_updated)까지 기록한 뒤 저장 (2026-12-26)
     n = build_sitemap(schools, countries, city_pages, posts)
     nv = sum(1 for s in schools if s["verified"])
     nc = sum(1 for s in schools if s["curricula"])
