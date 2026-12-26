@@ -60,7 +60,7 @@
   <url><loc>https://starrichenglish.co.kr/region/brazil.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/region/australia.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/region/new-zealand.html</loc></url>
-  <url><loc>https://starrichenglish.co.kr/city/korea-1.html</loc></url>
+  <url><loc>https://starrichenglish.co.kr/city/korea-1.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/city/korea-2.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/city/korea-3.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/city/korea-4.html</loc></url>
@@ -236,7 +236,7 @@
   <url><loc>https://starrichenglish.co.kr/city/australia-3.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/city/australia-4.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/city/new-zealand-1.html</loc></url>
-  <url><loc>https://starrichenglish.co.kr/school/seoul-foreign-school.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://starrichenglish.co.kr/school/seoul-foreign-school.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/yongsan-international-school-of-seoul.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/dwight-school-seoul.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/korea-international-school-seoul-campus.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -248,7 +248,7 @@
   <url><loc>https://starrichenglish.co.kr/school/xavier-international-school.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/seoul-global-high-school.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/seoul-international-school.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://starrichenglish.co.kr/school/korea-international-school-pangyo.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://starrichenglish.co.kr/school/korea-international-school-pangyo.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/gyeonggi-suwon-international-school.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/cheongshim-international-academy.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/goyang-global-high-school.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -262,7 +262,7 @@
   <url><loc>https://starrichenglish.co.kr/school/korea-international-school-jeju.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/st-johnsbury-academy-jeju.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/taejon-christian-international-school.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://starrichenglish.co.kr/school/daegu-international-school.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://starrichenglish.co.kr/school/daegu-international-school.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/busan-foreign-school.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/busan-international-foreign-school.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://starrichenglish.co.kr/school/busan-international-high-school.html</loc><lastmod>2026-12-18</lastmod></url>
@@ -1280,8 +1280,8 @@
   <url><loc>https://starrichenglish.co.kr/column/cdnis-hongkong-ib-dual-diploma-math.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/column/bst-tokyo-igcse-to-alevel-math.html</loc></url>
   <url><loc>https://starrichenglish.co.kr/column/asij-tokyo-ap-science.html</loc></url>
-  <url><loc>https://starrichenglish.co.kr/subject/math.html</loc></url>
-  <url><loc>https://starrichenglish.co.kr/subject/algebra.html</loc></url>
-  <url><loc>https://starrichenglish.co.kr/subject/english.html</loc></url>
-  <url><loc>https://starrichenglish.co.kr/subject/science.html</loc></url>
+  <url><loc>https://starrichenglish.co.kr/subject/math.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://starrichenglish.co.kr/subject/algebra.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://starrichenglish.co.kr/subject/english.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://starrichenglish.co.kr/subject/science.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>

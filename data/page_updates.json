@@ -1,5 +1,6 @@
 {
-"price.html": ["2026-12-26", "3cf3465ca2ee25cf930b"],
+"city/korea-1.html": ["2026-12-26", "37ef468fb1a1316c1d96"],
+"price.html": ["2026-12-26", "41c0ca9491f434b078e6"],
 "school/abc-international-school-a-level-math.html": ["2026-12-11", "f859147e4f2906a4e9b6"],
 "school/abc-international-school.html": ["2026-12-11", "3f245f4795cfef9baa76"],
 "school/acg-parnell-college-a-level-math.html": ["2026-12-23", "d95d1e98b008213e9b7c"],
@@ -211,7 +212,7 @@
 "school/culver-academies-ap-math.html": ["2026-12-23", "942bef9579e9dba119cc"],
 "school/culver-academies.html": ["2026-12-21", "6e892ba04a359ccc8956"],
 "school/daegu-international-school-ap-math.html": ["2026-12-11", "038cd83bdf56f8b2ddfe"],
-"school/daegu-international-school.html": ["2026-12-11", "07d551d9d391a7e860ac"],
+"school/daegu-international-school.html": ["2026-12-26", "135c9cfdcdbc8cc3c76a"],
 "school/dalat-international-school.html": ["2026-12-08", "d6e1db5ed33e4c263d81"],
 "school/dalian-american-international-school-ap-math.html": ["2026-12-15", "7566ac0f1baa3e358023"],
 "school/dalian-american-international-school.html": ["2026-12-15", "71445acf25c20d94cad9"],
@@ -471,7 +472,7 @@
 "school/korea-international-school-jeju-ap-math.html": ["2026-12-22", "3db6be47d8ef81864a26"],
 "school/korea-international-school-jeju.html": ["2026-12-22", "4361b95dd71d97d970d8"],
 "school/korea-international-school-pangyo-ap-calculus.html": ["2026-12-25", "2310d0f87a20519f83f4"],
-"school/korea-international-school-pangyo.html": ["2026-12-25", "cf7da0302aa202d72839"],
+"school/korea-international-school-pangyo.html": ["2026-12-26", "cbba1e926f626fa32532"],
 "school/korea-international-school-seoul-campus-english.html": ["2026-12-18", "b9e151753641efa9cdac"],
 "school/korea-international-school-seoul-campus.html": ["2026-12-14", "f04c7ddc90a3609d893f"],
 "school/korea-kent-foreign-school-ap-math.html": ["2026-12-13", "d6d0b9204124c2abd22e"],
@@ -641,7 +642,7 @@
 "school/seoul-chinese-primary-school-math.html": ["2026-12-15", "9ab41e82195c5b65b3fc"],
 "school/seoul-chinese-primary-school.html": ["2026-12-15", "bc9ba83defdc8c7a5791"],
 "school/seoul-foreign-school-chemistry.html": ["2026-12-24", "513f462e2fe4ac67b265"],
-"school/seoul-foreign-school.html": ["2026-12-24", "e289391562c7ccbbd290"],
+"school/seoul-foreign-school.html": ["2026-12-26", "9235ae2873bff0c4d477"],
 "school/seoul-global-high-school-english.html": ["2026-12-20", "94b115a246fa64d43e1f"],
 "school/seoul-global-high-school.html": ["2026-12-16", "d2c1ebf3fbaeb251b9ce"],
 "school/seoul-international-school-math.html": ["2026-12-11", "e42b8ad6deafb1917829"],
@@ -884,5 +885,9 @@
 "school/yokohama-international-school.html": ["2026-12-16", "9ea050ccbd45b51fe30b"],
 "school/yongsan-international-school-of-seoul-english.html": ["2026-12-18", "2c5f9cfbbcb6ce2e2c02"],
 "school/yongsan-international-school-of-seoul.html": ["2026-12-09", "bf1ca54359fe10a6f3b9"],
-"school/zurich-international-school.html": ["2026-12-08", "eeb7372855c0eef51a00"]
+"school/zurich-international-school.html": ["2026-12-08", "eeb7372855c0eef51a00"],
+"subject/algebra.html": ["2026-12-26", "35b8d16f985bd0b18360"],
+"subject/english.html": ["2026-12-26", "20338389cdb121145b8c"],
+"subject/math.html": ["2026-12-26", "3d51f8c71a686a93a3d4"],
+"subject/science.html": ["2026-12-26", "9bb250db0d667a3a4964"]
 }
