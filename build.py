@@ -807,14 +807,124 @@ def build_city(country, city, slug, rows, countries, cslug):
 </div></section>
 """
     cpath = f"city/{slug}.html"
+    if cpath in CITY_GUIDES:
+        body += city_guide_html(cpath, city, rel)
     if cpath in BOOST:
-        body += boost_qa_html(cpath, rel) + boost_columns_html(cpath, rel) + boost_evidence_html(cpath, rel)
+        body += boost_qa_html(cpath, rel) + boost_columns_html(cpath, rel) + boost_evidence_html(cpath, rel, city_guide_sources(cpath))
+    elif cpath in CITY_GUIDES:
+        body += city_guide_evidence_html(cpath, rel)
     body += contact_form(rel)
     body += footer(rel, countries)
     body = add_breadcrumb(body, [("홈", ""), ("국가·도시별", "regions.html"), (country, f"region/{cslug}.html"), (city, f"city/{slug}.html")])
-    if cpath in BOOST:
+    if cpath in CITY_GUIDES:
+        body = city_guide_jsonld(cpath, body)
+    if cpath in BOOST or cpath in CITY_GUIDES:
         body = page_updated(cpath, body)
     write(cpath, body)
+
+
+# ---------------- 얇은 지역·도시 페이지 '도시 안내' (2026-12-27~, 루틴 e7dPTlQOfl23yFP7) ----------------
+# data/city_guides.py GUIDES = {경로: {intro, schools[], facts[], faq[], links[(href, 문구)], columns[칼럼 slug], scope}}
+# 도시마다 공식 출처로 확인한 사실만 쓴다(출처 url·label·checked·quote). 경로가 없으면 페이지 출력은 그대로.
+try:
+    from city_guides import GUIDES as CITY_GUIDES
+except ImportError:
+    CITY_GUIDES = {}
+
+
+def _guide_src_list(srcs):
+    lis = "".join(
+        f'<li><a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["label"])}</a> · 확인일 {esc(s.get("checked", ""))}'
+        + (f'<q>{esc(s["quote"])}</q>' if s.get("quote") else "") + "</li>" for s in srcs)
+    return f'<ul class="evidence-src" style="margin-top:8px;font-size:13.5px">{lis}</ul>' if lis else ""
+
+
+def city_guide_sources(path):
+    """도시 안내에 쓴 출처 [(url, 표시명, 확인일)] (같은 주소는 한 번만)."""
+    g = CITY_GUIDES.get(path, {})
+    out, seen = [], set()
+    allsrc = [x["src"] for x in g.get("schools", []) if x.get("src")]
+    for x in g.get("facts", []) + g.get("faq", []):
+        allsrc += x.get("src", [])
+    for s in allsrc:
+        k = s["url"].rstrip("/")
+        if k not in seen:
+            seen.add(k)
+            out.append((s["url"], s["label"], s.get("checked", "")))
+    return out
+
+
+def city_guide_html(path, city, rel):
+    g = CITY_GUIDES[path]
+    rows = ""
+    for x in g.get("schools", []):
+        name = esc(x["name"])
+        if x.get("page"):
+            name = f'<a href="{rel}{esc(x["page"])}">{name}</a>'
+        site = (f'<a href="{esc(x["url"])}" target="_blank" rel="noopener">공식 사이트</a>' if x.get("url") else "공식 사이트 없음")
+        rows += (f'<tr><td style="padding:10px 12px;border-top:1px solid var(--line)"><b>{name}</b><br><span style="color:var(--mute);font-size:13px">{esc(x.get("name_en", ""))}</span></td>'
+                 f'<td style="padding:10px 12px;border-top:1px solid var(--line)">{esc(x.get("kind", ""))}</td>'
+                 f'<td style="padding:10px 12px;border-top:1px solid var(--line)">{esc(x.get("curriculum", ""))}</td>'
+                 f'<td style="padding:10px 12px;border-top:1px solid var(--line)">{esc(x.get("grades", ""))}</td>'
+                 f'<td style="padding:10px 12px;border-top:1px solid var(--line)">{site}<br><span style="color:var(--mute);font-size:12.5px">확인일 {esc((x.get("src") or {}).get("checked", ""))}</span></td></tr>')
+    table = (f'<div style="overflow-x:auto;margin-top:18px"><table style="width:100%;border-collapse:collapse;font-size:14px;background:var(--white, #fff);border:1px solid var(--line)">'
+             f'<caption style="text-align:left;padding:0 0 8px;font-weight:600">{esc(g.get("table_caption") or city + " 학교 한눈에 보기")}</caption>'
+             f'<thead><tr><th style="text-align:left;padding:10px 12px">학교</th><th style="text-align:left;padding:10px 12px">유형</th><th style="text-align:left;padding:10px 12px">교육과정</th><th style="text-align:left;padding:10px 12px">학년</th><th style="text-align:left;padding:10px 12px">출처</th></tr></thead>'
+             f'<tbody>{rows}</tbody></table></div>') if rows else ""
+    facts = "".join(f'<div class="card"><h3>{esc(x["h"])}</h3><p>{esc(x["p"])}</p>{_guide_src_list(x.get("src", []))}</div>'
+                    for x in g.get("facts", []))
+    faq = "".join(f'<details{" open" if i == 0 else ""}><summary>{esc(x["q"])}</summary><p>{esc(x["a"])}</p>{_guide_src_list(x.get("src", []))}</details>'
+                  for i, x in enumerate(g.get("faq", [])))
+    links = "".join(f'<li><a href="{rel}{esc(h)}">{esc(t)}</a></li>' for h, t in g.get("links", []))
+    for slug in g.get("columns", []):
+        assert slug in _POSTS_BY_SLUG, f"city_guides.py 칼럼 slug 없음: {path} {slug}"
+    cols = "".join(f'<li><a href="{rel}column/{slug}.html">{esc(_POSTS_BY_SLUG[slug]["title"])}</a></li>' for slug in g.get("columns", []))
+    more = ""
+    if links or cols:
+        more = (f'<div class="two" style="margin-top:22px">'
+                + (f'<div class="card"><h3>{esc(city)} 학교별 과외 페이지</h3><ul style="margin:8px 0 0 18px;line-height:1.9">{links}</ul></div>' if links else "")
+                + (f'<div class="card"><h3>함께 읽을 칼럼</h3><ul style="margin:8px 0 0 18px;line-height:1.9">{cols}</ul></div>' if cols else "")
+                + "</div>")
+    return f"""
+<section id="city-guide"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">{esc(city)} 도시 안내</span><h2>{esc(g.get("title") or city + " 국제학교, 한국 가정이 먼저 볼 것")}</h2><p>{esc(g["intro"])}</p></div>
+  {table}
+  <div class="grid g2" style="margin-top:22px">{facts}</div>
+  {more}
+</div></section>
+<section style="background:#fff"><div class="wrap faq" id="city-faq">
+  <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{esc(city)} 학부모 질문</h2></div>
+  {faq}
+</div></section>
+"""
+
+
+def city_guide_evidence_html(path, rel):
+    g = CITY_GUIDES[path]
+    items = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(lb)}</a>' + (f" · 확인일 {d}" if d else "") + "</li>"
+                    for u, lb, d in city_guide_sources(path))
+    return f"""
+<section id="evidence"><div class="wrap"><div class="evidence-box">
+  <h2>이 페이지의 근거</h2>
+  <dl class="evidence-list">
+    <div><dt>공식 출처</dt><dd><ul class="evidence-src">{items}</ul></dd></div>
+    <div><dt>확인 범위</dt><dd>{esc(g.get("scope", ""))}</dd></div>
+    <div><dt>수업료·테스트</dt><dd>{BRAND} 공개 수업료표(<a href="{rel}price.html">수강료 안내</a>)와 정규 수업 전 약 20분 무료 테스트 운영 기준입니다. 학교와의 제휴는 없습니다.</dd></div>
+    <div><dt>최종 업데이트</dt><dd><time datetime="{PAGE_UPDATED_TOKEN}">{PAGE_UPDATED_TOKEN}</time> · 이 페이지 내용이 마지막으로 바뀐 날</dd></div>
+    <div><dt>정정 요청</dt><dd>내용이 다르거나 바뀌었다면 페이지 주소와 공식 안내 링크를 <a href="#contact">상담 신청서</a>의 ‘남기실 말씀’이나 카카오톡으로 보내 주세요. <a href="{rel}about.html#editorial">작성·검수 기준</a></dd></div>
+  </dl>
+</div></div></section>
+"""
+
+
+def city_guide_jsonld(path, body):
+    """화면 FAQ와 같은 FAQPage."""
+    g = CITY_GUIDES[path]
+    if not g.get("faq"):
+        return body
+    return add_jsonld(body, {"@context": "https://schema.org", "@type": "FAQPage", "@id": f"{DOMAIN}/{path}#city-faq",
+                             "mainEntity": [{"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}}
+                                            for x in g["faq"]]})
 
 
 GENERIC_DESC = {
