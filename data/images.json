@@ -2580,5 +2580,17 @@
   "artist": "Pangalau",
   "credit": "Own work",
   "file": "img/schools/panaga-school.jpg"
+ },
+ "korea-foreign-school": {
+  "title": "File:Korea Foreign School Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Korea_Foreign_School_Building.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Koreaforeign",
+  "credit": "Own work",
+  "file": "img/schools/korea-foreign-school.jpg",
+  "modified": false,
+  "alt": "KOREA FOREIGN SCHOOL 간판이 걸린 코리아외국인학교(KFS) 건물 외관",
+  "caption": "코리아외국인학교(KFS) 건물 외관(2017년 8월 촬영, 현재 캠퍼스 건물과 다를 수 있음, 웹용으로 크기 줄임)."
  }
 }
