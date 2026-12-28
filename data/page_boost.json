@@ -227,14 +227,67 @@
     "q": "IGCSE Physics 단위 문제나 MYP 과학 실험 자료를 영어로 따라가기 어려운데, 설명은 어떤 언어로 하나요?",
     "a": "영어 자료를 따라가기 어렵다면 영어·한국어 혼합 설명으로 시작할 수 있고, 학생이 원하면 영어 중심이나 영어로만 진행하는 방식도 고를 수 있습니다. 다만 학교 시험과 과제가 영어로 나오므로 IGCSE Physics 계산 문제나 MYP 과학 그래프·데이터 표는 학교 원문을 바꾸지 않고 그대로 봅니다. 최근 퀴즈나 실험 자료가 있으면 정규 수업 전 약 20분 무료 테스트 때 그 자료로 설명을 들어 보고 어떤 방식이 맞는지 정하시면 됩니다.",
     "src": []
+   },
+   {
+    "q": "국제학교 중학교(MYP·Cambridge Lower Secondary) 과학이 갑자기 어려워지는 이유는 무엇인가요?",
+    "a": "공식 평가 구조를 보면 중학교 과학은 개념 암기만이 아니라 실험을 설계하고 데이터를 처리해 결론을 영어로 설명하는 능력까지 평가하기 때문에 어렵게 느껴질 수 있습니다. IB MYP 과학은 A 지식과 이해, B 탐구와 설계, C 처리와 평가, D 과학의 영향 성찰이라는 네 기준을 같은 비중으로 보고, 기준마다 1~8단계로 평가합니다. Cambridge Lower Secondary Science(0893)도 생물·화학·물리·지구와 우주 외에 과학적 모델·탐구·실험을 다루는 'Thinking and Working Scientifically'와 'Science in Context'를 별도 영역으로 둡니다. 일반 설명: 그래서 개념은 알아도 가설·변수·데이터 해석을 영어 문장으로 쓰는 단계에서 막히기 쉽습니다. 1:1 수업에서는 평가 대상이 아닌 연습 과제로 기준별 실험 보고서 구조(질문, 가설, 변수, 데이터 표·그래프, 결론, 방법 평가)와 교재의 영어 과학 어휘·명령어를 연습하고, 학교에 내는 평가 과제는 학생이 직접 씁니다.",
+    "src": [
+     {
+      "url": "https://www.ibo.org/globalassets/new-structure/brochures-and-infographics/pdfs/myp-brief-sciences-en.pdf",
+      "label": "IB · MYP Sciences subject brief(2014년 적용판, IB 공식 PDF)",
+      "checked": "2026-12-28",
+      "quote": "Each sciences objective corresponds to one of four equally weighted assessment criteria. Each criterion has eight possible achievement levels (1–8)"
+     },
+     {
+      "url": "https://www.ibo.org/globalassets/new-structure/brochures-and-infographics/pdfs/myp-brief-sciences-en.pdf",
+      "label": "IB · MYP Sciences 평가기준 B·C",
+      "checked": "2026-12-28",
+      "quote": "Criterion B: Inquiring and designing … Criterion C: Processing and evaluating Students collect, process and interpret qualitative and/or quantitative data, and explain conclusions that have been appropriately reached."
+     },
+     {
+      "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-lower-secondary/curriculum/science/",
+      "label": "Cambridge International · Lower Secondary Science(0893)",
+      "checked": "2026-12-28",
+      "quote": "Thinking and Working Scientifically – develops understanding and skills of scientific models and representations, scientific enquiry and practical work."
+     }
+    ]
+   },
+   {
+    "q": "IB DP 과학 과목을 HL로 들을지 SL로 들을지는 어떻게 정하나요?",
+    "a": "IB 공식 안내에 따르면 디플로마 학생은 최소 3과목, 최대 4과목을 HL로 듣고 나머지는 SL로 듣기 때문에, 과학을 HL로 할지는 다른 과목의 HL 배분과 함께 정해야 합니다. SL은 150 수업시간, HL은 240 수업시간이며, 두 수준은 다루는 범위가 다르지만 같은 등급 기준(grade descriptors)으로 평가됩니다. 물리를 예로 들면 현행 과정은 2023년 8~9월 첫 수업부터 적용되었고, 과정에 그룹 공동 과학 프로젝트와 평가 대상인 개인 연구 보고서(scientific investigation)가 들어 있습니다. 일반 설명: 실제 개설 과목, HL 개설 여부, 선수 조건은 학교가 정하므로 학교 과목 선택 안내를 먼저 확인해야 합니다. 1:1 수업은 HL·SL 범위에 맞춘 개념과 데이터 분석 연습을 돕고, 평가 대상인 scientific investigation은 학생이 직접 수행하고 작성합니다.",
+    "src": [
+     {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+      "label": "IB · DP 교육과정(HL·SL)",
+      "checked": "2026-12-28",
+      "quote": "Each student takes a minimum of three or a maximum of four subjects at higher level, and the remaining at standard level. Standard level subjects take up 150 teaching hours. Higher level comprises 240 teaching hours."
+     },
+     {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+      "label": "IB · DP 교육과정(HL·SL 평가 기준)",
+      "checked": "2026-12-28",
+      "quote": "HL and SL subjects differ in scope but are measured according to the same grade descriptors"
+     },
+     {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/sciences/physics/",
+      "label": "IB · DP Physics 과목 안내",
+      "checked": "2026-12-28",
+      "quote": "culminates in the interdisciplinary collaborative sciences project … and the scientific investigation, an assessed independent research paper. … Physics SL & HL – First teaching Aug/Sept 2023"
+     }
+    ]
    }
   ],
   "columns": [
    "renaissance-saigon-igcse-physics-formula-units",
    "kis-bangkok-myp-science-criteria-lab-report",
-   "nas-dubai-ks3-science-year7-9-before-igcse"
+   "nas-dubai-ks3-science-year7-9-before-igcse",
+   "nlcs-jeju-igcse-science-to-ib-hl",
+   "asij-tokyo-ap-science",
+   "tas-taipei-ap-physics-c-vs-ib-physics-hl",
+   "bsg-guangzhou-alevel-science-practical",
+   "daa-dubai-ap-chemistry-prep"
   ],
-  "scope": "IGCSE Physics 0625의 Core·Extended 시험 구성과 IB DP 그룹 4 이수 요건은 Cambridge와 IB 공식 자료로 확인한 내용이고, 과목 선택과 준비 방법은 일반 설명입니다."
+  "scope": "IGCSE Physics 0625의 Core·Extended 시험 구성과 IB DP 그룹 4 이수 요건(2026-12-26 확인), IB MYP 과학 평가기준 A~D, Cambridge Lower Secondary Science 영역 구성, IB DP HL·SL 과목 수와 수업시간, DP Physics 과정 구성(2026-12-28 확인)은 IB와 Cambridge 공식 자료로 확인한 내용이고, 과목 선택과 공부 방법은 일반 설명, 수업 방식은 인터튜터 수업 운영 기준입니다."
  },
  "school/seoul-foreign-school.html": {
   "qa": [
@@ -722,5 +775,237 @@
    "international-school-grade-placement-age-chart-2027-28"
   ],
   "scope": "채드윅 공식 2027–28학년도 입학 일정과 지원 안내의 학년 배정 기준·생년월일표를 2026-12-27에 확인했습니다."
+ },
+ "school/north-london-collegiate-school-jeju.html": {
+  "qa": [
+   {
+    "q": "NLCS 제주 Year 10~11 학생은 영어·수학 과외를 어떤 과목명으로 알아보면 되나요?",
+    "a": "NLCS 제주 Year 10~11 IGCSE에서는 영어와 수학이 공통이고, 영어는 First Language English 또는 English as a Second Language, 수학은 International Mathematics(국제수학)를 들으며, World Literature는 일부 학생이 추가로 듣습니다. Year 12~13 IB DP에서는 언어·문학과 수학 과목군에서 한 과목씩 이수하며, 개설 과목에는 English Language & Literature, English Literature, Mathematics: Analysis and Approaches(AA), Mathematics: Applications and Interpretation(AI)이 있습니다. 일반 설명: 이 페이지 위 ‘NLCS 제주 영어 과외’와 ‘NLCS 제주 수학 과외’ 안내에서 IGCSE와 IB DP의 1:1 수업 내용을 각각 확인할 수 있습니다. 일반 설명: NLCS 제주 IGCSE First Language English 과외에서는 연습 지문의 핵심 내용과 보조 사례를 구분해 자기 말로 요약하고, NLCS 제주 IGCSE International Mathematics 과외에서는 같은 함수를 식과 그래프로 나타내며 두 표현에서 어떤 정보를 읽을 수 있는지 설명해 봅니다.",
+    "src": [
+     {
+      "url": "https://issuu.com/nlcsjeju/docs/senior_school_parent_handbook_2026-2027_english_?fr=sMGYyMjkyMzQ5MzE",
+      "label": "NLCS 제주 공식 · Senior School Parent Handbook 2026–27 §8.1, p.35 (공통 영어·수학)",
+      "checked": "2026-12-28",
+      "quote": "At NLCS Jeju, all Year 10-11 students study: ● International Mathematics (some will also study Additional Maths) ● First Language English or English as a Second Language (some will also study World Literature)"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf",
+      "label": "NLCS 제주 공식 · School Profile 2026–27 p.1 (학년별 과정)",
+      "checked": "2026-12-28",
+      "quote": "IGCSE (Cambridge, AQA, Pearson, and other examination boards) (Year 10–11) 2. International Baccalaureate Diploma Programme (Year 12–13)"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/academic-scholarship/sixth-form",
+      "label": "NLCS 제주 공식 · Sixth Form (IB DP 과목군 이수 원칙)",
+      "checked": "2026-12-28",
+      "quote": "IB Diploma students are required to study one subject each from the following groups:"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf",
+      "label": "NLCS 제주 공식 · School Profile 2026–27 p.1 (IB 영어 개설 과목)",
+      "checked": "2026-12-28",
+      "quote": "English Language & Literature HL/SL"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf",
+      "label": "NLCS 제주 공식 · School Profile 2026–27 p.1 (IB 영문학 개설 과목)",
+      "checked": "2026-12-28",
+      "quote": "English Literature HL/SL"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/academic-scholarship/sixth-form",
+      "label": "NLCS 제주 공식 · Sixth Form (IB DP 수학)",
+      "checked": "2026-12-28",
+      "quote": "Group 5 – Mathematics Mathematics: Analysis and Approaches – SL & HL Mathematics: Applications and Interpretation – SL & HL"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "tanglin-igcse-first-language-english-exam",
+   "gsis-hongkong-igcse-to-ib-math",
+   "korea-ib-schools-list-international-school-curriculum-2026-27"
+  ],
+  "scope": "NLCS 제주 공식 2026–27 학부모 핸드북과 School Profile, Sixth Form 안내를 2026-12-28에 확인했으며, 마지막 두 문장은 인터튜터 과목 안내와 1:1 수업 방식에 관한 일반 설명입니다."
+ },
+ "school/branksome-hall-asia.html": {
+  "qa": [
+   {
+    "q": "브랭섬홀 아시아에서 MYP와 DP의 영어·수학 과외는 반 이름에 따라 어떻게 달라지나요?",
+    "a": "BHA의 Grade 6~10 MYP 가운데 Grade 10에서는 영어를 English A - Language and Literature 또는 English B - Language Acquisition 중 하나, 수학을 Standard Mathematics 또는 Extended Mathematics 중 하나 이수합니다. Grade 11~12에 IB DP를 이수하는 학생은 언어·문학과 수학 과목군에서 한 과목씩 듣고, 학교 프로필에는 English A: Language & Literature(언어와 문학, HL/SL), Math Analysis & Approaches(AA, HL/SL), Math Applications & Interpretations(AI, SL)가 개설 과목으로 나옵니다. 일반 설명: 이 페이지 위 ‘브랭섬홀 아시아 (BHA) IB 영어 과외’와 ‘브랭섬홀 아시아 (BHA) IB 수학 과외’ 안내에서 MYP와 DP 과목을 1:1 수업에서 어떻게 다루는지 볼 수 있습니다. 일반 설명: BHA IB English A: Language & Literature 과외에서는 제출 과제가 아닌 연습 지문으로 표현 선택이 독자에게 주는 효과를 근거와 함께 설명하고, BHA IB Math AA 과외에서는 두 가지 풀이를 비교하면서 어느 조건에서 각 풀이를 쓸 수 있는지 확인합니다.",
+    "src": [
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (MYP·DP 학년)",
+      "checked": "2026-12-28",
+      "quote": "Grades 6-10 study the IB Middle Years Program (MYP), and students in Grades 11 and 12 may complete the Diploma Program (DP)."
+     },
+     {
+      "url": "https://drive.google.com/file/d/1MeRuxLeVQwTn8w82ojhNcvPeedblkWDk/view",
+      "label": "BHA 공식 · Grade 10 Course Selection Guide p.4 (본문 2026–27 표기, 수학)",
+      "checked": "2026-12-28",
+      "quote": "● One Mathematics course that will be studied for one year. ○ Standard Mathematics ○ Extended Mathematics"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1MeRuxLeVQwTn8w82ojhNcvPeedblkWDk/view",
+      "label": "BHA 공식 · Grade 10 Course Selection Guide p.4 (본문 2026–27 표기, 영어)",
+      "checked": "2026-12-28",
+      "quote": "● One English course that will be studied for one year. ○ English A - Language and Literature ○ English B - Language Acquisition"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (IB 디플로마 과목군 이수 요건)",
+      "checked": "2026-12-28",
+      "quote": "Candidates must take at least one course from each of the following subject groups: studies in language and literature language acquisition or a 2nd course from Group 1 in a different language individuals and societies sciences mathematics."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.1 (DP 영어 과목·레벨)",
+      "checked": "2026-12-28",
+      "quote": "English A: Language & Literature (HL/SL)"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.1 (DP 수학 과목·레벨)",
+      "checked": "2026-12-28",
+      "quote": "Math Analysis & Approaches (HL/SL) Math Applications & Interpretations (SL)"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "sfs-ib-math-aa-ai",
+   "sfs-ib-english-paper1-unseen-analysis",
+   "korea-ib-schools-list-international-school-curriculum-2026-27"
+  ],
+  "scope": "BHA 공식 2026–27 School Profile과 학교 Grade 10 과목선택서를 2026-12-28에 확인했으며, 마지막 두 문장은 인터튜터 과목 안내와 1:1 수업 방식에 관한 일반 설명입니다."
+ },
+ "school/yongsan-international-school-of-seoul.html": {
+  "qa": [
+   {
+    "q": "YISS 고등부에서 영어와 수학을 보강하려면, 기본 과목과 AP 과목을 어떻게 구분하나요?",
+    "a": "YISS 고등부 졸업에는 영어 4학점과 수학 2학점이 필요하며, 학교 졸업 요건 표는 AP를 별도 필수 학점으로 명시하지 않습니다. 같은 프로필 기준으로 AP는 10학년부터 들을 수 있고, 10학년은 1과목, 11~12학년은 2과목까지로 제한됩니다. 공식 과목표에는 English 9부터 English 12까지와 AP Language and Composition, AP Literature and Composition이 나옵니다. 수학에는 Algebra I, Geometry, Algebra II와 Pre-Calculus with Trigonometry가 있고, 더 나아가 AP Calculus(미적분) AB와 BC도 개설됩니다. 일반 설명: 과목별 도움은 이 페이지 위 ‘서울용산국제학교 (YISS) 수학 과외’와 ‘서울용산국제학교 (YISS) 영어 과외’ 안내에서 확인할 수 있습니다. 일반 설명: 1:1로 진행하는 YISS AP Calculus BC 과외에서는 급수 문제에서 어떤 조건을 먼저 확인할지 설명하고, YISS AP Language and Composition 과외에서는 연습용 글의 주장과 근거를 나눈 뒤 글쓴이가 독자를 어떻게 설득하는지 짧은 문단으로 써 봅니다.",
+    "src": [
+     {
+      "url": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+      "label": "YISS 공식 · High School Profile 2026–27 p.2 (졸업 필수 학점 표·AP 수강 제한)",
+      "checked": "2026-12-28",
+      "quote": "English 4 credits Mathematics 2 credits … Students begin taking AP® courses in 10th grade and are limited to one AP® class in 10th grade and two AP® classes in 11th and 12th grade."
+     },
+     {
+      "url": "https://www.yisseoul.org/academics/high",
+      "label": "YISS 공식 · High School (AP 프로그램)",
+      "checked": "2026-12-28",
+      "quote": "In high school, our school’s college preparatory focus includes a robust Advanced Placement® (AP®) program, providing YISS students with an array of university-level academic courses"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+      "label": "YISS 공식 · High School Profile 2026–27 p.2 (영어 과목)",
+      "checked": "2026-12-28",
+      "quote": "English 9 (formerly Literature for Life) English 10 (formerly World Literature) English 11 (formerly American Literature) English 12 (formerly British Literature) AP Seminar AP Language and Composition AP Literature and Composition"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1yzTEPJvMYO70pLk1YJlDTtNwE6_FmylF/view",
+      "label": "YISS 공식 · High School Profile 2026–27 p.2 (수학 과목)",
+      "checked": "2026-12-28",
+      "quote": "Algebra I Geometry Algebra II Pre-Calculus with Trigonometry Calculus I AP Statistics AP Calculus AB AP Calculus BC"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "sis-ap-calculus-ab-bc-roadmap",
+   "concordia-shanghai-ap-english-essay",
+   "korea-ib-schools-list-international-school-curriculum-2026-27"
+  ],
+  "scope": "YISS 공식 고등부 안내와 해당 페이지가 연결한 2026–27 High School Profile을 2026-12-28에 확인했으며, 마지막 두 문장은 인터튜터 과목 안내와 1:1 수업 방식에 관한 일반 설명입니다."
+ },
+ "school/cheongna-dalton-school.html": {
+  "qa": [
+   {
+    "q": "청라달튼 입학 평가에서는 어떤 시험을 보나요? MAP과 인터뷰가 있나요?",
+    "a": "청라달튼 공식 2027–28학년도 Q1(2027년 8월 입학) 입학 요강 기준으로, 유치원 지원자를 뺀 모든 지원자는 지원 학년에 맞는 MAP 시험을 보고, 이전 학교 성적·MAP 점수 등을 종합한 1차 선발을 통과한 학생만 인터뷰를 봅니다. MAP은 국내 거주자는 학교에서, 해외 거주자는 온라인으로 봅니다. 요강에 실린 2027–28학년도 Q1 일정은 원서 접수 뒤 MAP(2027년 1~2월), 1차 발표, 인터뷰(2027년 3월) 순서이며, 요강은 이 일정이 학교 사정으로 바뀔 수 있다고 밝히므로 지원 시점에는 학교 홈페이지의 최신 요강을 다시 확인해야 합니다. 평가 기준은 지원 학년에 필요한 기초 학업 능력(초등부는 모의 수업 참여 관찰, 중등부는 여러 과목을 잇는 문항으로 개념 이해·논리적 사고·문제 해결)과, 어휘·문장 구성·문법·듣기 이해·영어 표현력을 보는 영어 능력 두 가지이고, 요강에 기준 점수는 공개되어 있지 않습니다. 원서에는 최근 3년 영문 성적표가 필요하고, 중등부는 담임 또는 카운슬러·영어 교사·수학 교사 추천서도 냅니다. 인터튜터는 MAP 문항이나 기출을 다루지 않으며, 지원 학년 수준의 영어 읽기·쓰기와 수학 기초를 학생의 현재 학교 자료로 다지는 수업을 합니다.",
+    "src": [
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · 2027–28 Q1 Admissions Guideline(입학 절차)",
+      "checked": "2026-12-28",
+      "quote": "Applicants will take the MAP test appropriate for their grade level. (Applicants to Kindergarten are exempt from the test.)"
+     },
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · 2027–28 Q1 Admissions Guideline(1차 선발·인터뷰)",
+      "checked": "2026-12-28",
+      "quote": "First-round candidates will be selected based on a comprehensive review of their previous school academic records, MAP test scores, and other relevant factors - Interviews will be conducted for first-round candidates only."
+     },
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · 2027–28 Q1 Admissions Calendar",
+      "checked": "2026-12-28",
+      "quote": "The specified dates below are subject to change due to school circumstances. … MAP Test 2027/1/11 ~ 2027/2/12 … Interview 2027/3/1 ~ 2027/3/26"
+     },
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · 2027–28 Q1 MAP 응시 방식",
+      "checked": "2026-12-28",
+      "quote": "Applicants residing in Korea: on-site test - Applicants residing overseas: online test"
+     },
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · Admissions Evaluation Criteria(학업 준비도)",
+      "checked": "2026-12-28",
+      "quote": "Secondary School Applicants: Through interdisciplinary questions, applicants are comprehensively evaluated on their understanding of fundamental concepts and essential knowledge required for the grade they are applying to, logical thinking, problem-solving skills"
+     },
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · Admissions Evaluation Criteria(영어 능력)",
+      "checked": "2026-12-28",
+      "quote": "applicants are comprehensively evaluated on their English vocabulary, sentence construction, grammatical accuracy, listening comprehension, and ability to express their thoughts in English."
+     },
+     {
+      "url": "https://www.daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines.pdf",
+      "label": "CDS 공식 · 제출 서류",
+      "checked": "2026-12-28",
+      "quote": "Academic Records: Submit English copies of transcripts or report cards for the past three years … Secondary School Applicants: Homeroom or school counselor's recommendation, English teacher's recommendation and Math teacher's recommendation"
+     }
+    ]
+   },
+   {
+    "q": "청라달튼 학생이 학교 밖 과외를 받을 때 학교 규정상 지켜야 할 것이 있나요?",
+    "a": "네, 청라달튼 2026–27 중·고등부(Secondary School) 핸드북은 학원·과외 같은 외부 도움을 따로 다루며, 그 도움이 학생이 배울 방법 없이 오류를 직접 고쳐 주거나, 과제를 주로 다른 사람의 결과물로 만들거나, 학생의 실제 실력을 잘못 보여 주어서는 안 된다고 정합니다. 같은 핸드북은 AI 도구도 교사나 관리자가 허락한 경우에만 쓸 수 있다고 밝힙니다. 학교 수업 구조로는 달튼 플랜의 Assignment가 학습 목표와 평가 기준을 담은 과목 syllabus 역할을 하고, Lab은 자기 주도 학습·교사 개별 상담 시간이며 고등부는 Google Calendar로 교사 약속을 잡아야 합니다. 인터튜터 수업은 이 기준에 맞춰 Assignment의 학습 목표를 기준으로 개념 설명과 평가 대상이 아닌 연습 문제를 다루고, 답안의 오류는 대신 고쳐 쓰지 않고 학생이 스스로 고칠 수 있게 설명하며, 남은 질문은 Lab에서 담당 교사에게 묻도록 정리합니다.",
+    "src": [
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "CDS 공식 · Secondary School Community Handbook 2026–27(Outside-of-Class Help)",
+      "checked": "2026-12-28",
+      "quote": "Students frequently receive external support through academies or tutors. However, this help must not: Correct errors directly without providing a way for the student to learn from them. Make the assignment largely the product of someone other than the student."
+     },
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "CDS 공식 · Secondary School Community Handbook 2026–27(실력 왜곡·AI 정책)",
+      "checked": "2026-12-28",
+      "quote": "AI may only be used when specifically authorized by a teacher or administrator. … Misrepresent the student's actual independent ability."
+     },
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "CDS 공식 · Secondary School Community Handbook 2026–27(달튼 플랜)",
+      "checked": "2026-12-28",
+      "quote": "Assignment: A robust course syllabus that serves as a learning roadmap. It provides clear learning objectives and assessment criteria"
+     },
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "CDS 공식 · Secondary School Community Handbook 2026–27(Lab)",
+      "checked": "2026-12-28",
+      "quote": "Laboratory (Lab): Dedicated time for self-directed work, individual consultation with teachers, or small-group peer interaction. … High School: Students must book appointments via Google Calendar"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "map-test-international-school-admission-rit-2027-28",
+   "foreign-international-school-admission-eligibility-korea-2026-27",
+   "songdo-incheon-international-schools-comparison-2026-27"
+  ],
+  "scope": "추가한 학교 정보는 청라달튼 공식 2027–28학년도 Q1 입학 요강(MAP·인터뷰·평가 기준·제출 서류·일정)과 2026–27 중·고등부 커뮤니티 핸드북(달튼 플랜, 외부 도움·AI 규정)을 2026-12-28에 확인한 범위이고, 기존 과목 정보는 2026-12-03 확인 기준입니다. 입학 일정은 학교 사정으로 바뀔 수 있으며, 수업 방식 문장은 인터튜터 수업 운영 기준입니다."
  }
 }
