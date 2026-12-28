@@ -108,8 +108,8 @@ def figure_html(s, rel, style=""):
     lic = f'<a href="{esc(v["license_url"])}" target="_blank" rel="noopener license">{esc(v["license"])}</a>' if v.get("license_url") else esc(v["license"])
     artist = esc(v["artist"]) if v.get("artist") else "작자 미상"
     return f"""<figure class="school-photo" style="{style}">
-  <img src="{rel}{v['file']}" alt="{esc(s['name'])} ({esc(s['name_en'])})" loading="lazy">
-  <figcaption>사진 출처: <a href="{esc(v['page'])}" target="_blank" rel="noopener">Wikimedia Commons</a> · {artist} · {lic}{' · 일부 자름' if v.get('modified') else ''}</figcaption>
+  <img src="{rel}{v['file']}" alt="{esc(v.get('alt') or (s['name'] + ' (' + s['name_en'] + ')'))}" loading="lazy">
+  <figcaption>{esc(v['caption']) + ' ' if v.get('caption') else ''}사진 출처: <a href="{esc(v['page'])}" target="_blank" rel="noopener">Wikimedia Commons</a> · {artist} · {lic}{' · 일부 자름' if v.get('modified') else ''}</figcaption>
 </figure>"""
 
 def school_card_file(s):
@@ -1648,7 +1648,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
 </div></div></section>
 
 <section><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">학교 공식 자료</span><h2>{s['name']} {esc(p['subject'])}: 학교 자료로 확인한 내용</h2><p>아래 내용은 학교 공식 자료에서 확인한 것만 적었습니다. 출처 번호는 아래 ‘이 페이지의 근거’ 목록과 같습니다.</p></div>
+  {figure_html(s, rel, 'margin:0 0 22px') if p.get('photo') else ''}<div class="sec-head"><span class="eyebrow">학교 공식 자료</span><h2>{s['name']} {esc(p['subject'])}: 학교 자료로 확인한 내용</h2><p>아래 내용은 학교 공식 자료에서 확인한 것만 적었습니다. 출처 번호는 아래 ‘이 페이지의 근거’ 목록과 같습니다.</p></div>
   <ul class="ss-facts">{facts}</ul>
   <div class="ss-table-wrap"><table class="ss-table"><thead><tr><th>학년·시기</th><th>과목</th><th>조건·비고</th></tr></thead><tbody>{rows}</tbody></table></div>
   <p class="ss-small">권장 학년·선수 조건은 학교 자료 기준이며 실제 배정은 학교가 학생별로 정합니다.</p>
