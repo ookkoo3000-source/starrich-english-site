@@ -16,6 +16,11 @@
 - [국가·도시별 학교](https://starrichenglish.co.kr/regions.html): 국가·지역과 도시별 국제학교 안내
 - [수업료](https://starrichenglish.co.kr/#tuition): 수업 구성별 기본 수업료
 - [국제학교 과외 수강료 안내](https://starrichenglish.co.kr/price.html): 4주 기준 수업 구성별 수강료표, 3개월·6개월 10% 할인과 중도 해지 조건, 20분 무료 테스트, 정규 수업과 함께 제공되는 것, 과외비 비교 시 확인할 점
+- [국제학교 교육과정 비교](https://starrichenglish.co.kr/curriculum.html): IB(PYP·MYP·DP)·AP·IGCSE·A Level·프랑스·독일 과정의 대상 나이·평가·등급(IBO·College Board·Cambridge 등 공식 출처), 과외가 필요해지는 지점, 교육과정별 안내 학교 수와 대표 학교
+- [국제학교 과목별 수업](https://starrichenglish.co.kr/subjects.html): 수학·영어(에세이)·과학에서 학생이 자주 막히는 지점과 수업 방식, 과목 허브, 학교+과목 과외 페이지 수
+- [전문 강사진](https://starrichenglish.co.kr/tutors.html): 선생님 구성(기준일·모수 표기), 익명 프로필 예시, 배정 기준 4가지, 수업 언어 3가지, 교체·재매칭, 학부모 피드백
+- [수업 안내](https://starrichenglish.co.kr/lesson-guide.html): 상담 → 선생님 안내 → 20분 무료 테스트 → 정규 수업 → 학습 점검, 상담 준비 정보, 화상 수업 준비물, 해외 시차표, 제공 서비스 8가지
+- [자주 묻는 질문](https://starrichenglish.co.kr/faq.html): 상담·무료 테스트, 수업료·등록, 선생님·수업 언어, 수업 방식·해외 거주, 학교·교육과정 주제별 FAQ
 - [사이트맵](https://starrichenglish.co.kr/sitemap.xml): 전체 URL
 
 ## 과목 허브
