@@ -186,17 +186,31 @@ def add_breadcrumb(body, trail):
     })
 
 
+# 상단 메뉴 (2026-12-29 사용자 승인: "위에 메뉴를 누르면 페이지로 이동해야지").
+# 홈(templates/home.html의 {{NAV}})과 모든 하위 페이지 header()가 이 목록 하나를 같이 쓴다.
+# 메뉴는 홈 안 위치(#curriculum 등)로 스크롤하지 않고 각 페이지로 이동한다. 다른 루틴은 이 목록을 홈 앵커로 되돌리지 않는다.
+NAV_MENU = [
+    ("교육과정", "curriculum.html"),
+    ("과목별 수업", "subjects.html"),
+    ("전문 강사진", "tutors.html"),
+    ("수업 안내", "lesson-guide.html"),
+    ("수업료", "price.html"),
+    ("학교 찾기", "schools.html"),
+    ("교육 칼럼", "column.html"),
+    ("FAQ", "faq.html"),
+]
+
+
+def nav_links(rel, sep=""):
+    return sep.join(f'<a href="{rel}{p}">{n}</a>' for n, p in NAV_MENU)
+
+
 def header(rel):
     return f"""
 <header class="top"><div class="wrap">
   <a class="logo" href="{rel}index.html">{BRAND}<span>.</span></a>
   <nav class="nav" id="nav">
-    <a href="{rel}schools.html">학교 찾기</a>
-    <a href="{rel}regions.html">국가·도시별</a>
-    <a href="{rel}column.html">칼럼</a>
-    <a href="{rel}index.html#subjects">과목·교육과정</a>
-    <a href="{rel}index.html#how">진행 절차</a>
-    <a href="{rel}index.html#faq">자주 묻는 질문</a>
+    {nav_links(rel, chr(10) + '    ')}
   </nav>
   <div class="top-cta">
     <button type="button" class="btn btn-p ch-open">실시간 상담하기</button>
@@ -564,7 +578,7 @@ def home_footer(countries):
 <div class="wrap footer-links"><div><h4>국가별 안내</h4>{region_links}<a href="regions.html">전체 국가·도시 →</a></div>
 <div><h4>과목별 과외</h4>{subj_links}<a href="schools.html">전체 학교 목록 →</a></div>
 <div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="price.html">수강료 안내</a><a href="index.html#faq">자주 묻는 질문</a><a href="about.html">인터튜터 소개·작성 기준</a></div></div></footer>
-<div class="m-cta"><a class="btn out" href="#schools">학교 찾기</a><button type="button" class="btn out ch-open">실시간 상담</button><a class="btn dark" href="#contact">20분 무료 테스트 ↗</a></div>
+<div class="m-cta"><a class="btn out" href="schools.html">학교 찾기</a><button type="button" class="btn out ch-open">실시간 상담</button><a class="btn dark" href="#contact">20분 무료 테스트 ↗</a></div>
 <button type="button" class="ch-cta ch-open" aria-label="실시간 상담하기"><span class="ch-ic">💬</span><span class="ch-txt">실시간 상담하기</span></button>
 <script>
 {HOME_CHANNEL_JS}
@@ -597,6 +611,7 @@ def build_index(schools, countries, by_country, posts=()):
                                 f'<a class="btn out" href="tel:{PHONE_TEL}">전화 상담 {PHONE_DISPLAY}</a>'
                                 '<button type="button" class="btn out ch-open">실시간 상담 ↗</button></div>'),
         "{{FOOTER}}": home_footer(countries),
+        "{{NAV}}": nav_links(""),   # 상단 메뉴 = NAV_MENU (2026-12-29)
     }
     main = tpl
     for k, v in repl.items():
@@ -2304,6 +2319,772 @@ def build_price(countries):
     write(path, body)
 
 
+# ---------------- 상단 메뉴 새 페이지 5개 (2026-12-29 사용자 승인) ----------------
+# /curriculum.html /subjects.html /tutors.html /lesson-guide.html /faq.html
+# 내용 근거: 홈 문구 범위, starrich-ops/evidence(실제 제공 서비스 8가지·익명 선생님 프로필, 2026-12-08 사용자 확인),
+# data/tuition.json(수업료), 학교 데이터(curricula·학교+과목 페이지), 교육과정 사실은 data/curriculum_facts.py(공식 출처·확인일).
+# 선생님 실명·사진·연락처, 근거 없는 인원수·합격 실적·후기는 쓰지 않는다.
+MENU_PAGES = ["curriculum.html", "subjects.html", "tutors.html", "lesson-guide.html", "faq.html"]
+
+
+def menu_cta_html():
+    tf = tuition_facts()
+    return f"""
+<section id="start" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">상담 시작</span><h2>20분 무료 테스트로 먼저 확인해 보세요</h2>
+  <p>학교·학년·과목을 알려 주시면 맞는 선생님을 찾아 연락드립니다. 상담 신청과 약 20분 테스트는 무료이고, 기본 수업료는 {tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터입니다.</p></div>
+  <div class="grid g3">
+    <a class="card" href="#contact"><h3>20분 무료 테스트 신청 →</h3><p>아래 상담 신청서에 학교·학년·과목을 적어 주세요.</p></a>
+    <a class="card" href="{KAKAO}" target="_blank" rel="noopener"><h3>카카오톡 상담 →</h3><p>오픈채팅으로 학교와 고민을 바로 남길 수 있습니다. 전화 <span style="white-space:nowrap">{PHONE_DISPLAY}</span></p></a>
+    <a class="card" href="price.html"><h3>수업료 보기 →</h3><p>수업 구성별 수강료, {tf['months_txt']} {tf['pct']}% 할인, 중도 해지 조건을 확인하세요.</p></a>
+  </div>
+</div></section>"""
+
+
+def menu_links_html(path):
+    links = "".join(f'<a href="{p}">{n}</a>' for n, p in NAV_MENU if p != path)
+    return f"""
+<section id="links"><div class="wrap">
+  <h2>더 알아보기</h2>
+  <div class="region-list">{links}<a href="regions.html">국가·도시별 학교</a><a href="about.html">{BRAND} 소개·작성 기준</a></div>
+</div></section>"""
+
+
+def menu_page(path, title, desc, crumb, h1, intro, facts, main_html, countries, extra_graph=(), page_type="WebPage", about_service=True):
+    """상단 메뉴 새 페이지 공통 틀: head/header/footer/contact_form/add_breadcrumb는 기존 페이지와 같은 함수를 쓴다."""
+    rel = ""
+    url = f"{DOMAIN}/{path}"
+    home = DOMAIN + "/"
+    org = home + "#organization"
+    facts_html = "".join(f"<span>{esc(f)}</span>" for f in facts)
+    body = head(title, desc, path, rel)
+    body += header(rel)
+    body += f"""
+<main class="about-page menu-page">
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">홈</a> › {esc(crumb)}</div>
+  <h1>{esc(h1)}</h1>
+  <p>{intro}</p>
+  <div class="facts">{facts_html}</div>
+  <div class="cta"><a class="btn btn-p" href="#contact">20분 무료 테스트 신청</a> <a class="btn kakao" href="{KAKAO}" target="_blank" rel="noopener">카톡 상담</a></div>
+</div></section>
+{main_html}
+{menu_cta_html()}
+{menu_links_html(path)}
+</main>
+"""
+    body += contact_form(rel, generic=True)
+    body += footer(rel, countries)
+    page = {"@type": page_type, "@id": url + "#webpage", "url": url, "name": title, "description": desc,
+            "inLanguage": "ko", "isPartOf": {"@id": home + "#website"}, "publisher": {"@id": org},
+            "dateModified": PAGE_UPDATED_TOKEN}
+    if about_service:
+        page["about"] = {"@id": home + "#tutoring-service"}
+    graph = [page, {"@type": "Organization", "@id": org, "name": BRAND, "url": home}] + list(extra_graph)
+    body = add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
+    body = add_breadcrumb(body, [("홈", ""), (crumb, path)])
+    body = page_updated(path, body)
+    write(path, body)
+
+
+def _updated_line():
+    return f'<p class="about-note">최종 업데이트 {PAGE_UPDATED_TOKEN}</p>'
+
+
+def _ss_rank(schools):
+    """학교+과목 페이지 대표 링크 순서: 국내 학교 먼저, 그다음 데이터 순서."""
+    by_slug = {s["slug"]: s for s in schools}
+    def key(ip):
+        i, p = ip
+        s = by_slug.get(p["school"])
+        return (0 if s and s["country"] == "대한민국" else 1, i)
+    return by_slug, key
+
+
+def _ss_links(pages, schools, limit):
+    by_slug, key = _ss_rank(schools)
+    rows = [p for _, p in sorted(enumerate(pages), key=key) if p["school"] in by_slug][:limit]
+    return "".join(f'<a href="{ss_path(p)}">{esc(by_slug[p["school"]]["name"])} {esc(p["subject"])} 과외</a>' for p in rows)
+
+
+# ---- /subjects.html ----
+SUBJECT_GUIDE = [
+    {"hub": "math", "name": "수학", "en": "Mathematics",
+     "courses": "미국식 Pre-Algebra·Algebra I·II·Geometry·Pre-Calculus·AP Calculus AB/BC·AP Statistics, IB MYP Mathematics·DP Mathematics: Analysis and Approaches / Applications and Interpretation(SL·HL), Cambridge IGCSE Mathematics(Core·Extended)·Additional Mathematics, AS·A Level Mathematics(Pure·Mechanics·Statistics)",
+     "stuck": [
+        ("영어 문장제를 식으로 옮기기", "계산은 되는데 문제 조건을 영어로 읽고 식으로 세우는 단계에서 점수를 잃는 경우가 많습니다. increase by, at most, in terms of 같은 표현을 수식과 짝지어 익히면 같은 개념 문제에서 실수가 줄어듭니다."),
+        ("풀이 과정을 써서 보여 주기", "IB·IGCSE·A Level·AP 서술형(Free Response)은 답뿐 아니라 풀이 근거에도 점수를 줍니다. 한국식으로 암산하는 습관이 있으면 중간 단계를 쓰는 연습부터 합니다."),
+        ("코스 선택과 진도 전환", "Math AA와 AI, SL과 HL, AP Calculus AB와 BC, IGCSE Core와 Extended처럼 같은 이름 아래에서도 범위가 다릅니다. 학교 과목표의 선수 조건과 학생의 최근 성적을 함께 보고 다음 학년 코스를 상담합니다."),
+        ("계산기 규정과 시험 형식", "시험지(Paper)마다 계산기 사용 여부와 시간이 다릅니다. 학교 시험에서 쓰는 계산기로, 해당 시험의 형식에 맞춰 연습합니다."),
+     ],
+     "lesson": "최근 퀴즈·단원평가 답안에서 틀린 이유를 개념 이해, 영어 표현, 계산 실수, 풀이 서술로 나눠 보고, 그중 점수에 가장 크게 걸린 부분부터 수업합니다. 개념은 필요하면 한국어로 설명하고, 연습은 학교 교재와 같은 영어 문제로 합니다."},
+    {"hub": "english", "name": "영어·에세이", "en": "English",
+     "courses": "미국식 English 9~12·AP English Language / Literature, IB MYP Language and Literature·DP English A: Language and Literature / Literature, Cambridge IGCSE First Language English·English as a Second Language·Literature in English, A Level English Literature, 학교별 EAL 수업",
+     "stuck": [
+        ("읽은 내용을 분석으로 바꾸기", "줄거리는 이해했는데 작가가 왜 그렇게 썼는지 쓰지 못해 점수가 막히는 경우가 많습니다. 주장(thesis) 한 문장, 근거 인용, 그 인용이 효과를 내는 방식을 설명하는 문장 순서를 연습합니다."),
+        ("시간 안에 쓰는 에세이", "집에서는 쓰지만 시험장에서 제한 시간 안에 구성을 잡지 못하는 학생이 많습니다. 학교 과제 유형에 맞춘 개요 짜기와 문단 단위 피드백으로 속도를 올립니다."),
+        ("말하기 평가와 발표", "IB Individual Oral이나 수업 토론처럼 말로 분석을 설명하는 평가는 글과 다른 준비가 필요합니다. 학교가 정한 형식에 맞춰 말하기 순서를 연습합니다."),
+        ("학업 어휘와 문법 정확도", "일상 회화는 편해도 분석 글에 필요한 학업 어휘와 문장 연결이 부족한 경우가 있습니다. 학생이 쓴 글에서 반복되는 오류를 모아 고칩니다."),
+     ],
+     "lesson": "학교에서 받은 과제 안내문·채점 기준(rubric)·작품 목록을 기준으로 수업합니다. 학생이 직접 쓴 글을 두고 구조·근거·표현을 설명하며, 과제를 대신 써 주지 않습니다."},
+    {"hub": "science", "name": "과학", "en": "Science",
+     "courses": "미국식 Biology·Chemistry·Physics·AP Biology·AP Chemistry·AP Physics 1, IB MYP Sciences·DP Biology·Chemistry·Physics(SL·HL), Cambridge IGCSE Biology·Chemistry·Physics·Combined/Co-ordinated Sciences, AS·A Level Biology·Chemistry·Physics",
+     "stuck": [
+        ("영어 과학 용어의 정확한 정의", "서술형 채점은 정해진 용어를 정확하게 썼는지를 봅니다. 뜻은 알지만 영어로 정의를 쓰지 못하는 경우가 많아, 한국어 개념과 영어 정의를 함께 정리합니다."),
+        ("그래프·자료 해석", "처음 보는 표와 그래프에서 경향을 읽고 숫자를 근거로 설명하는 문항에서 시간이 걸립니다. 단위·축·변화율을 먼저 확인하는 순서를 연습합니다."),
+        ("실험 설계와 보고서", "IB 내부평가와 IGCSE·A Level 실험 문항은 변인 통제, 측정 오차, 결론의 한계를 쓰는 방식을 봅니다. 학생이 직접 쓴 보고서를 두고 빠진 항목을 설명합니다."),
+        ("계산이 섞인 문제", "화학의 몰 계산, 물리의 운동·에너지 문제처럼 수학이 필요한 단원에서 막히면 수학 기초와 과학 개념을 나눠 점검합니다."),
+     ],
+     "lesson": "학교 단원 목록과 최근 시험지를 보고 개념 설명, 용어 정리, 서술형 답안, 실험 보고서 중 무엇이 급한지 정합니다. 답안은 학교 채점 기준(mark scheme)의 표현과 비교하며 고칩니다."},
+]
+
+
+def build_subjects_page(schools, countries):
+    path = "subjects.html"
+    tf = tuition_facts()
+    by_hub = {}
+    for p in SS_PAGES:
+        by_hub.setdefault(p["hub"], []).append(p)
+    n_ss = len(SS_PAGES)
+    n_ss_school = len({p["school"] for p in SS_PAGES})
+    counts = " · ".join(f"{g['name'].split('·')[0]} {len(by_hub.get(g['hub'], []))}" for g in SUBJECT_GUIDE)
+    title = f"국제학교 과목별 과외 | 수학·영어·과학 IB·AP·IGCSE 수업 - {BRAND}"
+    desc = (f"국제학교 수학·영어·과학 과외를 과목별로 안내합니다. 과목마다 학생이 자주 막히는 지점과 1:1 화상수업 방식, "
+            f"학교 공식 과목표로 만든 학교+과목 과외 페이지 {n_ss}개({counts})와 과목 허브를 정리했습니다.")
+    hub_by_slug = {h["slug"]: h for h in HUBS}
+    hub_cards = "".join(f'<a class="card" href="subject/{h["slug"]}.html"><h3>{esc(h["title"])} →</h3><p>{esc(h["intro"])}</p></a>' for h in HUBS)
+    secs = ""
+    for i, g in enumerate(SUBJECT_GUIDE):
+        pages = by_hub.get(g["hub"], [])
+        hub = hub_by_slug.get(g["hub"])
+        sub = next((x for x in SUBJECTS if x["key"] == g["hub"]), None)
+        by_curr = ""
+        if sub:
+            by_curr = "".join(f'<div class="card"><h3>{esc(CURRICULA[c]["name"])} {esc(g["name"].split("·")[0])}</h3><ul class="about-list">' +
+                              "".join(f"<li>{esc(x)}</li>" for x in pts) + "</ul></div>" for c, pts in sub["by"].items())
+        stuck = "".join(f"<li><b>{esc(h)}</b> · {esc(t)}</li>" for h, t in g["stuck"])
+        ss_block = (f'<h3 style="margin-top:26px">{esc(g["name"].split("·")[0])} 학교+과목 과외 페이지 {len(pages)}개</h3>'
+                    f'<p>학교 공식 과목표로 확인한 과목명·학년 순서를 정리한 페이지입니다. 국내 학교부터 일부를 보여 드리고, 전체 목록은 '
+                    + (f'<a href="subject/{g["hub"]}.html">{esc(hub["title"])}</a> 허브에 있습니다.</p>' if hub else '과목 허브에 있습니다.</p>')
+                    + f'<div class="region-list">{_ss_links(pages, schools, 12)}</div>') if pages else ""
+        bg = ' style="background:#fff"' if i % 2 == 0 else ""
+        secs += f"""
+<section id="{g['hub']}"{bg}><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">{esc(g['en'])}</span><h2>국제학교 {esc(g['name'])} 과외</h2>
+  <p>학교에서 듣는 과목 예: {esc(g['courses'])}. 같은 과목 이름이라도 학교와 교육과정에 따라 범위·평가가 다르므로 학생 시간표의 과목명으로 상담합니다.</p></div>
+  <h3>학생들이 자주 막히는 지점</h3>
+  <ul class="about-list">{stuck}</ul>
+  <div class="src" style="margin-top:16px"><b>수업은 이렇게 합니다</b>{esc(g['lesson'])}</div>
+  <h3 style="margin-top:26px">교육과정별로 다르게 보는 것 (일반 설명)</h3>
+  <div class="grid g4">{by_curr}</div>
+  {ss_block}
+  {f'<p style="margin-top:14px"><a href="subject/{g["hub"]}.html">{esc(hub["title"])} 자세히 보기 →</a></p>' if hub else ''}
+</div></section>"""
+    main_html = f"""
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">국제학교 과외, 어떤 과목을 어떻게 수업하나요?</b>
+  <p>{BRAND}는 국제학교 학생의 수학·영어(에세이)·과학을 1:1 화상수업으로 지도합니다. 수업은 학생 시간표의 실제 과목명(예: Algebra II, IB Math AA SL, IGCSE Chemistry)과 학교 syllabus·과제·시험 범위를 기준으로 정하고, 개념은 필요하면 한국어로 설명한 뒤 영어 문제로 연습합니다. 학교 공식 과목표를 확인해 만든 학교+과목 과외 페이지는 {n_ss}개({n_ss_school}개 학교)입니다.</p>
+  <dl class="answer-list">
+    <div><dt>과목</dt><dd>수학 · 영어·에세이 · 과학(물리·화학·생물) · 입학 준비 · SAT 병행</dd></div>
+    <div><dt>교육과정</dt><dd>IB(MYP·DP) · AP·미국식 · IGCSE · A Level · <a href="curriculum.html">교육과정 비교</a></dd></div>
+    <div><dt>학교+과목 페이지</dt><dd>{n_ss}개 ({counts})</dd></div>
+    <div><dt>수업 방식</dt><dd>선생님 1명과 학생 1명의 화상수업 · 영어·한국어 혼합/영어 중심/100% 영어</dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터 · <a href="price.html">수업료 전체 보기</a></dd></div>
+  </dl>
+  {_updated_line()}
+</div></div></section>
+
+<section id="hubs"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">과목 허브</span><h2>과목별 안내 페이지</h2>
+  <p>과목 허브에는 교육과정별 수업 포인트, 학부모 질문, 학교별 과목 페이지 전체 목록이 있습니다.</p></div>
+  <div class="grid g4">{hub_cards}</div>
+</div></section>
+{secs}
+<section id="more"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">함께 상담하는 것</span><h2>입학 준비·IA·EE·SAT 병행</h2></div>
+  <div class="grid g3">
+    <div class="card"><h3>입학 준비</h3><p>학교 공식 입학 안내에 적힌 전형(영어·수학 평가, 인터뷰 등)을 기준으로 준비 방향을 상담합니다. 학교 내부 시험지나 기출은 보유하지 않으며 합격을 보장하지 않습니다.</p></div>
+    <div class="card"><h3>IB IA·EE·에세이</h3><p>과목과 주제, 학교 마감 일정을 알려 주시면 지도가 가능한 선생님을 찾아 안내합니다. 탐구와 글쓰기는 학생이 직접 하도록 구조·근거·서술 방식을 설명합니다.</p></div>
+    <div class="card"><h3>SAT와 학교 내신</h3><p>학교 시험·과제 일정과 SAT 준비를 함께 놓고 학습 계획을 세우며, 숙제 관리도 함께 합니다.</p></div>
+  </div>
+</div></section>
+"""
+    menu_page(path, title, desc, "과목별 수업", "국제학교 과목별 수업 안내",
+              f"수학·영어·과학을 과목별로 안내합니다. 과목마다 학생이 자주 막히는 지점과 수업 방식, 학교 공식 과목표로 만든 학교+과목 과외 페이지 {n_ss}개를 한곳에 모았습니다.",
+              ["수학 · 영어·에세이 · 과학", "IB · AP · IGCSE · A Level", f"학교+과목 페이지 {n_ss}개", "20분 무료 테스트"],
+              main_html, countries)
+
+
+# ---- /tutors.html ----
+# 근거: 홈 #tutors 섹션 문구, TEACHER_FACTS(evidence teachers-summary.md 집계·운영팀 제공 수치, 기준일 표기),
+# TEACHER_PROFILES(익명 프로필 요약, data/school_subjects.py). 실명·사진·연락처·후기·합격 실적·'최고' 표현 금지.
+TUTOR_PROFILE_GROUPS = [
+    ("수학·과학", ["T153", "T015", "T013", "T230"]),
+    ("영어·에세이", ["T001", "T003", "T083"]),
+    ("IB·국제학교 과정", ["T025", "T111"]),
+]
+
+
+def build_tutors(schools, countries):
+    path = "tutors.html"
+    tch = TEACHER_FACTS
+    title = f"국제학교 과외 선생님 | 전문 강사진 선발·배정 기준 - {BRAND}"
+    desc = (f"{BRAND} 국제학교 1:1 화상과외 선생님은 학교·교육과정·과목·영어 이해도·현지 시간을 확인해 배정합니다. "
+            f"프로필 232명 중 해외 학위 {tch['overseas_degree']}명(2026년 12월 기준), 수업 언어 3가지, 교체·재매칭, 수업 후 학부모 피드백을 안내합니다.")
+    prof_html = ""
+    for label, ids in TUTOR_PROFILE_GROUPS:
+        items = "".join(f'<li>{esc(TEACHER_PROFILES[t])}</li>' for t in ids if t in TEACHER_PROFILES)
+        prof_html += f'<div class="card"><h3>{esc(label)}</h3><ul class="about-list">{items}</ul></div>'
+    main_html = f"""
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">선생님은 어떻게 정해지나요?</b>
+  <p>{BRAND}는 상담 때 학생의 학교·교육과정·학년, 희망 과목과 학교 진도, 영어 이해도와 희망 수업 언어, 현지 시간과 가능한 일정을 확인한 뒤 조건에 맞는 선생님의 실제 프로필을 안내합니다. 정규 수업 전에 약 20분 무료 테스트로 설명 방식이 맞는지 확인하고, 수업 중에도 맞지 않으면 {BRAND}가 중간에서 조율해 다른 선생님을 다시 매칭합니다.</p>
+  <dl class="answer-list">
+    <div><dt>배정 기준</dt><dd>학교·교육과정·학년 / 과목·진도 / 영어 이해도·수업 언어 / 현지 시간·일정</dd></div>
+    <div><dt>수업 언어</dt><dd>영어·한국어 혼합 · 영어 중심 · 100% 영어</dd></div>
+    <div><dt>선생님 프로필</dt><dd>{tch['basis']} 해외 대학·대학원 학위 {tch['overseas_degree']}명, 교원자격·TESOL 등 {tch['cert']}명</dd></div>
+    <div><dt>맞지 않을 때</dt><dd>{BRAND}가 중간에서 조율해 교체·재매칭</dd></div>
+    <div><dt>학부모 공유</dt><dd>수업이 끝난 뒤 학부모님께 수업 피드백</dd></div>
+  </dl>
+  {_updated_line()}
+</div></div></section>
+
+<section id="background"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">선생님 구성</span><h2>영어 실력 너머, 교과를 이해하는 선생님</h2>
+  <p>국제학교 과외에는 영어로 설명하는 능력과 교과목 이해가 둘 다 필요합니다. 선생님 프로필에 적힌 학력·자격을 집계했고, 수치는 표시한 기준일의 값입니다.</p></div>
+  <div class="grid g3">
+    <div class="card about-stat"><b>{tch['overseas_degree']}명</b><p>해외 대학·대학원 학위<br><small>{tch['basis']} (교환학생·어학연수·재학 중 제외)</small></p></div>
+    <div class="card about-stat"><b>{tch['cert']}명</b><p>교원자격·TESOL 등 자격<br><small>{tch['basis']} (정교사·교원자격증, TESOL·TESL·TEFL 등)</small></p></div>
+    <div class="card about-stat"><b>{tch['intl_alumni']}명</b><p>국제학교 출신 선생님<br><small>{tch['intl_alumni_src']}</small></p></div>
+  </div>
+  <div class="grid g3" style="margin-top:16px">
+    <div class="card"><h3>학력</h3><p>해외 대학·석박사 과정에서 공학, 과학, 교육학, 영어영문학 등을 공부한 선생님이 있습니다.</p></div>
+    <div class="card"><h3>국제학교 교육 경험</h3><p>프로필에 국제학교 교사 경력, 국제학교 졸업, IB Diploma 이수를 적은 선생님이 있습니다. 프로필에 적힌 범위를 넘어 경력을 바꿔 적지 않습니다.</p></div>
+    <div class="card"><h3>교육 자격</h3><p>중등 영어 정교사 자격, TESOL 등 교육 관련 자격을 가진 선생님이 있습니다.</p></div>
+  </div>
+</div></section>
+
+<section id="profiles" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">익명 프로필</span><h2>분야별 선생님 프로필 예시</h2>
+  <p>선생님 프로필에 적힌 학력·경력·지도 영역 일부를 익명으로 소개합니다. 이름과 사진은 공개하지 않으며, 실제로 배정할 수 있는 선생님과 수업 가능 일정은 상담 때 프로필로 안내합니다.</p></div>
+  <div class="grid g3">{prof_html}</div>
+</div></section>
+
+<section id="matching"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">배정 기준</span><h2>선생님을 안내할 때 확인하는 4가지</h2>
+  <p>같은 과목이라도 필요한 설명과 수업 방식은 학생마다 다릅니다. 상담에서 아래 네 가지를 확인해 조건에 맞는 선생님을 찾습니다.</p></div>
+  <div class="grid g4">
+    <div class="card"><h3>01. 학교·교육과정·학년</h3><p>학교 이름과 학년, IB·AP·IGCSE·A Level 등 현재 교육과정을 확인합니다. 같은 ‘수학’이라도 IB DP Math AA HL과 AP Calculus AB는 준비가 다릅니다.</p></div>
+    <div class="card"><h3>02. 희망 과목·학교 진도</h3><p>학교 시간표의 과목명, 지금 배우는 단원, 다가오는 과제·시험 일정을 확인합니다. 성적표와 최근 과제를 함께 보면 더 정확합니다.</p></div>
+    <div class="card"><h3>03. 영어 이해도·희망 수업 언어</h3><p>영어 설명을 어느 정도 따라오는지, 한국어 보충이 필요한지, 100% 영어 수업을 원하는지 확인합니다.</p></div>
+    <div class="card"><h3>04. 현지 시간·가능한 일정</h3><p>거주 도시의 시차와 학교 일정을 보고 선생님과 수업 가능한 시간대를 맞춥니다.</p></div>
+  </div>
+</div></section>
+
+<section id="language" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수업 언어</span><h2>영어·한국어 비중은 학생에 맞춰 정합니다</h2>
+  <p>원어민 수준의 영어 실력을 갖춘 한국인 선생님이 학생의 영어 이해도와 학교 교과 수준에 따라 설명 언어를 조절합니다. 시험과 과제는 영어로 보므로, 어느 방식이든 교과 용어와 문제는 영어 그대로 씁니다.</p></div>
+  <div class="grid g3">
+    <div class="card"><h3>영어·한국어 혼합</h3><p>영어 교과서와 문제는 그대로 쓰고, 이해하기 어려운 개념은 한국어로 보충합니다. 국제학교에 옮긴 지 얼마 안 됐거나 개념 이해가 먼저 필요한 학생에게 맞을 수 있습니다.</p></div>
+    <div class="card"><h3>영어 중심</h3><p>영어로 설명하고 질문하면서 필요한 순간에만 한국어로 핵심 개념을 확인합니다. 영어 수업은 따라가지만 어려운 단원에서 막히는 학생에게 맞을 수 있습니다.</p></div>
+    <div class="card"><h3>100% 영어</h3><p>설명, 질문, 문제 풀이를 모두 영어로 진행합니다. 영어가 익숙해 학교 수업과 같은 환경으로 공부하고 싶은 학생에게 맞을 수 있습니다.</p></div>
+  </div>
+  <p class="about-note">언어 비중은 상담과 20분 무료 테스트에서 정하고, 수업을 하면서 학생의 변화에 맞춰 다시 조율할 수 있습니다.</p>
+</div></section>
+
+<section id="rematch"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">교체·재매칭</span><h2>선생님이 맞지 않을 때</h2></div>
+  <div class="steps">
+    <div class="step"><h3>알려 주기</h3><p>학부모님이 선생님께 직접 말씀하지 않고 {BRAND}에 알려 주시면 됩니다.</p></div>
+    <div class="step"><h3>의견 확인</h3><p>학생과 선생님의 의견을 듣고 설명 방식·진도·일정 중 무엇이 맞지 않았는지 확인합니다.</p></div>
+    <div class="step"><h3>조율</h3><p>수업 방식을 조정해 해결되는 문제인지 먼저 살핍니다.</p></div>
+    <div class="step"><h3>재매칭</h3><p>필요하면 같은 기준으로 다른 선생님을 다시 안내합니다.</p></div>
+    <div class="step"><h3>이어서 수업</h3><p>새 선생님과 일정을 맞춰 수업을 다시 시작합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="feedback" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">학부모 피드백</span><h2>수업 후 학부모님께 알려 드립니다</h2></div>
+  <div class="two">
+    <div class="card"><h3>수업 피드백</h3><p>수업이 끝난 뒤 학부모님께 수업 피드백을 드립니다. 학부모님이 매번 수업에 참여하지 않아도 진행 상황을 알 수 있도록 하기 위한 것이며, 특히 알고 싶은 내용이 있으면 상담 때 말씀해 주세요.</p></div>
+    <div class="card"><h3>학습 점검</h3><p>성적표가 나오거나 학기가 바뀔 때 피드백과 성적을 함께 보고 다음 학습 계획을 상담합니다. 학교 내신과 SAT를 함께 준비하는 경우 학습 계획과 숙제 관리도 함께 합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="writing"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">IA·EE·에세이</span><h2>탐구 과제와 에세이 지도 원칙</h2></div>
+  <ul class="about-list">
+    <li>IB의 IA·EE와 학교 에세이(Academic Writing) 지도는 따로 상담합니다. 과목과 주제, 학교 마감 일정을 알려 주시면 해당 지도가 가능한 선생님을 찾아 안내합니다.</li>
+    <li>선생님은 주제 좁히기, 구조, 근거 제시, 서술 방식을 설명하고 학생이 쓴 글에 피드백합니다. 탐구와 글쓰기는 학생이 직접 하며, 학교의 학업 정직성 규정을 따릅니다.</li>
+    <li>학교가 외부 도움의 범위를 정해 둔 경우 그 범위 안에서 수업합니다. 학교 안내문이 있으면 상담 때 함께 보내 주세요.</li>
+  </ul>
+</div></section>
+
+<section id="policy" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">공개 원칙</span><h2>선생님 정보는 이렇게 공개합니다</h2></div>
+  <ul class="about-list">
+    <li>선생님 이름·사진·연락처는 홈페이지에 싣지 않습니다. 상담 때 학생에게 맞는 선생님의 실제 프로필을 안내합니다.</li>
+    <li>선생님 수치는 기준일과 모수를 함께 적습니다. 프로필은 계속 업데이트되므로 표시한 날짜 이후 값은 달라질 수 있습니다.</li>
+    <li>{BRAND}는 학교와 별개의 과외 서비스이며 어느 학교와도 제휴·협약이 없습니다. 성적 향상이나 합격, 특정 선생님 배정을 보장하지 않습니다.</li>
+  </ul>
+  <p class="about-note">선생님 구성과 학교 정보 작성 기준은 <a href="about.html">{BRAND} 소개</a>에도 있습니다.</p>
+</div></section>
+"""
+    menu_page(path, title, desc, "전문 강사진", "국제학교 과외 전문 강사진",
+              "국제학교 수업은 영어로 설명하는 능력과 교과목 이해가 함께 필요합니다. 선생님 구성, 배정 기준, 수업 언어, 교체·재매칭과 학부모 피드백을 정리했습니다.",
+              [f"해외 학위 {tch['overseas_degree']}명 (2026년 12월, 프로필 232명 중)", "수업 언어 3가지", "교체·재매칭", "수업 후 학부모 피드백"],
+              main_html, countries)
+
+
+# ---- /lesson-guide.html ----
+# 시차는 표준시 기준(한국 KST=UTC+9, 서머타임 없음). 서머타임 적용 지역은 그 기간에 1시간 줄어든다(시드니는 늘어난다).
+TIMEZONES = [
+    ("싱가포르·쿠알라룸푸르·상하이·홍콩·마닐라", -1, ""),
+    ("하노이·호치민·방콕·자카르타", -2, ""),
+    ("두바이", -5, ""),
+    ("런던", -9, "서머타임 기간 -8시간"),
+    ("프랑크푸르트·베를린·파리", -8, "서머타임 기간 -7시간"),
+    ("뉴욕", -14, "서머타임 기간 -13시간"),
+    ("로스앤젤레스", -17, "서머타임 기간 -16시간"),
+    ("시드니·멜버른", 1, "서머타임 기간 +2시간"),
+    ("도쿄·오사카", 0, ""),
+]
+
+
+def build_lesson_guide(schools, countries):
+    path = "lesson-guide.html"
+    t = load_tuition()
+    tf = tuition_facts()
+    hourly = t["rate_per_minute"] * 60
+    title = f"국제학교 화상과외 수업 안내 | 상담·20분 무료 테스트·시차 - {BRAND}"
+    desc = ("국제학교 1:1 화상과외는 상담, 선생님 안내, 20분 무료 테스트, 정규 수업, 학습 점검 순서로 진행합니다. "
+            "단계별로 하는 일, 준비물, 해외 시차 맞춤, 수업 언어, 수업료를 한 페이지에 정리했습니다.")
+    steps = [
+        ("학습 상담", "학교·학년·과목과 지금의 학습 고민을 확인합니다. 성적표와 최근 과제가 있으면 함께 봅니다.",
+         "상담 신청서, 카카오톡 오픈채팅, 전화 중 편한 방법으로 신청합니다. 해외에 사신다면 현지 시간대를 적어 주세요."),
+        ("선생님 안내", "교육과정과 과목, 희망 수업 언어, 가능한 시간에 맞는 선생님의 실제 프로필을 안내합니다.",
+         "프로필을 보고 궁금한 점(지도 경험, 수업 언어 등)을 물어보세요."),
+        ("20분 무료 테스트", "약 20분 동안 어려운 단원이나 학교 진도를 두고 선생님의 설명 방식과 소통을 경험합니다.",
+         "최근 틀린 문제나 지금 하는 과제를 준비하면 테스트가 더 정확합니다. 테스트 일정은 상담 때 안내합니다."),
+        ("정규 수업", "학교 진도·과제·평가 일정에 맞춰 수업 방향을 정하고, 개념 이해부터 과제·시험 준비까지 조정합니다.",
+         "수업 횟수와 시간은 기본 구성 중에서 고르거나 학교 일정에 맞춰 조율합니다. 수업이 끝나면 학부모님께 수업 피드백을 드립니다."),
+        ("학습 점검", "성적표와 피드백을 반영해 다음 학습 계획을 상담합니다.",
+         "학기가 바뀌거나 과목·레벨이 바뀔 때 다음 학기 시간표를 공유해 주세요. 선생님이 맞지 않으면 재매칭을 요청할 수 있습니다."),
+    ]
+    steps_html = "".join(f'<div class="card"><h3>{i:02d}. {esc(h)}</h3><p>{esc(a)}</p><p class="about-note" style="margin-top:8px">{esc(b)}</p></div>' for i, (h, a, b) in enumerate(steps, 1))
+    tz_rows = "".join(f"<tr><th scope=\"row\">{esc(c)}</th><td>{'한국과 같음' if d == 0 else (f'한국보다 {abs(d)}시간 ' + ('느림' if d < 0 else '빠름'))}</td>"
+                      f"<td>{'한국 오후 9시 = 현지 ' + _tz_time(21 + d)}</td><td>{esc(n) if n else '-'}</td></tr>" for c, d, n in TIMEZONES)
+    services = [
+        ("학교·학년·성적 확인 상담", "상담 때 학교·학년·성적표·과제를 먼저 확인합니다."),
+        ("20분 무료 테스트", "정규 수업 전 약 20분 시범 수업으로 설명 방식을 확인합니다."),
+        ("선생님 교체·재매칭", f"수업이 맞지 않으면 {BRAND}가 중간에서 조율해 다시 매칭합니다."),
+        ("수업 후 학부모 피드백", "수업이 끝난 뒤 학부모님께 수업 피드백을 드립니다."),
+        ("해외 시차 맞춤", "거주 국가의 현지 시간과 학교 일정에 맞춰 수업 시간을 조율합니다."),
+        ("한국어+영어 설명", "영어 교과 용어는 그대로 쓰고, 어려운 개념은 한국어로 보충합니다."),
+        ("IA·EE·에세이 지도", "IB IA·EE와 학교 에세이(Academic Writing)를 따로 상담합니다."),
+        ("SAT·학습 계획 관리", "학교 수업과 SAT를 함께 보며 학습 계획과 숙제를 관리합니다."),
+    ]
+    svc_html = "".join(f'<div class="card"><h3>{i:02d}. {esc(h)}</h3><p>{esc(p)}</p></div>' for i, (h, p) in enumerate(services, 1))
+    main_html = f"""
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">국제학교 화상과외는 어떻게 시작하나요?</b>
+  <p>상담 → 선생님 안내 → 20분 무료 테스트 → 정규 수업 → 학습 점검 순서로 진행합니다. 학교·학년·과목을 알려 주시면 맞는 선생님을 안내하고, 약 20분 무료 테스트로 설명 방식을 확인한 뒤 정규 수업을 시작합니다. 수업은 선생님 1명과 학생 1명의 화상수업이며, 해외에 살면 현지 시간에 맞춰 일정을 잡습니다.</p>
+  <dl class="answer-list">
+    <div><dt>진행 순서</dt><dd>상담 · 선생님 안내 · 20분 무료 테스트 · 정규 수업 · 학습 점검</dd></div>
+    <div><dt>수업 방식</dt><dd>1:1 화상수업, 영어·한국어 혼합/영어 중심/100% 영어</dd></div>
+    <div><dt>시간</dt><dd>현지 시간과 학교 일정에 맞춰 조율</dd></div>
+    <div><dt>수업료</dt><dd>{tf['weeks']}주 기준 {tf['faq_combo']} · 시간당 {_won(hourly)}원 · <a href="price.html">수강료 안내</a></dd></div>
+    <div><dt>비용 없는 것</dt><dd>상담 신청, 약 20분 무료 테스트</dd></div>
+  </dl>
+  {_updated_line()}
+</div></div></section>
+
+<section id="steps"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">진행 절차</span><h2>상담부터 학습 점검까지 5단계</h2>
+  <p>단계마다 하는 일과, 학부모님이 미리 해 두면 좋은 것을 함께 적었습니다.</p></div>
+  <div class="grid g3">{steps_html}</div>
+</div></section>
+
+<section id="prepare" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">상담 준비</span><h2>상담 때 알려 주시면 좋은 정보</h2>
+  <p>모두 준비하지 않아도 상담할 수 있습니다. 있는 자료만 보내 주시면 선생님을 더 정확하게 안내할 수 있습니다.</p></div>
+  <div class="two">
+    <div class="card"><h3>학교·과목 정보</h3><ul class="about-list">
+      <li>학교 이름과 학년(Grade·Year), 입학 준비 중이면 희망 학교</li>
+      <li>학교 시간표에 적힌 과목명 (예: Algebra II, IB Math AA SL, IGCSE Chemistry)</li>
+      <li>최근 성적표, 퀴즈·시험지, 과제 안내문</li>
+      <li>학교 syllabus나 단원 목록, 다가오는 과제·시험 일정</li>
+    </ul></div>
+    <div class="card"><h3>수업 조건</h3><ul class="about-list">
+      <li>희망 수업 언어 (영어·한국어 혼합 / 영어 중심 / 100% 영어)</li>
+      <li>거주 도시와 가능한 현지 시간대</li>
+      <li>원하는 수업 횟수 (주 1회·주 2회 등)</li>
+      <li>가장 급한 고민 (예: 다음 달 시험, IA 마감, 입학 평가)</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="online"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">화상 수업</span><h2>화상 수업은 이렇게 진행합니다</h2></div>
+  <div class="grid g3">
+    <div class="card"><h3>학교 자료 기준</h3><p>교재, syllabus, 과제와 시험 범위를 확인해 수업 방향을 정합니다. 학생이 학교에서 받은 자료를 화면으로 함께 보며 설명합니다.</p></div>
+    <div class="card"><h3>설명 언어 조율</h3><p>어려운 개념은 한국어로 풀고 영어 교과 용어와 문제 풀이로 연결합니다. 영어가 익숙한 학생은 100% 영어로 수업합니다.</p></div>
+    <div class="card"><h3>평가 일정에 맞춘 조정</h3><p>시험·과제 마감이 다가오면 그 범위를 먼저 다루고, 시험이 끝나면 부족한 기초 단원으로 돌아갑니다.</p></div>
+  </div>
+  <h3 style="margin-top:26px">수업 전에 준비하면 좋은 것</h3>
+  <ul class="about-list">
+    <li>노트북 또는 태블릿, 안정적인 인터넷, 마이크가 있는 이어폰 (화상 수업 접속 방법은 수업 전에 안내합니다)</li>
+    <li>학교 교재·수업 자료·과제 파일, 풀다 막힌 문제</li>
+    <li>수학·과학은 학교 시험에서 쓰는 계산기와 필기구</li>
+    <li>에세이·보고서는 학생이 쓴 초안과 학교 채점 기준(rubric)</li>
+  </ul>
+</div></section>
+
+<section id="timezone" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">해외 시차</span><h2>해외에 살아도 현지 시간에 맞춰 수업합니다</h2>
+  <p>거주 도시와 가능한 현지 시간대를 알려 주시면 그 시간대 기준으로 연락하고 선생님과 일정을 맞춥니다. 아래는 한국 시간과의 표준시 차이입니다(한국은 서머타임이 없습니다).</p></div>
+  <div class="about-table-wrap"><table class="about-table"><thead><tr><th scope="col">지역</th><th scope="col">한국과의 시차(표준시)</th><th scope="col">예시</th><th scope="col">서머타임</th></tr></thead><tbody>{tz_rows}</tbody></table></div>
+  <p class="about-note">서머타임 시작·종료일은 나라마다 다릅니다. 실제 수업 시간은 현지 시간으로 안내하고 확인합니다.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">제공 범위</span><h2>상담부터 수업 관리까지 제공하는 8가지</h2></div>
+  <div class="grid g4">{svc_html}</div>
+</div></section>
+
+<section id="tuition" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">수업료</span><h2>수업료와 등록 조건</h2></div>
+  <ul class="about-list">
+    <li>{tf['weeks']}주(1개월) 기준 {tf['faq_combo']}입니다. 모든 구성이 시간당 {_won(hourly)}원입니다.</li>
+    <li>{tf['months_txt']} 등록 시 {tf['pct']}% 할인되고, 중도 해지해도 별도 위약금이나 할인 반환이 없습니다.</li>
+    <li>표에 없는 수업 횟수·시간은 학교 일정과 현지 시간에 맞춰 조율하며, 수업료와 환불·취소 세부 기준은 상담 때 안내합니다.</li>
+  </ul>
+  <p><a href="price.html">국제학교 과외 수강료 안내 보기 →</a></p>
+</div></section>
+"""
+    menu_page(path, title, desc, "수업 안내", "국제학교 화상과외 수업 안내",
+              "상담부터 20분 무료 테스트, 정규 수업, 학습 점검까지 수업이 진행되는 순서와 준비물, 해외 시차 맞춤, 수업료를 안내합니다.",
+              ["상담 무료", "20분 무료 테스트", "1:1 화상수업", "해외 시차 맞춤", f"시간당 {_won(hourly)}원"],
+              main_html, countries)
+
+
+def _tz_time(h):
+    h %= 24
+    if h == 0:
+        return "자정"
+    if h == 12:
+        return "낮 12시"
+    return ("오전 " if h < 12 else "오후 ") + str(h if h <= 12 else h - 12) + "시"
+
+
+# ---- /faq.html ----
+def faq_groups(t, tf):
+    """주제별 FAQ. 화면과 FAQPage JSON-LD가 같은 문장을 쓴다(링크는 답 뒤에 따로 붙인다).
+    답의 근거: 홈 FAQ 9개, 수강료 페이지 FAQ(price_faq), about 고민 답변, evidence 실제 제공 서비스 범위."""
+    pf = dict(price_faq(t, tf))
+    hourly = t["rate_per_minute"] * 60
+    return [
+        ("consult", "상담·20분 무료 테스트", [
+            ("20분 무료 테스트는 어떻게 신청하나요?",
+             "상담 신청서에 학교·학년·희망 과목을 적거나 카카오톡 오픈채팅·전화로 알려 주시면, 상담을 통해 맞는 선생님과 테스트 일정을 조율합니다. 테스트는 약 20분 동안 온라인 화상으로 진행하며, 가능한 일정은 상담 때 안내합니다.",
+             ("#contact", "상담 신청서로 가기")),
+            ("상담 신청에 비용이 드나요?",
+             "상담 신청과 약 20분 테스트는 무료입니다. 비용은 정규 수업을 시작할 때부터 들며, 기본 수업료는 수강료 안내 페이지에서 확인할 수 있고 맞춤 수업 구성의 세부 금액은 상담 때 안내합니다.",
+             ("price.html", "수강료 안내")),
+            ("무료 테스트에서는 무엇을 하나요?",
+             "학생이 어려워하는 단원이나 학교 진도를 미리 알려 주시면, 선생님과 약 20분 동안 그 내용으로 첫 수업을 해 봅니다. 설명 방식과 소통이 학생에게 맞는지 확인한 뒤 정규 수업 여부와 일정을 상담합니다.", None),
+            ("수업 전에 레벨 테스트가 있나요?",
+             "상담 때 학교와 학년만 묻지 않고 성적표와 학교 과제도 함께 확인합니다. 선생님을 안내한 뒤 약 20분 무료 테스트로 학생의 현재 학습 상황을 직접 확인하고 수업 방향을 정합니다.", None),
+            ("상담 때 무엇을 준비하면 좋나요?",
+             "학교 이름과 학년, 학교 시간표의 과목명(예: Algebra II, IB Math AA SL), 최근 성적표나 시험지, 과제·시험 일정, 희망 수업 언어, 거주 도시와 가능한 현지 시간을 알려 주시면 좋습니다. 모두 준비하지 않아도 상담할 수 있습니다.",
+             ("lesson-guide.html#prepare", "상담 준비 정보 보기")),
+        ]),
+        ("tuition", "수업료·등록", [
+            ("국제학교 과외비는 얼마인가요?", pf["국제학교 과외비는 얼마인가요?"], ("price.html#price-table", "수강료표 보기")),
+            ("과외비를 시간당 단가로 비교하려면 어떻게 계산하나요?", pf["과외비를 시간당 단가로 비교하려면 어떻게 계산하나요?"], None),
+            (f"{tf['months_txt']} 등록 후 중도에 그만두면 위약금이 있나요?",
+             f"{tf['months_txt']} 등록 시 {tf['pct']}% 할인이 적용되고, 중도 해지하더라도 별도 위약금이 없으며 기존 할인 혜택을 반환할 필요도 없습니다. 환불 정산의 세부 기준은 상담 때 안내합니다.",
+             ("price.html#discount", "할인·중도 해지 조건")),
+            ("주 1회나 표에 없는 수업 시간도 가능한가요?",
+             f"네. 기본 구성은 주 {tf['f0']}~{tf['f1']}회, 회당 " + "·".join(str(d) for d in t["durations"]) + "분이며, 그 밖의 수업 횟수와 시간도 학생의 학교 일정·학습 목표·현지 시간에 맞춰 조율합니다. 맞춤 구성의 수업료는 상담 때 안내합니다.", None),
+            ("환불이나 수업 취소 규정은 어떻게 되나요?",
+             "환불 정산과 수업 취소의 세부 기준은 등록 전 상담 때 안내합니다. 장기 등록을 중도 해지할 때 위약금이나 할인 반환이 없다는 점은 정해져 있으므로, 나머지 조건은 등록 전에 꼭 확인해 주세요.", None),
+        ]),
+        ("tutor", "선생님·수업 언어", [
+            ("선생님은 어떻게 정해지나요?",
+             "학교·교육과정·학년, 희망 과목과 학교 진도, 영어 이해도와 희망 수업 언어, 현지 시간과 가능한 일정을 확인해 조건에 맞는 선생님의 실제 프로필을 안내합니다. 선생님 이름과 사진은 홈페이지에 공개하지 않고 상담 때 프로필로 안내합니다.",
+             ("tutors.html#matching", "선생님 배정 기준")),
+            ("수업 중 선생님이 맞지 않으면 바꿀 수 있나요?",
+             f"네. 학부모님이 선생님께 직접 교체를 요청하지 않아도 됩니다. {BRAND}에 말씀해 주시면 중간에서 학생과 선생님의 의견을 듣고 조율하며, 필요하면 다른 선생님을 다시 매칭합니다.",
+             ("tutors.html#rematch", "교체·재매칭 절차")),
+            ("영어가 아직 어려워도 국제학교 과목 수업이 가능한가요?",
+             "네. 원어민 수준의 영어 실력을 갖춘 한국인 선생님이 필요에 따라 한국어 설명을 보충하고, 영어 교과 용어와 문제 풀이로 연결해 지도합니다. 학교 시험과 과제는 영어로 보기 때문에 교과서와 문제는 영어 그대로 씁니다.", None),
+            ("수업 언어는 어떻게 정하나요? 100% 영어 수업도 되나요?",
+             "영어·한국어 혼합, 영어 중심, 100% 영어 수업 가운데 학생의 영어 이해도와 희망에 맞춰 정합니다. 영어가 익숙한 학생은 설명·질문·문제 풀이를 모두 영어로 하는 100% 영어 수업도 가능하며, 수업을 하면서 비중을 다시 조율할 수 있습니다.",
+             ("tutors.html#language", "수업 언어 3가지")),
+            ("수업 후 학부모에게 피드백이 있나요?",
+             "네. 수업이 끝난 뒤 학부모님께 수업 피드백을 드립니다. 학부모님이 매번 수업에 참여하지 않아도 진행 상황을 알 수 있도록 하기 위한 것이며, 특히 알고 싶은 내용이 있으면 상담 때 말씀해 주세요.", None),
+        ]),
+        ("lesson", "수업 방식·해외 거주", [
+            ("학교 진도에 맞춰 수업을 받을 수 있나요?",
+             "네. 학교 교재와 진도, 과제와 시험 범위를 선생님과 공유하면 그에 맞춰 수업 방향을 정합니다. 시험·과제 마감이 가까우면 그 범위를 먼저 다루고, 이후 부족한 기초 단원을 보완합니다.", None),
+            ("해외에 살고 있어도 되나요? 시차는 어떻게 맞추나요?",
+             "네. 거주 도시와 가능한 현지 시간대를 알려 주시면 그 시간대 기준으로 연락하고, 거주 국가의 시차와 학교 일정을 고려해 선생님과 수업 시간을 조율합니다. 수업은 화상으로 진행하므로 해외에서도 들을 수 있으며, 수업 가능 시간은 선생님과 조율합니다.",
+             ("lesson-guide.html#timezone", "지역별 시차표")),
+            ("IB IA·EE나 학교 에세이도 도와주나요?",
+             "IB의 IA·EE와 학교 에세이(Academic Writing) 지도를 따로 상담할 수 있습니다. 과목과 주제, 학교 마감 일정을 알려 주시면 해당 지도가 가능한 선생님을 찾아 안내합니다. 탐구와 글쓰기는 학생이 직접 하고, 선생님은 구조·근거·서술 방식을 설명하며 학교의 학업 정직성 규정을 따릅니다.", None),
+            ("SAT와 학교 내신을 함께 관리할 수 있나요?",
+             "학교 내신(GPA) 수업과 SAT 준비를 함께 상담할 수 있습니다. 학교 시험·과제 일정과 SAT 준비를 같이 놓고 학습 계획을 세우고, 숙제 관리도 함께 합니다.", None),
+        ]),
+        ("school", "학교·교육과정", [
+            ("목록에 우리 학교가 없는데 신청할 수 있나요?",
+             "네. 국내·해외 어느 학교든 상담 접수가 가능합니다. 학교 이름과 학생이 듣는 과목명을 알려 주시면 그 기준으로 선생님을 찾습니다.",
+             ("schools.html", "학교 찾기")),
+            ("어떤 교육과정을 지도하나요?",
+             "IB(PYP·MYP·DP), AP를 포함한 미국식 교과, IGCSE, A Level의 수학·영어·과학을 지도합니다. 같은 과목이라도 교육과정마다 범위와 평가 방식이 다르므로 학생 시간표의 실제 과목명을 기준으로 상담합니다.",
+             ("curriculum.html", "교육과정 비교")),
+            ("입학시험 기출문제가 있나요?",
+             "학교 내부 시험지나 기출은 보유하지 않습니다. 학교 공식 입학 안내에 적힌 전형(영어·수학 평가, 인터뷰 등)을 기준으로 준비 방향을 상담합니다.", None),
+            ("학교와 제휴돼 있나요? 성적이나 합격을 보장하나요?",
+             f"아니요. {BRAND}는 학교와 별개의 과외 서비스이며 어느 학교와도 제휴·협약이 없습니다. 성적 향상이나 합격을 보장하지 않으며, 학교 정보는 각 학교 공식 자료에서 확인한 내용만 출처·확인일과 함께 적습니다.",
+             ("about.html#editorial", "학교 정보 작성 기준")),
+        ]),
+    ]
+
+
+def build_faq_page(schools, countries):
+    path = "faq.html"
+    url = f"{DOMAIN}/{path}"
+    t = load_tuition()
+    tf = tuition_facts()
+    groups = faq_groups(t, tf)
+    n = sum(len(qs) for _, _, qs in groups)
+    title = f"국제학교 과외 자주 묻는 질문 FAQ | 수업료·무료 테스트·선생님 - {BRAND}"
+    desc = (f"국제학교 1:1 화상과외에 대해 자주 묻는 질문 {n}개를 상담·무료 테스트, 수업료·등록, 선생님·수업 언어, 수업 방식·해외 거주, "
+            f"학교·교육과정 주제로 정리했습니다. 20분 무료 테스트, 수강료, 중도 해지, 선생님 교체를 답합니다.")
+    toc = "".join(f'<a href="#{k}">{esc(label)} ({len(qs)})</a>' for k, label, qs in groups)
+    secs = ""
+    for i, (k, label, qs) in enumerate(groups):
+        items = ""
+        for q, a, link in qs:
+            more = f' <a href="{link[0]}">{esc(link[1])} →</a>' if link else ""
+            items += f"<details><summary>{esc(q)}</summary><p>{esc(a)}{more}</p></details>"
+        bg = ' style="background:#fff"' if i % 2 == 0 else ""
+        secs += f"""
+<section id="{k}"{bg}><div class="wrap faq">
+  <div class="sec-head"><span class="eyebrow">FAQ {i + 1:02d}</span><h2>{esc(label)}</h2></div>
+  {items}
+</div></section>"""
+    main_html = f"""
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">자주 묻는 질문 한눈에 보기</b>
+  <p>상담 신청과 약 20분 무료 테스트는 무료이고, 수업료는 {tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터입니다. {tf['months_txt']} 등록 시 {tf['pct']}% 할인되며 중도 해지 위약금은 없습니다. 선생님이 맞지 않으면 {BRAND}가 중간에서 조율해 다시 매칭하고, 해외에 살면 현지 시간에 맞춰 수업합니다.</p>
+  <div class="region-list">{toc}</div>
+  {_updated_line()}
+</div></div></section>
+{secs}
+"""
+    faq_ld = {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
+              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                             for _, _, qs in groups for q, a, _ in qs]}
+    menu_page(path, title, desc, "FAQ", "국제학교 과외 자주 묻는 질문",
+              f"상담과 무료 테스트, 수업료, 선생님, 수업 방식, 학교·교육과정에 대한 질문 {n}개를 주제별로 모았습니다.",
+              [f"질문 {n}개", "상담 무료", "20분 무료 테스트", "중도 해지 위약금 없음"],
+              main_html, countries, extra_graph=[faq_ld])
+
+
+# ---- /curriculum.html ----
+def _src_box(ids, title="근거 (공식 자료)"):
+    from curriculum_facts import SOURCES, CHECKED
+    rows = ""
+    for i in ids:
+        url, label, quote = SOURCES[i]
+        chk = "" if "확인)" in label else f" · 확인 {CHECKED}"
+        rows += (f'<li><a href="{esc(url)}" target="_blank" rel="noopener">{esc(label)}</a>{chk}'
+                 + (f'<q>{esc(quote)}</q>' if quote else "") + "</li>")
+    return f'<div class="src" style="margin-top:18px"><b>{esc(title)}</b><ul class="about-list">{rows}</ul></div>'
+
+
+def _school_links(rows, limit):
+    rows = sorted(rows, key=lambda s: (0 if s["country"] == "대한민국" else 1, 0 if s["verified"] else 1))[:limit]
+    return "".join(f'<a href="school/{s["slug"]}.html">{esc(s["name"])}</a>' for s in rows)
+
+
+CURR_PAGE = [
+    # key, 제목, 학교+과목 페이지 선택 함수
+    ("ibdp", "IB", lambda p: p["subject"].startswith("IB")),
+    ("ap", "AP", lambda p: p["subject"].startswith("AP")),
+    ("igcse", "IGCSE", lambda p: "IGCSE" in p["subject"]),
+    ("alevel", "A Level", lambda p: "A Level" in p["subject"]),
+]
+
+
+def build_curriculum(schools, countries):
+    import collections
+    path = "curriculum.html"
+    tf = tuition_facts()
+    by_slug = {s["slug"]: s for s in schools}
+    n_curr = sum(1 for s in schools if s["curricula"])
+    stat = {}
+    for key, label, pick in CURR_PAGE:
+        rows = [s for s in schools if key in s["curricula"]]
+        ss = [p for p in SS_PAGES if pick(p) and p["school"] in by_slug]
+        top = collections.Counter(s["country"] for s in rows).most_common(5)
+        stat[key] = {"rows": rows, "n": len(rows), "kr": sum(1 for s in rows if s["country"] == "대한민국"),
+                     "ss": ss, "top": " · ".join(f"{c} {n}" for c, n in top)}
+
+    def data_block(key, label):
+        d = stat[key]
+        ss_html = (f'<p style="margin-top:14px"><b>{esc(label)} 과목명으로 만든 학교+과목 과외 페이지 {len(d["ss"])}개</b> (국내 학교부터 일부)</p>'
+                   f'<div class="region-list">{_ss_links(d["ss"], schools, 8)}</div>') if d["ss"] else ""
+        return f"""
+  <div class="card" style="margin-top:18px"><h3>우리 학교 안내 데이터로 본 {esc(label)}</h3>
+  <p>안내 학교 {len(schools):,}곳 중 교육과정 표기가 {esc(label)}인 학교는 <b>{d['n']}곳</b>(국내 {d['kr']}곳)입니다. 학교가 많은 국가·지역: {esc(d['top'])}. 학교 공식 자료로 확인한 표기이며 학교와의 제휴를 뜻하지 않습니다.</p>
+  <p><b>대표 학교</b></p><div class="region-list">{_school_links(d['rows'], 8)}</div>{ss_html}</div>"""
+
+    ib, ap, ig, al = (stat[k]["n"] for k in ("ibdp", "ap", "igcse", "alevel"))
+    title = f"국제학교 교육과정 비교 IB·AP·IGCSE·A Level | {BRAND}"
+    desc = (f"IB(PYP·MYP·DP), AP, IGCSE, A Level과 미국식·영국식·프랑스·독일 과정의 대상 나이, 평가·등급, 과외가 필요해지는 시점을 "
+            f"IBO·College Board·Cambridge 공식 자료로 비교하고, 안내 학교 {len(schools):,}곳의 교육과정별 학교 수와 학교+과목 페이지를 정리했습니다.")
+    lfs, dssi = by_slug.get("lyc-e-fran-ais-de-s-oul"), by_slug.get("deutsche-schule-seoul-international")
+    fr_de_ss = [p for p in SS_PAGES if p["school"] in ("lyc-e-fran-ais-de-s-oul", "deutsche-schule-seoul-international")]
+    fr_de_links = "".join(f'<a href="school/{s["slug"]}.html">{esc(s["name"])}</a>' for s in (lfs, dssi) if s)
+    fr_de_links += "".join(f'<a href="{ss_path(p)}">{esc(by_slug[p["school"]]["name"])} {esc(p["subject"])} 과외</a>' for p in fr_de_ss)
+    de_tracks = [s for s in schools if s["slug"] in ("german-swiss-international-school", "german-european-school-singapore", "german-european-school-manila")]
+    de_track_links = "".join(f'<a href="school/{s["slug"]}.html">{esc(s["name"])}</a>' for s in de_tracks)
+    other = [s for s in schools if s.get("other_curriculum") and not s["curricula"]]
+    main_html = f"""
+<section class="answer-sec"><div class="wrap"><div class="answer-box" id="summary">
+  <b class="answer-title">IB·AP·IGCSE·A Level, 무엇이 다른가요?</b>
+  <p>IB는 나이대별 프로그램(PYP 3~12세, MYP 11~16세, DP 16~19세)을 하나의 체계로 운영하고, DP는 과목마다 1~7점에 핵심 과정 최대 3점을 더해 45점 만점입니다. AP는 미국식 고등학교에서 과목별로 고르는 College Board 과정으로, 매년 5월 시험을 1~5점으로 채점합니다. IGCSE는 보통 14~16세가 보는 과목별 자격시험이고, A Level은 16~19세 대상 심화 과정입니다. 같은 ‘수학’이라도 과정마다 범위와 평가 방식이 달라, 과외는 학생이 지금 듣는 과정과 과목명부터 확인해야 합니다.</p>
+  <dl class="answer-list">
+    <div><dt>IB DP 표기 학교</dt><dd>{ib}곳 (국내 {stat['ibdp']['kr']}곳)</dd></div>
+    <div><dt>IGCSE 표기 학교</dt><dd>{ig}곳 (국내 {stat['igcse']['kr']}곳)</dd></div>
+    <div><dt>AP 표기 학교</dt><dd>{ap}곳 (국내 {stat['ap']['kr']}곳)</dd></div>
+    <div><dt>A Level 표기 학교</dt><dd>{al}곳 (국내 {stat['alevel']['kr']}곳)</dd></div>
+    <div><dt>기준</dt><dd>안내 학교 {len(schools):,}곳 중 교육과정 표기 {n_curr}곳 (한 학교가 여러 과정 운영 시 중복 집계)</dd></div>
+  </dl>
+  {_updated_line()}
+</div></div></section>
+
+<section id="compare"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">한눈에 비교</span><h2>국제학교 교육과정 비교표</h2>
+  <p>나이·등급은 각 운영 기관의 공식 자료 기준이고, 학교 수는 이 사이트 학교 안내 데이터 기준입니다. 학교마다 운영 학년과 개설 과목은 다릅니다.</p></div>
+  <div class="about-table-wrap"><table class="about-table"><thead><tr><th scope="col">과정</th><th scope="col">운영 기관</th><th scope="col">대상</th><th scope="col">평가·등급</th><th scope="col">안내 학교</th></tr></thead><tbody>
+    <tr><th scope="row">IB PYP·MYP·DP</th><td>International Baccalaureate (IB)</td><td>PYP 3~12세 · MYP 11~16세 · DP 16~19세</td><td>MYP 과목별 평가 기준 4개(각 최대 8) · DP 과목별 1~7점 + 핵심 최대 3점, 45점 만점</td><td>DP 표기 {ib}곳</td></tr>
+    <tr><th scope="row">AP</th><td>College Board (미국)</td><td>미국식 고등학교에서 과목별 선택</td><td>과목별 시험 1~5점, 매년 5월</td><td>{ap}곳</td></tr>
+    <tr><th scope="row">IGCSE</th><td>Cambridge International · Pearson Edexcel</td><td>보통 14~16세</td><td>Cambridge A*~G(일부 지역·과목 9~1) · Edexcel International GCSE 9~1</td><td>{ig}곳</td></tr>
+    <tr><th scope="row">AS·A Level</th><td>Cambridge International · Pearson Edexcel</td><td>보통 16~19세</td><td>A Level A*~E · AS Level a~e(Cambridge)</td><td>{al}곳</td></tr>
+    <tr><th scope="row">프랑스 교육과정</th><td>프랑스 교육부 인정(homologation), AEFE 네트워크</td><td>유치원~Lycée</td><td>3e Brevet(DNB), Terminale 바칼로레아</td><td>국내 서울프랑스학교</td></tr>
+    <tr><th scope="row">독일 교육과정</th><td>독일 문화교육장관회의(KMK)·해외학교청(ZfA)</td><td>Klasse 1~12(해외 독일학교)</td><td>독일 국제 아비투어(DIA) 또는 독일어 비중이 높은 IB(GIB)</td><td>국내 서울독일학교</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section id="ib" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">International Baccalaureate</span><h2>IB: PYP·MYP·DP</h2>
+  <p>IB는 나이대별 프로그램을 이어 운영합니다. 학교에 따라 DP만 운영하거나 PYP·MYP·DP를 모두 운영합니다.</p></div>
+  <div class="grid g3">
+    <div class="card"><h3>PYP (3~12세)</h3><p>과목을 나눠 가르치기보다 주제 중심으로 엮는 초학문적(transdisciplinary) 교육과정 틀입니다. 마지막 해에 PYP exhibition(탐구 발표)을 합니다.</p></div>
+    <div class="card"><h3>MYP (11~16세)</h3><p>8개 교과군으로 구성되고, 교과군마다 평가 기준(criterion)이 4개이며 기준별 최대 8입니다. MYP 5년차를 마치는 학생은 personal project, 3·4년차에 끝나는 경우 community project를 합니다.</p></div>
+    <div class="card"><h3>DP (16~19세)</h3><p>6개 교과군과 핵심 과정(TOK·CAS·EE)으로 구성됩니다. 보통 HL 3과목·SL 3과목을 듣고, 과목별 1~7점에 EE·TOK 최대 3점을 더해 45점 만점입니다. 대부분의 과목에는 교사가 채점하는 내부평가(IA)가 있습니다.</p></div>
+  </div>
+  <h3 style="margin-top:24px">DP 수학: Analysis and Approaches(AA)와 Applications and Interpretation(AI)</h3>
+  <p>두 과정 모두 SL·HL이 있습니다. IB 자료는 AA가 수학적 논증을 세우고 정당화하는 능력을, AI가 맥락 속 수학과 모델링을 강조한다고 설명합니다. 새 AA 과정은 2027년 8월 수업을 시작해 2029년 5월 첫 시험을 치르므로, 2027년 가을에 DP를 시작하는 학생은 학교가 안내하는 새 과정 자료를 확인하세요. AI도 개정 과정의 첫 평가가 2029년으로 안내되어 있습니다.</p>
+  <h3 style="margin-top:24px">IB에서 과외가 필요해지는 지점</h3>
+  <ul class="about-list">
+    <li><b>MYP에서 DP로 넘어갈 때</b> · MYP는 기준별 서술·탐구 평가가 중심이라, DP 외부시험형 문제와 시간 안에 푸는 연습이 부족한 경우가 많습니다.</li>
+    <li><b>HL·SL과 AA·AI 선택</b> · 희망 전공과 현재 성적, 학교의 선수 조건을 함께 보고 정합니다. 바꾸는 시기와 조건은 학교마다 다릅니다.</li>
+    <li><b>IA·EE 마감이 겹치는 DP 2년차</b> · 탐구 주제 좁히기와 구조 잡기를 돕되, 보고서는 학생이 직접 쓰고 학교의 학업 정직성 규정을 따릅니다.</li>
+  </ul>
+  {data_block('ibdp', 'IB DP')}
+  {_src_box(['ib-brochure', 'ib-pyp', 'ib-myp', 'ib-myp-proj', 'ib-myp-crit', 'ib-dp', 'ib-dp-pass', 'ib-dp-hl', 'ib-ia', 'ib-math', 'ib-math-new'])}
+</div></section>
+
+<section id="ap"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Advanced Placement</span><h2>AP와 미국식 교육과정</h2>
+  <p>AP는 미국 College Board가 운영하는 대학 수준 과목으로, 40개가 넘는 과목이 있고 과목마다 시험으로 마무리합니다. 시험은 매년 5월에 치르고 1~5점으로 채점합니다. 미국식 학교라도 모두 AP를 운영하지는 않으며, 일부 학교는 Honors·Advanced 같은 학교 자체 심화 과정을 둡니다(안내 데이터에서 이렇게 표기한 학교 {len(other)}곳).</p></div>
+  <div class="grid g3">
+    <div class="card"><h3>수학 순서</h3><p>학교마다 다르지만 보통 Algebra I → Geometry → Algebra II → Pre-Calculus(또는 AP Precalculus) → AP Calculus 순으로 올라갑니다. AP Precalculus는 2023–24학년도에 생겨 2024년 5월 첫 시험을 봤습니다.</p></div>
+    <div class="card"><h3>AP Calculus AB와 BC</h3><p>College Board 자료 기준 AB는 대학 미적분 한 학기, BC는 두 학기 분량에 해당합니다. BC는 AB 내용을 포함해 더 나아갑니다.</p></div>
+    <div class="card"><h3>AP Capstone</h3><p>AP Seminar와 AP Research 두 과목으로 구성되며, AP Seminar가 AP Research의 선수 과목입니다.</p></div>
+  </div>
+  <h3 style="margin-top:24px">AP·미국식 과정에서 과외가 필요해지는 지점</h3>
+  <ul class="about-list">
+    <li><b>수학 트랙을 올리거나 건너뛸 때</b> · 다음 학년 코스 배정은 학교 선수 조건과 성적으로 정해지므로, 빈 단원을 두고 올라가면 다음 과정에서 막히기 쉽습니다.</li>
+    <li><b>Free Response 서술</b> · AP 시험의 서술형은 풀이 근거와 표현을 봅니다. 답만 맞히는 습관을 서술형에 맞게 바꿉니다.</li>
+    <li><b>GPA와 AP 시험을 함께 준비할 때</b> · 학교 시험·과제 일정과 5월 AP 시험 준비를 한 계획으로 묶습니다.</li>
+  </ul>
+  {data_block('ap', 'AP')}
+  {_src_box(['ap-ced', 'ap-scores', 'ap-glance', 'ap-precalc', 'ap-calc', 'ap-capstone'])}
+</div></section>
+
+<section id="igcse" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Cambridge · Pearson Edexcel</span><h2>IGCSE와 영국식 교육과정</h2>
+  <p>Cambridge IGCSE는 보통 14~16세가 보는 과목별 자격시험으로 70개가 넘는 과목이 있습니다. 등급은 전 세계 공통으로 A*~G이고, 일부 지역(administrative zone 3)의 인기 과목에는 9~1 등급도 있습니다. Pearson Edexcel International GCSE는 9~1 등급을 씁니다. 영국식 학교는 학년을 Grade 대신 Year로 부르며, IGCSE 뒤에 A Level이나 IB DP로 이어지는 경우가 많습니다.</p></div>
+  <div class="two">
+    <div class="card"><h3>Core와 Extended</h3><p>일부 IGCSE 과목은 학생 수준에 따라 Core 또는 Extended 시험지를 고릅니다. 예를 들어 Cambridge IGCSE Mathematics 0580(2025~2027 syllabus)은 Core(Paper 1·3)가 C~G, Extended(Paper 2·4)가 A*~E 등급을 받을 수 있습니다.</p></div>
+    <div class="card"><h3>시험기관과 과목 코드</h3><p>같은 IGCSE 수학이라도 Cambridge 0580·0606, Edexcel International GCSE처럼 시험기관과 코드에 따라 범위와 시험지 구성이 다릅니다. 학교 syllabus의 코드부터 확인합니다.</p></div>
+  </div>
+  <h3 style="margin-top:24px">IGCSE에서 과외가 필요해지는 지점</h3>
+  <ul class="about-list">
+    <li><b>Core와 Extended 배정 전</b> · Extended를 받아야 높은 등급을 받을 수 있는 과목은 배정 전 시험과 학교 평가가 중요합니다.</li>
+    <li><b>Past paper와 mark scheme</b> · 기출 문제를 풀고 채점 기준의 표현에 맞춰 답안을 고치는 연습이 효과적입니다.</li>
+    <li><b>IGCSE 다음 과정 선택</b> · A Level이나 IB DP 과목 선택은 IGCSE 성적과 연결되므로 Year 11 전에 함께 상담합니다.</li>
+  </ul>
+  {data_block('igcse', 'IGCSE')}
+  {_src_box(['cie-igcse', 'cie-igcse-70', 'cie-grading', 'cie-core', 'cie-0580', 'pearson-igcse'])}
+</div></section>
+
+<section id="alevel"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Advanced Level</span><h2>AS·A Level</h2>
+  <p>Cambridge International AS & A Level은 보통 16~19세가 대학 진학을 준비하며 듣는 심화 과정으로 55개 과목이 있습니다. AS Level은 독립 자격으로 끝낼 수도 있고 A Level의 전반부가 되기도 하지만, 단계별 응시가 모든 과목에서 가능한 것은 아닙니다. 등급은 A Level A*~E, AS Level a~e입니다. Pearson Edexcel도 International AS·A Level(IAL)을 운영합니다.</p></div>
+  <h3>A Level에서 과외가 필요해지는 지점</h3>
+  <ul class="about-list">
+    <li><b>과목 수가 적은 대신 깊이가 깊음</b> · 보통 소수 과목을 깊게 듣기 때문에 한 과목의 성적이 진학에 미치는 비중이 큽니다.</li>
+    <li><b>수학의 Pure·Mechanics·Statistics</b> · 학교가 고른 모듈 구성에 따라 준비 범위가 달라집니다. 학교 syllabus로 확인합니다.</li>
+    <li><b>Predicted grade와 내부 시험</b> · 대학 지원에 쓰는 예상 등급은 학교 내부 시험을 반영하는 경우가 많아, 학교 시험 일정에 맞춰 준비합니다.</li>
+  </ul>
+  {data_block('alevel', 'A Level')}
+  {_src_box(['cie-al', 'cie-al-q', 'cie-as', 'pearson-ial'])}
+</div></section>
+
+<section id="french-german" style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">France · Germany</span><h2>프랑스·독일 교육과정 학교</h2>
+  <p>프랑스·독일 학교는 자국 교육과정을 따르고 자국의 졸업·대학 입학 자격 시험을 봅니다. 수업 언어가 프랑스어·독일어인 과목이 많아, 영어 과목과 다른 과목의 언어를 나눠 확인해야 합니다.</p></div>
+  <div class="two">
+    <div class="card"><h3>프랑스 교육과정 (AEFE 네트워크)</h3><p>AEFE에 따르면 해외 프랑스 학교 네트워크는 2026년 개학 기준 140개국 640개 학교입니다. 프랑스 교육부 인정(homologation)을 받은 학교는 프랑스 공립학교와 같은 교육과정을 따르고 같은 시험(3e Brevet, Terminale 바칼로레아)을 준비하며, 많은 Lycée가 국제 바칼로레아(BFI) 준비 과정을 둡니다.</p>
+      <p>서울프랑스학교(LFS)는 유치원부터 Lycée까지 프랑스 교육부 인정을 받았다고 소개하며, 2026–27 학년 대응표에서 6e~3e를 미국식 Grade 6~9, Seconde·Première·Terminale을 Grade 10~12로 맞춰 두었습니다. 프랑스 교육부 목록에는 LFS의 미국 섹션 국제 과정이 올라 있습니다.</p></div>
+    <div class="card"><h3>독일 교육과정 (해외 독일학교)</h3><p>독일 해외학교청(ZfA)은 연방이 인정한 해외 독일학교를 134곳으로 안내합니다. KMK에 따르면 약 90개 해외학교가 아비투어를 독일 국제 아비투어(DIA)로 치르고, ZfA는 2025년 3월 기준 36곳이 독일어 비중이 높은 IB(GIB)를 운영한다고 밝힙니다.</p>
+      <p>서울독일학교(DSSI)는 학생이 Klasse 5부터 8년 과정을 밟으며 Klasse 11~12의 DIA를 단계적으로 준비한다고 안내합니다. 학교 홈페이지에 따르면 수업 언어는 독일어이고, 미술·역사·지리는 영어로 진행합니다.</p></div>
+  </div>
+  <h3 style="margin-top:24px">프랑스·독일 과정에서 과외가 필요해지는 지점</h3>
+  <ul class="about-list">
+    <li><b>영어 과목의 레벨</b> · 국제 섹션·심화 영어처럼 영어 수업 비중이 큰 과정은 문학 분석·글쓰기 수준이 높습니다.</li>
+    <li><b>수학·과학을 프랑스어·독일어로 배울 때</b> · {BRAND}의 수업은 한국어·영어로 진행하므로, 개념 이해를 돕고 학교 용어는 학교 자료로 맞추는 방식으로 상담합니다.</li>
+    <li><b>다른 체계로 옮길 때</b> · 프랑스·독일 학교에서 IB·미국식 학교로 옮기면 학년 대응과 과목 순서가 달라지므로 빈 단원을 먼저 확인합니다.</li>
+  </ul>
+  <div class="card" style="margin-top:18px"><h3>관련 학교·과목 페이지</h3><div class="region-list">{fr_de_links}</div>
+  <p style="margin-top:12px">독일어·영어 트랙을 함께 두고 고등부에 IB를 운영하는 해외 학교 예:</p><div class="region-list">{de_track_links}</div></div>
+  {_src_box(['aefe', 'aefe-bfi', 'lfs-home', 'lfs-adm', 'lfs-bfi', 'kmk-dia', 'zfa-gib', 'zfa-das', 'dssi-sek', 'dssi-home'])}
+</div></section>
+
+<section id="switch"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">과정이 바뀔 때</span><h2>전학·진학으로 교육과정이 바뀔 때 확인할 것</h2></div>
+  <ul class="about-list">
+    <li><b>학년 대응</b> · 미국식 Grade, 영국식 Year, 프랑스 6e~Terminale, 독일 Klasse는 같은 나이라도 번호가 다릅니다. 배정 학년은 새 학교의 공식 안내로 확인합니다.</li>
+    <li><b>수학 진도의 빈틈</b> · 미국식 Algebra·Geometry 순서와 IB MYP·IGCSE의 통합형 수학은 단원 순서가 달라 옮긴 뒤 빠진 단원이 생기기 쉽습니다.</li>
+    <li><b>평가 방식</b> · 기준별 평가(MYP), 내부평가+외부시험(DP), 학교 GPA+AP 시험, IGCSE·A Level 자격시험은 준비 방법이 다릅니다.</li>
+    <li><b>언어</b> · 수업 언어가 바뀌면(예: 프랑스어·독일어 → 영어) 과목 용어부터 다시 익혀야 합니다.</li>
+  </ul>
+  <p class="about-note">이 페이지의 과정 설명은 각 기관의 일반 안내입니다. 학교별 운영 학년·개설 과목·선수 조건은 각 학교 페이지와 학교 공식 자료를 확인해 주세요. 수업료는 교육과정과 관계없이 {tf['weeks']}주 기준 주 {tf['f0']}회 {tf['d0']}분 {_won(tf['low'])}원부터입니다.</p>
+</div></section>
+"""
+    menu_page(path, title, desc, "교육과정", "국제학교 교육과정 비교: IB·AP·IGCSE·A Level",
+              "IB(PYP·MYP·DP), AP, IGCSE, A Level과 프랑스·독일 교육과정의 차이를 공식 자료로 정리하고, 과정마다 과외가 필요해지는 지점과 안내 학교를 함께 보여 드립니다.",
+              ["IB PYP·MYP·DP", "AP", "IGCSE", "A Level", f"교육과정 표기 학교 {n_curr}곳"],
+              main_html, countries)
+
+
 def build_llms(schools, countries, by_country, posts):
     """/llms.txt (llmstxt.org 형식): 사이트 개요·주요 섹션 URL·연락 방법. 수치는 빌드 데이터에서 계산."""
     tf = tuition_facts()
@@ -2323,6 +3104,11 @@ def build_llms(schools, countries, by_country, posts):
          f"- [국가·도시별 학교]({DOMAIN}/regions.html): 국가·지역과 도시별 국제학교 안내",
          f"- [수업료]({DOMAIN}/#tuition): 수업 구성별 기본 수업료",
          f"- [국제학교 과외 수강료 안내]({DOMAIN}/price.html): 4주 기준 수업 구성별 수강료표, {tf['months_txt']} {tf['pct']}% 할인과 중도 해지 조건, 20분 무료 테스트, 정규 수업과 함께 제공되는 것, 과외비 비교 시 확인할 점",
+         f"- [국제학교 교육과정 비교]({DOMAIN}/curriculum.html): IB(PYP·MYP·DP)·AP·IGCSE·A Level·프랑스·독일 과정의 대상 나이·평가·등급(IBO·College Board·Cambridge 등 공식 출처), 과외가 필요해지는 지점, 교육과정별 안내 학교 수와 대표 학교",
+         f"- [국제학교 과목별 수업]({DOMAIN}/subjects.html): 수학·영어(에세이)·과학에서 학생이 자주 막히는 지점과 수업 방식, 과목 허브, 학교+과목 과외 페이지 수",
+         f"- [전문 강사진]({DOMAIN}/tutors.html): 선생님 구성(기준일·모수 표기), 익명 프로필 예시, 배정 기준 4가지, 수업 언어 3가지, 교체·재매칭, 학부모 피드백",
+         f"- [수업 안내]({DOMAIN}/lesson-guide.html): 상담 → 선생님 안내 → 20분 무료 테스트 → 정규 수업 → 학습 점검, 상담 준비 정보, 화상 수업 준비물, 해외 시차표, 제공 서비스 8가지",
+         f"- [자주 묻는 질문]({DOMAIN}/faq.html): 상담·무료 테스트, 수업료·등록, 선생님·수업 언어, 수업 방식·해외 거주, 학교·교육과정 주제별 FAQ",
          f"- [사이트맵]({DOMAIN}/sitemap.xml): 전체 URL", "",
          "## 과목 허브", ""]
     L += [f"- [{h['title']}]({DOMAIN}/subject/{h['slug']}.html): {h['intro']}" for h in HUBS]
@@ -2347,6 +3133,7 @@ def build_llms(schools, countries, by_country, posts):
 
 def build_sitemap(schools, countries, city_pages, posts):
     urls = [f"{DOMAIN}/", f"{DOMAIN}/about.html", f"{DOMAIN}/price.html", f"{DOMAIN}/schools.html", f"{DOMAIN}/regions.html"]
+    urls += [f"{DOMAIN}/{p}" for p in MENU_PAGES]   # 상단 메뉴 새 페이지 (2026-12-29)
     urls += [f"{DOMAIN}/region/{cs}.html" for _, cs in countries]
     urls += [f"{DOMAIN}/city/{slug}.html" for slug, _ in city_pages.values()]
     urls += [f"{DOMAIN}/school/{s['slug']}.html" for s in schools]
@@ -2411,6 +3198,12 @@ def main():
     build_school_subjects(schools, countries, city_pages, posts)
     build_removed_notices(schools, countries, city_pages)
     build_price(countries)
+    # 상단 메뉴 새 페이지 5개 (2026-12-29 사용자 승인)
+    build_curriculum(schools, countries)
+    build_subjects_page(schools, countries)
+    build_tutors(schools, countries)
+    build_lesson_guide(schools, countries)
+    build_faq_page(schools, countries)
     build_column_index(posts, countries)
     for p in posts:
         build_post(p, posts, countries, city_pages)

@@ -183,3 +183,9 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:16px;font-siz
 .ss-review{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber2);border-radius:10px;padding:14px 18px;margin:10px 0}
 .ss-review p{margin:6px 0;color:#445;font-size:14.5px}
 .ss-review cite{font-style:normal;color:var(--mute);font-size:13px}
+/* 상단 메뉴 8개 페이지 이동 (2026-12-29): 데스크톱에서 메뉴·버튼이 두 줄로 꺾이지 않게 */
+.nav a,.top-cta .btn{white-space:nowrap}
+.nav{gap:18px}
+@media(max-width:1240px){.nav{gap:14px;font-size:14px}.top-cta .btn{padding:9px 12px}}
+@media(max-width:1120px){.top-cta .ch-open{display:none}}
+@media(max-width:1000px){.top-cta .kakao{display:none}}
