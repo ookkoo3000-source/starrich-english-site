@@ -10,14 +10,53 @@
     "q": "주 1회 90분과 주 2회 60분은 한 달 수강료와 수업 시간이 어떻게 다른가요?",
     "a": "4주 기준으로 주 1회 90분은 총 6시간에 360,000원, 주 2회 60분은 총 8시간에 480,000원이고, 두 구성 모두 시간당 60,000원입니다. 3·6개월 등록 시 같은 10% 할인이 적용되어 시간당 54,000원이 됩니다. 일반 설명: 한 번에 긴 풀이나 에세이 초안을 다뤄야 하면 90분, 학교 과제와 시험 범위를 주중에 나눠 점검하려면 주 2회가 맞는 경우가 많으니 학교 일정을 보고 상담 때 정하세요.",
     "src": []
+   },
+   {
+    "q": "IB 과외 비용은 어떻게 계산하나요? (HL/SL·과목 수별 예시)",
+    "a": "IB 과외 예산은 각 과목의 주당 수업 횟수를 더해 4주 기준으로 계산하면 됩니다. 회당 60분이면 1과목을 주 1회 들을 때 240,000원, 1과목을 주 2회 듣거나 2과목을 각각 주 1회 들을 때는 총 480,000원입니다. 두 과목을 각각 주 2회 들으면 4주 총 16시간에 기본 시간당 60,000원을 곱한 단순 예산은 960,000원이지만, 주 4회는 공개표에 없어 실제 수강료는 상담에서 안내합니다. 3개월·6개월 등록 시 공개표의 시간당 환산 기준은 54,000원이며, IB가 정한 HL 240시간·SL 150시간은 학교 수업 분량이지 과외 등록 시간은 아닙니다. 일반 설명: 이 페이지 ‘더 알아보기’의 ‘국제학교 수학과외’·‘국제학교 영어과외’·‘국제학교 과학과외’ 안내를 보고, 무료 상담 신청에 과목별 레벨과 희망 횟수를 적어 주세요.",
+    "src": [
+     {
+      "url": "https://starrichenglish.co.kr/price.html",
+      "label": "인터튜터 수강료 안내 (수업 구성별 4주 수강료)",
+      "checked": "2026-12-29",
+      "quote": "주 1회 60분 240,000원, 주 1회 90분 360,000원, 주 2회 60분 480,000원, 주 2회 90분 720,000원이며, 3개월·6개월 등록 시 10% 할인이 적용됩니다."
+     },
+     {
+      "url": "https://starrichenglish.co.kr/price.html",
+      "label": "인터튜터 수강료 안내 (시간당 환산)",
+      "checked": "2026-12-29",
+      "quote": "모든 구성 시간당 60,000원 · 3개월·6개월 등록 시 시간당 54,000원"
+     },
+     {
+      "url": "https://starrichenglish.co.kr/price.html",
+      "label": "인터튜터 수강료 안내 (수강료 결정 기준)",
+      "checked": "2026-12-29",
+      "quote": "수강료는 주당 횟수(주 1·2회), 회당 시간(60·90분), 등록 개월(1·3·6개월)로만 정해지므로"
+     },
+     {
+      "url": "https://starrichenglish.co.kr/price.html",
+      "label": "인터튜터 수강료 안내 (표에 없는 구성)",
+      "checked": "2026-12-29",
+      "quote": "그 밖의 수업 횟수·시간 구성은 학교 일정과 현지 시간에 맞춰 조율하며, 수업료는 상담으로 안내합니다."
+     },
+     {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+      "label": "IB 공식 · DP curriculum (HL·SL 수업 시간)",
+      "checked": "2026-12-29",
+      "quote": "Standard level subjects take up 150 teaching hours. Higher level comprises 240 teaching hours."
+     }
+    ]
    }
   ],
   "columns": [
    "seoul-international-schools-tuition-comparison-2026-27",
    "jeju-international-schools-comparison-2026-27",
-   "daegu-busan-international-schools-tuition-comparison-2026-27"
+   "daegu-busan-international-schools-tuition-comparison-2026-27",
+   "korea-ib-schools-list-international-school-curriculum-2026-27",
+   "sfs-ib-math-aa-ai",
+   "bha-jeju-ib-chemistry-hl-sl"
   ],
-  "scope": "수강료 숫자는 인터튜터 공개 수업료 기준(주당 횟수 × 회당 분 × 4주, 3·6개월 10% 할인)으로 계산했고 외부 공식 출처가 필요한 내용은 없습니다. 학교에 내는 학비는 이 페이지가 아니라 관련 칼럼에 학교 공식 자료와 확인일로 정리했습니다."
+  "scope": "2026-12-29에 인터튜터 공개 수강료표와 IB 공식 DP 교육과정 페이지를 대조했으며, 주 4회 금액은 예산용 단순 환산, 마지막 문장은 상담 이용 안내입니다."
  },
  "subject/math.html": {
   "qa": [
@@ -344,14 +383,53 @@
       "quote": "A14 : 서울 소재 외국인학교는 학력이 인정되지 않으므로, 다음 학년도 3월에 중학교 2 학년 1학기에 편입학 가능함"
      }
     ]
+   },
+   {
+    "q": "SFS 시간표에서 MYP와 DP의 영어·수학 과목은 어떻게 구분하나요?",
+    "a": "SFS는 중등부부터 Grade 10까지 MYP를 운영하고, Grade 11~12에는 DP 과목을 개설합니다. MYP 안내의 Language & Literature와 Mathematics는 과목 영역이고, DP 진입 기준표는 Grade 10 수학을 G10 Standard Math와 G10 Extended Math로 구분합니다. DP 과목표의 영어는 English – Language and Literature와 English – Literature, 수학은 Mathematics: Analysis and Approaches와 Mathematics: Applications and Interpretation이며, 네 과목 모두 SL과 HL이 안내됩니다. 일반 설명: SFS Extended Math 과외에서는 같은 함수의 표와 그래프를 대조하고, SFS English – Literature 과외(영어 문학)에서는 연습용 작품에서 화자가 달라지는 지점을 표시해 해석의 근거를 찾아봅니다. 일반 설명: 영어·수학 외 화학도 상담할 수 있으니, 이 페이지의 ‘SFS 영어 과외’·‘SFS 수학 과외’·‘SFS 화학 과외’ 안내에서 시간표에 맞는 수업을 비교해 보세요.",
+    "src": [
+     {
+      "url": "https://www.seoulforeign.org/academics/middle-school/curriculum",
+      "label": "SFS 공식 · Middle School → IB Middle Years Programme (과목 영역, 학년도 미표기)",
+      "checked": "2026-12-29",
+      "quote": "Language & Literature Science Language Acquisition Individuals & Societies Mathematics Arts Physical & Health Ed. Design"
+     },
+     {
+      "url": "https://www.seoulforeign.org/academics/high-school",
+      "label": "SFS 공식 · High School (Grade 9~10 MYP, Grade 11~12 DP)",
+      "checked": "2026-12-29",
+      "quote": "In the first two years of high school, the MYP seeks to prepare and promote students for future success."
+     },
+     {
+      "url": "https://drive.google.com/file/d/10ZqOETHQjsEGlGSZwN254xRjInYvnK5c/view",
+      "label": "SFS 공식 · DP Entry Requirements p.1 (Grade 10 수학 구분, 학년도 미표기)",
+      "checked": "2026-12-29",
+      "quote": "Math Analysis 5 in G10 Standard Math 4 in G10 Extended Math 7 in G10 Standard Math 6 in G10 Extended Math"
+     },
+     {
+      "url": "https://www.seoulforeign.org/academics/high-school/ibdp",
+      "label": "SFS 공식 · IB Diploma Programme → Languages - Group 1 (학년도 미표기)",
+      "checked": "2026-12-29",
+      "quote": "English – Language and Literature SL/HL English – Literature SL/HL"
+     },
+     {
+      "url": "https://www.seoulforeign.org/academics/high-school/ibdp",
+      "label": "SFS 공식 · IB Diploma Programme → Mathematics - Group 5 (학년도 미표기)",
+      "checked": "2026-12-29",
+      "quote": "Mathematics: Analysis and Approaches SL/HL Mathematics: Applications and Interpretation SL/HL"
+     }
+    ]
    }
   ],
   "columns": [
    "seoul-international-schools-tuition-comparison-2026-27",
    "foreign-international-school-admission-eligibility-korea-2026-27",
-   "international-school-transfer-guide-korea-2026-27"
+   "international-school-transfer-guide-korea-2026-27",
+   "korea-ib-schools-list-international-school-curriculum-2026-27",
+   "tcis-daejeon-ib-english-a-vs-b",
+   "bha-jeju-ib-math-aa-hl-study"
   ],
-  "scope": "추가한 출처는 SFS 공식 학비 페이지(2026–27 수업료·신입생 비용), 입학 정책·지원 안내(내국인 자격·원서 일정·국내 학력 미인정), 서울시교육청 귀국자 편입학 시행계획의 사례 답변을 2026-12-26에 확인한 범위이며, 마지막 진학 계획 조언은 일반 설명입니다."
+  "scope": "2026-12-29에 SFS 공식 Middle School·High School 과정 안내, DP 과목표(Group 1·5), DP Entry Requirements p.1을 대조했으며, 마지막 두 문장은 인터튜터 수업과 과목별 안내에 관한 일반 설명입니다."
  },
  "school/daegu-international-school.html": {
   "qa": [
@@ -999,13 +1077,155 @@
       "quote": "Laboratory (Lab): Dedicated time for self-directed work, individual consultation with teachers, or small-group peer interaction. … High School: Students must book appointments via Google Calendar"
      }
     ]
+   },
+   {
+    "q": "청라달튼에서 Literature and Composition이나 Algebra II를 듣는다면 과외에서는 무엇을 연습하나요?",
+    "a": "청라달튼 고등부 학생은 영어·수학을 학년만으로 구분하기보다, 시간표에 적힌 과목에 따라 서로 다른 연습을 하면 됩니다. 2026–27 과목 계획표에서 영어는 졸업에 4학점이 필요하며, Literature and Composition I·II는 각각 9·10학년 칸에, AP English Language & Composition은 11·12학년 칸에, AP English Literature & Composition은 12학년 칸에 있습니다. 졸업에 3학점이 필요한 수학은 9학년에 Geometry·Algebra II, 10학년에 Algebra II·Pre-Calculus, 11학년에 Pre-Calculus가 있고, 11·12학년에는 Data Science·AP Calculus AB·AP Calculus BC·AP Statistics도 선택지로 나옵니다. 일반 설명: 청라달튼 Literature and Composition II 과외에서는 연습용 비문학 지문에서 주장과 근거를 다른 색으로 표시해 한 문단으로 요약하고, CDS Algebra II 과외에서는 이차함수의 꼭짓점을 식과 그래프 양쪽에서 찾아봅니다. 일반 설명: 과목별 수업은 위 ‘청라달튼외국인학교 (CDS) 영어 과외’와 ‘청라달튼외국인학교 (CDS) 수학 과외’ 안내에 나눠 두었습니다.",
+    "src": [
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "CDS 공식 · 2026–27 High School Course Catalog p.7 Course Planning (영어 과목 계획표)",
+      "checked": "2026-12-29",
+      "quote": "English (4 Credits) Literature and Composition I Literature and Composition II Literature and Composition III AP English Language & Composition Literature and Composition IV AP English Language & Composition AP English Literature & Composition"
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "CDS 공식 · 2026–27 High School Course Catalog p.8 Course Planning (수학 과목 계획표)",
+      "checked": "2026-12-29",
+      "quote": "Mathematics (3 Credits) Geometry Algebra II Algebra II Pre-Calculus Pre-Calculus Data Science AP Calculus AB AP Calculus BC AP Statistics Data Science AP Calculus AB AP Calculus BC AP Statistics"
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "CDS 공식 · 2026–27 High School Course Catalog p.7 Course Planning (과목 선택 안내)",
+      "checked": "2026-12-29",
+      "quote": "The table below is designed to assist students in planning their courses for the upcoming academic year. Some courses require student choice."
+     }
+    ]
    }
   ],
   "columns": [
    "map-test-international-school-admission-rit-2027-28",
    "foreign-international-school-admission-eligibility-korea-2026-27",
-   "songdo-incheon-international-schools-comparison-2026-27"
+   "songdo-incheon-international-schools-comparison-2026-27",
+   "concordia-shanghai-ap-english-essay",
+   "sis-ap-calculus-ab-bc-roadmap",
+   "kis-pangyo-ap-load-planning"
   ],
-  "scope": "추가한 학교 정보는 청라달튼 공식 2027–28학년도 Q1 입학 요강(MAP·인터뷰·평가 기준·제출 서류·일정)과 2026–27 중·고등부 커뮤니티 핸드북(달튼 플랜, 외부 도움·AI 규정)을 2026-12-28에 확인한 범위이고, 기존 과목 정보는 2026-12-03 확인 기준입니다. 입학 일정은 학교 사정으로 바뀔 수 있으며, 수업 방식 문장은 인터튜터 수업 운영 기준입니다."
+  "scope": "청라달튼 공식 2026–27 High School Course Catalog의 영어·수학 계획표와 졸업 학점을 2026-12-29에 확인했으며, 마지막 두 문장에 나오는 연습 방식과 과목별 안내는 인터튜터의 일반 설명입니다."
+ },
+ "school/dulwich-college-seoul.html": {
+  "qa": [
+   {
+    "q": "덜위치 서울 Year는 한국 학년으로 몇 학년이고, IGCSE·IB DP는 몇 Year에 하나요?",
+    "a": "덜위치 서울은 9월 1일 기준 나이로 Year를 대조하며, Year 10~11에 IGCSE, Year 12~13에 IB DP를 운영합니다. 학교 표에서 11세는 Year 7(미국식 Grade 6), 14세는 Year 10(미국식 Grade 9), 16세는 Year 12(미국식 Grade 11)이며, 나이와 다른 Year에 배정하는 예외는 학교장이 결정합니다. 일반 설명: 표의 미국식 Grade를 한국 학년으로 읽지 말고, 학교가 안내하는 9월 1일 기준 나이로 자녀의 Year를 먼저 확인하세요. 일반 설명: Year 7~9에는 영어·수학의 기초를 다지고, Year 10~11에는 위 ‘덜위치 칼리지 서울 수학 과외’ 안내에 따라 IGCSE 수학을 보거나, ‘덜위치 칼리지 서울 IGCSE 영어 과외’ 안내에서 덜위치 서울 International GCSE First Language English 과외와 덜위치 서울 International GCSE Literature (English) 과외의 수업 방향을 확인할 수 있습니다. 일반 설명: Year 12~13의 DP 과목 상담은 페이지 아래 무료 상담 신청에 현재 Year와 과목명을 적어 주세요.",
+    "src": [
+     {
+      "url": "https://assets.dulwich.org/dulwich/blocks/188364/p/11/download-select/1-dcsl-admissions-guide-2026-27-sep-2026.pdf",
+      "label": "덜위치 서울 공식 · Admissions Guide 2026–27 p.10 Guide to Key Stages (Senior School 학년 대조)",
+      "checked": "2026-12-29",
+      "quote": "11 Year 7 Grade 6"
+     },
+     {
+      "url": "https://assets.dulwich.org/dulwich/blocks/188364/p/11/download-select/1-dcsl-admissions-guide-2026-27-sep-2026.pdf",
+      "label": "덜위치 서울 공식 · Admissions Guide 2026–27 p.10 Guide to Key Stages (Year 10~13의 나이·과정)",
+      "checked": "2026-12-29",
+      "quote": "14 Year 10 Grade 9 International General Certificate of 15 Year 11 Grade 10 Secondary Education (IGCSE) 16 Year 12 Grade 11 International Baccalaureate 17 Year 13 Grade 12 Diploma Programme"
+     },
+     {
+      "url": "https://assets.dulwich.org/dulwich/blocks/188364/p/11/download-select/1-dcsl-admissions-guide-2026-27-sep-2026.pdf",
+      "label": "덜위치 서울 공식 · Admissions Guide 2026–27 p.2 (기준일·나이 배정 원칙)",
+      "checked": "2026-12-29",
+      "quote": "The College cut-off date is 1 September. It is not the policy of the College to place students in Year level above or below their chronological age. Any exceptions are made by the Head of College"
+     },
+     {
+      "url": "https://publications.seoul.dulwich.org/read?id=igcse-programme-2026-28-260226-web-dqwnii",
+      "label": "덜위치 서울 공식 · International GCSE Programme 2026–28 p.8 (필수 영어 과목)",
+      "checked": "2026-12-29",
+      "quote": "English: All students take International GCSE First Language English and International GCSE Literature (English)."
+     }
+    ]
+   },
+   {
+    "q": "덜위치 서울 IB DP 과목은 어떻게 고르나요?",
+    "a": "덜위치 서울의 2026–28 DP 안내서 기준으로 과목군마다 한 과목씩, 총 HL 3과목과 SL 3과목을 고릅니다. Group 1에는 English Language A: Language and Literature(HL/SL)와 School-Supported Self-Taught (SSST) Language A: Literature(SL)가 있고, Group 5의 Mathematics: Analysis and Approaches와 Mathematics: Applications and Interpretation은 둘 다 HL과 SL로 안내됩니다. Group 6에서는 예술 대신 과학이나 Individuals and Societies 과목을 하나 더 고를 수 있으며, 처음 배우는 과목을 고려할 때는 해당 학과장이나 IB Diploma Coordinator와 상의하라고 학교가 안내합니다. IB가 안내하는 학교 수업 시간은 SL 150시간, HL 240시간입니다. 일반 설명: 덜위치 서울 English Language A: Language and Literature 과외는 연습 지문의 표현을 비교하고, 덜위치 서울 Mathematics: Analysis and Approaches 과외는 같은 문제의 풀이를 두 방식으로 설명해 보며 학생이 정한 HL·SL 범위에 맞춥니다.",
+    "src": [
+     {
+      "url": "https://publications.seoul.dulwich.org/read?id=ib-diploma-programme-2026-28-260226-web-euhg1r",
+      "label": "덜위치 서울 공식 · IB Diploma Programme 2026–28 p.8 Subjects on Offer (선택 원칙)",
+      "checked": "2026-12-29",
+      "quote": "Students must select three Higher Level (HL) and three Standard Level (SL) subjects and must choose one from each group."
+     },
+     {
+      "url": "https://publications.seoul.dulwich.org/read?id=ib-diploma-programme-2026-28-260226-web-euhg1r",
+      "label": "덜위치 서울 공식 · IB Diploma Programme 2026–28 p.8 (Group 1 영어)",
+      "checked": "2026-12-29",
+      "quote": "English Language A: Language and Literature (HL/SL) • School-Supported Self-Taught (SSST) Language A: Literature (SL)"
+     },
+     {
+      "url": "https://publications.seoul.dulwich.org/read?id=ib-diploma-programme-2026-28-260226-web-euhg1r",
+      "label": "덜위치 서울 공식 · IB Diploma Programme 2026–28 p.8 (Group 5 수학)",
+      "checked": "2026-12-29",
+      "quote": "Mathematics: Analysis and Approaches (HL/SL) • Mathematics: Applications and Interpretation (HL/SL)"
+     },
+     {
+      "url": "https://publications.seoul.dulwich.org/read?id=ib-diploma-programme-2026-28-260226-web-euhg1r",
+      "label": "덜위치 서울 공식 · IB Diploma Programme 2026–28 p.8 (Group 6 대체 과목)",
+      "checked": "2026-12-29",
+      "quote": "Students may also choose: - Another Experimental Sciences or - Another Individuals and Societies subject in this block"
+     },
+     {
+      "url": "https://publications.seoul.dulwich.org/read?id=ib-diploma-programme-2026-28-260226-web-euhg1r",
+      "label": "덜위치 서울 공식 · IB Diploma Programme 2026–28 p.6 Entry Requirements (처음 배우는 과목)",
+      "checked": "2026-12-29",
+      "quote": "Students are advised to consult the appropriate Head of Department or the IB Diploma Coordinator if they are considering a subject they have not studied previously."
+     },
+     {
+      "url": "https://www.ibo.org/programmes/diploma-programme/curriculum/",
+      "label": "IB 공식 · DP curriculum (HL·SL 수업 시간)",
+      "checked": "2026-12-29",
+      "quote": "Standard level subjects take up 150 teaching hours. Higher level comprises 240 teaching hours."
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "international-school-grade-placement-age-chart-2027-28",
+   "korea-ib-schools-list-international-school-curriculum-2026-27",
+   "foreign-international-school-admission-eligibility-korea-2026-27"
+  ],
+  "scope": "2026-12-29에 덜위치 서울의 2026–27 Admissions Guide와 2026–28 IGCSE·IB DP 안내서, IB 공식 교육과정 페이지를 대조했으며, ‘일반 설명’으로 표시한 문장은 표 읽는 법과 인터튜터 수업에 관한 안내입니다."
+ },
+ "school/international-christian-school-uijeongbu.html": {
+  "qa": [
+   {
+    "q": "ICSU는 지금 신규 입학 원서를 받나요?",
+    "a": "아니요, 2026-12-29 확인 기준 ICSU 공식 지원 페이지는 운영 조정으로 이번 학년도와 다음 학년도 입학을 중단해 현재 신규 원서를 받지 않는다고 안내합니다. 공지 원문은 “Please note that admissions for the current and upcoming school years have been suspended due to operational adjustments. As a result, we are not accepting new student applications at this time.”이고, 학교 사무실 문의처는 admissions@icsu.kr입니다. 2026–27 High School Profile의 2024–2027 AP 목록에는 AP Calculus AB·AP Statistics와 AP English Language & Composition·AP English Literature & Composition이 실려 있습니다. 일반 설명: 인터튜터는 ICSU 재학생이 현재 이수하는 과목을 기준으로 상담하며, ICSU AP Calculus AB 과외와 ICSU AP Statistics 과외는 위 ‘의정부 국제크리스쳔학교 (ICSU) AP 수학 과외’ 안내를 참고해 아래 무료 상담 신청에 시간표의 과목명을 남겨 주세요.",
+    "src": [
+     {
+      "url": "https://icsu.kr/apply",
+      "label": "ICSU 공식 · Apply (Admissions Update)",
+      "checked": "2026-12-29",
+      "quote": "Please note that admissions for the current and upcoming school years have been suspended due to operational adjustments. As a result, we are not accepting new student applications at this time."
+     },
+     {
+      "url": "https://icsu.kr/apply",
+      "label": "ICSU 공식 · Apply (General Inquiries)",
+      "checked": "2026-12-29",
+      "quote": "While admissions are currently suspended, if you have a general question for our school office, please contact admissions@icsu.kr (or 031-855-1277)"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1keO8wytMHHNzzRSaujhZjGY955aXa7Zv/view",
+      "label": "ICSU 공식 · 2026–27 High School Profile p.2 (AP COURSES 2024–2027)",
+      "checked": "2026-12-29",
+      "quote": "AP Calculus AB AP Chemistry AP Computer Science Principles AP English Language & Composition AP English Literature & Composition AP Macroeconomics AP Microeconomics AP Statistics AP World History"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "daa-dubai-ap-statistics-vs-calculus",
+   "concordia-shanghai-ap-english-essay"
+  ],
+  "scope": "ICSU 공식 지원 페이지의 입학 중단 공지와 2026–27 High School Profile p.2의 AP 목록을 2026-12-29에 확인했으며, 마지막 문장은 인터튜터 재학생 수업과 상담 안내에 관한 일반 설명입니다."
  }
 }
