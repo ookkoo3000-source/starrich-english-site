@@ -552,6 +552,8 @@ HOME_CHANNEL_JS = """(function(){var w=window;if(w.ChannelIO){return;}var ch=fun
 ChannelIO('boot', { "pluginKey": "%s", "hideChannelButtonOnBoot": true });
 document.querySelectorAll('.ch-open').forEach(function(b){ b.addEventListener('click', function(){ ChannelIO('showMessenger'); }); });""" % CHANNEL_KEY
 
+FINDER_IDX = ""   # main()에서 search-index.json 내용 해시로 채움
+
 
 def home_footer(countries):
     region_links = "".join(f'<a href="region/{cs}.html">{c} 국제학교 과외</a>' for c, cs in countries[:12])
@@ -568,6 +570,7 @@ def home_footer(countries):
 {HOME_CHANNEL_JS}
 </script>
 <script src="js/home.js" defer></script>
+<script src="js/finder.js?v=20261229&i={FINDER_IDX}" defer></script>
 <script src="js/vr.js" defer></script>
 </body></html>"""
 
@@ -685,6 +688,21 @@ def build_subject_hubs(schools, countries):
             body = page_updated(path, body)
         write(path, body)
 
+
+def build_search_index(schools, countries, by_country, city_pages):
+    """홈 검색창 자동완성 목록 (2026-12-29 사용자 요청): 국가·도시·학교 이름과 주소만 담은 js/search-index.json.
+    js/finder.js 가 처음 입력할 때 한 번 불러옵니다. 반환값(내용 해시)은 홈의 finder.js 주소에 붙여 캐시를 갱신합니다."""
+    import hashlib
+    items = []
+    for c, cs in countries:
+        items.append({"t": "c", "n": c, "u": f"region/{cs}.html", "k": len(by_country[c])})
+    for (c, city), (slug, n) in city_pages.items():
+        items.append({"t": "t", "n": city, "p": c, "u": f"city/{slug}.html", "k": n})
+    for s in schools:
+        items.append({"t": "s", "n": s["name"] + closed_mark(s), "e": s["name_en"], "p": f'{s["city"]} · {s["country"]}', "u": f'school/{s["slug"]}.html'})
+    txt = _json.dumps({"items": items}, ensure_ascii=False, separators=(",", ":"))
+    write("js/search-index.json", txt + "\n")
+    return hashlib.md5(txt.encode("utf-8")).hexdigest()[:8]
 
 def build_schools_index(schools, countries, by_country):
     rel = ""
@@ -2379,6 +2397,8 @@ def main():
     for d in ("school", "region", "city", "column"):
         for f in glob.glob(os.path.join(ROOT, d, "*.html")):
             os.remove(f)
+    global FINDER_IDX
+    FINDER_IDX = build_search_index(schools, countries, by_country, city_pages)   # 홈 검색 자동완성 (2026-12-29)
     build_index(schools, countries, by_country, posts)
     build_schools_index(schools, countries, by_country)
     build_regions(schools, countries, by_country, city_pages)
