@@ -2508,7 +2508,18 @@
   "file": "img/schools/british-school-manila.jpg"
  },
  "reedley-international-school": null,
- "southville-international-school-and-colleges": null,
+ "southville-international-school-and-colleges": {
+  "title": "File:9893Las Piñas City Landmarks Roads 11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:9893Las_Pi%C3%B1as_City_Landmarks_Roads_11.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Judgefloro",
+  "credit": "Own work",
+  "file": "img/schools/southville-international-school-and-colleges.jpg",
+  "modified": true,
+  "alt": "보라색 바탕에 흰 글씨로 학교 이름(SOUTHVILLE INTERNATIONAL SCHOOL AND COLLEGES)이 적힌 사우스빌 국제학교(SISC) 담장 위 간판과 그 뒤 나무",
+  "caption": "라스피냐스 BF 인터내셔널 빌리지의 사우스빌 국제학교(SISC) 담장 간판(2018년 9월 촬영, 현재 모습과 다를 수 있음, 간판 아래 현수막 부분을 잘라내고 웹용으로 크기 줄임)."
+ },
  "faith-academy": null,
  "the-beacon-school": {
   "score": 6,
