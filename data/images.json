@@ -2386,7 +2386,18 @@
  "saigon-south-international-school": null,
  "british-international-school-ho-chi-minh-city": null,
  "australian-international-school-saigon": null,
- "renaissance-international-school-saigon": null,
+ "renaissance-international-school-saigon": {
+  "title": "File:Renaissance School View - Jan 2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Renaissance_School_View_-_Jan_2020.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Huongnnq",
+  "credit": "Own work",
+  "file": "img/schools/renaissance-international-school-saigon.jpg",
+  "modified": false,
+  "alt": "둥근 금속 지붕을 얹은 흰색·노란색 교사 건물로 둘러싸인 인조잔디 운동장에서 노란 체육복 학생들이 공을 차는 르네상스 국제학교 사이공 교정",
+  "caption": "르네상스 국제학교 사이공 교정의 인조잔디 운동장과 교사 건물(촬영 정보 2019년 9월, 파일명 2020년 1월, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "european-international-school-ho-chi-minh-city": {
   "score": 9,
   "title": "File:EUROPEAN International School Front Entrance.jpg",
