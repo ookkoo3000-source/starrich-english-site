@@ -900,7 +900,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/1MeRuxLeVQwTn8w82ojhNcvPeedblkWDk/view", "label": "BHA Grade 10 Course Selection Guide 2027–2028 (과학 선택 조건·DP 연계·HL 기준, pp.4·7·13~14, 학교 과목 선택 안내 사이트 연결)", "checked": "2026-12-09"},
             {"url": "https://sites.google.com/branksome.asia/bha-academic-pathways-evening/grade-10-20272028", "label": "BHA Grade 10 Course Selection Forms & Subject Guides 2027–2028 (설명회·선택서 마감)", "checked": "2026-12-09"},
             {"url": "https://www.branksome.asia/academics/university-counseling", "label": "BHA 공식 University Counseling 안내 (Grade 10 과목 상담)", "checked": "2026-12-09"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -1179,7 +1179,7 @@ PAGES += [
         "sources": [
             {"url": "https://www.concordiahanoi.org/learn/high-school", "label": "콘코디아 하노이 공식 고등부 과목표 (STEM·AP 수학 과목과 선수 조건, 학년도 미표기)", "checked": "2026-12-10"},
             {"url": "https://resources.finalsite.net/images/v1794796871/concordiahanoiorg/tylm0esyhdf3fdwe8ccx/2026-2027ConcordiaInternationalSchoolHanoiHSProfile.pdf", "label": "콘코디아 하노이 공식 2026–27 High School Profile pp.1~2 (교육과정·AP 과목·졸업 요건·AP 수강 상한)", "checked": "2026-12-10"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- 세인트 폴 아메리칸 스쿨 하노이 AP 수학 (하노이, 미국식·AP)
     {
@@ -1313,7 +1313,7 @@ PAGES += [
         "form_example": "Grade 10 Algebra II 수강 중, Grade 11 AP Calculus AB 또는 AP Statistics 희망",
         "sources": [
             {"url": "https://drive.google.com/file/d/19QcKUX8iuF_qqp8cqgnHoH6t78ZfrF4Y/view?usp=sharing", "label": "KIS Jeju 공식 2026–27 High School Course Guide pp. 4–6, 8, 19–20 (교육과정·AP 신청·수학 과목 및 선수 조건)", "checked": "2026-12-10"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SJA 제주 영어 (제주, 미국식 AP)
     {
@@ -1593,7 +1593,7 @@ PAGES += [
             {"url": "https://www.isbusan.org/_files/ugd/49dc78_b82dafc748194bac984e920bac2319e4.pdf", "label": "ISB 공식 2026–27 Parent Handbook pp.40–43, 55–57 (인쇄 쪽수: MYP·DP 학년, 수학 화면 시험, 이수·진입 기준)", "checked": "2026-12-10"},
             {"url": "https://www.isbusan.org/_files/ugd/add61f_c5c03a282103484992b20819dbb1d638.pdf", "label": "ISB 공식 2025–26 High School Profile PDF p.1 (MYP·DP·ISB 수학 개설표)", "checked": "2026-12-10"},
             {"url": "https://www.isbusan.org/frequently-asked-questions", "label": "ISB 공식 Frequently Asked Questions 문항 6 (학년별 준비 계산기, 학년도 미표기)", "checked": "2026-12-10"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -2281,7 +2281,7 @@ PAGES += [
             {"url": "https://sites.google.com/hisvietnam.com/his-ibdp/course-information/group-5-mathematics", "label": "HIS 공식 IBDP 교육과정 사이트 Group 5 (Mathematics) (학년도 표기 없음)", "checked": "2026-12-11"},
             {"url": "https://sites.google.com/hisvietnam.com/his-ibdp/home", "label": "HIS 공식 IBDP 교육과정 사이트 홈 게재 IB Diploma Class of 2028 Course Selection Form (2026–28 DP 입학생용)", "checked": "2026-12-11"},
             {"url": "https://www.hisvietnam.com/academics/middle-years-programme-myp", "label": "HIS 공식 Middle Years Programme (MYP) 안내 페이지 (학년도 표기 없음)", "checked": "2026-12-11"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -2410,7 +2410,7 @@ PAGES += [
             {"url": "https://docs.google.com/document/d/1zw8Ds4Agp6JZ4iIJboQCcD43E1IrIsEPa_5fU_LRRJM/edit?usp=sharing", "label": "BFS 공식 Course Descriptions 2026–2027 (Middle School and High School, 2026-04-10 업데이트, 학교 Secondary 페이지 링크 Google 문서: Graduation Requirements·Grading System·AP Program·High School Recommended Course of Study·Math 섹션, 쪽수 표기 없음)", "checked": "2026-12-11"},
             {"url": "https://busanforeignschool.org/mshs/", "label": "BFS 공식 Secondary(중·고등부) 안내 페이지 (대학 준비 과정·26학점·AP Classes Offered 2026–2027)", "checked": "2026-12-11"},
             {"url": "https://busanforeignschool.org/welcome-from-the-principals", "label": "BFS 공식 교장 인사말 페이지 (중학교 수학 수준별 수업, 학년도 표기 없음)", "checked": "2026-12-11"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- APIS Seoul AP math (US, 2026-27 Academic Profile)
     {
@@ -2473,7 +2473,7 @@ PAGES += [
             {"url": "https://www.apis.org/academics_middle_school.php", "label": "APIS 공식 Middle School 안내 페이지 (수학) (학년도 표기 없음)", "checked": "2026-12-11"},
             {"url": "https://www.apis.org/resource/2026_2027/Application_Checklist_2026-2027.pdf", "label": "APIS 공식 2026–27 Application Checklist p. 1 (표준화 시험 결과·인터뷰·필기시험)", "checked": "2026-12-11"},
             {"url": "https://www.apis.org/resource/2025_2026/2025_10/2025_2026_ACADEMIC_PROFILE_Website.pdf", "label": "APIS 공식 2025–26 Academic Profile p. 3 (2025–26 개설 과목·AP 정책 비교)", "checked": "2026-12-11"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- KKFS Seoul AP math (US, CCSS)
     {
@@ -3618,7 +3618,7 @@ PAGES += [
             {"url": "https://koreaforeign.org/assessments", "label": "KFS 공식 Assessments 페이지 (MAP·IGCSE/A Level 외부 시험, 학년도 표기 없음)", "checked": "2026-12-12"},
             {"url": "https://koreaforeign.org/university-guidelines", "label": "KFS 공식 University Guidelines 페이지 (AS·A Level 시험 시기·성적표 발송, 학년도 표기 없음)", "checked": "2026-12-12"},
             {"url": "https://koreaforeign.org/s/KFS-2026-2027-Calendar-1.pdf", "label": "KFS 공식 2026–27 Academic Calendar p. 1 (학기 일정)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ICSU AP math
     {
@@ -5602,7 +5602,7 @@ PAGES += [
             {"url": "https://www.education.gouv.fr/le-diplome-national-du-brevet-10613", "label": "프랑스 교육부 Brevet(DNB) 안내 (일반 설명 참고)", "checked": "2026-12-13"},
             {"url": "https://www.education.gouv.fr/examens-2026-une-ambition-renouvelee-pour-la-reussite-des-eleves-504806", "label": "프랑스 교육부 '2026 시험' 안내 (Brevet 수학 2부 구성, 일반 설명 참고)", "checked": "2026-12-13"},
             {"url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf", "label": "éduscol Terminale Mathématiques expertes 교육과정(2019, 프로그램 구성 부분) (일반 설명 참고)", "checked": "2026-12-13"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ACA math
     {
@@ -8735,7 +8735,7 @@ PAGES += [
             {"url": "https://isi.go.kr/cmm/schInfo/fileDown.do?sfsno=22652&fileSeq=1", "label": "한국한성화교소학교 학교교육과정 편성·운영 및 평가, 2026년 정보공시 첨부 PDF (1쪽: 학습영역 표)", "checked": "2026-12-15"},
             {"url": "https://isi.go.kr/cmm/schInfo/fileDown.do?sfsno=23035&fileSeq=1", "label": "韓國漢城華僑小學 第115學年度(2026–27) 上學期 行事曆, 2026.08.21 교무처 작성, 2026년 정보공시 첨부 PDF (1쪽)", "checked": "2026-12-15"},
             {"url": "https://hanxiao.or.kr/kr/information/admission.php", "label": "한국한성화교소학교 공식 입학요강 (입학 절차·제출 서류 · 학년도 표기 없음)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -9811,7 +9811,7 @@ PAGES += [
             {"url": "https://www.schoolinfo.go.kr/ei/ss/Pneiss_b01_s0.do?SHL_IDF_CD=4acd4242-34e9-4982-a4f3-08954525aa7b", "label": "학교알리미 공시 '교과별(학년별) 교수ㆍ학습 및 평가계획에 관한 사항'(2026년 9월 3차 공시) 첨부 '2026학년도 서울국제고 2학기 영어과 교수학습 및 평가 운영 계획' PDF (1~6쪽: 공통영어2, 14·19쪽: 세계 문제 연구와 영어 발표, 29·32쪽: 심화영어독해Ⅰ, 37·41쪽: AP 영문학과 작문)", "checked": "2026-12-16"},
             {"url": "https://www.schoolinfo.go.kr/index.jsp?GS_CD=S010005494", "label": "학교알리미 서울국제고등학교 기본정보 (설립구분·학교특성, 날짜 표기 없음)", "checked": "2026-12-16"},
             {"url": "https://www.goe.go.kr/resource/old/BBSMSTR_000000030136/BBS_202403140548103310.pdf", "label": "경기도교육청 2022 개정 교육과정 총론 해설(고등학교) PDF (학점 배당 기준, 일반 설명 참고용)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Saint Maur ib-math
     {
@@ -11404,7 +11404,7 @@ PAGES += [
             {"url": "https://ncic.re.kr/bbs/download.do?articleIdx=1857&fileName=1766379053163_6il1.pdf", "label": "NCIC '2022 개정 교육과정에 따른 고등학교 외국어·국제 계열 선택과목 성취수준 개발 연구' PDF (문서 표기 55~56쪽: 외국어 계열(영어) 선택과목, 일반 설명 참고용)", "checked": "2026-12-17"},
             {"url": "https://ncic.re.kr/inv/org/download.do?orgType=ogi4&seq=10004085&year=2024", "label": "NCIC 2022 개정 영어과 교육과정(교육부 고시 제2022-33호 별책 14) PDF (선택과목 구성·이해/표현 영역, 일반 설명 참고용)", "checked": "2026-12-17"},
             {"url": "https://ncic.re.kr/inv/org/download.do?orgType=ogi4&seq=10003796&year=2022", "label": "NCIC 2022 개정 초·중등학교 교육과정 총론 PDF (고교 학점 기준, 일반 설명 참고용)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- 인천국제고 english
     {
@@ -11473,7 +11473,7 @@ PAGES += [
             {"url": "https://www.schoolinfo.go.kr/ei/ss/Pneiss_b01_s0.do?SHL_IDF_CD=32cd58d2-833d-427e-a7ce-b218f01f1e1c", "label": "학교알리미 인천국제고등학교 기본정보 (설립구분·학교특성·설립일자)", "checked": "2026-12-17"},
             {"url": "https://www.hscredit.kr/curriculum/intro", "label": "고교학점제 공식 홈페이지 '2022 개정 교육과정 안내' (졸업 학점·1학점 수업량·과목 이수 기준, 일반 설명 참고용)", "checked": "2026-12-17"},
             {"url": "https://www.moe.go.kr/boardCnts/fileDown.do?fileSeq=2dbbf015b9023fe68d6dcd7afc152317&m&s=moe", "label": "교육부 '2022 개정 교육과정 총론 주요사항 신·구 대비표' PDF (2021-11, 4쪽: 특수목적고 전문교과Ⅰ의 보통교과 재구조화, 일반 설명 참고용)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ICS HK ap-math
     {
@@ -12960,7 +12960,7 @@ PAGES += [
             {"url": "https://www.schoolinfo.go.kr/ei/ss/Pneiss_b01_s0.do?SHL_IDF_CD=5469995a-3ae3-4c27-a7fc-1306015480c2", "label": "학교알리미 청심국제고등학교 '교과별(학년별) 교수ㆍ학습 및 평가계획에 관한 사항'(2026년 9월 3차 공시) 첨부 '2026학년도 2학기 교수학습 및 평가 운영 계획(청심국제고)_최종본.hwp' (목차 기준 78쪽~: 공통영어2, 393쪽~: English Writing and Presentation, 532쪽~: Critical Reading and Writing, 725쪽~: 심화 영어 독해와 작문, 933쪽~: AP영어학 I)", "checked": "2026-12-18"},
             {"url": "http://eng.csia.hs.kr/hosts/eng.csia.hs.kr/resources_eng/School_Profile.pdf", "label": "CSIA 공식 영문 사이트 2024–2025 Profile for College Admission Offices PDF (1쪽: 수업 언어·영어 수업 방식·영어 3년 필수)", "checked": "2026-12-18"},
             {"url": "https://csia.hs.kr/?act=board.read&code=131728&num=5&id=7", "label": "청심국제중고 공식 홈페이지 커리큘럼(중) '2026학년도 중학교 입학생 교육과정 편성표'(2026-06-18 게시, 이미지 1쪽)", "checked": "2026-12-18"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Brighton College Dubai a-level-math
     {
@@ -21376,7 +21376,7 @@ PAGES += [
             {"url": "https://kis-ac.libguides.com/c.php?g=867715&p=7039764#s-lib-ctab-22695968-0", "label": "KIS Jeju 고등부 도서관 High School Academic Integrity, Definitions (학년도 미표기)", "checked": "2026-12-27"},
             {"url": "https://apcentral.collegeboard.org/courses/ap-english-language-and-composition", "label": "보충: College Board AP English Language and Composition Course Overview", "checked": "2026-12-27"},
             {"url": "https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition", "label": "보충: College Board AP English Literature and Composition Course Overview", "checked": "2026-12-27"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BHA ib-math
     {
@@ -21441,7 +21441,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1675055806/branksome/dpym5ipd7rdfpy6ffz17/DPCURRICULUMGUIDE2023_24.pdf", "label": "BHA 공식 DP Curriculum Guide 2023/24 pp.4, 30~32, 37, 39 (최신 공개판, DP 수학 배정·HL 유지·내부 평가·학업 윤리)", "checked": "2026-12-27"},
             {"url": "https://www.ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "보조 자료: IB Academic integrity policy (2026년 5월 갱신판, 사설 튜터의 허용되지 않은 도움 금지)", "checked": "2026-12-27"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics/", "label": "보조 자료: IB Maths in the DP (일반 설명, 교육과정 개편 일정)", "checked": "2026-12-27"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BHA ib-english
     {
@@ -21505,7 +21505,7 @@ PAGES += [
             {"url": "https://www.branksome.asia/academics/wellness", "label": "BHA 공식 Student Support 페이지 (Multilingual Learning, 학년도 미표기)", "checked": "2026-12-27"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/", "label": "보조 자료: IB Language A: language and literature 과목 안내 (2026-02-19 갱신, 일반 설명)", "checked": "2026-12-27"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b/", "label": "보조 자료: IB Language B 과목 안내 (2026-10-20 갱신, 일반 설명)", "checked": "2026-12-27"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Dulwich Seoul math
     {
@@ -23542,7 +23542,7 @@ PAGES += [
                 '2026–27 핸드북의 반납 교재 목록에는 Sadlier Math(Grade 3~6)가 있고, 중학교 교직원 명단에는 Grade 6 HR / Math 담당이 나옵니다. 교재와 담당 교사 표기는 정식 수학 과목명이 아닙니다.',
                 2),
                ('AI 사용과 온라인 평가', '핸드북의 AI 규정은 과제를 AI로 전부 또는 일부 만들어 내는 것과 온라인 평가에서 부당한 이득을 얻는 것을 금지하고, ChatGPT 등 AI 앱을 학교 과제 작성 금지 도구로 적고 있습니다.', 1),
-               ('입학 평가의 수학', '2026–2027 입학 모집 요강의 입학 평가는 학년에 맞는 NWEA MAP Screening Test로 영어 독해·어법과 수학을 보고, 영어 작문과 면접을 함께 진행합니다.', 6)],
+               ('입학 평가의 수학', '2026–2027 입학 모집 요강의 입학 평가는 학년에 맞는 NWEA MAP Screening Test로 영어 독해·어법과 수학을 보고, 영어 작문과 면접을 함께 진행합니다.', 6), ("광주외국인학교에서 교명 변경", "학교의 2026년 1월 공식 안내문에 따르면 광주외국인학교(Kwangju Foreign School)는 2026년 1월 22일자로 광주국제외국인학교(Gwangju International School)로 교명을 변경했습니다.", 9)],
      'courses': [('Grade 3~6', 'Sadlier Math (교재)', '핸드북 반납 교재 목록의 표기이며 중학교 학년별 과목표는 아님'),
                  ('고등부 핵심', 'Geometry · Algebra II', '각 1.00학점 · 이 표로는 학생별 수강 시기나 진입 조건을 알 수 없음'),
                  ('고등부 핵심', 'Precalculus Honors (프리칼큘러스 아너스)', '1.00학점 · 졸업표의 필수 항목은 Precalculus · 승인 Honors 이수 시 GPA +0.50'),
@@ -23577,7 +23577,7 @@ PAGES += [
               '붙지 않습니다. 2026–27 핸드북은 승인된 AP 과목을 GIS에서 또는 인가된 온라인 제공사를 통해 끝까지 이수했을 때 GPA에 1.00을 더한다고 정합니다. AP 시험만 치면 이 가산이 없습니다.'),
              ('GIS 수학 숙제를 시작하지 못했을 때 1:1 수업에서는 어떻게 하나요?',
               '제출할 답이나 풀이를 만들어 주지 않습니다. 학생이 Algebra II 숙제에서 식을 세우는 단계가 막혔다고 하면, 별도로 고른 이차함수의 교점을 먼저 읽고 그 교점이 식에서 무엇을 뜻하는지 말해 보게 합니다. GIS 핸드북은 다른 사람의 작업을 '
-              '자기 것으로 내거나 온라인 평가에서 AI나 온라인 자료로 부당한 이득을 얻는 것을 금지합니다.')],
+              '자기 것으로 내거나 온라인 평가에서 AI나 온라인 자료로 부당한 이득을 얻는 것을 금지합니다.'), ("광주외국인학교(Kwangju Foreign School) AP Calculus 과외도 같은 학교 이야기인가요?", "네, 광주외국인학교(Kwangju Foreign School)는 학교 공식 안내문 기준 2026년 1월 22일자로 광주국제외국인학교(Gwangju International School)로 교명을 바꾼 같은 학교입니다. 2026–27 학교 핸드북의 고등부 핵심 수학 과목표에는 Geometry, Algebra II, Precalculus Honors, AP Calculus AB가 나옵니다.")],
      'teachers': ['T015', 'T153', 'T164'],
      'columns': [],
      'teacher_note': '',
@@ -23611,7 +23611,7 @@ PAGES += [
                   'checked': '2026-12-29'},
                  {'url': 'https://apstudents.collegeboard.org/courses/ap-calculus-ab',
                   'label': '보충 · College Board AP Calculus AB (About the Course·Course Content)',
-                  'checked': '2026-12-29'}]},
+                  'checked': '2026-12-29'}, {"url": "https://drive.google.com/file/d/1DXpsfVv2tSLNypupwgSdvc6W5-Uux2Bi/view?usp=sharing", "label": "광주국제외국인학교 공식 · Parent Information Letter nr. 23(2026년 1월 14일), PDF 1·5쪽(교명 변경)", "checked": "2026-12-30"}]},
     # ---------------------------------------------------------------- gwangju-international-school english (국내, 2026-12-29 확장 루틴 08:30)
     {'school': 'gwangju-international-school',
      'key': 'english',
@@ -26567,4 +26567,829 @@ PAGES += [
                   'label': 'IB 공식 DP Language A: literature (개인 구술에서 공부한 작품 두 편 분석)',
                   'checked': '2026-12-29'}],
      'photo': True},
+    # ---------------------------------------------------------------- australian-international-school-saigon igcse-english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'australian-international-school-saigon',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(IGCSE English First Language·English Second Language·World Literature·IB English A: Language & Literature·English B)',
+     'title': '호주국제학교 사이공(AIS) 영어 과외 · IGCSE English First Language·English Second Language·IB English A: Language & Literature·English B',
+     'head_title': '호주국제학교 사이공(AIS) 영어 과외 · IGCSE English·IB English A/B',
+     'desc': '호주국제학교 사이공(AIS) 영어 과외. IGCSE English First Language·English Second Language·World Literature에서 IB English A·English B까지, 과목별 읽기·작문·구술 맞춤 '
+             '1:1 화상수업과 20분 무료 테스트.',
+     'chips': ['IGCSE 영어 0500·0511', 'World Literature 0408(2024–25)', 'IB English A: Language & Literature·English B'],
+     'answer': 'AIS English First Language 과외를 찾고 있는데, Year 11 아이가 지문 요약은 해도 Directed Writing(조건에 맞춰 쓰는 작문)의 첫 문장에서 멈춘다면 어디서부터 풀어야 할까요? AIS 2024–25 과목 '
+               '안내서는 English First Language(0500)의 읽기 시험과 Directed Writing and Composition 시험을 각각 50%로 적고, 글을 쓸 때 문체와 독자를 중요하게 봅니다. 인터튜터 1:1 화상수업에서는 같은 '
+               '사실이라도 교지 독자에게 알릴 때와 교장에게 건의할 때 무엇을 앞세울지 한국어로 비교한 뒤, 학생이 두 상황에 맞는 첫 문장을 영어로 각각 써 봅니다.',
+     'curr_line': 'Thu Thiem Year 9 영어 Checkpoint → Year 10~11 Cambridge IGCSE → Year 12~13 IB DP (세부 과목·선수 기준은 AIS 2024–25 안내서)',
+     'facts': [('Year 9 영어 Checkpoint',
+                'Thu Thiem 중등부의 Cambridge Lower Secondary에서 English는 핵심 과목이며, 학교는 Year 9 영어 Checkpoint를 두 시험지로 안내합니다. IGCSE는 Year 10~11, IB DP는 Year '
+                '12~13입니다.',
+                0),
+               ('English First Language 0500',
+                'AIS 2024–25 안내서의 English First Language - Extended는 읽기(Reading Passages) 50%, 지시형 작문·자유 작문(Directed Writing and Composition) 50%로 '
+                '안내됩니다. 학교는 이 과목이 문학 과목이 아니라 글의 내용과 표현 방식을 함께 분석하는 과정이라고 설명합니다.',
+                1),
+               ('English Second Language 0511',
+                '2024–25 안내서는 읽기·쓰기 50%, 듣기 25%, 구술 25%로 안내합니다. 0511의 Oral Count-in은 말하기가 별도 등급 표시에 그치지 않고 총점에 들어간다는 뜻입니다.',
+                1),
+               ('World Literature 0408',
+                '2024–25 과목표는 IGCSE World Literature에 영어 원작과 번역 작품을 모두 넣고, 수강은 English Coordinator의 추천을 받도록 안내합니다. 학교 웹페이지는 문학 선택지를 English Literature라고 '
+                '적어, 응시 연도의 과목명과 코드는 학교에 확인하는 편이 정확합니다.',
+                1),
+               ('IB English A와 English B 진입',
+                '2024–25 Senior 안내서는 모어가 영어이거나 IGCSE First Language English 또는 문학을 이수한 학생에게 English A: Language & Literature 경로를, IGCSE English as a '
+                'Second Language를 이수한 학생에게 English B 경로를 안내합니다. 두 경로의 HL을 희망하는 학생에게는 해당 IGCSE 과목에서 B 이상을 권고합니다.',
+                2),
+               ('IB 영어 구술의 차이',
+                '같은 Senior 안내서에서 English A: Language & Literature의 Individual Oral(개별 구술)은 공통의 글로벌 이슈를 문학과 비문학에서 분석하는 평가입니다. English B의 Individual Oral은 '
+                'SL·HL 모두 25%이며, Paper 2는 듣기·읽기 이해를 평가합니다.',
+                2),
+               ('입학 영어 평가와 EAL',
+                'AIS 입학 안내는 지원 과정에 영어 능력 평가가 있고, 입학 허가를 받은 학생이 언어 지원을 필요로 하면 EAL(English as an Additional Language)에 반드시 참여한다고 설명합니다.',
+                4),
+               ('EAL과 집중 영어 IELP',
+                '학교는 EAL을 Year 2~11에 제공하며 영어 네 기능과 과학·인문 교과 어휘도 다룬다고 안내합니다. 별도 집중 과정인 IELP(Intensive English Language Programme)는 EAL 전문 교사와 주당 15교시 이상 '
+                '영어를 공부합니다.',
+                5),
+               ('신입생 DP 진입 영어 지침',
+                'AIS에 새로 오는 학생에 대해 2024–25 Senior 안내서는 입학 과정의 Oxford Online Placement Test 61%를 Full Diploma, 40% 초과를 IB Courses(certificate) 진입 지침으로 '
+                '적고, 그보다 낮으면 면접으로 결정한다고 안내합니다. 모든 DP 학생은 영어를 Language A나 Language B 중 하나로 공부합니다.',
+                2)],
+     'courses': [('Year 7~9', 'English (Cambridge Lower Secondary)', '핵심 과목 · Year 9 Checkpoint'),
+                 ('Year 10~11', 'IGCSE English First Language (0500)', '2024–25 안내서 표기 Extended · 독해와 작문 시험'),
+                 ('Year 10~11', 'IGCSE English Second Language (0511)', '2024–25 안내서 기준 · 말하기 성적을 총점에 포함'),
+                 ('Year 10~11', 'IGCSE World Literature (0408)', '2024–25 안내서 표기 · English Coordinator 추천 · 학생 응시 코드 확인'),
+                 ('Year 12~13', 'IB English A: Language & Literature (SL/HL)', '2024–25 안내서 기준 · 영어 모어 또는 IGCSE First Language English나 문학 이수 경로'),
+                 ('Year 12~13', 'IB English B (SL/HL)', '2024–25 안내서 기준 · IGCSE 영어 제2언어 이수 경로 · HL은 해당 과목 B 이상 권고')],
+     'general': [('Cambridge IGCSE ESL 0511과 0510',
+                  'Cambridge는 0511을 영어를 어느 정도 쓸 줄 아는(working knowledge) 학습자를 위한 과정으로 소개하고, 일상의 실용적 의사소통과 이후 더 깊은 언어 학습의 기초를 함께 목표로 둡니다. 같은 ESL 시험이라도 '
+                  '0511은 말하기 점수를 최종 등급에 반영하고, 0510은 말하기를 별도 인증(speaking endorsement)으로 표시하는 코드입니다.'),
+                 ('Cambridge IGCSE World Literature 0408',
+                  'Cambridge의 0408은 시·산문·희곡 세 형식을 모두 공부하는 문학 과정입니다. 2025~2027년 시험 요강에서 학생은 산문 한 편과 희곡 한 편으로 과제 두 편(Coursework 38.5%)을 내고, 처음 보는 시 한 편에 두 '
+                  '문항을 답하는 Unseen Poetry(23%)와 정해진 작품을 다루는 Set Texts(38.5%) 시험을 봅니다.')],
+     'lesson': ['AIS English Second Language 과외에서 0511을 준비할 때는 학교 안내서가 예로 든 소셜미디어를 골라 짧은 영어 음성을 듣습니다. 숫자와 화자의 판단을 따로 메모한 다음, 답에 넣을 근거를 학생이 영어로 다시 설명합니다.',
+                'AIS 2024–25 안내서에 나온 World Literature의 Unseen Poetry(처음 보는 시 분석) 연습에서는 시를 한 번 읽고 해석을 말하게 합니다. 두 번째 읽기에서는 첫 해석을 바꾸게 한 구절에 표시하고, 답안에 그 이유를 '
+                '적습니다.',
+                'AIS English A: Language & Literature의 구술을 연습할 때는 광고와 희곡의 연습 자료를 짝지어, 둘에 공통으로 나타나는 이슈와 각 자료가 다르게 보여 주는 부분을 한국어로 구분합니다. 학생은 연습 자료에서 표현을 '
+                '하나씩 골라 그 차이를 영어로 말합니다.',
+                'AIS 2025–26 중등 핸드북은 Year 7~11 영어를 포함한 Cycle Test 일정을 학생에게 공유하고 결과를 ManageBac에서 확인할 수 있다고 안내합니다. 이번 학기 학교에서 받은 범위와 날짜를 기준으로, 시험 주에는 시간을 '
+                '재서 풀고 그다음 수업에서는 틀린 답 한 개를 근거부터 다시 설명합니다.'],
+     'faq': [('AIS Year 11에 아직 EAL 수업을 듣고 있으면 IB DP 진학 조건이 달라지나요?',
+              '자동 진입 조건이 하나 더 붙습니다. AIS 2024–25 Senior 안내서는 IGCSE 등에서 C 이상 다섯 과목을 자동 진입 기준으로 두고, Year 11 EAL 학생에게는 2학기 EAL 시험의 exit benchmark 충족을 추가로 '
+              '요구합니다. 충족하지 못하면 결과 전체를 보고 개별 판단해 조건부 DP 진입이나 IB Courses 경로를 제시합니다. benchmark 수치와 2026–27 학년도 적용 여부는 공개 자료에 없어 학교에 확인하세요.'),
+             ('AIS 과목표에 English Literature라고 뜨는데 World Literature와 같은 시험인가요?',
+              '웹페이지에는 English Literature라고만 적혀 있고, 2024–25 안내서에는 World Literature(0408)라는 과목명과 코드, English Coordinator 추천이 명시돼 있습니다. 이름만 보고 같은 시험으로 단정하지 '
+              '않고, 학교가 학생에게 안내한 응시 코드를 보고 문학 연습 범위를 정합니다.'),
+             ('AIS English B 과외를 찾고 있는데, 0511을 이수했다면 Year 12에 English B HL도 고를 수 있나요?',
+              '2024–25 Senior 안내서는 IGCSE 영어 제2언어 이수 학생의 다음 과목을 English B로 안내합니다. 같은 안내서는 HL을 희망하면 해당 IGCSE 과목에서 B 이상을, 그보다 낮으면 SL을 권고합니다. 학생이 진학할 학년도의 '
+              '선택 기준은 학교에 확인하세요.'),
+             ('AIS에서 English A: Language & Literature를 들으면 소설이나 시만 읽나요?',
+              '아닙니다. AIS의 2024–25 Senior 안내서는 연극·시·소설과 함께 신문·광고 같은 비문학도 다룬다고 적고 있습니다. Individual Oral에서는 문학과 비문학이 하나의 글로벌 이슈를 각각 어떻게 보여 주는지 설명합니다.'),
+             ('ManageBac에 올라온 AIS 영어 숙제를 과외 시간에 같이 끝내도 되나요?',
+              'AIS 2025–26 중등 핸드북은 숙제를 ManageBac으로 안내하고, 숙제는 학생이 독립적으로 해야 하며 숙제에 관한 질문은 담당 교사와 직접 이야기하라고 적고 있습니다. 같은 핸드북의 행동 관리 계획에는 부정행위와 표절이 위반 항목으로 '
+              '들어 있고, IB도 평가물에 AI 생성 내용을 넣으면 본문과 참고문헌에 출처를 밝히도록 합니다. 그래서 인터튜터 수업은 숙제나 Individual Oral·HL Essay 원고를 함께 완성하지 않고, 학생이 숙제를 마친 뒤 어려웠던 글 유형을 '
+              '학교 과제와 다른 지문으로 다시 연습합니다.')],
+     'teachers': ['T001', 'T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 11 English First Language 0500 (Directed Writing 첫 문장), Year 12 English A: Language & Literature (구술에서 문학과 비문학 연결)',
+     'sources': [{'url': 'https://www.aisvietnam.com/secondary-school-ho-chi-minh-city-thu-thiem',
+                  'label': 'AIS Secondary School: Thu Thiem 학년별 과정·Year 9 Checkpoint (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.aisvietnam.com/sites/school77/files/2024-10/4._igcse_curriculum_handbook_2024-2025.pdf',
+                  'label': 'AIS IGCSE Curriculum Handbook 2024–25 pp.4–8: 영어 과목·선수 조건·평가',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.aisvietnam.com/sites/school77/files/2024-10/5._senior_curriculum_handbook_2024-2025.pdf',
+                  'label': 'AIS Senior Curriculum Handbook 2024–25 pp.6–7, 9–11, 15: DP 진입·영어 경로·SL/HL·평가',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.aisvietnam.com/cambridge-international-ho-chi-minh-city',
+                  'label': 'AIS Cambridge IGCSE Curriculum: IGCSE Subjects (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.aisvietnam.com/admissions/admissions-process',
+                  'label': 'AIS Admissions Process: 입학 영어 평가·필요 학생 EAL (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.aisvietnam.com/education/extracurricular-activities',
+                  'label': 'AIS English as an Additional Language: EAL·IELP (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://d24d7vsshzrslo.cloudfront.net/sites/school77/files/2025-09/Secondary_Parent_Handbook_2025-2026.pdf',
+                  'label': 'AIS Secondary Parent Handbook 2025–26 pp.17, 25–26: Cycle Test·부정행위·숙제 원칙·ManageBac',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/en/school/004027', 'label': 'IB World School 004027: DP 과목 등록 현황 (학년도 미표기)', 'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-english-second-language-count-in-oral-0511/',
+                  'label': 'Cambridge IGCSE English as a Second Language 0511: 평가 개요 (2024–26·2027–29 시험 요강 링크)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/664592-2025-2027-syllabus.pdf',
+                  'label': 'Cambridge IGCSE World Literature 0408 시험 요강 2025–2027 pp.8–9: 과정·평가 개요 (교육과정 일반)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ibo.org/programmes/artificial-intelligence-ai-in-learning-teaching-and-assessment/',
+                  'label': 'IB AI in learning, teaching, and assessment: 평가물 출처 표기 (2026-02-19 갱신)',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- british-international-school-ho-chi-minh-city igcse-english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'british-international-school-ho-chi-minh-city',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(IGCSE First Language English·English as a Second Language·English Literature·IB English A/B)',
+     'title': '브리티시 국제학교 호치민(BIS HCMC) 영어 과외 · IGCSE First Language English·English Literature·IB English A/B',
+     'head_title': '브리티시 국제학교 호치민(BIS HCMC) 영어 과외 · IGCSE English·IB English A/B',
+     'desc': '브리티시 국제학교 호치민(BIS HCMC) 영어 과외. IGCSE First Language English(0500), English as a Second Language, English Literature와 IB English A/B. 1:1 '
+             '화상수업, 20분 무료 테스트.',
+     'chips': ['First Language English 0500', 'ESL 0511 말하기 25%', 'IB English A는 Language·Literature 성적 모두 확인'],
+     'answer': 'Year 9 2학기 『맥베스』 인물 분석문을 앞두고 있다면, BIS HCMC First Language English 과외에서는 IGCSE 시작 전에 뭘 연습하면 좋을까요? 학교의 Year 9 English는 2학기에 『맥베스』 인물 분석문을 '
+               '쓰고, 2027–29 IGCSE 안내서는 0500 첫해를 Reading, 둘째 해를 Directed Writing and Composition 준비에 씁니다. 인터튜터 1:1 화상수업에서는 대사의 뜻을 옮기는 것과 말투에서 인물의 의도를 '
+               '추론하는 것의 차이를 한국어로 짚고, 0500 Reading 연습 지문에서는 학생이 단서를 찾아 자기 해석을 영어 두 문장으로 설명합니다.',
+     'curr_line': 'Year 7~9 KS3 English → Year 10~11 Cambridge IGCSE 영어 → Year 12~13 IB DP 영어 (KS3·IBDP 2026–27, IGCSE 2027–29 안내서 기준)',
+     'facts': [('Year 9 English의 세 학기',
+                '2026–27 KS3 안내서는 1학기에 갈등을 다룬 시와 단편소설, 2학기에 셰익스피어의 『맥베스』, 3학기에 카네기상 후보 청소년 소설 읽기를 배치합니다. 2학기에는 인물 분석문을, 3학기에는 서평 또는 의견 글을 쓰고 후배들에게 책을 '
+                '소개합니다.',
+                0),
+               ('English Language 배정과 필수 문학',
+                '2027–29 옵션북에서 English Language와 English Literature는 필수입니다. English Language는 EAL·Academic English 책임자가 First Language와 ESL 중에서 배정하고, '
+                'ESL 학생은 영어 보충 시간을 확보하기 위해 선택과목을 4개에서 3개로 줄입니다.',
+                1),
+               ('First Language English 0500',
+                '학교 안내서에는 지필 두 편으로 평가한다고 나옵니다. 첫해에는 Paper 1 Reading(독해), 둘째 해에는 Paper 2 Directed Writing and Composition(자료 기반 글쓰기·작문)을 준비합니다.',
+                1),
+               ('English as a Second Language 0511', 'ESL 성적은 읽기·쓰기 50%, 듣기 25%, 말하기 25%로 산출합니다. 말하기는 인터뷰, 짧은 발표, 토론으로 구성되며 학교에서 채점하고 시험기관이 조정합니다.', 1),
+               ('중등 EAL 지원',
+                '학교 EAL 안내서에 따르면 영어가 모국어가 아닌 학생 대부분은 입학 과정에서 EAL 평가를 받고, 지원이 필요하다고 판단되면 입학 제안에 EAL 참여를 필수로 포함한다고 밝힙니다. Year 7~9에는 필요에 따라 집중 지원을 하거나 일부 '
+                '언어 수업 시간에 별도로 지도하며, 언어 사용이 많은 교과에서는 교실 안 지원도 합니다.',
+                2),
+               ('IB English A 두 과목의 진입 기준',
+                '2026–27 IBDP 옵션북에서 English A: Language and Literature와 English A: Literature는 각각 SL·HL로 안내합니다. 두 과목 모두 IGCSE 또는 동등 과정의 Language(First '
+                '또는 ESL)와 Literature에서 각각 SL은 B, HL은 A를 기준으로 두며, 예외는 특별한 경우에 한합니다.',
+                3),
+               ('IB English A 두 과목의 Paper 1',
+                '학교 안내서 pp.23~24에서 Paper 1은 Lang & Lit이 처음 보는 비문학 발췌, Literature가 처음 보는 문학 발췌를 분석하며 SL은 1편, HL은 2편입니다. Paper 2는 두 과목 모두 공부한 문학 텍스트 2편의 '
+                '비교 에세이입니다.',
+                3),
+               ('Language B English의 진입과 구술',
+                '같은 옵션북 p.31은 English B 진입 성적을 IGCSE ESL 또는 동등 성적 기준 SL C 이상, HL B 이상으로 정하고, IGCSE First Language English 또는 동등 과정 학생에게는 English B를 '
+                '선택지에서 제외합니다. 과정 2년차에 한 번 보는 구술(내부평가 25%)은 SL이 그림 자료, HL이 공부한 문학 텍스트 발췌에서 출발합니다.',
+                3),
+               ('제출 과제와 AI 사용', '학교 중등 학업윤리 안내는 IB 평가 제출물이 학생 본인의 작업이어야 한다고 명시합니다. 과제에서 AI 사용 범위를 별도로 안내하지 않으면 AI를 쓰지 않는 과제로 간주합니다.', 7)],
+     'courses': [('Year 7~9', 'English', 'KS3 · Year 9는 갈등 시와 단편, Macbeth, Carnegie Prize Shadowing Project 순서'),
+                 ('Year 10~11', 'IGCSE First Language English (0500)', 'English Language 배정 경로 · 첫해 Reading, 둘째 해 Directed Writing and Composition'),
+                 ('Year 10~11', 'IGCSE English as a Second Language (0511)', 'English Language 배정 경로 · 말하기 최종 성적 반영 · 추가 영어 시간으로 선택과목 3개'),
+                 ('Year 10~11', 'IGCSE English Literature', '2027–29 필수 과목 · 두 Language 경로와 병행'),
+                 ('Year 12~13', 'English A: Language and Literature HL/SL', 'IGCSE 또는 동등 과정의 Language와 Literature 모두 SL B·HL A 기준 · Paper 1 비문학'),
+                 ('Year 12~13', 'English A: Literature HL/SL', 'IGCSE 또는 동등 과정의 Language와 Literature 모두 SL B·HL A 기준 · Paper 1 문학'),
+                 ('Year 12~13', 'Language B English HL/SL', 'IGCSE ESL 또는 동등 성적으로 SL C 이상·HL B 이상 · First Language English 또는 동등 과정 학생 선택 불가'),
+                 ('Year 12~13', 'Literature & Performance SL', '2026–27 Secondary School Profile의 2026 과목표에 등재 · 다음 입학 기수 선택 가능 여부는 학교 확인 필요')],
+     'general': [('Cambridge IGCSE First Language English', 'Cambridge의 0500은 정확하게 쓰는 능력에 더해, 독자를 의식해 문체를 고르고 글에 직접 쓰이지 않은 뜻을 추론하는 능력도 기르는 과정입니다.'),
+                 ('Cambridge IGCSE English as a Second Language',
+                  '영어로 다른 교과를 배우지만 영어가 첫 언어는 아닌 학생을 위한 과정입니다. 0511에서는 읽기·쓰기와 듣기뿐 아니라 말하기 점수도 최종 등급에 합산합니다.')],
+     'lesson': ['BIS HCMC First Language English 과외에서는 학교의 0500 학년별 초점에 맞춰, Year 10 때는 연습 지문의 단서로 화자의 태도를 설명하고 Year 11 때는 두 글의 주장 중 어떤 내용을 자기 글에 가져올지 '
+                '판단한 뒤 독자에 맞게 다시 씁니다.',
+                'BIS HCMC English as a Second Language 과외에서는 0511의 짧은 발표와 토론을 나눠 연습합니다. 영어로 의견과 근거를 한 번 말해 본 뒤, 추가 질문을 받은 두 번째 답에서는 앞 답에 없던 예를 붙여 대화를 이어 '
+                '갑니다.',
+                'Year 9의 Carnegie Prize Shadowing Project에 맞춰 서평과 후배 대상 책 소개가 어떻게 달라지는지 한국어로 비교합니다. 학교 제출작과 다른 청소년 소설을 골라, 학생이 같은 장면에 관한 영어 서평 첫 문단과 '
+                '후배에게 건넬 영어 소개 첫마디를 각각 만들어 봅니다.',
+                'English A: Language and Literature의 Paper 1 연습에서는 광고 문구와 이미지 중 어느 쪽이 독자의 판단을 바꾸는지 표시하고, English A: Literature를 듣는 학생은 처음 보는 문학 발췌에서 문장 '
+                '순서나 시점이 해석을 바꾸는 대목을 찾습니다. 학교에서 공지한 시험일에 맞춰 지문 표시와 제한 시간 내 답안 쓰기를 다른 회차에 배치합니다.'],
+     'faq': [('ESL로 배정되면 선택과목 하나가 줄어드는데, BIS HCMC에서 English Literature도 빠지나요?',
+              '아니요. 2027–29 옵션북에서 줄어드는 것은 학생이 고르는 과목 수입니다. English Literature(영문학)는 English Language와 함께 필수 목록에 있고, First Language English와 ESL 중 어느 쪽을 '
+              '듣는지는 EAL·Academic English 책임자가 결정합니다.'),
+             ('한국에서 Year 9로 옮길 때 BIS HCMC의 EAL 검사와 IGCSE ESL 배정은 같은 절차인가요?',
+              '입학 때 EAL 평가는 학업 상황에서의 말하기·듣기·읽기·쓰기를 보고 지원이 필요한지 판단하는 절차입니다. 필요하다고 판단된 지원은 입학 제안에 필수로 포함됩니다. Year 10부터 듣는 IGCSE English Language의 First '
+              'Language 또는 ESL 경로는 옵션북에 EAL·Academic English 책임자의 별도 배정으로 안내되고, EAL 안내서는 Year 10 이후 영어 지원이 IGCSE ESL, Year 12~13 IB English B, 수시 '
+              'drop-in 세션으로 이어진다고 설명합니다.'),
+             ('BIS HCMC에서 IGCSE ESL 0511을 들었는데 IB English A: Language and Literature를 신청할 수 있나요?',
+              '옵션북상 가능한 경로입니다. 2026–27 IBDP 옵션북은 English A 두 과목의 진입 기준에 Language(First or ESL)를 적어 ESL 성적도 인정하고, Language와 Literature 두 성적을 각각 SL은 B, '
+              'HL은 A 기준으로 봅니다. English B 페이지에는 여러 주제와 낯선 상황에서도 영어로 무리 없이 소통하는 학생이라면 Language and Literature A를 알맞은 배정으로 검토해야 한다는 주석도 있습니다. 기준에 못 미치면 특별한 '
+              '경우에만 받는다고 적혀 있어, IGCSE에서 Language와 Literature 두 성적을 함께 관리하는 것이 관건입니다.'),
+             ('BIS HCMC English A HL Essay(1,200~1,500단어)는 과외에서 어디까지 다루나요?',
+              '제출할 Essay 원고는 대신 쓰거나 고쳐 주지 않습니다. BIS HCMC Parent Handbook은 평가 제출물이 학생 본인의 진짜 작업이어야 하고, 외부 채점·조정 과제는 교사와 학생이 표지에 서명해 진위를 확인하며, 제출물은 '
+              'Turnitin으로 점검한다고 밝힙니다. 과제에 AI 사용 수준이 안내되지 않으면 AI free로 간주하라는 원칙도 있습니다. BIS HCMC English A: Language and Literature 과외에서는 제출작과 다른 텍스트로 탐구 '
+              '질문(line of inquiry)을 좁히고 근거 문장을 고르는 연습만 합니다.')],
+     'teachers': ['T001', 'T025', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 First Language English 0500 (화자의 의도 추론), Year 11 English as a Second Language 0511 (토론 답변 늘리기), Year 12 English A: '
+                     'Literature SL (Paper 1 문학 지문 분석)',
+     'sources': [{'url': 'https://nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/academic-excellence/ks3/key-stage-3-curriculum-guide-2026-2027.pdf?rev=e032019fb2074b619c1b464202ab0d1c&hash=91F638F8E52AD508912429C13678244D',
+                  'label': 'BIS HCMC 공식 2026–27 Key Stage 3 Curriculum Guide pp.8–13 (Year 7~9 English)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/academic-excellence/igcse/igcse-options-booklet-2027-2029.pdf?rev=9dc018afc1204128b497baefa45eeca8',
+                  'label': 'BIS HCMC 공식 2027–29 IGCSE Options Booklet pp.4–5, 7, 10–11 (영어 배정·필수 문학·평가)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/parent-essentials/eal-and-learning-support/eal-booklet.pdf?rev=e8dd9c5038f1456488e7dc9e98dd65f9&hash=54230866199E233CE95B081D8B37BE11',
+                  'label': 'BIS HCMC 공식 EAL Booklet p.2 (2025년 공개, 학년도 미표기 · 중등 지원과 입학 평가)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/academic-excellence/ibdp-booklet/bis-hcmc-ibdp-options-booklet-2026-27.pdf?rev=ac2734f2f8984f09beb3cd987fc024ea&hash=80CAC81AC7CE2F6B242AF92A01B2F406',
+                  'label': 'BIS HCMC 공식 2026–27 IBDP Options Booklet pp.7–9, 23–24, 31 (학업윤리·영어 과목별 진입·평가)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hcmc/-/media/bis-hcmc/parent-essentials/senior-school-profile/2026-27/bis-hcmc-secondary-school-profile-26-27.pdf?rev=6327fd188eea4d20bb462813b115b72a&hash=3A39D6D084A2BEB57DAF0A73151FD592',
+                  'label': 'BIS HCMC 공식 2026–27 Secondary School Profile PDF p.3 (2026 과목표·Literature & Performance SL)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge International 0500 First Language English 시험 2027–29 실라버스 (교육과정 일반)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/721343-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge International 0511 English as a Second Language 시험 2027–29 실라버스 (교육과정 일반)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sites.google.com/bisvietnam.com/bishcmcsecondaryparenthandbook/the-curriculum/academic-integrity',
+                  'label': 'BIS HCMC 공식 Secondary Parent Handbook 2026–27 · Academic Integrity (IB 평가·AI)',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- british-international-school-hanoi igcse-english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'british-international-school-hanoi',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': 'IGCSE 영어',
+     'subject_full': 'IGCSE 영어(English Literature 0475·First Language English 0500·Edexcel English as a Second Language 4XES2)와 IB English A: Language '
+                     'and Literature·English B',
+     'title': '브리티시 국제학교 하노이(BIS Hanoi) 영어 과외 · IGCSE English Literature 0475·First Language English 0500·ESL·IB English A/B',
+     'head_title': 'BIS 하노이 영어 과외 · IGCSE Literature 0475·0500·ESL·IB English A·B',
+     'desc': '브리티시 국제학교 하노이(BIS Hanoi) 영어 과외. IGCSE English Literature 0475, First Language English 0500, Edexcel ESL 4XES2와 IB English A·B에 맞춘 1:1 '
+             '화상수업과 20분 무료 테스트를 안내합니다.',
+     'chips': ['Year 9 Modern Drama → IGCSE English Literature',
+               'Edexcel ESL 4XES2: 읽기·듣기·쓰기·말하기 각 25%',
+               'IB English A: Language and Literature · English B'],
+     'answer': 'BIS 하노이 First Language English 과외를 알아보는데, 0500에 배정받으면 Year 10 첫 학기부터 독해 시험을 준비해야 하나요? 학교 2026–27 KS4 안내서는 첫 학기에 Paper 2 묘사문·서사문을 다루고, 두 '
+               '번째 학기부터 Paper 1 요약과 언어 분석을 배치합니다. 인터튜터 1:1 화상수업에서는 묘사문과 서사문의 차이를 한국어로 짚은 뒤, 학생이 같은 장면을 분위기 중심의 영어 묘사와 사건 중심의 영어 서사로 각각 써 봅니다.',
+     'curr_line': 'KS3 English(Year 7~9) → IGCSE English Literature 0475 및 영어 배정 경로 0500/4XES2(Year 10~11) → IB DP의 English A: Language and Literature '
+                  '또는 English B(Year 12~13)',
+     'facts': [('KS3에서 처음 보는 지문을 읽는 법',
+                '2026–27 KS3 안내서에 따르면 English는 2주 주기 8차시입니다. Year 7은 Myths and Legends와 The Tempest, Year 8은 전쟁시와 소설 및 Romeo & Juliet를 다룹니다. Year 9의 '
+                'Modern Drama는 IGCSE 문학 준비 단원이고, 3학기 International Poetry에서 처음 보는 지문을 분석하는 접근을 소개합니다.',
+                3),
+               ('KS4 영어 배정과 Literature',
+                '2026–27 KS4 안내서의 핵심 과목 표에는 First Language English와 English Second Language가 택일로, English Literature는 별도로 표시됩니다. 0500과 4XES2 중 어느 경로인지 '
+                '판단할 때, 교사진과 학교 책임자는 시험에서 본 결과와 수업 중 수행을 함께 반영합니다.',
+                1),
+               ('0475 학교 수업과 Cambridge 시험 연도',
+                '학교의 2026–27 KS4 안내서는 Year 10에 Songs of Ourselves Vol 3와 When We Were Birds, 처음 보는 시·산문 분석을, Year 11에 Blues for an Alabama Sky와 시 복습을 '
+                '제시합니다. 안내서에 실린 Paper 1(시·산문 50%)·Paper 3(희곡 25%)·Paper 4(처음 보는 지문 25%)는 Cambridge 2027 시험에서 가능한 구성입니다. 2028년부터는 시험지 구성이 바뀌므로 학생의 응시 연도와 '
+                '학교 응시 경로를 확인해야 합니다.',
+                1),
+               ('Cambridge 0475의 2028년 개편',
+                'Cambridge의 2028~2030년 사양에서는 Paper 1 Poetry and Prose가 50%이고, 나머지 50%는 Paper 2 Drama and Unseen 또는 Component 3 Coursework입니다. 이때 처음 보는 '
+                '시·산문 분석은 지필 경로의 Paper 2에 포함됩니다. BIS 하노이의 개편 이후 응시 경로는 학교에 확인하세요.',
+                10),
+               ('0500: 작문에서 독해로, 다시 자료 기반 글쓰기로',
+                '학교 안내서는 Year 10 첫 학기 묘사문·서사문, 2~3학기 요약·언어 분석·확장 응답, Year 11 첫 학기 Directed Writing을 제시합니다. 두 시험지 모두 2시간·50%입니다. Paper 1 Reading은 독해를, '
+                'Paper 2 Directed Writing and Composition은 자료를 바탕으로 한 글쓰기와 작문을 평가합니다. Speaking and Listening은 별도 인증으로 지필 성적에 합산하지 않습니다.',
+                1),
+               ('Edexcel ESL 4XES2: 네 영역 배점',
+                '학교 안내서와 Pearson 사양서에서 Reading(1시간), Listening(45분), Writing(1시간 15분), Speaking(22~23분)은 각각 25%입니다. 학교는 영어를 습득하는 단계의 학생을 위한 과정으로 설명하고, 이 '
+                '네 영역이 IB English B의 평가 요소와 이어진다고 안내합니다.',
+                1),
+               ('IB 영어 A·B 선택 범위',
+                'Class of 2029 IB 안내서 p.11은 IGCSE에서 First Language English를 이수한 학생에게 English B가 열려 있지 않다고 명시합니다. 4XES2 학생의 English A 배정 기준은 별도로 밝히지 '
+                '않습니다. 같은 안내서에서 배정 담당 표기가 다르므로 학교에 최종 배정과 문의 창구를 확인하세요.',
+                2),
+               ('IB English A: Language and Literature 평가',
+                'Class of 2029 안내서의 SL은 Individual Oral 30%, 비문학 지문 분석 Paper 1과 작품 비교 Paper 2가 각 35%입니다. HL은 Individual Oral 20%, Paper 1 35%, Paper 2 '
+                '25%, HL Essay 20%입니다. Paper 1에서 SL은 지문 두 편 중 하나를, HL은 두 편 모두 분석하며, 학교의 Paper 2 작품 목록에는 Antigone, Persepolis, The Handmaid’s Tale이 있습니다.',
+                2),
+               ('IB English B의 구술·쓰기',
+                'Class of 2029 안내서에서 English B는 Individual Oral 25%, Paper 1 쓰기 25%, Paper 2 듣기·읽기 각 25%입니다. 구술은 SL에서 시각 자료, HL에서 수업 중 읽은 문학 작품 발췌문으로 '
+                '시작합니다. Paper 1 분량은 SL 250~400단어, HL 450~600단어입니다.',
+                2),
+               ('한국어 문학과 Bilingual Diploma',
+                'BIS 하노이는 Group 1의 한국어 문학(Korean Literature)과 영어로 배우는 다른 교과를 잇는 이중언어 디플로마 경로를 안내합니다. 해당 경로는 IB 디플로마 요건을 충족하고, Group 1 언어와 다른 언어로 수강한 '
+                'Group 3 또는 4 과목 및 Group 1 언어 과목에서 각각 3점 이상을 받아야 합니다.',
+                13),
+               ('입학 영어 평가와 EAL 시간표',
+                '2026년 1월 학교 안내는 신입생이 영어 배치 평가를 받고, 집중 지원이 필요한 경우 Year 7~9의 현대외국어(MFL)나 Year 10~11의 IGCSE 선택 과목 하나 대신 EAL을 받는다고 설명합니다.',
+                6),
+               ('중등의 EAL 지원과 영어 기준',
+                '학교 EAL 안내는 중등 학생이 일반 수업을 독립적으로 따라갈 수 있을 때까지 개별·소그룹 지도 및 교실 내 지원을 제공한다고 설명합니다. 2026–27 학부모 핸드북은 학교가 영어 수준을 계속 평가하며, Year 9와 IGCSE에는 B2를 '
+                '이상적 수준, IBDP에 바로 진입할 때에는 C1이 필요하다고 표시합니다.',
+                4),
+               ('외부 튜터와 AI의 제출물 규정',
+                '2026–27 학부모 핸드북은 가족이나 튜터가 학생 대신 과제를 하는 것을 허용하지 않으며, 출처 표시 없는 AI 생성물 사용을 표절로 봅니다. Sixth Form의 평가 과제에서 부당한 도움을 주고받으면 성적이나 디플로마가 취소될 수 있다고 '
+                '안내합니다.',
+                4)],
+     'courses': [('Year 7~9 (KS3)', 'English', '2주 8차시 · Year 9 Modern Drama에서 IGCSE 문학 준비'),
+                 ('Year 10~11 (IGCSE)', 'IGCSE English Literature (0475)', '시·산문·희곡 · 2028년 시험 개편, 응시 연도별 구성 확인'),
+                 ('Year 10~11 (IGCSE)',
+                  'IGCSE First Language English (0500)',
+                  'Paper 1 Reading 50% · Paper 2 Directed Writing and Composition 50% · 말하기 별도 인증'),
+                 ('Year 10~11 (IGCSE)', 'Edexcel English as a Second Language (4XES2)', '0500과 둘 중 하나로 배정 · 읽기·듣기·쓰기·말하기 각 25%'),
+                 ('Year 10~11', 'EAL', '집중 지원이 필요한 학생은 IGCSE 선택 과목 하나 대신 수강'),
+                 ('Year 12~13 (IB DP)', 'English A: Language and Literature SL / HL', '학교 배정 · Paper 1 비문학 지문 분석'),
+                 ('Year 12~13 (IB DP)', 'English B SL / HL', '학교 배정 · IGCSE First Language English 이수 학생은 선택 불가')],
+     'general': [('IB Language A: Language and Literature',
+                  'IBO는 문학 작품과 비문학 텍스트를 함께 읽고, 쓰인 맥락과 읽는 이의 관점에 따라 의미가 어떻게 달라지는지 분석하는 과정이라고 설명합니다. 문학 작품은 SL 4편, HL 6편을 공부합니다.'),
+                 ('IB Language B와 ab initio',
+                  'IBO의 Language B는 해당 언어를 배운 경험이 있는 학생을 위한 SL·HL 과정입니다. 그 언어를 거의 배우지 않았거나 처음 배우는 학생을 위한 ab initio는 SL로만 운영합니다.')],
+     'lesson': ['Year 9 International Poetry에서 처음 보는 글을 만났을 때는 제목을 보고 한 첫 해석과, 끝까지 읽고 수정한 해석을 나란히 적습니다. Modern Drama에서 했던 인물의 말투 분석을 가져와 두 해석 중 어느 쪽이 '
+                '지문에 더 잘 맞는지 설명해 봅니다.',
+                'Year 10의 When We Were Birds 연습에서는 사건을 요약한 문장과 서술 방식에 대한 주장에 서로 다른 표시를 합니다. 이어 학교가 확인한 0475 시험 연도에 맞춰 2027년 Paper 4 유형과 2028년 이후 Paper '
+                '2의 Unseen 유형을 구분하고, 시험일까지 지문 읽기와 제한 시간 답안 쓰기를 따로 연습합니다.',
+                'BIS 하노이 English as a Second Language 과외에서는 4XES2 Unit 3에서 같은 정보를 알림문과 의견 글에 각각 맞춰 써 봅니다. 다음 회차에는 Unit 4의 Global Issues 주제 말하기를 연습해, 준비한 '
+                '발표 뒤에 처음 받는 질문에도 영어로 답합니다.',
+                'BIS 하노이 English A: Language and Literature의 Paper 1을 준비할 때는 글에서 보이는 특징과 그 특징이 독자에게 미치는 효과의 차이를 한국어로 짚습니다. 지면 광고 같은 별도 연습 지문에서 학생이 그 연결을 '
+                '영어 문단으로 설명합니다. SL은 한 지문을 깊게 읽고, HL은 두 지문에 시간을 나누는 연습도 합니다.',
+                'BIS 하노이 Handbook의 Sixth Form 규정에 맞춰, 학교 제출용 Individual Oral 원고나 HL Essay는 과외 자료로 쓰지 않습니다. 학교의 Paper 2 목록에 있는 Antigone과 Persepolis로 비교 '
+                '연습을 하더라도 학생의 평가 과제와 겹치지 않는 발췌와 별도 질문을 씁니다.'],
+     'faq': [('BIS 하노이에서 B2를 받으면 First Language English(0500)로 배정되나요?',
+              'B2는 학부모 핸드북이 제시한 Year 9와 IGCSE의 이상적 영어 수준이지, 0500의 자동 배정 기준이라고 적혀 있지는 않습니다. KS4 안내서에 따르면 배정 때 시험으로 확인한 결과뿐 아니라 교실 활동에서 보여 준 수행도 함께 봅니다.'),
+             ('2028년 시험 대비라면 BIS 하노이 IGCSE English Literature 과외에서 Paper 4 기출을 그대로 써도 될까요?',
+              '2027년에 0475의 Paper 4 경로로 응시한다면 시간과 문항 형식까지 맞춰 연습할 수 있습니다. 2028년부터 지필 경로에서는 별도 Paper 4 없이 Paper 2에서 희곡과 처음 보는 지문을 함께 평가하므로, 기존 문제는 지문 분석 '
+              '연습에 쓰고 실전 모의는 새 형식에 맞춥니다. 학교에서 안내한 응시 연도와 경로부터 확인하세요.'),
+             ('BIS 하노이에서 0500을 들었는데, IB English B를 선택할 수 있나요?',
+              'Class of 2029 안내서 p.11의 답은 아니요입니다. p.11은 영어과(English Department)를 A·B 배정 담당으로, p.14는 English B 배정 설명에서 IB 코디네이터를 언급합니다. 반대로 4XES2를 이수한 '
+              '학생의 English A 배정 기준은 따로 공개하지 않아, 다른 학교의 기준을 적용하기보다 BIS 하노이에 확인해야 합니다.'),
+             ('한국어 문학을 고르면 Bilingual Diploma 때문에 English A도 꼭 들어야 하나요?',
+              'English A가 유일한 경로는 아닙니다. 학교 2026–27 프로필은 Group 2에도 English Language and Literature를 표시하고, 같은 목록에 English Language B를 나란히 둡니다. IB는 디플로마를 '
+              '취득하고 한국어 문학과 영어로 수강한 Group 3 또는 4 과목에서 각각 3점 이상을 받는 경로도 인정합니다. 영어 과목 배정과 이중언어 디플로마의 성적 조건은 따로 확인하세요.'),
+             ('Persepolis를 읽고 있는데, IB English A 구술 연습에는 무엇을 가져가면 되나요?',
+              'BIS 하노이 Handbook은 튜터가 Sixth Form 평가물 작성에 부당한 도움을 주는 것을 금지합니다. 제출용 원고나 발췌 대신 연습하고 싶은 기술을 알려 주세요. 예를 들어 발표에서 이미지와 대사를 연결하기 어렵다면, 평가와 무관한 '
+              '비문학 이미지와 다른 장면으로 분석의 순서를 연습합니다.')],
+     'teachers': ['T025', 'T013', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 First Language English 0500 (묘사문과 서사문 쓰기), Year 11 English Literature 0475 (응시 연도와 Unseen 지문 분석), Year 12 English A SL '
+                     '(Paper 1 비문학 분석)',
+     'sources': [{'url': 'https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/secondary_school_university_profile_2026-web.pdf',
+                  'label': 'BIS 하노이 공식 2026–27 School Profile p.1 (IB 진로 및 언어 과목)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks4-curriculum-booklet-2026-2027.pdf',
+                  'label': 'BIS 하노이 공식 KS4 Curriculum Booklet 2026–27 pp.3, 6~12 (배정·0475·0500·4XES2)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks5-ib-curriculum-booklet---class-of-2029.pdf',
+                  'label': 'BIS 하노이 공식 IB Diploma Programme Booklet Class of 2029 pp.11, 14, 17~19, 28 (영어 배정·평가·이중언어 경로)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks3-curriculum-booklet-2026-27.pdf',
+                  'label': 'BIS 하노이 공식 KS3 Curriculum Booklet 2026–27 p.7 (English 단원·시간표)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/parent-handbook---secondary-2026---2027_en-version.pdf?rev=a43519ebbdd54b81b53b63cdc8f4128e',
+                  'label': 'BIS 하노이 공식 Secondary Parent Handbook 2026–27 pp.11, 13, 19 (튜터·AI·영어 수준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hanoi/academic-excellence/eal',
+                  'label': 'BIS 하노이 공식 EAL Support 페이지 (중등 지원 방식)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.nordangliaeducation.com/bis-hanoi/news/2026/1/9/how-bis-hanoi-students-go-from-beginner-to-ib-ready',
+                  'label': 'BIS 하노이 공식 자료 2026-01-09 (신입 영어 평가·집중 EAL 시간표)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IBO 공식 Language A: language and literature 과정 소개',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/',
+                  'label': 'IBO 공식 DP Language acquisition 과정 소개',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/721333-2027-syllabus.pdf',
+                  'label': 'Cambridge 공식 Literature in English 0475, 2027 시험 사양 p.8',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/743282-2028-2030-syllabus.pdf',
+                  'label': 'Cambridge 공식 Literature in English 0475, 2028~2030 시험 사양 pp.9, 11~13',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge 공식 First Language English 0500, 2027~2029 시험 사양 p.8',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/English%20(as%202nd%20language)/2023/specification-and-sample-assessments/int-gcse-english-esl.pdf',
+                  'label': 'Pearson 공식 Edexcel English as a Second Language 4XES2, Issue 3 pp.7~8',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ibo.org/about-the-ib/what-it-means-to-be-an-ib-student/recognizing-student-achievement/about-assessment/dp-passing-criteria',
+                  'label': 'IBO 공식 DP passing criteria: Bilingual diplomas',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- concordia-international-school-hanoi english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'concordia-international-school-hanoi',
+     'key': 'english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(English 9·World Literature·Literature and Composition·AP English Language and Composition·AP English Literature and '
+                     'Composition)',
+     'title': '콘코디아 국제학교 하노이(CISH) 영어 과외 · English 9·World Literature·AP English Language and Composition·AP English Literature and Composition',
+     'head_title': '콘코디아 국제학교 하노이(CISH) 영어 과외 · World Literature·AP Lang·AP Lit',
+     'desc': '콘코디아 국제학교 하노이(CISH) 영어 과외. English 9·World Literature 작품 읽기, AP English Language and Composition·AP English Literature and Composition 1:1 '
+             '화상수업과 20분 무료 테스트.',
+     'chips': ['English 9 → World Literature (G10)', 'Grade 11~12 AP 영어 · 교사 추천', '고등부 영어 졸업 4학점'],
+     'answer': 'World Literature를 듣는 10학년인데, 내년 CISH AP English Language and Composition 과외를 알아볼 때 문학 분석과 비문학 글쓰기 중 어디부터 손대야 할까요? 콘코디아 하노이 과목표는 10학년 '
+               'World Literature가 단편부터 시작해 더 긴 소설·희곡과 시를 읽는 과정인 반면, AP English Language and Composition에서는 비문학의 수사 분석과 제한 시간 안의 에세이 쓰기를 다룬다고 안내합니다. 수강은 '
+               '11~12학년에게 열려 있고, 신청 조건은 10학년 또는 11학년 영어 교사의 추천입니다. 인터튜터 1:1 화상수업에서는 과목표가 읽을거리로 드는 일기·전기·과학 저술 가운데 과외용으로 따로 고른 비문학 글 한 편에서 필자의 설득 장치를 '
+               '한국어로 풀어 보고, 학생은 그 장치를 근거로 AP English Language and Composition식 수사 분석 문단을 영어로 씁니다.',
+     'curr_line': '미국식 고등부 영어·AP (공개 고등부 과목표, 2026–27 High School Profile 및 AP Course Ledger 기준)',
+     'facts': [('English 9에서 World Literature로',
+                'English 9는 선수 과목 없이 그래픽노블과 기사 등 여러 장르를 읽고, 근거 중심 분석과 논증문·서사문·설명문을 연습합니다. 10학년 World Literature는 English 9가 선수 과목이고, 단편에서 복습한 분석법을 더 긴 '
+                '소설·희곡·시에 적용합니다.',
+                0),
+               ('11~12학년 일반 영어',
+                'Literature and Composition은 현대 소설·희곡·시를 분석하며 연간 창작 글쓰기 프로젝트를 진행합니다. 같은 학년의 Social Justice and Literature는 작품에 영향을 준 역사·문화적 맥락을 살피고, 수업 '
+                '안팎에서 비평 에세이를 씁니다.',
+                0),
+               ('AP 영어 작문과 문학의 차이',
+                'AP English Language and Composition은 다양한 비문학 글을 읽고 수사 분석과 시간 제한 에세이를 씁니다. AP English Literature and Composition은 소설·희곡·시를 읽으며 인물, 시점, '
+                '구조, 비유 등을 근거로 작품을 해석하고 논증합니다.',
+                0),
+               ('AP 영어 추천 조건',
+                '두 AP 영어 과목 모두 11~12학년에게 열려 있고, 10학년 또는 11학년 영어 교사의 추천을 받아야 신청할 수 있습니다. 과목표는 AP English Language and Composition과 AP English Literature '
+                'and Composition 중 어느 쪽도 다른 쪽의 선수 과목으로 적지 않습니다.',
+                0),
+               ('2026–27 AP 승인 과목',
+                'College Board의 2026–27 AP Course Ledger에서 베트남의 Concordia International School Hanoi에 English Language and Composition과 English '
+                'Literature and Composition이 학교 제공 승인 과정 1개씩으로 표시됩니다.',
+                2),
+               ('영어 졸업 4학점', '2026–27 High School Profile은 고등부 졸업에 영어 4학점이 필요하다고 안내합니다.', 1),
+               ('고등부 EAL 지원', '고등부 과목표는 9~12학년 English as an Additional Language(EAL)를 현대언어 영역에 두고, 학년 수준의 학업 영어 읽기·쓰기와 함께 어휘, 문법, 말하기를 다룬다고 설명합니다.', 0)],
+     'courses': [('Grade 9', 'English 9', '2학기 · 영어 1학점 · 선수 과목 없음'),
+                 ('Grade 10', 'World Literature (G10)', '2학기 · 영어 1학점 · 선수 English 9'),
+                 ('Grade 11~12', 'Literature and Composition', '2학기 · 1학점 · 11학년 또는 12학년 재학'),
+                 ('Grade 11~12', 'Social Justice and Literature', '영어 0.5학점 · 11학년 또는 12학년 재학'),
+                 ('Grade 11~12', 'AP English Language and Composition', '2학기 · 1학점 · 10학년 또는 11학년 영어 교사 추천'),
+                 ('Grade 11~12', 'AP English Literature and Composition', '2학기 · 1학점 · 10학년 또는 11학년 영어 교사 추천'),
+                 ('Grade 9~12 지원', 'English as an Additional Language (EAL)', '2학기 · 고등부 과목표에서 현대언어 영역으로 분류')],
+     'general': [('AP English Language and Composition (AP Lang·영어 작문)',
+                  'College Board 단원 구성은 글의 주장과 근거 찾기에서 출발해 청중에 맞춘 구성, 반론과 여러 관점 다루기, 문체 선택까지 9개 단원으로 이어지고, 정보 출처 평가와 초고 고쳐 쓰기를 익힐 기술로 함께 듭니다.'),
+                 ('AP English Literature and Composition (AP Lit·영문학과 작문)',
+                  'College Board 단원은 단편 소설, 시, 긴 소설·희곡을 세 번씩 번갈아 다루며, 화자의 관점·시의 구조·인물의 변화 같은 세부를 근거로 자기 해석을 세우고 글로 논증하게 합니다.')],
+     'lesson': ['English 9에서는 그래픽노블의 그림과 대사가 같은 인물을 다르게 보여 주는 장면을 골라 관찰과 해석을 구분합니다. World Literature (G10)로 넘어가면 단편에서 익힌 근거 찾기를 희곡의 무대 지시와 대사에 적용해 봅니다.',
+                'CISH AP English Literature and Composition 과외에서는 화자가 직접 아는 사실과 짐작하는 내용을 한국어로 구분해 본 뒤, 그 차이가 등장인물을 보는 독자의 시선에 어떤 영향을 주는지 학생이 영어로 논증합니다.',
+                'AP English Language and Composition의 제한 시간 글쓰기는 학생이 학교에서 준비하는 시간 제한 에세이 일정을 기준으로 계획합니다. 먼저 낯선 비문학 글에 논지와 근거를 표시하고, 다음 수업에서 시간을 재며 쓴 뒤 '
+                '줄거리 요약으로 끝난 대목을 찾아 분석으로 바꿔 봅니다.',
+                'Social Justice and Literature에 맞춰 작품이 쓰인 시대의 짧은 배경 자료와 소설의 한 구절을 나란히 읽습니다. 배경을 소개하는 문장과 그 배경이 작품 해석에 어떤 차이를 만드는지 설명하는 문장을 학생이 따로 써 '
+                '봅니다.'],
+     'faq': [('CISH AP English Literature and Composition 과외를 알아보는데, AP Lang과 비교하면 어떤 글을 분석하나요?',
+              '학교 과목표에서 AP Lang은 자서전 작가, 일기 작가, 기자, 정치 평론가, 과학 저술가 등의 비문학 에세이를 읽고 수사 분석을 쓰는 과목입니다. AP Lit은 소설·희곡·시를 읽으며 배경, 인물 묘사, 플롯, 구조, 시점, 비유적 언어, '
+              '주제를 근거로 작품을 해석합니다. 두 과목 모두 5월 AP 시험으로 마무리되고, 신청 조건은 똑같이 10학년 또는 11학년 영어 교사의 추천입니다.'),
+             ('English 9는 읽을 수 있는데 World Literature (G10)에서 해석을 쓰기 어려워해요. 어디부터 보나요?',
+              '이 학교의 10학년 World Literature는 단편으로 문학 분석의 기본기를 복습한 뒤 긴 작품으로 넘어갑니다. 한 장면을 읽고 무슨 일이 있었는지와 그 장면이 작품에서 어떤 역할을 하는지를 따로 적어 보면, 줄거리 요약과 분석이 갈리는 '
+              '지점이 보입니다.'),
+             ('시간표에 Literature and Composition이라고만 적혀 있으면 AP Lit인가요?',
+              '학교 과목표는 두 과목을 구분합니다. Humanities의 Literature and Composition은 11~12학년 일반 영어로, 현대 소설·희곡·시를 읽고 한 해 동안 창작 글쓰기 프로젝트를 합니다. AP Courses의 AP '
+              'English Literature and Composition은 별도로 영어 교사 추천을 요구합니다.'),
+             ('하노이로 전학하면 고등부 EAL 배정은 어떻게 정하나요?',
+              '학교 소개 페이지는 입학에 영어 유창성이 필요하고 EAL 지원은 주로 초등부에서 제공된다고 밝힙니다. 입학 FAQ에 따르면 2~12학년 지원자는 MAP 수학·읽기, 글쓰기 샘플, 면접을 거치고, 영어가 모국어가 아니면 언어 평가를 추가로 받아 '
+              '배치와 추가 지원 필요 여부를 정합니다. 고등부 과목표에는 9~12학년 EAL 과정이 있고 2026–27 High School Profile은 영어 실력이 권장 학년 수준보다 한 학년 이상 낮은 일부 학생이 EAL에 배정될 수 있다고 적지만, '
+              '입학 FAQ가 EAL 정원이 제한돼 있다고 밝히므로 고등부 전학생의 EAL 자리는 입학 상담 때 따로 물어 두는 편이 안전합니다.'),
+             ('Social Justice and Literature에 낼 비평 에세이 초안도 과외에서 고쳐 주나요?',
+              '제출할 초안을 대신 쓰거나 문장을 고쳐 주지 않습니다. 학교 과목표가 수업 안팎의 비평 에세이를 이 과목의 주요 활동으로 안내하는 만큼, 다른 작품의 구절에서 역사적 배경과 직접 연결되는 표현을 골라 학생이 자기 해석을 세우도록 돕습니다.')],
+     'teachers': ['T013', 'T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Grade 10 World Literature (희곡에서 대사를 근거로 해석하기), Grade 11 AP English Language and Composition (시간 제한 수사 분석)',
+     'sources': [{'url': 'https://www.concordiahanoi.org/learn/high-school',
+                  'label': '콘코디아 하노이 공식 High School Course Catalog · Humanities·AP Courses·Modern Languages (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://resources.finalsite.net/images/v1794796871/concordiahanoiorg/tylm0esyhdf3fdwe8ccx/2026-2027ConcordiaInternationalSchoolHanoiHSProfile.pdf',
+                  'label': '콘코디아 하노이 공식 2026–27 High School Profile p.2 (영어 졸업 학점·AP 영어·고등부 EAL)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apcourseaudit.inflexion.org/ledger/school/ai/698000',
+                  'label': 'College Board AP Course Ledger · Concordia International School Hanoi (Viet Nam, 2026–27, 학교 코드 698000)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.concordiahanoi.org/admissions/admissions-faqs',
+                  'label': '콘코디아 하노이 공식 Admissions FAQs · Formal Interview and Assessment 및 EAL (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apstudents.collegeboard.org/courses/ap-english-language-and-composition',
+                  'label': 'College Board · AP English Language and Composition 공식 과정 안내 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apstudents.collegeboard.org/courses/ap-english-literature-and-composition',
+                  'label': 'College Board · AP English Literature and Composition 공식 과정 안내 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://resources.finalsite.net/images/v1721053087/concordiahanoiorg/we5ykfns4goubq4dzj9w/MSFamilyHandbook-2024-2025.pdf',
+                  'label': '콘코디아 하노이 공식 2024–25 Middle School Family Handbook (학교 약칭 CISH 표기만 참고)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.concordiahanoi.org/explore/who-we-are',
+                  'label': '콘코디아 하노이 공식 Who We Are · 입학 영어 유창성과 EAL 지원 범위 (학년도 미표기)',
+                  'checked': '2026-12-30'}],
+     'photo': True},
+    # ---------------------------------------------------------------- st-paul-american-school-hanoi english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'st-paul-american-school-hanoi',
+     'key': 'english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(Grade 9~12 ELA, Pre-AP English 9·10, AP English Language and Composition·AP English Literature and Composition, SPELL)',
+     'title': '세인트 폴 아메리칸 스쿨 하노이(SPASH) 영어 과외 · Grade 9~12 ELA·Pre-AP English 9·10·AP English Language and Composition·AP English Literature and '
+              'Composition',
+     'head_title': '세인트 폴 아메리칸 스쿨 하노이(SPASH) 영어 과외 · Pre-AP English·AP English',
+     'desc': '세인트 폴 아메리칸 스쿨 하노이(SPASH) 영어 과외. Pre-AP English 9·10 선발의 MAP·작문 조건과 AP English Literature and Composition의 12학년 선택 경로를 짚습니다. 1:1 화상수업, 20분 '
+             '무료 테스트.',
+     'chips': ['ELA 졸업 8학점 · 한 해 1과목', 'Pre-AP English 9·10 선발제', 'AP English Language · Literature'],
+     'answer': 'Grade 8 ELA를 듣는 학생이 SPASH Pre-AP English 9 과외를 알아본다면, 학교는 성적과 MAP 점수 외에 무엇을 볼까요? 2026–27 안내서에는 8학년 ELA 2학기 평균 90%(A-) 이상, MAP '
+               'Reading·Language Usage 각각 75백분위 이상, 영어 교사 추천과 교사가 제공하는 ELA 작문 샘플이 적혀 있습니다. 인터튜터 1:1 화상수업에서는 Grade 8 ELA의 정독(close reading)과 MLA 인용을 한국어로 '
+               '짚고, 수업용으로 고른 Shakespeare 발췌문에서 학생이 고른 대사 한 줄을 근거로 영어 문단을 씁니다.',
+     'curr_line': 'Grade 9·10 ELA와 선발형 Pre-AP English, Grade 11·12 ELA와 AP 영어 선택지 (SPASH 2026–27 과목 안내서 기준)',
+     'facts': [('ELA 졸업 요건',
+                '2026–27 과목 안내서에 따르면 SPASH 졸업에는 Language Arts 8학점(고등부 4과목)이 필요하고, Language Arts는 한 해에 1과목만 들을 수 있습니다. 한 학기 60시간 이상인 과목이 1학점에 해당합니다.',
+                0),
+               ('학년별 권장 순서',
+                '같은 안내서의 권장 순서는 Grade 9에 Grade 9 ELA 또는 Pre-AP 9, Grade 10에 Grade 10 ELA 또는 Pre-AP 10, Grade 11에 Grade 11 ELA 또는 AP English Language and '
+                'Composition, Grade 12에 Grade 12 ELA·AP English Language and Composition·AP English Literature and Composition입니다.',
+                0),
+               ('Pre-AP English 9·10 선발',
+                'Pre-AP English 9·10의 재학생 지원 기준은 직전 학년 ELA 2학기 평균 90%(A-) 이상, MAP Reading·Language Usage 각각 75백분위 이상, 현재 영어 교사 추천과 교사가 제공하는 ELA 작문 '
+                '샘플입니다. 고등부 신입생이 지원하려면 학교 교직원이 함께 진행하는 작문 평가에서 샘플을 작성하고 두 MAP 영역에서 각각 75백분위 이상을 받아야 합니다. 영어과가 학교 행정팀과 함께 선발합니다.',
+                0),
+               ('AP 영어 선수 과목',
+                'AP English Language & Composition은 Grade 11·12 과목으로 선수 과목이 Grade 10 ELA이고, AP English Literature & Composition은 Grade 12 과목으로 Grade 11 '
+                'ELA 또는 AP English Language & Composition이 선수 과목입니다. 학교는 선수 과목의 연간 평균 80 이상을 권장합니다. 권장 평균 또는 선수 과목 요건을 충족하지 못하면 과목 선택 전에 추가 상담을 받아야 합니다.',
+                0),
+               ('AP 영어 작문 Ledger 등재',
+                'College Board AP Course Ledger 2026–27의 베트남 English Language and Composition 검색에 이 학교가 VAIS JSC - Saint Paul American School로 등재돼 있습니다.',
+                4),
+               ('AP 영문학 Ledger 등재', 'English Literature and Composition을 따로 선택해 검색해도 같은 하노이 학교가 등재돼 있습니다.', 5),
+               ('ELA·SPELL 학습 기준',
+                '2026–27 고등부 핸드북의 학과별 기준표에는 English Language Arts에 Common Core State Standards와 AP Program Learning Standards, SPELL에 WIDA Framework가 적혀 '
+                '있습니다. 핸드북은 이 기준이 바뀔 수 있다고 덧붙입니다.',
+                2),
+               ('SPELL 배치',
+                'SPELL(St. Paul English Language Learners) 반은 SPELL 초기·수시 배치 평가로 정해집니다. 고등부 과목은 Grade 9·10 대상 High School SPELL 2·3이며 영어 숙련도 수준별로 반을 '
+                '나눕니다. 학교 SPELL 안내는 중·고등부 언어 발달 수업을 Grade 6~10에 둔다고 설명합니다.',
+                0),
+               ('수업 언어 정책(PLACE)',
+                '핸드북의 PLACE(Policy for Language Acquisition and Community Excellence)에서 모든 수업의 기본 언어는 영어이고, 학생의 모국어(L1)는 교사가 허락할 때 내용이나 지시를 확인하는 데 쓸 수 '
+                '있습니다.',
+                2),
+               ('튜터·AI 사용 규정', '핸드북에서 교사의 명시적 허락 없이 튜터·학원 강사와 과제를 함께 하는 것은 부정행위에 해당합니다. 과제에 AI 도구를 쓰려면 교사의 명시적 허락이 필요합니다.', 2),
+               ('성적 구성',
+                '핸드북의 기본 평가표에서 총괄평가(summative)는 성적의 최소 70%이며, 채점 토론(graded discussion)도 한 유형입니다. 과목에 따라 기말평가가 없을 수도 있고, 기말평가를 치르는 경우에는 학기 성적의 15~25%를 '
+                '차지할 수 있습니다. 수행 중심 과목은 총괄·형성평가 비중이 다를 수 있습니다.',
+                2)],
+     'courses': [('Grade 6·7·8',
+                  'Grade 6 ELA · Grade 7 ELA · Grade 8 ELA',
+                  '6·7학년 7 Traits of Writing · 8학년 Socrates·Shakespeare·Steinbeck·Bradbury 등 읽기, 리서치·MLA 형식 시작'),
+                 ('Grade 9', 'Grade 9 ELA', '단편·소설·시·희곡 4장르 · 과정·수정 중심 글쓰기, 비교·비평 분석, 개인 에세이, MLA 리서치 페이퍼'),
+                 ('Grade 9', 'Pre-AP English 9', '8학년 ELA 2학기 90% 이상 + MAP Reading·Language Usage 각각 75백분위 이상 + 교사 추천 + 교사가 제공하는 ELA 작문 샘플'),
+                 ('Grade 10', 'Grade 10 ELA', '세계문학 주요 작품 · 문법·어법·문장 구조·구두점 · narrative·persuasive writing'),
+                 ('Grade 10',
+                  'Pre-AP English 10',
+                  '9학년 ELA 2학기 90% 이상 + MAP Reading·Language Usage 각각 75백분위 이상 + 교사 추천 + 교사가 제공하는 ELA 작문 샘플 · 문학 이론·비평 입문'),
+                 ('Grade 11', 'Grade 11 ELA', 'F. Scott Fitzgerald·Nella Larsen·Kate Chopin 등 미국 문학과 역사적 맥락 · 청중 대상 발표'),
+                 ('Grade 11·12', 'AP English Language and Composition', '선수 Grade 10 ELA · 수사적 상황, 주장과 근거, 추론과 구성, 문체'),
+                 ('Grade 12', 'Grade 12 ELA', '글로벌 시민 주제 · 소설·비소설로 비판적 읽기·쓰기'),
+                 ('Grade 12', 'AP English Literature and Composition', '선수 Grade 11 ELA 또는 AP English Language & Composition · 인물·배경·구조·관점·비유적 언어'),
+                 ('Grade 9·10 (지원)', 'High School SPELL 2 · High School SPELL 3', 'SPELL 초기·수시 배치 평가로 결정 · 영어 숙련도 수준별 반')],
+     'general': [('AP Lang 시험: 자료를 엮는 주장과 표현을 읽는 분석',
+                  'College Board의 synthesis 문항에서는 자료 6개 가운데 3개 이상을 인용해 자기 논지를 뒷받침합니다. rhetorical analysis에서는 비문학 글의 표현 선택이 글의 목적에 어떻게 기여하는지 설명하고, '
+                  'argument에서는 주어진 논제에 근거를 붙여 답합니다.'),
+                 ('AP Lit 시험: 시·산문·작품 전체에서 찾는 근거',
+                  'College Board의 서술형 중 시 분석과 산문 소설 분석은 제시된 지문에서 해석의 근거를 찾는 문제입니다. literary argument에서는 주어진 문학 개념이 선택한 작품의 해석에 어떤 의미를 더하는지 논증합니다.')],
+     'lesson': ['Grade 9 ELA의 네 장르 중 단편과 희곡을 한 편씩 골라, 주인공의 갈등을 알려 주는 서술과 대사가 어떻게 다른지 비교합니다. 학교에 제출할 글은 가져오지 않고, 수업용 비교 문단에서 인용 뒤에 설명이 빠진 곳을 학생이 고쳐 봅니다.',
+                'SPASH AP English Language and Composition 과외(영어 작문)에서는 과목표의 수사적 상황(rhetorical situation)부터 다룹니다. 필자·독자·목적이 어긋난 해석을 한국어로 짚은 뒤, 학생이 연습 '
+                '지문의 문장 한 줄을 골라 그 표현이 독자를 설득하는 방식을 영어로 써 봅니다.',
+                'Grade 11 ELA에서는 Nella Larsen이나 Kate Chopin의 작품 속 인물이 놓인 시대를 먼저 살피고, 그 배경이 인물의 선택에 드러나는 대목을 찾아 설명합니다. SPASH AP English Literature and '
+                'Composition 과외(영문학)에서는 같은 장면에서 서술 관점이 달라지면 인물 해석도 어떻게 달라지는지 영어로 비교합니다.',
+                'Grade 12 ELA에서 글로벌 시민을 주제로 채점 토론(graded discussion)이 잡히면 학교가 안내한 평가일에 맞춰 연습합니다. 가령 수업용 소설과 비소설에서 개인의 환경 책임을 다르게 설명하는 구절을 하나씩 찾고, 토론에서 '
+                '어느 쪽 주장에 무슨 근거로 답할지 말로 먼저 정리합니다.',
+                'Pre-AP English 9 선발에 쓰는 ELA 작문은 교사가 제공하는 자료이므로 과외에서 준비한 글로 대신하지 않습니다. 학교 제출물과 집에서 치르는 평가는 다루지 않고, 별도의 연습 지문에서 학생이 고른 인용이 왜 자기 해석을 '
+                '뒷받침하는지 직접 설명하게 합니다.'],
+     'faq': [('SPASH Pre-AP English 9 과외를 알아보는데, MAP 점수만으로 선발되나요?',
+              '아닙니다. 2026–27 안내서에는 재학생의 Grade 8 ELA 2학기 평균 90%(A-) 이상, MAP Reading·Language Usage 각각 75백분위 이상, 영어 교사 추천, 교사가 제공하는 ELA 작문 샘플이 함께 적혀 있습니다. '
+              'Pre-AP English 10은 직전 과목이 Grade 9 ELA로 바뀝니다. 과외에서는 선발용 작문이 아니라 연습 지문에서 근거를 고르고 해석을 붙이는 법을 다룹니다. 다음 학년도에 지원한다면 그해 안내서에서 조건을 다시 확인하세요.'),
+             ('Grade 10 ELA를 듣고도 SPASH AP English Language and Composition(영어 작문)을 신청할 수 있나요?',
+              '네. 2026–27 과목표가 AP English Language and Composition의 선수 과목으로 적은 것은 Grade 10 ELA입니다. Pre-AP English 10은 필수로 표시되어 있지 않습니다. 선수 과목 요건이나 권장 연간 '
+              '평균 80에 미치지 못하면 과목 선택 전에 학교의 추가 상담이 필요합니다.'),
+             ('SPASH에서 AP 영어 두 과목을 목표로 하면 11학년에 무엇을 골라야 하나요?',
+              '2026–27 권장 순서표에서는 Grade 11에 AP English Language and Composition을, Grade 12에 AP English Literature and Composition을 선택하는 경로를 짤 수 있습니다. '
+              'Language Arts는 연간 1과목만 수강할 수 있고 영문학 AP는 12학년에만 열려 있어, 두 과목을 같은 해에 묶는 계획은 안내서와 맞지 않습니다. 영문학 AP 한 과목이 목표라면 Grade 11 ELA도 안내서에 적힌 선수 과목입니다.'),
+             ('고등부에 전학하면 SPASH SPELL 수업에 배정되나요?',
+              '전학 여부만으로 배정이 정해지는 것은 아닙니다. 학교의 초기·수시 배치 평가 결과에 따라 영어 숙련도별 반을 정하며, 2026–27 과목 안내서에 실린 고등부 지원 과목은 Grade 9·10의 High School SPELL 2와 High '
+              'School SPELL 3입니다. SPELL 배정 결과를 받으면 ELA가 같은 시간표에 어떻게 들어가는지도 학교에 확인하세요.'),
+             ('SPASH 영어 과제를 과외 선생님과 같이 보거나 AI로 다듬어도 되나요?',
+              '둘 다 담당 교사의 명시적 허락이 기준입니다. 학교 AI 기준표의 Zone 2는 글을 쓰기 전 계획 단계만 허용하고, Zone 3은 글을 다 쓴 뒤 피드백을 받는 범위로 AI가 새 내용을 쓰면 안 됩니다. 학생은 해당 과제에 교사가 지정한 기준을 '
+              '따라야 합니다. 인터튜터는 제출할 글을 고치거나 대신 쓰지 않습니다.')],
+     'teachers': ['T201', 'T013', 'T025'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Grade 8 ELA (Shakespeare 대사 인용·MLA), Grade 10 ELA (persuasive writing 문장 구조), Grade 11 AP English Language and Composition '
+                     '(synthesis 에세이)',
+     'sources': [{'url': 'https://drive.google.com/file/d/1mfrxsq4owaqqQxpPyvx5UDjHklib3Cn8/view?usp=sharing',
+                  'label': 'SPASH 공식 2026–27 Secondary Course Catalog pp.4·5·8~12·40~41 (ELA 졸업 요건·권장 순서·Pre-AP 선발·AP 선수 과목·SPELL, 학교 고등부 페이지 연결)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://stpaulhanoi.com/learn/middle-school-and-high-school/',
+                  'label': 'SPASH 공식 High School 안내 (AP 과목 목록·English Language and Learning Support)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://docs.google.com/document/d/153vZHJCPK08m54MkaUXkBop61sPLd8qcaqt6MKcS8dg/edit',
+                  'label': 'SPASH 공식 2026–27 High School Student Handbook (PLACE 언어 정책·Academic Integrity·AI Use·학습 기준·성적 비중, 학교 고등부 페이지 연결)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://stpaulhanoi.com/learn/english-spell/',
+                  'label': 'SPASH 공식 English Language Learners (SPELL) 안내 (Grade 6~10 언어 발달 수업)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apcourseaudit.inflexion.org/ledger/search?name=Paul&country=VN&subjects=[31]&year=20',
+                  'label': 'College Board AP Course Ledger 2026–27 · 베트남(VN) · English Language and Composition',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apcourseaudit.inflexion.org/ledger/search?name=Paul&country=VN&subjects=[35]&year=20',
+                  'label': 'College Board AP Course Ledger 2026–27 · 베트남(VN) · English Literature and Composition',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apstudents.collegeboard.org/courses/ap-english-language-and-composition/assessment',
+                  'label': 'College Board AP English Language and Composition 시험 안내 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apstudents.collegeboard.org/courses/ap-english-literature-and-composition/assessment',
+                  'label': 'College Board AP English Literature and Composition 시험 안내 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://drive.google.com/file/d/1L1RE_vtIIbSPAJqi87UzkrYDVPpds8Uq/view?usp=drive_link',
+                  'label': 'SPASH AI and Digital Support Tool Usage Chart (2026–27 고등부 핸드북 p.21 연결)',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- hanoi-international-school ib-english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'hanoi-international-school',
+     'key': 'ib-english',
+     'hub': 'english',
+     'subject': 'IB 영어',
+     'subject_full': 'IB 영어(MYP English Language & Literature·English Language Acquisition, DP English Language and Literature·English B)',
+     'title': '하노이 국제학교(HIS) IB 영어 과외 · English Language and Literature·English B',
+     'head_title': '하노이 국제학교(HIS) IB 영어 과외 · English A Lang & Lit·English B',
+     'desc': '하노이 국제학교(HIS) IB 영어 과외. MYP English Language Acquisition부터 DP English Language and Literature·English B까지, 글 비교와 구술을 학생의 과목에 맞춰 연습하는 1:1 '
+             '화상수업과 20분 무료 테스트.',
+     'chips': ['MYP 영어 언어와 문학·영어 습득', 'Grade 6~8 Phase 1·2 영어 지원', 'DP English A·B 모두 Block 1'],
+     'answer': 'Korean Language & Literature를 Group 1으로 고른다면, HIS English B 과외에서는 어떤 작문을 준비하나요? 2026–27 과목표는 English B와 영어 A인 English Language and '
+               'Literature를 모두 Block 1에 두고, Korean Language & Literature는 Block 2에 둡니다. 풀 IB 디플로마에서 English B를 고르면 Group 1 과목이 따로 필요해, 한국어 언어와 문학이 그 자리를 '
+               '채울 수 있습니다. 인터튜터 1:1 화상수업에서는 English B 작문에서 독자에 따라 글의 형식이 달라지는 이유를 한국어로 풀어 주고, 별도 연습 문제로 학생이 같은 소식을 영어 이메일과 기사로 각각 써 봅니다.',
+     'curr_line': 'IB PYP·MYP·DP 운영 | 2026–27 중등부 영어: MYP Grade 6~10, DP Grade 11~12',
+     'facts': [('IB 인가와 영어 과목 등록',
+                'IB 학교 등록부에서 HIS의 초등 PYP, 중등 MYP, 고등 DP 인가가 모두 확인됩니다. DP 등록 과목에 영어 언어와 문학(ENGLISH A LAL)과 English B(잉글리시 B)가 올라 있습니다.',
+                3),
+               ('Grade 6~10 영어 두 경로',
+                '2026–27 MYP 과목표는 영어 칸에 English Language & Literature와 English Language Acquisition을 OR로 나란히 두고, 한국어·베트남어·일본어 언어와 문학이나 French Language '
+                'Acquisition은 별도의 2nd Language Course 칸에 둡니다. 안내서는 언어와 문학을 모어 또는 모어에 가까운 학생의 과정으로, 언어 습득을 아직 그 언어의 기초를 익히는 학생의 과정으로 구분합니다.',
+                0),
+               ('Phase 검토와 WIDA',
+                '학교는 Language Acquisition을 6개 Phase로 나누고 매 학기 말에 다음 단계나 Language and Literature로 옮길지 검토합니다. Grade 6~10 English Language Acquisition 학생은 '
+                '매년 WIDA 검사로 영어 발달을 점검합니다.',
+                0),
+               ('Grade 6~8 초급 영어 지원',
+                '2026–27 핸드북은 Grade 6~8의 Phase 1·2 학생에게 추가 영어 수업을 안내합니다. 학교 웹의 BES(Beginner English Support) 설명에는 정규 영어를 이 수업으로 대체하지 않는다고 나옵니다.',
+                4),
+               ('DP 영어와 한국어 시간표',
+                '2026–27 DP 과목표에서 English Language and Literature(영어 A)와 English B는 모두 Block 1에 있고 HL·SL을 각각 열어 둡니다. Class of 2028 선택 양식에서는 블록마다 한 과목을 '
+                '고르며, 풀 IB 디플로마에 필요한 Group 1은 Block 2의 Korean Language & Literature로도 채울 수 있습니다.',
+                1),
+               ('English A로 이어지는 준비',
+                'HIS의 DP 교육과정 안내는 언어 숙련도가 높은 학생을 위한 Group 1 과정으로 Language and Literature를 소개하고, MYP에서 같은 계열을 공부한 학생에게 이 과목을 권합니다.',
+                2),
+               ('HIS 졸업장의 영어 학점',
+                'HIS 자체 졸업 학점표는 English와 Language를 별도 항목으로 두고, 두 항목 모두 Grade 9~12에 학년당 1학점, 최소 3학점을 요구합니다. DP의 영어 A·English B나 한국어 언어와 문학이 각각 어느 항목으로 '
+                '인정되는지는 안내서에 적혀 있지 않습니다.',
+                0),
+               ('채점 과제와 AI 사용', '중등부 안내서는 학생이 숙제를 직접 해야 한다고 명시합니다. 학업윤리 항목은 허가받지 않은 번역기나 AI를 사용하는 것을 부정행위로 분류합니다.', 0)],
+     'courses': [('Grade 6~10 (MYP)', 'English Language & Literature', '영어 모어·준모어 수준 대상 · MYP Language and Literature에서 DP 같은 계열로 이어가도록 권장'),
+                 ('Grade 6~10 (MYP)', 'English Language Acquisition', '6개 Phase · 매 학기 말 이동 검토 · Grade 6~8 Phase 1·2에 추가 영어 수업'),
+                 ('Grade 11~12 (DP, 2026–27)', 'English Language and Literature (HL/SL)', 'Group 1 · Block 1 · 영어 A(학교 과목표 표기)'),
+                 ('Grade 11~12 (DP, 2026–27)', 'English B (HL/SL)', 'Group 2 · Block 1 · 영어 A와 동시 선택 불가')],
+     'general': [('IB Language A: Language and Literature의 비교 쓰기',
+                  'IB의 Paper 2는 공부한 문학 작품 두 편을 한 질문 아래 비교하는 시험입니다. 작품마다 줄거리를 정리하는 것과 두 작품에서 같은 주제가 어떻게 다르게 드러나는지 논증하는 것은 다른 준비입니다.'),
+                 ('IB Language B의 쓰기와 듣기·읽기',
+                  '이전에 배운 언어를 더 발전시키는 과목입니다. Paper 1에서는 주어진 상황에 맞춰 글을 쓰고, Paper 2는 듣기와 읽기를 따로 평가합니다. 같은 문법을 알아도 읽은 내용을 파악하는 능력과 목적에 맞게 표현하는 능력은 따로 확인할 '
+                  '필요가 있습니다.')],
+     'lesson': ['HIS의 Grade 6~8 English Language Acquisition에서 Phase 1·2 영어 지원을 받는 학생과는 영어를 다른 교과에서도 쓸 수 있는지 살핍니다. 연습용 지도에서 두 장소의 위치를 영어로 설명한 뒤, 범례를 읽는 '
+                '말과 두 곳을 비교하는 말을 나누어 다시 말해 봅니다.',
+                'HIS는 MYP 과목별 평가 기준 네 가지의 점수를 학기 성적표에 보여 줍니다. English Language & Literature 학생과는 낮았던 기준 하나를 골라, 같은 기준으로 볼 수 있는 새 연습 글에서 무엇을 바꿨을 때 답이 '
+                '달라지는지 두 답을 나란히 놓고 살핍니다.',
+                'HIS 과목 선택 양식은 Group 1에서 언어 두 개를 고를 수 있다고 적고 있어, Block 1의 English Language and Literature와 Block 2의 Korean Language & Literature를 함께 듣는 '
+                '학생은 두 언어로 Paper 2(공부한 문학 작품 두 편 비교)를 준비합니다. HIS English Language and Literature 과외에서는 학생이 한국어로 먼저 세운 비교 논지를 영어 주제문으로 옮길 때 흐려지는 개념어를 '
+                '한국어로 짚고, 별도 연습용 발췌문 두 편으로 그 주제문을 뒷받침하는 영어 문단을 씁니다.',
+                'HIS는 평가 과제와 주요 과제를 마감 최소 일주일 전에 ManageBac에 올립니다. English B 과외는 학생이 ManageBac에서 확인한 새 과제 공지에 맞춰 그 주 연습 범위를 정하되, 학교에 낼 글은 다루지 않습니다. Paper '
+                '1 연습은 실제 과제와 다른 상황 카드로 하고, 카드의 독자와 목적을 보고 그 글의 종류를 고른 이유를 학생이 영어 한두 문장으로 먼저 설명한 뒤 씁니다.'],
+     'faq': [('HIS Grade 7의 BES가 Individuals and Societies 시간에 잡힐 수도 있나요?',
+              '학교 웹페이지는 BES를 Individuals and Societies(I&S, 개인과 사회) 시간에 추가로 편성하는 방식으로 설명합니다. 2026–27 핸드북은 Grade 6~8의 Phase 1·2 추가 영어를 다른 교과에 지장이 적도록 '
+              '배치한다고 안내합니다. BES가 정규 English Language Acquisition을 대신하지는 않으므로, 학생 시간표에서 두 영어 수업을 각각 확인해 주세요.'),
+             ('HIS에서 WIDA 결과가 좋아지면 이번 학기 중에 바로 English Language & Literature로 옮기나요?',
+              '안내서는 Grade 6~10 영어 습득 학생의 WIDA 검사를 연례 진전 점검으로, Phase 변경이나 언어와 문학으로의 이동은 학기 말에 역량을 살피는 절차로 각각 안내합니다. WIDA 점수 하나로 자동 이동한다고 적혀 있지는 않습니다.'),
+             ('Grade 10 때 영어 습득을 들었다면 HIS의 DP English Language and Literature는 신청할 수 없나요?',
+              '학교 DP 사이트의 Group 1 안내는 이 과목을 언어 숙련도가 높은 학생을 위한 과정으로 소개하고, MYP에서 Language and Literature를 들은 학생에게 DP에서도 그 과목을 권합니다. 영어 습득 이수자를 제외한다는 문구는 '
+              '없고, MYP 안에서도 영어 습득 학생은 학기 말 검토를 거쳐 언어와 문학으로 옮길 수 있습니다. 학생별 English A 수강 가능 여부는 DP 코디네이터에게 확인해 주세요.'),
+             ('HIS English B 과외에서 HL과 SL의 개인 구술 연습은 어떻게 달라지나요?',
+              'HIS의 2026–27 영어 B에는 두 레벨이 모두 있습니다. IB 안내상 SL은 과목 주제와 연결된 시각 자료를, HL은 수업에서 읽은 문학 작품의 발췌문을 출발점으로 삼습니다. 과외에서는 SL은 이미지의 세부를 주제에 연결해 설명하고, HL은 '
+              '앞뒤 맥락을 모르는 사람에게도 발췌문의 의미가 전해지게 말하는 연습을 합니다.'),
+             ('HIS ManageBac에 초안을 올리기 전에 영어 과외에서 문장을 다듬거나 AI 번역을 써도 되나요?',
+              '학교가 외부 채점 대상으로 분류한 과제는 초안과 최종본을 모두 ManageBac에 내며, 최종본은 학생이 직접 쓴 글임을 확인해야 합니다. 허가 없는 번역기나 AI 사용은 부정행위에 해당합니다. 인터튜터는 ManageBac에 올릴 초안이나 '
+              '최종본을 대신 쓰거나 다듬지 않습니다. 안내서가 요구하는 승인된 인용 방식(예: MLA)과 바꿔 쓰기(paraphrasing)는 수업용으로 따로 고른 기사 한 편으로 연습합니다.')],
+     'teachers': ['T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Grade 7 English Language Acquisition (수업에서 그림을 보고 영어로 설명하기), Grade 11 English B SL (시각 자료에서 구술 주제로 이어 말하기)',
+     'sources': [{'url': 'https://resources.finalsite.net/images/v1785731684/hisvietnamcom/rcns25o2sb9vg3jnmtci/English-SecondaryParentHandbook2026-27_FINALdocx-GoogleDocs.pdf',
+                  'label': 'HIS Secondary Parent Handbook 2026–27 pp.10–12, 17–20, 23, 30–31, 42–45 (인쇄 쪽수: 중등 과목표·Phase·평가·숙제 및 학업윤리)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://docs.google.com/document/d/11X0pMcXFxtQeEgS0TkiOUBRaWEBVGm711RCfiRvHC3k/preview',
+                  'label': 'HIS 공식 IB Diploma Class of 2028 Course Selection Form (2026–28 입학생용: 블록과 Group 1·2)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sites.google.com/hisvietnam.com/his-ibdp/course-information/group-1-language-a',
+                  'label': 'HIS 공식 IBDP 교육과정 사이트 Group 1 (Language A): Language and Literature (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/en/school/000929',
+                  'label': 'IB 공식 HIS 학교 등록정보 000929: PYP·MYP·DP와 영어 과목 (등록 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.hisvietnam.com/support/language-support',
+                  'label': 'HIS 공식 Language Support: 초등 EAL·중등 Beginner English Support (BES) (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature',
+                  'label': 'IB 공식 Language A: Language and Literature 평가 안내 (2026년 2월 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b',
+                  'label': 'IB 공식 Language B 평가 안내 (2026년 10월 갱신)',
+                  'checked': '2026-12-30'}],
+     'photo': True},
+    # ---------------------------------------------------------------- singapore-international-school-hanoi igcse-english (해외 베트남, 2026-12-30 확장 루틴 08:30)
+    {'school': 'singapore-international-school-hanoi',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': 'IGCSE 영어',
+     'subject_full': 'IGCSE 영어(Year 7~8 통합 English·IGCSE English First Language/Second Language·AS/A Level English Literature·AS English General Paper)',
+     'title': '싱가포르 국제학교 하노이(SIS) 영어 과외 · IGCSE English·AS/A Level English Literature·AS English General Paper',
+     'head_title': '싱가포르 국제학교 하노이(SIS) 영어 과외 · IGCSE English·A Level Literature',
+     'desc': '싱가포르 국제학교 하노이(SIS) 영어 과외. IGCSE English First Language·Second Language, AS/A Level English Literature, AS English General Paper 대비 1:1 '
+             '화상수업과 20분 무료 테스트.',
+     'chips': ['Gamuda Gardens Year 7~8 Cambridge·Singapore 통합 English',
+               'Year 9~10 IGCSE English (First Language or Second Language)',
+               'AS/A Level English Literature · AS English General Paper'],
+     'answer': 'Gamuda Gardens에서 IGCSE 영어 과정이 아직 정해지지 않았다면 Year 8 동안 무엇을 준비할까요? 학교는 Year 7~8 통합 교육과정에 English와 Global Perspectives를 두고, Year 9~10 영어 '
+               '과목에는 First Language 또는 Second Language를 안내하지만 두 과정의 배정 기준은 밝히지 않습니다. 인터튜터 1:1 화상수업에서는 Global Perspectives처럼 서로 다른 관점이 담긴 짧은 글을 골라, 주장과 '
+               '근거를 한국어로 구분해 본 뒤 그 차이를 학생이 영어 두 문장으로 써 봅니다. 과정이 확인되면 SIS IGCSE English as a Second Language 과외에서는 필요한 정보를 골라 짧게 전달하는 연습을, First '
+               'Language라면 독자와 목적에 맞춰 표현을 바꾸는 연습을 이어갑니다.',
+     'curr_line': 'Gamuda Gardens International Programme: Singapore 기반 English(Year 1~6) → Cambridge·Singapore 통합 English(Year 7~8) → IGCSE '
+                  'English(Year 9~10) → AS/A Level English Literature·AS 전용 English General Paper(학교 과목표 기준)',
+     'facts': [('Year 1~6 English',
+                'Gamuda Gardens는 Year 1~6의 English를 Singapore 교육과정에 기반해 가르치며, 확장 학습에 온라인 자료를 활용하는 English Competency Enhancement를 싣고 있습니다.',
+                0),
+               ('Year 7~8 English',
+                'Junior High에서는 English와 Global Perspectives가 모두 Cambridge·Singapore 통합 과목 목록에 있고, 온라인 자료를 활용한 English Competency Enhancement도 별도 항목으로 '
+                '안내합니다.',
+                0),
+               ('Year 9~10 IGCSE 영어',
+                'Gamuda Gardens의 2년제 IGCSE 과목표에는 영어가 “English (First Language or Second Language)”로 한 줄에 적혀 있습니다. 배정 기준과 시험 실라버스 코드는 이 과목표에 나오지 않습니다.',
+                0),
+               ('AS/A Level 영어 과목', 'Gamuda Gardens의 AS/A Level 과목표는 English Literature를 싣고, English General Paper에는 AS Level에서만 개설한다는 표시를 붙입니다.', 0),
+               ('Gamuda Gardens 2026–27 학년도', '중·고등부 연차 보고서의 2026–27 학년도 모집 계획표에는 IGCSE 1·2와 AS Level·A Level이 각각 기재돼 있습니다.', 1),
+               ('Gamuda Gardens 입학 배치',
+                '입학 안내의 placement test는 나이·학급 여석과 함께 입학 학년을 정할 때 고려하는 항목입니다. IGCSE 영어의 First Language와 Second Language를 나누는 시험이라고 안내하진 않습니다.',
+                2),
+               ('Ciputra의 학년 안내',
+                'Ciputra의 2026년 2월 International Programme 별첨은 Year 6까지만 학년을 싣습니다. 공통 교육과정 웹페이지에 고등 과정이 소개돼 있어도 해당 캠퍼스의 실제 개설 여부는 별도로 확인해야 합니다.',
+                4),
+               ('International Programme 영어 보충',
+                'Gamuda Gardens의 2026년 2월 International Programme 별첨에는 English as a Foreign Language(EFL) 항목이 있습니다. 대상 학년과 지원 기준은 그 문서에 나오지 않습니다.',
+                3)],
+     'courses': [('Year 1~6', 'English (Singapore 교육과정 기반)', '온라인 자료를 활용한 English Competency Enhancement 별도 안내'),
+                 ('Year 7~8', 'English (Cambridge·Singapore 통합)', '같은 통합 과목표에 Global Perspectives도 포함'),
+                 ('Year 9~10', 'IGCSE English (First Language or Second Language)', 'Gamuda Gardens 과목표의 한 항목 · 배정 기준과 시험 코드는 미기재'),
+                 ('Year 11~12', 'AS/A Level English Literature', '학교 공통 과정 안내: Year 11 말 AS 시험 · AS만 이수하거나 Year 12 A Level로 진학'),
+                 ('AS Level (Year 11)', 'English General Paper', '학교 과목표에서 AS 전용으로 표기 · 필수 여부나 선수 조건은 미기재')],
+     'general': [('Cambridge IGCSE 영어의 두 갈래',
+                  'First Language English(0500)는 독자 의식, 표현력, 추론을 기르는 데 초점을 둡니다. English as a Second Language(0510)는 실용 의사소통을 중심으로 읽기·쓰기·듣기·말하기를 다루되 말하기 '
+                  '점수는 전체 등급에 합산하지 않습니다. 이는 Cambridge 실라버스의 예이며 SIS 응시 코드나 배정 기준을 뜻하지 않습니다.'),
+                 ('Cambridge AS Level English General Paper(8021)',
+                  '2025–2027 시험 실라버스에서 Paper 1 Essay는 10개 논제 중 하나를 골라 1시간 15분 동안 에세이를 쓰고, Paper 2 Comprehension은 1시간 45분 동안 필수 독해 문항에 답합니다. 두 시험의 비중은 각각 '
+                  '50%입니다. 출제 영역은 사회·정치·역사, 과학·기술·환경, 문학·언어·예술·미디어 등을 아우릅니다.')],
+     'lesson': ['Gamuda Gardens Year 7~8 English에서 읽은 주제와 연결되는 별도 글 두 편을 비교합니다. Global Perspectives에도 쓸 수 있게 두 글이 같은 문제에 대해 각각 어떤 근거를 드는지 영어로 짧게 정리합니다.',
+                'Year 9~10에는 학교가 안내한 영어 과정과 응시 코드를 먼저 구분합니다. First Language 글쓰기에서는 같은 사실을 안내문과 의견문으로 바꿔 독자에 따라 어조를 조정하고, Second Language에서는 공지의 조건을 빠뜨리지 '
+                '않고 짧은 이메일로 전달해 봅니다.',
+                'SIS AS Level English General Paper 과외는 한 시사 쟁점에 대한 반례가 어떤 주장을 약화하는지 한국어로 짚고, 학생이 영어로 근거와 반론을 한 문단에 배치해 봅니다. 다음 회차에 처음 쓴 답과 고친 답을 나란히 '
+                '읽습니다.',
+                'Gamuda Gardens English Literature 수업에서 읽는 작품의 짧은 구절을 놓고, 인용이 화자의 태도를 어떻게 보여 주는지 말로 설명한 뒤 영어 분석 문단을 씁니다. Year 11 학년 말 AS 시험을 준비할 때는 제출용 '
+                '과제 대신 별도 연습 지문으로 연습합니다.'],
+     'faq': [('SIS IGCSE First Language English 과외를 알아보는데, 입학 배치고사로 영어 과정도 정해지나요?',
+              'Gamuda Gardens의 입학 안내에서 placement test는 학년을 정할 때 고려하는 항목입니다. Year 9~10 과목표에는 First Language 또는 Second Language만 적혀 있어, 입학 결과만으로 판단하지 말고 '
+              '영어 담당 교사에게 실제 과정명과 응시 코드를 확인하는 편이 좋습니다.'),
+             ('SIS에서 EFL을 받으면 IGCSE Second Language로 이어지나요?',
+              '세 캠퍼스의 International Programme 별첨에 English as a Foreign Language(EFL) 항목이 있지만, 어느 학년에 제공하는지, 대상은 누구인지, IGCSE 과정 선택과 연동되는지는 나오지 않습니다. Year '
+              '1~8의 English Competency Enhancement와 EFL을 같은 프로그램이라고 볼 근거도 없습니다.'),
+             ('SIS AS Level English General Paper 과외가 필요한데, 이 과목은 반드시 들어야 하나요?',
+              'Gamuda Gardens는 English General Paper에 AS에서만 개설된다고 표시했지만 필수 여부나 선수 조건은 밝히지 않았습니다. 실제 선택 과목을 확인한 뒤, Cambridge 8021로 응시한다면 시사 에세이와 독해가 각각 '
+              '절반이라 두 유형을 따로 연습하는 편이 좋습니다.'),
+             ('SIS 하노이에서 English Literature는 AS까지만 할 수도 있나요?',
+              'Gamuda Gardens 과목표에는 English Literature가 있고, 과정 안내에는 Year 11 말 AS 시험을 치른 뒤 AS만 마치거나 Year 12 A Level로 이어갈 수 있다고 적혀 있습니다. English '
+              'Literature를 등록할 때는 응시할 단계를 교사와 확인하세요.'),
+             ('Ciputra나 Van Phuc에 다녀도 같은 캠퍼스에서 IGCSE 영어를 듣나요?',
+              '두 캠퍼스의 웹페이지에는 IGCSE 경로가 소개되지만 2026년 2월 International Programme 별첨의 학년은 Year 6까지만 나옵니다. Gamuda Gardens 중·고등부는 2026–27 연차 보고서에 IGCSE 1·2를 '
+              '별도로 올렸습니다. Year 6 이후 통학과 수업을 계획하기 전에 진학할 캠퍼스를 현재 학교에 확인하세요.')],
+     'teachers': ['T001', 'T013', 'T025'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 9 IGCSE English Second Language (안내문의 조건을 빠뜨리지 않고 이메일 쓰기), Year 11 AS English General Paper (반론에 근거 덧붙이기)',
+     'sources': [{'url': 'https://gamudagardens.sis.edu.vn/academic/international-programme/',
+                  'label': 'SIS @ Gamuda Gardens 공식 International Programme (English·IGCSE·AS/A Level 과목표, 학년도 표기 없음)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://gamudagardens.sis.edu.vn/wp-content/uploads/pdf/B%C3%A1o%20c%C3%A1o%20th%C6%B0%E1%BB%9Dng%20ni%C3%AAn%20-%20SIS@GG%20(JHS-HS).upload.pdf',
+                  'label': 'SIS @ Gamuda Gardens 중·고등부 2026–2027 연차 보고서 (p. 2, IGCSE·AS·A Level 모집 계획)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://gamudagardens.sis.edu.vn/admissions/admission-policy-requirements/',
+                  'label': 'SIS @ Gamuda Gardens 공식 입학 안내 (학년 배치, 학년도 표기 없음)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://gamudagardens.sis.edu.vn/wp-content/uploads/2026/08/SIS-Gamuda-Gardens_Annex-1_International-Programme_-10-Feb-2026_EN.pdf',
+                  'label': 'SIS @ Gamuda Gardens International Programme 별첨 (2026년 2월, 학년·EFL 항목)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ciputra.sis.edu.vn/wp-content/uploads/2026/08/SIS-Ciputra_Annex-1_International-Programme-Feb-2026-EN.pdf',
+                  'label': 'SIS @ Ciputra International Programme 별첨 (2026년 2월, 학년·EFL 항목)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://vanphuc.sis.edu.vn/wp-content/uploads/2026/08/SIS-Van-Phuc_Annex1_International-Programme_-11-Feb-2026-EN.pdf',
+                  'label': 'SIS @ Van Phuc International Programme 별첨 (2026년 2월, 학년·EFL 항목)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ciputra.sis.edu.vn/academic/international-programme/',
+                  'label': 'SIS @ Ciputra 공식 International Programme (공통 교육과정 소개, 학년도 표기 없음)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://vanphuc.sis.edu.vn/academic/international-programme/',
+                  'label': 'SIS @ Van Phuc 공식 International Programme (공통 교육과정 소개, 학년도 표기 없음)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://gamudagardens.sis.edu.vn/wp-content/uploads/pdf/School%20Website%20-%20About%20Us,%20Academic%20staff%20-%20GAMUDA%202026-2027.pdf',
+                  'label': 'SIS @ Gamuda Gardens 2026–2027 교사 배치표 (pp. 8–9, IGCSE 영어 및 고등부 English Literature)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-english-first-language-0500/',
+                  'label': 'Cambridge IGCSE First Language English 0500 일반 과정 소개',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-english-second-language-oral-endorsement-0510/',
+                  'label': 'Cambridge IGCSE English as a Second Language 0510 일반 과정 소개 (말하기 별도 등급)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/664519-2025-2027-syllabus.pdf',
+                  'label': 'Cambridge AS Level English General Paper 8021 실라버스 (2025–2027 시험, pp. 8–9)',
+                  'checked': '2026-12-30'}]},
 ]

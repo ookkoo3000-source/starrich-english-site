@@ -2366,7 +2366,18 @@
   "credit": "Own work",
   "file": "img/schools/concordia-international-school-hanoi.jpg"
  },
- "hanoi-international-school": null,
+ "hanoi-international-school": {
+  "title": "File:Trường Quốc tế Hà Nội, 48 Liễu Giai, Hà Nội 001.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_Qu%E1%BB%91c_t%E1%BA%BF_H%C3%A0_N%E1%BB%99i,_48_Li%E1%BB%85u_Giai,_H%C3%A0_N%E1%BB%99i_001.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Phan Minh Tuấn",
+  "credit": "Own work",
+  "file": "img/schools/hanoi-international-school.jpg",
+  "modified": false,
+  "alt": "정문 위에 'HANOI INTERNATIONAL SCHOOL' 간판과 번지 48이 보이는 하노이 국제학교(HIS) 입구",
+  "caption": "하노이 리에우자이(Liễu Giai) 거리 48번지 하노이 국제학교(HIS) 정문(2015년 10월 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "british-vietnamese-international-school-hanoi": null,
  "st-paul-american-school-hanoi": null,
  "singapore-international-school-hanoi": null,
