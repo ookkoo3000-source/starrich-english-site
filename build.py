@@ -1599,6 +1599,83 @@ def area_subject_links_html(rows, area, rel):
             f'</div></section>\n')
 
 
+# ---- 학교+과목 페이지 '함께 준비하는 것' 블록 (2026-12-30 사용자 요청) ----
+# 학부모는 같은 수업을 '영어과외'·'에세이 과외'·'SAT 과외'·'AP 영어'처럼 다른 이름으로 찾는다.
+# 페이지 과목명·과목표로 과정(AP·IB·IGCSE·A Level)과 고등 과정 여부를 판단해 관련 수업을 본문에 자연스럽게 적는다.
+# SAT 사실은 College Board 공식 안내 기준(확인 2026-12-30). 고등 과정이 없는 초등·중등 페이지에는 SAT를 넣지 않는다.
+SAT_SOURCES = [
+    ("https://satsuite.collegeboard.org/sat/whats-on-the-test/structure", "College Board, How the SAT Is Structured"),
+    ("https://international.collegeboard.org/toolkit/sat-policy/understanding-sat/format-digital-content-scoring", "College Board International, SAT Format, Content, and Scoring"),
+]
+SAT_CHECKED = "2026-12-30"
+_SS_HIGH = re.compile(r'(Grade|G|그레이드)\s?(9|10|11|12)\b|Year\s?(10|11|12|13)\b|\bDP\b|Diploma|\bAP\b|IGCSE|GCSE|A ?Level|AS Level|고등|고[123]|1[0-2]학년|9학년|Sixth|Form [4-6]|Secondary [3-5]|Lycée|Seconde|Terminale|Klasse 1[0-2]|OSSD|Dogwood|MYP 5|High School', re.I)
+
+
+def ss_text(p):
+    return " ".join([p["title"], p["subject_full"], p["curr_line"], str(p["courses"])])
+
+
+def ss_has_high(p):
+    return bool(_SS_HIGH.search(ss_text(p)))
+
+
+def ss_curr_keys(p):
+    t = " ".join([p["title"], p["subject_full"], p["curr_line"]])
+    keys = []
+    if re.search(r'\bAP\b', t): keys.append("ap")
+    if re.search(r'\bIB\b|\bDP\b|\bMYP\b|English A|English B|Analysis and Approaches|Applications and Interpretation', t): keys.append("ibdp")
+    if re.search(r'IGCSE', t): keys.append("igcse")
+    if re.search(r'A ?Level|AS Level', t): keys.append("alevel")
+    return keys
+
+
+def ss_kw_block(p, s, rel):
+    """(본문 섹션 html, 추가 FAQ (q, a) 또는 None, 근거 문장)"""
+    if p["hub"] not in ("english", "math", "algebra"):
+        return "", None, ""
+    eng = p["hub"] == "english"
+    subj = next(x for x in SUBJECTS if x["key"] == ("english" if eng else "math"))
+    name, kname = s["name"], ("영어" if eng else "수학")
+    keys, high = ss_curr_keys(p), ss_has_high(p)
+    items, tags = [], ["학교 성적(내신·GPA)"]
+    if eng:
+        items.append(("학교 영어 성적(내신·GPA)", f"{name} 영어 수업의 과제·퀴즈·학기 평가를 학교 syllabus와 채점 기준(rubric)에 맞춰 준비합니다. 학부모님들이 흔히 ‘영어 내신’이나 ‘GPA 관리’라고 부르시는 부분입니다."))
+        items.append(("리딩·라이팅·에세이", "긴 지문을 정독하고 근거를 찾는 읽기, 문단 구성과 thesis, 인용 형식, 퇴고까지 영어 글쓰기를 단계별로 봅니다. 에세이는 학생이 직접 쓰고, 수업에서는 구조와 논리를 함께 점검합니다."))
+        tags.append("리딩·라이팅·에세이")
+    else:
+        items.append(("학교 수학 성적(내신·GPA)", f"{name} 수학 수업의 퀴즈·단원평가·학기 시험을 학교 syllabus 기준으로 준비합니다. 학부모님들이 흔히 ‘수학 내신’이나 ‘GPA 관리’라고 부르시는 부분입니다."))
+        items.append(("영어로 된 수학 문제와 서술형 풀이", "문제 조건을 영어로 읽고 식으로 옮기는 과정과 풀이 근거를 영어 문장으로 쓰는 연습을 합니다. 설명은 한국어로 하고 용어는 학교에서 쓰는 영어 그대로 맞춥니다."))
+    for k in keys:
+        cn = CURRICULA[k]["name"]
+        items.append((f"{cn} {kname}", " · ".join(subj["by"][k]) + "."))
+        tags.append(f"{cn} {kname}")
+    faq, ev = None, ""
+    if high:
+        if eng:
+            items.append(("SAT 영어(Reading and Writing)", "미국 대학 지원을 생각한다면 SAT Reading and Writing 섹션도 함께 준비할 수 있습니다. College Board 안내 기준 SAT는 Reading and Writing(64분)과 Math(70분) 두 섹션, 총 2시간 14분의 디지털 시험이고 점수는 400~1600점(섹션별 200~800점)입니다. 학교 영어 수업에서 하는 정독·근거 찾기·문법이 SAT 영어 점수와 바로 이어집니다."))
+        else:
+            items.append(("SAT 수학(Math)", "미국 대학 지원을 생각한다면 SAT Math 섹션도 함께 준비할 수 있습니다. College Board 안내 기준 SAT는 Reading and Writing(64분)과 Math(70분) 두 섹션, 총 2시간 14분의 디지털 시험이고 점수는 400~1600점(섹션별 200~800점)입니다. 학교 수학의 대수·함수 기초가 SAT 수학 점수와 바로 이어집니다."))
+        tags.append(f"SAT {kname}")
+        sec = "Reading and Writing" if eng else "Math"
+        faq = (f"{name} {p['subject']} 과외로 SAT도 함께 준비할 수 있나요?",
+               f"네. {BRAND} 수업은 SAT 준비와 학습 계획 관리도 다룹니다. 학교 {kname} 수업 준비와 SAT {sec} 준비를 한 계획으로 묶을 수 있고, 응시 시기와 목표 점수는 학생의 학년·학교 시험 일정·지원 계획을 보고 상담 때 정합니다. SAT 시험 구성은 College Board 공식 안내를 기준으로 안내합니다.")
+        ev = "‘함께 준비하는 것’의 SAT 시험 구성은 College Board 공식 안내(" + ", ".join(
+            f'<a href="{u}" target="_blank" rel="noopener">{esc(l)}</a>' for u, l in SAT_SOURCES) + f", 확인일 {SAT_CHECKED}) 기준입니다."
+    else:
+        items.append(("다음 학년 준비", f"다음 학년·상급 학교로 올라가기 전에 {'읽기·쓰기' if eng else '기초 연산과 개념'}의 빈 곳을 먼저 채웁니다. SAT·AP 같은 고등 과정 시험은 이 페이지 대상 학년보다 뒤의 일이라 지금은 다루지 않습니다."))
+    if eng:
+        items.append(("입학·전학 영어 준비", "국제학교·국제고 입학이나 전학을 앞두고 있다면 학교가 안내하는 영어 평가에 맞춰 읽기·쓰기를 먼저 점검합니다. 평가 종류와 일정은 학교 공식 입학 안내를 따릅니다."))
+    cards = "".join(f'<div class="card"><h3>{esc(h)}</h3><p>{esc(t)}</p></div>' for h, t in items)
+    alias = ("‘영어과외’, ‘에세이 과외’, ‘SAT 과외’" if high else "‘영어과외’, ‘리딩 과외’, ‘영어 글쓰기’") if eng else ("‘수학과외’, ‘AP·IB 수학 과외’, ‘SAT 수학 과외’" if high else "‘수학과외’, ‘연산·개념 보충’, ‘선행’")
+    html_ = f"""
+<section style="background:#fff"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">함께 준비하는 것</span><h2>{esc(name)} {esc(p['subject'])} 과외로 함께 준비하는 것: {esc(' · '.join(tags))}</h2><p>학부모님들은 {alias}처럼 서로 다른 이름으로 찾으시지만, 한 학생에게는 하나의 학습 계획으로 이어지는 경우가 많습니다. 아래는 수업 범위에 대한 일반 안내이며 {esc(name)} 자료가 아닙니다.</p></div>
+  <div class="grid g2">{cards}</div>
+</div></section>
+"""
+    return html_, faq, ev
+
+
 def build_school_subjects(schools, countries, city_pages, posts):
     import about_content as ac
     rel = "../"
@@ -1635,8 +1712,10 @@ def build_school_subjects(schools, countries, city_pages, posts):
             rv = "".join(f'<blockquote class="ss-review"><b>{esc(reviews[n]["title"])}</b><p>{esc(reviews[n]["text"])}</p>'
                          f'<cite>국제학교 학부모(익명, 게시 동의) · 학교명은 밝히지 않은 후기</cite></blockquote>' for n in p["reviews"])
             rv = f'<h3 style="margin-top:22px">학부모 후기</h3>{rv}'
+        kw_html, kw_faq, kw_ev = ss_kw_block(p, s, rel)
+        faq_list = list(p["faq"]) + ([kw_faq] if kw_faq else [])
         faqs = "".join(f"<details{' open' if i == 0 else ''}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>"
-                       for i, (q, a) in enumerate(p["faq"]))
+                       for i, (q, a) in enumerate(faq_list))
         # 내부 링크: 학교 페이지, 과목 허브, 같은 도시(없으면 같은 국가) 다른 학교의 학교+과목 페이지, 그 학교 칼럼
         others = [o for o in SS_PAGES if o["school"] != p["school"] and by_slug[o["school"]]["city"] == s["city"]]
         scope = f"{s['city']} 다른 학교"
@@ -1709,7 +1788,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
   인터튜터 선생님 구성: {tfacts['basis']} 해외 대학·대학원 학위 {tfacts['overseas_degree']}명, 교원자격·TESOL 등 {tfacts['cert']}명. <a href="{rel}about.html">선생님 구성과 매칭 기준</a></p>
   {rv}
 </div></section>
-
+{kw_html}
 <section id="faq" style="background:#fff"><div class="wrap faq">
   <div class="sec-head"><span class="eyebrow">FAQ</span><h2>{esc(name_subj)} 자주 묻는 질문</h2></div>
   {faqs}
@@ -1730,7 +1809,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
   <dl class="evidence-list">
     <div><dt>공식 출처</dt><dd><ul class="evidence-src">{src_items}</ul></dd></div>
     <div><dt>공식 확인 범위</dt><dd>‘학교 자료로 확인한 내용’과 과목표는 위 출처에서 확인한 내용입니다. 출처에 없는 진도·평가 방식은 추측하지 않았습니다. 학교 자료는 학년도마다 바뀔 수 있으니 최종 판단 전에는 학교 공식 안내를 다시 확인해 주세요.</dd></div>
-    <div><dt>일반 설명</dt><dd>‘학년별 학습 포인트와 흔한 어려움’은 교육과정 일반 설명이며 이 학교 자료가 아닙니다.</dd></div>
+    <div><dt>일반 설명</dt><dd>‘학년별 학습 포인트와 흔한 어려움’은 교육과정 일반 설명이며 이 학교 자료가 아닙니다. {kw_ev}</dd></div>
     <div><dt>선생님 정보</dt><dd>{BRAND} 선생님 프로필(2026년 12월 기준) 요약이며 이름·사진은 싣지 않습니다.</dd></div>
     <div><dt>수업료·테스트</dt><dd>{BRAND} 공개 수업료표(<a href="{rel}index.html#tuition">홈 수업료</a>)와 약 20분 무료 테스트 운영 기준입니다. 학교와의 제휴는 없습니다.</dd></div>
     <div><dt>최종 업데이트</dt><dd><time datetime="{PAGE_UPDATED_TOKEN}">{PAGE_UPDATED_TOKEN}</time> · 이 페이지 내용이 마지막으로 바뀐 날</dd></div>
@@ -1764,7 +1843,7 @@ def build_school_subjects(schools, countries, city_pages, posts):
                         "description": f"{tf['weeks']}주 기준 1개월 수업료({tf['combo_txt']}). {months} 등록 시 {tf['pct']}% 할인.",
                         "url": home + "#tuition"}},
             {"@type": "FAQPage", "@id": url + "#faq", "isPartOf": {"@id": url + "#webpage"},
-             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
+             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq_list]},
             {"@type": "Organization", "@id": org, "name": BRAND, "url": home},
         ]
         body = add_jsonld(body, {"@context": "https://schema.org", "@graph": graph})
