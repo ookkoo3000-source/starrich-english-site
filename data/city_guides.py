@@ -5098,4 +5098,1792 @@ GUIDES = {'city/korea-16.html': {'intro': '광주 북구에서는 이름이 비�
                         'columns': ['unlicensed-international-schools-korea-check-2026',
                                     'international-school-transfer-guide-korea-2026-27'],
                         'scope': '이 도시 안내는 학교 공식 사이트, ISI 외국인학교 정보 포털, 교육부·교육청, 국가법령정보센터 자료를 확인일 기준으로 '
-                                 '정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'}}
+                                 '정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/china-12.html': {'intro': '우한시의 외국인 자녀 학교 안내는 우한 양쯔 국제학교(WYIS), 우한 프랑스 국제학교(EFIW), 우한 메이플리프 국제학교 세 곳과 '
+                                 '2022년 학생 모집을 앞두고 있던 ISA 우한 국제학교를 소개하고, 2023년에는 후베이성 교육청이 우한 베이시스 외국인 자녀 학교 '
+                                 '설립을 승인했습니다. 이 가운데 EFIW는 경제기술개발구에 있는 WYIS 캠퍼스 안에서 프랑스 교육과정을 운영하고, WYIS 고등부는 '
+                                 'AP 과목을 개설합니다. 메이플리프의 외국인 자녀 과정은 9학년에서 끝나고 ISA는 전 학년에 IB를 적용한다고 밝혀, 학교마다 운영 '
+                                 '학년과 교육과정 조합이 다릅니다.',
+                        'schools': [{'name': '우한 양쯔 국제학교',
+                                     'name_en': 'Wuhan Yangtze International School',
+                                     'kind': '중국 교육부 승인 외국인 자녀 학교',
+                                     'curriculum': '영어로 운영하는 미국식 교육과정, 고등부 AP',
+                                     'grades': '유아부(Pre-K)~12학년',
+                                     'url': 'https://wyischina.com/',
+                                     'src': {'url': 'https://wyischina.com/',
+                                             'label': '우한 양쯔 국제학교 공식 소개',
+                                             'checked': '2026-12-30',
+                                             'quote': 'providing transformative, holistic Pre K-12 education '
+                                                      'in English.'},
+                                     'page': 'school/wuhan-yangtze-international-school.html'},
+                                    {'name': '우한 프랑스 국제학교',
+                                     'name_en': 'Wuhan French International School (École Française '
+                                                'Internationale de Wuhan)',
+                                     'kind': '후베이성 교육청 승인 외국인 자녀 학교',
+                                     'curriculum': '프랑스 국가 교육과정, 중등 CNED 원격 과정',
+                                     'grades': '유아부~프랑스 중등 마지막 학년(3ème), 학교 과정 안내 기준',
+                                     'url': 'https://efiwuhan.com/',
+                                     'src': {'url': 'https://efiwuhan.com/cursus-scolaire',
+                                             'label': '우한 프랑스 국제학교 학년별 교육과정',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Le collège – Cycles 3 et 4 (6ème à 3ème)'}},
+                                    {'name': 'ISA 우한 국제학교',
+                                     'name_en': 'ISA Wuhan International School',
+                                     'kind': '외국인 자녀 학교(우한시 안내 기준)',
+                                     'curriculum': 'IB 교육과정(전 학년, 우한시 발표 기준)',
+                                     'grades': '유치원~12학년(K–12 운영 허가)',
+                                     'url': 'https://www.isawhis.com/',
+                                     'src': {'url': 'https://english.wuhan.gov.cn/H_1/NWP/202202/t20220221_1925859.shtml',
+                                             'label': '우한시 ISA 우한 국제학교 인가·개교 안내',
+                                             'checked': '2026-12-30',
+                                             'quote': 'The school adopts IB curriculum for all grades'}},
+                                    {'name': '우한 메이플리프 국제학교(K~9 외국인 자녀 학교)',
+                                     'name_en': 'Wuhan Maple Leaf International School (K-9 Foreign '
+                                                'Nationals School)',
+                                     'kind': '후베이성 교육청 승인 외국인 자녀 학교',
+                                     'curriculum': '캐나다 브리티시컬럼비아주(BC) 교육과정',
+                                     'grades': '유치원(K)~9학년',
+                                     'url': 'https://mapleleafworldschool.com/china/schools/wuhan',
+                                     'src': {'url': 'https://english.wuhan.gov.cn/living4in4wuhan/schooling4for4foreign4children/202110/t20211026_1819513.shtml',
+                                             'label': '우한시 외국인 자녀 학교 안내',
+                                             'checked': '2026-12-30',
+                                             'quote': 'It offers courses of BC of Canada from kindergarten '
+                                                      'to the 9th grade'}},
+                                    {'name': '우한 베이시스 외국인 자녀 학교',
+                                     'name_en': 'BASIS School for Children of Foreign Personnel in Wuhan '
+                                                '(BASIS International School Wuhan)',
+                                     'kind': '후베이성 교육청 승인 외국인 자녀 학교',
+                                     'curriculum': 'BASIS Curriculum(AP를 포함하는 교육과정)',
+                                     'grades': '인가 범위 초등·중등·고등, 2023년 가을 Pre-K~9학년으로 개교(운영기관 소개)',
+                                     'url': 'https://biwh.basischina.com/',
+                                     'src': {'url': 'https://jyt.hubei.gov.cn/zfxxgk/fdzdgknr_GK2020/xkfw_GK2020/xzxkjg_GK2020/202309/t20230926_4868949.shtml',
+                                             'label': '후베이성 교육청 베이시스 설립 승인문',
+                                             'checked': '2026-12-30',
+                                             'quote': '学校办学层次包括小学、初中、高中教育'}}],
+                        'facts': [{'h': '학교 이름이 비슷해도 입학 창구는 다릅니다',
+                                   'p': '우한시는 WYIS를 중국 교육부가 승인한 외국인 자녀 학교로 안내합니다. WYIS는 학생 본인의 비중국 여권을 요구하고, '
+                                        '중국 본토 국적 학생은 받지 않는다고 명시합니다. 한국 여권이 있는 학생은 여권 요건에 해당하지만, 별도로 학교의 서류 '
+                                        '심사와 입학 평가를 거칩니다. 우한 베이시스도 후베이성 교육청 승인문에 외국인 자녀 학교로 명시돼 있고 운영기관은 우한 '
+                                        '캠퍼스를 국제·이중언어 학교로 소개하므로, 어느 학교에 지원하는지 구분해야 합니다.',
+                                   'src': [{'url': 'https://english.wuhan.gov.cn/living4in4wuhan/schooling4for4foreign4children/202110/t20211026_1819513.shtml',
+                                            'label': '우한시 WYIS 인가 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'upon the approval of the Ministry of Education'},
+                                           {'url': 'https://wyischina.com/admissions/requirements-fees',
+                                            'label': 'WYIS 입학 요건',
+                                            'checked': '2026-12-30',
+                                            'quote': 'The student must possess a foreign (non-Chinese) '
+                                                     'passport.'},
+                                           {'url': 'https://jyt.hubei.gov.cn/zfxxgk/fdzdgknr_GK2020/xkfw_GK2020/xzxkjg_GK2020/202309/t20230926_4868949.shtml',
+                                            'label': '후베이성 교육청 베이시스 설립 승인문',
+                                            'checked': '2026-12-30',
+                                            'quote': '同意设立武汉贝赛思外籍人员子女学校'},
+                                           {'url': 'https://jobs.basisinternationalschools.com/global/en/basis-international-bilingual-school-wuhan',
+                                            'label': '우한 베이시스 캠퍼스 공식 소개',
+                                            'checked': '2026-12-30',
+                                            'quote': 'BASIS International & Bilingual Schools Wuhan opened '
+                                                     'in fall 2023.'},
+                                           {'url': 'https://blog.basisinternationalschools.com/faq-about-the-basis-curriculum',
+                                            'label': '학교 운영기관의 BASIS 교육과정 설명',
+                                            'checked': '2026-12-30',
+                                            'quote': 'The BASIS Curriculum is an AP-infused, integrated '
+                                                     'liberal arts curriculum'}]},
+                                  {'h': '양쯔 고등부의 졸업 학점과 AP는 별개입니다',
+                                   'p': 'WYIS의 고등부 안내서는 졸업에 필요한 학점을 23학점으로 명시하며, AP Computer Science A를 개설 '
+                                        '과목으로 소개합니다. 미국 대학 진학을 준비할 때 졸업 학점은 고교에서 채우는 요건이고, AP 성적으로 대학 학점을 '
+                                        '받거나 입문 과목을 건너뛸 수 있는지는 대학이 결정합니다. AP Computer Science A를 수강 중이라면, '
+                                        '인터튜터는 학생이 학교에서 받은 과제를 바탕으로 코드 실행 결과를 한 줄씩 추적하고 틀린 이유를 말로 설명하는 1:1 '
+                                        '연습을 합니다.',
+                                   'src': [{'url': 'https://wyis-web-assets.oss-cn-hangzhou.aliyuncs.com/keydocuments/wyishighschoolprofile2025-26.pdf',
+                                            'label': 'WYIS 고등부 2025–26 프로필: 졸업 요건',
+                                            'checked': '2026-12-30',
+                                            'quote': '23 high school credits are required for graduation.'},
+                                           {'url': 'https://wyis-web-assets.oss-cn-hangzhou.aliyuncs.com/keydocuments/wyishighschoolprofile2025-26.pdf',
+                                            'label': 'WYIS 고등부 2025–26 프로필: AP 과목',
+                                            'checked': '2026-12-30',
+                                            'quote': 'AP Computer Science A'},
+                                           {'url': 'https://apstudents.collegeboard.org/about-ap-scores',
+                                            'label': 'College Board AP 점수 활용 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'each college makes its own decisions about what scores '
+                                                     'it will grant'}]},
+                                  {'h': '프랑스 중등부는 CNED에 교내 지도와 영어 수업을 더합니다',
+                                   'p': 'EFIW는 유아부부터 프랑스 교육과정을 따르며, 중등 첫해인 6ème부터는 프랑스 국립 원격교육기관 CNED의 과정으로 '
+                                        '공부하고 현장에서 교사의 지도를 받습니다. 중등 학생은 같은 캠퍼스의 WYIS에서 과학이나 기술 같은 과목을 영어로 '
+                                        '배우는 수업에도 참여합니다. 프랑스어로 개념을 배웠지만 영어로 과학 수업을 듣는 학생이라면, 1:1로 그날 배운 개념을 '
+                                        '영어 핵심어로 정리하고 실험 결과를 짧은 문장으로 설명하는 연습을 할 수 있습니다.',
+                                   'src': [{'url': 'https://efiwuhan.com/cursus-scolaire',
+                                            'label': 'EFIW 중등부 CNED·영어 수업 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'les collégiens poursuivent leur participation aux '
+                                                     'enseignements en anglais'},
+                                           {'url': 'https://efiwuhan.com/choisir-l-efiw',
+                                            'label': 'EFIW 프랑스 교육과정과 양쯔 캠퍼스 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'Implantée au sein du campus de la Wuhan Yangtze '
+                                                     'International School (WYIS)'},
+                                           {'url': 'https://english.wuhan.gov.cn/living4in4wuhan/schooling4for4foreign4children/202110/t20211026_1819513.shtml',
+                                            'label': '우한시 프랑스 국제학교 인가 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'upon approval of the Department of Education of Hubei '
+                                                     'Province'}]},
+                                  {'h': '양쯔는 8월에 개학하고, 반일 수업은 별도로 공지합니다',
+                                   'p': 'WYIS 학생들은 공식 학사력에 따라 2026년 8월 11일(화)에 새 학년 첫 수업을 들었습니다. 1학기가 끝난 '
+                                        '2026년 12월 18일에는 반일 수업으로 11시 30분에 하교했으며, 이는 우한 현지 11시 30분, 한국 12시 '
+                                        '30분에 해당합니다. 우한은 한국보다 한 시간 늦으므로 수업 예약에 두 지역 시간을 함께 적고, 반일 수업 사례를 평상시 '
+                                        '하교 시간으로 쓰지 않습니다. 평일 화상수업 시간은 귀가 일정과 학교 시간표에 맞춰 상담 때 정합니다.',
+                                   'src': [{'url': 'https://wyis-web-assets.oss-cn-hangzhou.aliyuncs.com/keydocuments/wyiscalendar2026-27.pdf',
+                                            'label': 'WYIS 2026~27 공식 학사력',
+                                            'checked': '2026-12-30',
+                                            'quote': '08/11 First day of school'},
+                                           {'url': 'https://wyischina.com/newsletters/2026/12/end-of-year-holiday-events',
+                                            'label': 'WYIS 12월 18일 반일 수업 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'all students will be dismissed at 11:30.'},
+                                           {'url': 'https://korean.beijing.gov.cn/beijinginfo/facts/demographicgeography/202012/t20201228_2186939.html',
+                                            'label': '베이징시 중국 표준시간 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': "'베이징 시간'은 중국 전역의 표준시간이다."}]},
+                                  {'h': '우한한국주말학교와 정규 한국학교는 구분합니다',
+                                   'p': '주우한총영사관은 2022년 국경일 행사에서 우한한국주말학교 학생들이 한국 전통민요를 공연했다고 기록합니다. 이 기록은 '
+                                        '당시 활동을 보여 주지만, 현재 모집이나 수업 일정까지 알려 주는 자료는 아닙니다. 교육부 재외교육기관포털의 중국 정규 '
+                                        '한국학교 목록에는 우한 소재 학교가 올라 있지 않으므로, 주말학교 행사 기록을 한국 초·중·고 정규 교육과정 개설 근거로 '
+                                        '보지 않습니다.',
+                                   'src': [{'url': 'https://www.mofa.go.kr/cn-wuhan-ko/brd/m_22789/view.do?seq=1346825',
+                                            'label': '주우한총영사관 2022년 국경일 행사 기록',
+                                            'checked': '2026-12-30',
+                                            'quote': '우한한국주말학교 학생들의 한국 전통민요 공연'},
+                                           {'url': 'https://okep.moe.go.kr/koschl/orgInfo/orgSearch/search.do',
+                                            'label': '교육부 재외교육기관포털 중국 한국학교 목록',
+                                            'checked': '2026-12-30',
+                                            'quote': "한국학교: 16개국 34개교('26.3.1. 기준)"}]}],
+                        'faq': [{'q': '주재 발령이 늦어 학기 중에 우한에 가면 WYIS에 지원할 수 있나요?',
+                                 'a': 'WYIS는 4분기를 제외하고 신규 지원서를 수시로 받으며, 2026~27학년도 학사력에서 4분기는 3월 22일에 시작합니다. '
+                                      '유아부 지원자는 담임과 준비도 면담을 하고, 1학년 이상 지원자는 영어 듣기·말하기·읽기·쓰기를 평가받습니다. 학교는 영어 '
+                                      '평가를 대면 또는 온라인으로 진행할 수 있다고 안내하므로, 출국 전에 평가 일정을 문의할 수 있습니다.',
+                                 'src': [{'url': 'https://wyischina.com/admissions/apply',
+                                          'label': 'WYIS 수시 지원 및 입학 평가 절차',
+                                          'checked': '2026-12-30',
+                                          'quote': 'accept applications for new students throughout the year '
+                                                   'except for quarter 4.'},
+                                         {'url': 'https://wyis-web-assets.oss-cn-hangzhou.aliyuncs.com/keydocuments/wyiscalendar2026-27.pdf',
+                                          'label': 'WYIS 2026~27 공식 학사력 4분기 시작일',
+                                          'checked': '2026-12-30',
+                                          'quote': '03/22 Quarter 4 begins'},
+                                         {'url': 'https://wyischina.com/admissions/apply',
+                                          'label': 'WYIS 1학년 이상 영어 평가 안내',
+                                          'checked': '2026-12-30',
+                                          'quote': 'The English assessment may be conducted in person or '
+                                                   'online.'}]},
+                                {'q': '메이플리프 외국인 자녀 학교에서 9학년을 마치면 10학년은 어디서 다니나요?',
+                                 'a': '메이플리프의 우한 캠퍼스는 K~9 외국인 자녀 학교와 10~12학년 국제고등부를 별도로 소개합니다. 같은 캠퍼스에서 이어 '
+                                      '다니려면 국제고등부의 과정과 진급 조건을 따로 알아봐야 합니다. 우한에서 다른 고등 과정도 고려한다면 미국식 AP를 운영하는 '
+                                      'WYIS와 IB를 운영하는 ISA 우한 국제학교를 비교할 수 있습니다.',
+                                 'src': [{'url': 'https://mapleleafworldschool.com/china/schools/wuhan',
+                                          'label': '메이플리프 우한 캠퍼스 학년 구성',
+                                          'checked': '2026-12-30',
+                                          'quote': 'a grade 10-12 programme along with a K-9 Foreign '
+                                                   'Nationals School.'},
+                                         {'url': 'https://wyischina.com/learning/secondary',
+                                          'label': 'WYIS 중등부 공식 안내',
+                                          'checked': '2026-12-30',
+                                          'quote': 'We offer a variety of AP classes for high school '
+                                                   'students'},
+                                         {'url': 'https://english.wuhan.gov.cn/H_1/NWP/202202/t20220221_1925859.shtml',
+                                          'label': '우한시 ISA 우한 국제학교 교육과정 안내',
+                                          'checked': '2026-12-30',
+                                          'quote': 'The school adopts IB curriculum for all grades'}]},
+                                {'q': '메이플리프 K~9 과정만 마치고 한국으로 돌아오면 9학년이 재외국민 전형의 고교과정으로 계산되나요?',
+                                 'a': '대교협 2027학년도 기본사항의 재외국민(2% 이내) 전형은 부모의 국외 근무 3년(1,095일) 이상과 함께, 학생이 그 '
+                                      '나라 학교에서 고교과정 1개 학년 이상을 포함해 중·고교과정 3개 학년 이상을 수료하도록 정합니다. 메이플리프의 K~9 '
+                                      '과정만 마치고 귀국하는 경우 그 학년이 고교과정 요건을 채우는지가 관건이며, 세부 자격 기준은 대학마다 모집요강에 정합니다.',
+                                 'src': [{'url': 'https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf',
+                                          'label': '대교협 2027학년도 대학입학전형기본사항 개정본: 부모 재직조건',
+                                          'checked': '2026-12-30',
+                                          'quote': '부모 중 한 명이 역년으로 통산 3년(1,095일) 이상 국외 근무/사업/영업하여야 함'},
+                                         {'url': 'https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf',
+                                          'label': '대교협 2027학년도 기본사항: 자녀 재학조건',
+                                          'checked': '2026-12-30',
+                                          'quote': '고교과정 1개 학년 이상(해당 기간에 진행되는 학제상의 모든 학기)을 포함'},
+                                         {'url': 'https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf',
+                                          'label': '대교협 2027학년도 기본사항: 대학별 자격 기준',
+                                          'checked': '2026-12-30',
+                                          'quote': '자격기준을 대학입학전형관리위원회의 심의를 거쳐 결정하고 모집요강에 명시함'}]}],
+                        'links': [('school/wuhan-yangtze-international-school.html',
+                                   'Wuhan Yangtze International School(WYIS) 과외'),
+                                  ('region/china.html', '중국 국제학교 과외'),
+                                  ('city/china-1.html', '상하이 국제학교 과외'),
+                                  ('subject/math.html', '국제학교 수학과외')],
+                        'columns': ['three-year-overseas-special-admission-2028-eligibility',
+                                    'foreign-vs-overseas-korean-special-admission-2028'],
+                        'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
+                                 '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/china-8.html': {'intro': '셴린의 난징 인터내셔널 스쿨(NIS)은 유아 과정부터 12학년까지 IB 연속과정을 운영하고, 장닝구의 브리티시 스쿨 오브 '
+                                '난징(BSN)은 영국 잉글랜드 교육과정에서 IGCSE와 A-level로 이어집니다. 젠예구의 이튼하우스는 초등 IB PYP와 중등 '
+                                '케임브리지 과정을 함께 운영하므로, 난징에서는 같은 초등 IB PYP를 거쳐도 학교에 따라 IB Diploma 또는 '
+                                'IGCSE·A-level로 고교 과정이 갈립니다.',
+                       'schools': [{'name': '난징 인터내셔널 스쿨',
+                                    'name_en': 'Nanjing International School',
+                                    'kind': '외국인 자녀 학교(外籍人员子女学校)',
+                                    'curriculum': 'IB PYP·MYP·DP',
+                                    'grades': 'Pre-K~Grade 12',
+                                    'url': 'https://www.nischina.org/',
+                                    'src': {'url': 'https://english.nanjing.gov.cn/LivinginNanjing/ChildrensEducation/Internationalschools/202405/t20240515_4666989.html',
+                                            'label': '난징시 교육국 NIS 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'an IB World School and an IB Continuum School'},
+                                    'page': 'school/nanjing-international-school.html'},
+                                   {'name': '브리티시 스쿨 오브 난징',
+                                    'name_en': 'The British School of Nanjing',
+                                    'kind': '국제학교(외국 여권 소지 학생만 입학)',
+                                    'curriculum': '잉글랜드 국가교육과정, IGCSE·A-level',
+                                    'grades': 'Early Years(2세)~Year 13',
+                                    'url': 'https://www.nordangliaeducation.com/bsn-nanjing',
+                                    'src': {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/parent-essentials',
+                                            'label': 'BSN 학부모 교육과정 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'Key Stage 5 (A-levels) – Years 12 and 13'},
+                                    'page': 'school/the-british-school-of-nanjing.html'},
+                                   {'name': '이튼하우스 인터내셔널 스쿨 난징',
+                                    'name_en': 'EtonHouse International School Nanjing',
+                                    'kind': '외국인 자녀 학교(外籍人员子女学校)',
+                                    'curriculum': '유아 과정, IB PYP, 케임브리지 과정(IGCSE·A-level)',
+                                    'grades': '유아~Grade 12(2~18세)',
+                                    'url': 'https://www.etonhouse.com.cn/nanjing',
+                                    'src': {'url': 'https://english.nanjing.gov.cn/LivinginNanjing/ChildrensEducation/Internationalschools/202405/t20240515_4667029.html',
+                                            'label': '난징시 교육국 이튼하우스 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'including IGCSE and A-levels for students in grades 6 '
+                                                     'to 12'}},
+                                   {'name': '베이시스 인터내셔널 스쿨 난징',
+                                    'name_en': 'BASIS International School Nanjing',
+                                    'kind': '국제학교',
+                                    'curriculum': '미국계 BASIS Curriculum',
+                                    'grades': 'PreK-1~Grade 12',
+                                    'url': 'https://binj.basischina.com/',
+                                    'src': {'url': 'https://wb.nanjing.gov.cn/english_67934/foreignerservices/education',
+                                            'label': '난징시 외사판공실 영어 교육기관 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'a transformative early childhood and K – 12 '
+                                                     'education'}}],
+                       'facts': [{'h': 'NIS의 학교 졸업장과 IB Diploma',
+                                  'p': 'NIS의 학교 프로필은 학교 자체 졸업장만 받는 경로와, 학교 졸업장에 IB Diploma 또는 일부 IB DP 과목을 '
+                                       '더하는 경로를 따로 안내합니다. 전체 IB Diploma 과정은 Higher Level과 Standard Level 과목에 '
+                                       '더해 Theory of Knowledge, Extended Essay 등을 이수합니다. 1:1 수학 보충은 IB 이수 '
+                                       '여부와 과목 수준을 먼저 구분해, 학생이 수업에서 쓰는 풀이와 시험에서 요구하는 서술을 함께 점검합니다.',
+                                  'src': [{'url': 'https://resources.finalsite.net/images/v1761632137/nanjing/nanjing/x2stwi43c9wdxtb6eitu/NISSchoolProfile2025-26.pdf',
+                                           'label': 'NIS 학교 프로필: 졸업 경로',
+                                           'checked': '2026-12-30',
+                                           'quote': 'NIS High School Diploma and IB Diploma Courses'},
+                                          {'url': 'https://resources.finalsite.net/images/v1761632137/nanjing/nanjing/x2stwi43c9wdxtb6eitu/NISSchoolProfile2025-26.pdf',
+                                           'label': 'NIS 학교 프로필: IB 과정',
+                                           'checked': '2026-12-30',
+                                           'quote': 'In the IB DP, students have 3 Higher Level and 3 '
+                                                    'Standard Level subjects'}]},
+                                 {'h': 'BSN은 Year 12부터 선택 과목을 좁힙니다',
+                                  'p': 'BSN의 Year 10~11 IGCSE에서는 영어 언어, 영어 문학, 수학, 과학이 공통입니다. 대학 진학을 준비하는 '
+                                       'Year 12~13에는 보통 A-level 과목 서너 개를 골라 더 깊게 공부합니다. IGCSE 영어 문학 1:1 '
+                                       '수업이라면 작품 속 표현을 근거로 답안을 쓰는 연습에, A-level 수학이라면 실제로 선택한 과목의 단원과 풀이에 시간을 '
+                                       '씁니다.',
+                                  'src': [{'url': 'https://www.nordangliaeducation.com/bsn-nanjing/parent-essentials',
+                                           'label': 'BSN 학부모 안내: 학년별 교육과정',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Key Stage 4 (IGCSE) – Years 10 and 11'},
+                                          {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/academic-excellence/upper-secondary',
+                                           'label': 'BSN 중등 상급과정: IGCSE 공통 과목',
+                                           'checked': '2026-12-30',
+                                           'quote': 'English language, English literature, maths, and '
+                                                    'science'},
+                                          {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/academic-excellence/a-levels',
+                                           'label': 'BSN A-level 과목 안내',
+                                           'checked': '2026-12-30',
+                                           'quote': 'select the three or four A-level subjects that play to '
+                                                    'their strengths'}]},
+                                 {'h': '젠예구 이튼하우스와 치샤구 베이시스',
+                                  'p': '이튼하우스 난징은 젠예구에서 유아부터 중등까지 운영하며, 초등 IB PYP에 이어 6~12학년은 영국식 과정에서 '
+                                       'IGCSE와 A-level을 공부합니다. 치샤구 대학타운의 베이시스 난징은 PreK-1부터 Grade 12까지 미국계 '
+                                       'BASIS 교육과정을 운영합니다. 이튼하우스에서 IGCSE를 준비하는 학생의 1:1 보충은 이전 IB 수업의 진도보다 현재 '
+                                       '학교의 시험 과목과 과제에 맞춥니다.',
+                                  'src': [{'url': 'https://english.nanjing.gov.cn/LivinginNanjing/ChildrensEducation/Internationalschools/202405/t20240515_4667029.html',
+                                           'label': '난징시 교육국 이튼하우스 과정',
+                                           'checked': '2026-12-30',
+                                           'quote': 'including IGCSE and A-levels for students in grades 6 '
+                                                    'to 12'},
+                                          {'url': 'https://english.nanjing.gov.cn/LivinginNanjing/ChildrensEducation/Internationalschools/202405/t20240515_4666987.html',
+                                           'label': '난징시 교육국 베이시스 캠퍼스와 학년',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Located in University Town, Qixia District, Nanjing'},
+                                          {'url': 'https://wb.nanjing.gov.cn/english_67934/foreignerservices/education',
+                                           'label': '난징시 외사판공실 베이시스 교육과정',
+                                           'checked': '2026-12-30',
+                                           'quote': 'with the cutting-edge BASIS Curriculum'}]},
+                                 {'h': 'BSN 금요일은 한국 시각 오후 4시에 하교합니다',
+                                  'p': '난징은 한국보다 한 시간 늦습니다. BSN 안내상 월~목 하교는 난징 오후 4시(한국 오후 5시), 금요일은 난징 오후 '
+                                       '3시(한국 오후 4시)입니다. 2026~27학년도 BSN 첫 학기는 8월 17일에 시작했고, NIS도 학교 프로필에서 '
+                                       '학년을 8월부터 이듬해 6월까지로 안내합니다. BSN 학생의 평일 화상 수업은 정규 하교 시각에 통학 시간을 더해 '
+                                       '잡습니다.',
+                                  'src': [{'url': 'http://wb.shandong.gov.cn/art/2015/4/13/art_7147_430495.html',
+                                           'label': '중국 산둥성 외사판공실 시차 안내',
+                                           'checked': '2026-12-30',
+                                           'quote': '韩国时间比中国时间早一小时。'},
+                                          {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/parent-essentials/school-bus',
+                                           'label': 'BSN 통학 안내: 요일별 하교 시각',
+                                           'checked': '2026-12-30',
+                                           'quote': '4:00 pm from Monday to Thursday, and 3:00 pm on '
+                                                    'Friday.'},
+                                          {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/parent-essentials/calendar',
+                                           'label': 'BSN 2026~27학년도 공식 학사력',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Monday 17 Aug to Friday 11 Dec 2026'},
+                                          {'url': 'https://resources.finalsite.net/images/v1761632137/nanjing/nanjing/x2stwi43c9wdxtb6eitu/NISSchoolProfile2025-26.pdf',
+                                           'label': 'NIS 학교 프로필: 학년도 운영 월',
+                                           'checked': '2026-12-30',
+                                           'quote': 'At NIS, the school calendar year runs from August to '
+                                                    'June.'}]},
+                                 {'h': '한국어 교육은 남경한글 사랑학교와 구분해 봅니다',
+                                  'p': '난징에서 주말에 한국어를 이어갈 곳으로는 주상하이총영사관이 관할하는 ‘남경한글 사랑학교’가 재외동포 교육 포털 스터디코리안 '
+                                       '목록에 나옵니다. 교육부 재외교육기관포털의 중국 한국학교 현황에는 장쑤성의 소주한국학교와 무석한국학교가 있지만 난징 소재 '
+                                       '학교는 올라 있지 않습니다. 남경한글 사랑학교는 정규 한국학교와 별개이므로, 평일에 다닐 학교의 교육과정과 한국어를 이어갈 '
+                                       '방법을 나누어 살펴봅니다.',
+                                  'src': [{'url': 'https://mstudy.korean.net/joinMgmt/hischool_list.do?page=1&search_word=%EB%82%A8%EA%B2%BD',
+                                           'label': '스터디코리안 남경 한글학교 검색 결과',
+                                           'checked': '2026-12-30',
+                                           'quote': '남경한글 사랑학교'},
+                                          {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=14&menu_seq=102',
+                                           'label': '교육부 재외교육기관포털 한국학교 기관 현황 및 연락처',
+                                           'checked': '2026-12-30',
+                                           'quote': '소주 한국학교'}]}],
+                       'faq': [{'q': '한국 여권을 가진 아이는 NIS와 BSN에 어떻게 지원하나요?',
+                                'a': 'NIS는 장쑤성에 합법적으로 체류하는 외국인의 외국 국적 동반 자녀를 주된 모집 대상으로 안내합니다. 신청 시 학생과 부모의 '
+                                     '여권 사본을 준비하고, 가족이 이미 중국에 체류 중이라면 학생과 부모의 유효한 중국 거류허가 사본도 냅니다. BSN 역시 외국 '
+                                     '여권을 요구하며, 학생과 부모의 비자 등 증빙을 받고 Year 4 이상 입학 지원 학생은 평가를 진행합니다.',
+                                'src': [{'url': 'https://nis.openapply.cn/pages/6862',
+                                         'label': 'NIS 입학 안내 및 장쑤성 규정 제24조 학교 번역',
+                                         'checked': '2026-12-30',
+                                         'quote': 'expatriates legally staying in Jiangsu Province'},
+                                        {'url': 'https://nis.openapply.cn/',
+                                         'label': 'NIS 입학 서류 안내',
+                                         'checked': '2026-12-30',
+                                         'quote': 'Copy of passport information page for both applicant and '
+                                                  'parents'},
+                                        {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/admissions/entry-requirements',
+                                         'label': 'BSN 여권·비자 및 입학 평가',
+                                         'checked': '2026-12-30',
+                                         'quote': 'we do assess every child who joins us in Year 4 or '
+                                                  'above'}]},
+                               {'q': '학기 도중 난징으로 발령이 나면 NIS·BSN 입학은 언제 가능한가요?',
+                                'a': 'NIS는 2026~27학년도에 해당 학년 자리가 남아 있으면 학년 중에도 원서를 받는다고 안내합니다. BSN도 연중 온라인 '
+                                     '지원을 받으므로, 두 학교를 비교할 때는 새 학년 시작일뿐 아니라 희망 입학일과 배정받을 학년을 함께 문의하면 됩니다. '
+                                     'IGCSE에 중간 진입하는 경우에는 현재 배우는 과목과 BSN의 공통·선택 과목이 어떻게 이어지는지도 물어볼 수 있습니다.',
+                                'src': [{'url': 'https://nis.openapply.cn/',
+                                         'label': 'NIS 2026~27학년도 수시 지원 안내',
+                                         'checked': '2026-12-30',
+                                         'quote': 'throughout the school year where spaces are still '
+                                                  'available in the grade level'},
+                                        {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/admissions/entry-requirements',
+                                         'label': 'BSN 연중 지원 안내',
+                                         'checked': '2026-12-30',
+                                         'quote': 'You can complete our simple online application at any '
+                                                  'time during the year.'},
+                                        {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/academic-excellence/upper-secondary',
+                                         'label': 'BSN IGCSE 과목 구성',
+                                         'checked': '2026-12-30',
+                                         'quote': 'They also choose from a range of options'}]},
+                               {'q': 'NIS의 IB Diploma나 BSN의 A-level 졸업장이 있으면 재외국민전형 자격도 따라오나요?',
+                                'a': 'IB Diploma와 A-level은 각 학교의 대학 진학 준비 과정이지만, 졸업만으로 한국 대학 재외국민전형 지원 자격이 '
+                                     '생기지는 않습니다. 대교협은 자격을 졸업장 종류로 정하지 않고, 학생이 난징 같은 국외 학교에서 보낸 학년 수(고교 한 학년을 '
+                                     '포함해 중·고교 세 학년 이상)와 부모의 국외 근무·체류 요건으로 따지며, 초·중등 전 과정을 국외에서 마친 학생은 따로 '
+                                     '분류합니다.',
+                                'src': [{'url': 'https://resources.finalsite.net/images/v1761632137/nanjing/nanjing/x2stwi43c9wdxtb6eitu/NISSchoolProfile2025-26.pdf',
+                                         'label': 'NIS 졸업 과정 안내',
+                                         'checked': '2026-12-30',
+                                         'quote': 'NIS High School Diploma and IB Diploma'},
+                                        {'url': 'https://www.nordangliaeducation.com/bsn-nanjing/academic-excellence/upper-secondary',
+                                         'label': 'BSN 대학 진학 및 A-level 안내',
+                                         'checked': '2026-12-30',
+                                         'quote': 'the process of choosing and applying for university'},
+                                        {'url': 'https://www.kcue.or.kr/_upload/news/2026/07/31/application_8366fe4b41bdfd2721e0b5596d3a265d.pdf',
+                                         'label': '대교협 2027학년도 대학입학전형기본사항: 자격기준',
+                                         'checked': '2026-12-30',
+                                         'quote': '중·고교과정을 3개 학년 이상 수료하여야 함'}]}],
+                       'links': [('school/nanjing-international-school.html',
+                                  'Nanjing International School(NIS) 과외'),
+                                 ('school/the-british-school-of-nanjing.html',
+                                  'The British School of Nanjing 과외'),
+                                 ('city/china-7.html', '쑤저우 국제학교 과외'),
+                                 ('region/china.html', '중국 국제학교 과외')],
+                       'columns': ['twelve-year-overseas-special-admission-2028-requirements',
+                                   'three-year-overseas-special-admission-2028-eligibility'],
+                       'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
+                                '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/china-9.html': {'intro': '항저우에서 IB 학교를 고를 때는 어느 학년까지 다닐 수 있는지부터 봐야 합니다. 항저우 인터내셔널 스쿨(HIS)은 12학년까지 '
+                                '운영하지만 와하하 국제학교의 공식 안내는 9학년까지입니다. 웰링턴의 IGCSE·A Level, 첸장 베이시스의 AP까지 비교하면, 같은 '
+                                '나이에 전학하더라도 이어서 공부할 과정이 달라집니다.',
+                       'schools': [{'name': '항저우 인터내셔널 스쿨 (HIS)',
+                                    'name_en': 'Hangzhou International School',
+                                    'kind': '외국인 자녀 학교(杭州国际学校)',
+                                    'curriculum': 'IB PYP·MYP·DP, HIS 고교 졸업장 과정',
+                                    'grades': '유아부(Early Years)~12학년',
+                                    'url': 'https://www.his-china.org/',
+                                    'src': {'url': 'https://resources.finalsite.net/images/v1789978879/hzscishisnet/ypbu8j7ohodunyaj5rjl/HighSchoolProfile2025-260916.pdf',
+                                            'label': 'HIS 2026–27 고등부 프로필 1~2쪽',
+                                            'checked': '2026-12-30',
+                                            'quote': 'from Early Years through Grade 12'},
+                                    'page': 'school/hangzhou-international-school.html'},
+                                   {'name': '웰링턴 칼리지 인터내셔널 항저우',
+                                    'name_en': 'Wellington College International Hangzhou',
+                                    'kind': '외국인 자녀 학교(浙江杭州惠灵顿外籍人员子女学校)',
+                                    'curriculum': '잉글랜드 국가 교육과정 기반, IGCSE, A Level',
+                                    'grades': 'Year 1~13 운영(Sixth Form 포함), 공식 FAQ의 지원 가능 범위는 Year 1~12',
+                                    'url': 'https://hangzhou.wellingtoncollege.cn/',
+                                    'src': {'url': 'https://hangzhou.wellingtoncollege.cn/faqs',
+                                            'label': '웰링턴 항저우 공식 입학 FAQ 3번',
+                                            'checked': '2026-12-30',
+                                            'quote': 'In Years 12 and 13, pupils will undertake a two-year A '
+                                                     'Level course'},
+                                    'page': 'school/wellington-college-international-hangzhou.html'},
+                                   {'name': '항저우 첸장 베이시스 국제학교',
+                                    'name_en': 'BASIS International School Hangzhou',
+                                    'kind': '외국인 자녀 학교(浙江杭州钱江贝赛思外籍人员子女学校)',
+                                    'curriculum': '미국식 BASIS 교육과정, AP',
+                                    'grades': '유아부(Pre-K)~12학년',
+                                    'url': 'https://bihz.basischina.com/',
+                                    'src': {'url': 'https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3257/site/attach/0/46a326cba6df46e984953087719654d5.pdf',
+                                            'label': '항저우시 교육국 외국인 자녀 학교 청서(2021): 교육과정·학교 명부',
+                                            'checked': '2026-12-30',
+                                            'quote': 'BASIS provides AP program.'}},
+                                   {'name': '항저우 와하하 국제학교',
+                                    'name_en': 'Wahaha International School',
+                                    'kind': '외국인 자녀 학교(杭州娃哈哈外籍人员子女学校)',
+                                    'curriculum': 'IB PYP·MYP',
+                                    'grades': '1~9학년(2026–27 공식 안내)',
+                                    'url': 'https://www.wischina.org/',
+                                    'src': {'url': 'https://www.wischina.org/2026-2027-g1-admission-announcement-%E6%96%B0%E4%B8%80%E5%B9%B4%E7%BA%A7%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A',
+                                            'label': '와하하 국제학교 2026–27 입학 공고',
+                                            'checked': '2026-12-30',
+                                            'quote': 'An International school with full PYP and MYP '
+                                                     'authorization'}}],
+                       'facts': [{'h': 'HIS의 10학년과 11학년 사이',
+                                  'p': 'HIS에서는 9~10학년에 MYP를 공부하고, 이 과정의 Personal Project는 외부 평가용으로 제출합니다. '
+                                       '11~12학년의 IB DP는 여섯 과목과 소논문(Extended Essay) 등을 포함하며, 학교 자체의 HIS 고교 '
+                                       '졸업장은 별도 요건을 적용합니다. DP 1:1 수학은 HIS 과목표에서 학생이 실제로 듣는 과목과 수준(SL·HL)을 먼저 '
+                                       '확인하고, 그 과목의 시험 문제 유형으로 연습합니다.',
+                                  'src': [{'url': 'https://resources.finalsite.net/images/v1789978879/hzscishisnet/ypbu8j7ohodunyaj5rjl/HighSchoolProfile2025-260916.pdf',
+                                           'label': 'HIS 고교 프로필: MYP·DP 및 고교 졸업 요건',
+                                           'checked': '2026-12-30',
+                                           'quote': 'capstone Personal Project that is submitted for '
+                                                    'external assessment'},
+                                          {'url': 'https://resources.finalsite.net/images/v1789978879/hzscishisnet/ypbu8j7ohodunyaj5rjl/HighSchoolProfile2025-260916.pdf',
+                                           'label': 'HIS 고교 프로필: DP 수학 선택 과목',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Mathematics: Analysis and Approaches SL & HL'}]},
+                                 {'h': '웰링턴은 IGCSE 뒤 A Level',
+                                  'p': '웰링턴 항저우는 Year 10~11에 IGCSE를 운영하며 수학·영어·중국어·과학을 필수로 둡니다. 이어지는 Year '
+                                       '12~13의 Sixth Form에서는 A Level 세 과목을 골라 2년 동안 공부합니다. HIS의 여섯 과목 IB DP와 '
+                                       '달리 A Level은 선택 과목을 좁혀 깊게 공부하므로, 웰링턴 Year 10 학생의 1:1 수학은 먼저 현재 IGCSE '
+                                       '단원과 시험 범위에 맞춥니다.',
+                                  'src': [{'url': 'https://hangzhou.wellingtoncollege.cn/academic/senior-school',
+                                           'label': '웰링턴 항저우 중등부: IGCSE 필수 과목',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Mathematics, English, Chinese, and Science are core '
+                                                    'compulsory subjects'},
+                                          {'url': 'https://hangzhou.wellingtoncollege.cn/academic/senior-school',
+                                           'label': '웰링턴 항저우 중등부: A Level 선택 과목 수',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Pupils will choose three subjects to study over the two '
+                                                    'years'},
+                                          {'url': 'https://hangzhou.wellingtoncollege.cn/faqs',
+                                           'label': '웰링턴 항저우 입학 FAQ: IGCSE와 Sixth Form 운영 학년',
+                                           'checked': '2026-12-30',
+                                           'quote': 'In Years 12 and 13, pupils will undertake a two-year A '
+                                                    'Level course'}]},
+                                 {'h': '상청구에서 비교하는 AP와 IB',
+                                  'p': '항저우시 교육국의 2021년 외국인 자녀 학교 청서는 상청구의 첸장 베이시스 국제학교를 AP 개설교로 안내하고, 학교 '
+                                       '네트워크는 현재 유아부부터 12학년까지 운영한다고 설명합니다. 같은 청서에서 상청구 학교로 함께 분류된 와하하 국제학교는 '
+                                       '2026–27 안내에서 1~9학년 IB 과정을 제시하고, 1~5학년 PYP의 과목 영역으로 수학과 과학 등을 소개합니다. '
+                                       '와하하 초등 학생의 1:1 수업에서는 학교 수학 문제의 풀이를 영어로 설명하는 식으로 현재 과제부터 다룹니다.',
+                                  'src': [{'url': 'https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3257/site/attach/0/46a326cba6df46e984953087719654d5.pdf',
+                                           'label': '항저우시 교육국 외국인 자녀 학교 청서(2021): 상청구 소재 학교 및 AP',
+                                           'checked': '2026-12-30',
+                                           'quote': 'BASIS provides AP program.'},
+                                          {'url': 'https://basisoverseas.com/schools',
+                                           'label': 'BASIS 학교 네트워크 항저우 캠퍼스 소개',
+                                           'checked': '2026-12-30',
+                                           'quote': 'in grades Pre-K through grade 12'},
+                                          {'url': 'https://www.wischina.org/2026-2027-g1-admission-announcement-%E6%96%B0%E4%B8%80%E5%B9%B4%E7%BA%A7%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A',
+                                           'label': '와하하 국제학교 2026–27 입학 공고: 운영 학년과 PYP 과목',
+                                           'checked': '2026-12-30',
+                                           'quote': 'offering IB programs throughout Grade 1 to Grade 9'}]},
+                                 {'h': 'HIS 초등부 하교와 한국 수업 시각',
+                                  'p': 'HIS 학사력에서 이번 학년의 출발점은 2026년 8월 19일(수)입니다. 유아부~5학년 일과표의 정규 하교 시각인 항저우 '
+                                       '오후 3시는 한국 오후 4시이며, 방과후 활동(CCA)은 현지 오후 3시 15분부터 4시 15분까지입니다. CCA가 있는 '
+                                       '날은 현지 4시 15분(한국 5시 15분)에 활동이 끝나므로, 귀가에 걸리는 시간을 더해 그 이후로 1:1 수업 시작 '
+                                       '시각을 잡습니다.',
+                                  'src': [{'url': 'https://resources.finalsite.net/images/v1770699431/hzscishisnet/br2mfp1xe3kvgvq5ylqe/HangzhouInternationalSchoolCalendar-2026-2027.pdf',
+                                           'label': 'HIS 2026–27 공식 학사력: 8월 첫 등교일',
+                                           'checked': '2026-12-30',
+                                           'quote': '19 First Day of Semester One'},
+                                          {'url': 'https://resources.finalsite.net/images/v1782174765/hzscishisnet/evk0smtjyxj8mts4vl3i/LSHandbook2026-27.pdf',
+                                           'label': 'HIS 2026–27 초등부 핸드북: 정규 하교',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Dismissal is at 3:00pm'},
+                                          {'url': 'https://resources.finalsite.net/images/v1782174765/hzscishisnet/evk0smtjyxj8mts4vl3i/LSHandbook2026-27.pdf',
+                                           'label': 'HIS 2026–27 초등부 핸드북: 방과후 활동',
+                                           'checked': '2026-12-30',
+                                           'quote': 'CCAs are from 3:15pm to 4:15pm'},
+                                          {'url': 'https://korean.beijing.gov.cn/beijinginfo/facts/demographicgeography/202012/t20201228_2186939.html',
+                                           'label': '베이징시 정부: 중국 표준시간 GMT+8',
+                                           'checked': '2026-12-30',
+                                           'quote': "'베이징 시간'은 중국 전역의 표준시간이다."}]}],
+                       'faq': [{'q': '한국 여권이 있으면 HIS나 웰링턴에 지원할 수 있나요?',
+                                'a': '항저우시 교육국 청서(2021)의 명부는 두 학교를 외국인 자녀 학교로 분류합니다. 웰링턴은 중국에 합법적으로 거주하는 '
+                                     '외국인의 자녀를 지원 대상에 포함하고, 신청 서류로 자녀 여권과 해당하는 경우 비자를 안내합니다. HIS 초등부 핸드북은 '
+                                     '등록할 때 유효한 외국 여권과 비자를 제시하도록 하므로, 한국 여권만으로 입학이 정해지는 것은 아닙니다. 웰링턴은 Year '
+                                     '13까지 가르치지만 공개 FAQ의 지원 범위는 Year 12까지로 적혀 있어 마지막 학년으로 옮길 계획이라면 학교에 별도로 '
+                                     '문의해야 합니다.',
+                                'src': [{'url': 'https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3257/site/attach/0/46a326cba6df46e984953087719654d5.pdf',
+                                         'label': '항저우시 교육국 외국인 자녀 학교 청서(2021) 부록 1: 학교 명부',
+                                         'checked': '2026-12-30',
+                                         'quote': 'Appendix I. List of Schools for Children of Foreign '
+                                                  'Personnel in Hangzhou'},
+                                        {'url': 'https://hangzhou.wellingtoncollege.cn/faqs',
+                                         'label': '웰링턴 항저우 입학 FAQ: 지원 자격과 서류',
+                                         'checked': '2026-12-30',
+                                         'quote': 'Children of foreign personnel residing legally in China.'},
+                                        {'url': 'https://hangzhou.wellingtoncollege.cn/faqs',
+                                         'label': '웰링턴 항저우 입학 FAQ: 지원 학년',
+                                         'checked': '2026-12-30',
+                                         'quote': 'accepts pupils from Year 1 to Year 12'},
+                                        {'url': 'https://resources.finalsite.net/images/v1782174765/hzscishisnet/evk0smtjyxj8mts4vl3i/LSHandbook2026-27.pdf',
+                                         'label': 'HIS 초등부 핸드북: 등록 자격',
+                                         'checked': '2026-12-30',
+                                         'quote': 'All students must present a valid foreign passport and '
+                                                  'visa'}]},
+                               {'q': '와하하 9학년을 마치고도 항저우에서 IB로 이어갈 수 있나요?',
+                                'a': '와하하의 2026–27 공식 안내에 나온 IB 과정은 9학년까지이고, 같은 공고는 진학 연계 경로로 보스턴 자매학교 NEIA와 '
+                                     'WBS High School 등을 소개합니다. 여기서 공식 자료로 확인한 항저우 학교 중 9~10학년 MYP와 11~12학년 '
+                                     'DP를 모두 운영하는 곳은 HIS입니다. 와하하에서 배운 단원과 최근 과제를 가져오면 새 학교의 10학년 MYP에서 이어갈 '
+                                     '내용과 보충할 내용을 구분해 1:1 수업을 시작할 수 있습니다.',
+                                'src': [{'url': 'https://www.wischina.org/2026-2027-g1-admission-announcement-%E6%96%B0%E4%B8%80%E5%B9%B4%E7%BA%A7%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A',
+                                         'label': '와하하 국제학교 2026–27 입학 공고: IB 운영 학년',
+                                         'checked': '2026-12-30',
+                                         'quote': 'offering IB programs throughout Grade 1 to Grade 9'},
+                                        {'url': 'https://www.wischina.org/2026-2027-g1-admission-announcement-%E6%96%B0%E4%B8%80%E5%B9%B4%E7%BA%A7%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A',
+                                         'label': '와하하 국제학교 2026–27 입학 공고: 진학 연계 경로',
+                                         'checked': '2026-12-30',
+                                         'quote': 'Wahaha Schools’ sister school in Boston, WBS High School'},
+                                        {'url': 'https://resources.finalsite.net/images/v1789978879/hzscishisnet/ypbu8j7ohodunyaj5rjl/HighSchoolProfile2025-260916.pdf',
+                                         'label': 'HIS 고교 프로필 2쪽: MYP와 DP 학년 비교',
+                                         'checked': '2026-12-30',
+                                         'quote': 'Students in Grades 9 and 10 complete the 4th and 5th '
+                                                  'year'}]},
+                               {'q': '한국 대학 진학을 염두에 두면 항저우에서 무엇을 기준으로 학교를 비교하나요?',
+                                'a': '한국 교육부의 2026년 9월 재외한국학교 현황 중 중국 명단에는 상해한국학교·소주한국학교 등이 기재되어 있으나 항저우 소재 '
+                                     '기관은 기재되어 있지 않습니다. 항저우의 국제학교에 다닌다면 HIS의 IB DP나 웰링턴의 A Level 같은 졸업 과정과 '
+                                     '한국 대학 재외국민전형 지원 자격은 별도로 살펴야 합니다. 대교협 2029학년도 기본사항은 재외국민전형의 중·고교과정 이수자와 '
+                                     '국외에서 초·중등 전 교육과정을 이수한 재외국민을 구분합니다.',
+                                'src': [{'url': 'https://okep.moe.go.kr/html/page.do?htmlId=14&menu_seq=102',
+                                         'label': '교육부 재외교육기관포털: 2026년 9월 한국학교 기관 현황의 중국 명단',
+                                         'checked': '2026-12-30',
+                                         'quote': '※2026년 09월기준'},
+                                        {'url': 'https://www.kcue.or.kr/_upload/news/2026/11/30/application_82bfbb8d20e9ac773d0106127c86715d.pdf',
+                                         'label': '대교협 2029학년도 대학입학전형 기본사항: 재외국민과 외국인 특별전형',
+                                         'checked': '2026-12-30',
+                                         'quote': '포함하여 중·고교과정을 3개 학년 이상 수료하여야 함'},
+                                        {'url': 'https://www.kcue.or.kr/_upload/news/2026/11/30/application_82bfbb8d20e9ac773d0106127c86715d.pdf',
+                                         'label': '대교협 2029학년도 대학입학전형 기본사항: 전 교육과정 이수자',
+                                         'checked': '2026-12-30',
+                                         'quote': '외국에서 우리나라 초･중등교육에 상응하는 교육과정을 전부 이수한'}]}],
+                       'links': [('school/hangzhou-international-school.html',
+                                  'Hangzhou International School(HIS) 과외'),
+                                 ('school/wellington-college-international-hangzhou.html',
+                                  'Wellington College International Hangzhou 과외'),
+                                 ('city/china-1.html', '상하이 국제학교 과외'),
+                                 ('subject/english.html', '국제학교 영어과외')],
+                       'columns': ['foreign-vs-overseas-korean-special-admission-2028',
+                                   'twelve-year-overseas-special-admission-2028-requirements'],
+                       'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
+                                '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/vietnam-3.html': {'intro': '다낭에서 케임브리지 IGCSE를 준비하더라도 싱가포르국제학교 다낭은 Year 10, 호이안국제학교는 통상 Year 11에 과정을 '
+                                  '마칩니다. APU 아메리칸 국제학교와 세인트 니콜라스 스쿨의 미국식 과정, 오디세이 국제학교의 IB 초등·중등 과정까지 비교한다면 '
+                                  '교육과정 이름보다 자녀가 들어갈 학년과 그다음 학년에서 무엇을 이수하는지부터 살펴볼 만합니다.',
+                         'schools': [{'name': 'APU 아메리칸 국제학교 다낭',
+                                      'name_en': 'APU American International School – Da Nang',
+                                      'kind': '국제학교',
+                                      'curriculum': '미국식 국제과정(International Program), 이중언어 과정(Bilingual '
+                                                    'Program)',
+                                      'grades': '국제과정 K–Grade 12',
+                                      'url': 'https://www.apu.edu.vn/da-nang',
+                                      'src': {'url': 'https://www.apu.edu.vn/da-nang',
+                                              'label': 'APU 다낭 캠퍼스 과정 및 학년',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Middle School - High School (6-12)'},
+                                      'page': 'school/apu-international-school.html'},
+                                     {'name': '싱가포르국제학교 다낭',
+                                      'name_en': 'Singapore International School @ Da Nang',
+                                      'kind': '국제학교',
+                                      'curriculum': '싱가포르·케임브리지 국제과정, IGCSE 및 Cambridge International AS/A '
+                                                    'Levels',
+                                      'grades': '국제과정 Year 1–12',
+                                      'url': 'https://danang.sis.edu.vn/',
+                                      'src': {'url': 'https://danang.sis.edu.vn/academic/international-programme',
+                                              'label': 'SIS 다낭 국제과정 안내',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Year 7 and Year 8 Curriculum is aligned to both the '
+                                                       'Cambridge and Singapore'}},
+                                     {'name': '세인트 니콜라스 스쿨',
+                                      'name_en': 'The St. Nicholas School',
+                                      'kind': '사립 국제학교',
+                                      'curriculum': '미국식 국제과정, 베트남·미국 통합 이중언어 과정',
+                                      'grades': '유치원–Grade 12(통합 이중언어 과정 Grade 1–12)',
+                                      'url': 'https://sns.edu.vn/',
+                                      'src': {'url': 'https://equest.vn/equest-phoi-hop-dang-cai-to-chuc-cuoc-thi-tranh-bien-quoc-te-world-scholars-cup-2022',
+                                              'label': '학교 운영그룹 EQuest의 과정·학년 소개(2022)',
+                                              'checked': '2026-12-30',
+                                              'quote': 'St. Nicholas School Đà Nẵng (SNS) là trường phổ '
+                                                       'thông liên cấp từ Mẫu giáo'}},
+                                     {'name': '오디세이 국제학교',
+                                      'name_en': 'Odyssey International School',
+                                      'kind': '국제학교',
+                                      'curriculum': 'IB PYP·MYP 인가, DP 도입 준비',
+                                      'grades': '유아과정(만 3–6세)부터 Year 8까지 운영한다고 학교 과정 안내에 명시',
+                                      'url': 'https://www.odyssey.edu.vn/',
+                                      'src': {'url': 'https://www.odyssey.edu.vn/middle-school',
+                                              'label': '오디세이 중등과정 운영 학년',
+                                              'checked': '2026-12-30',
+                                              'quote': 'The school currently operates up to Year 8'}},
+                                     {'name': '호이안국제학교',
+                                      'name_en': 'Hoi An International School',
+                                      'kind': '국제학교(다낭시 호이안떠이 소재)',
+                                      'curriculum': '케임브리지 과정, IGCSE 및 A Level',
+                                      'grades': '유아과정(18개월부터), Year 1–13',
+                                      'url': 'https://hais.edu.vn/',
+                                      'src': {'url': 'https://hais.edu.vn/',
+                                              'label': '호이안국제학교 과정 및 학년 안내',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Early Years to Primary, Secondary, IGCSE, and A '
+                                                       'Level'}}],
+                         'facts': [{'h': 'APU 전학 후 과목별 영어 기준',
+                                    'p': 'APU 다낭은 같은 캠퍼스에서 국제과정과 이중언어 과정을 따로 운영합니다. 국제과정 고등부에서는 영어·사회과학·과학을 '
+                                         '듣기 전에 영어 발달 과정(ELD)의 고급 단계를 이수하거나 시험으로 면제받아야 하지만, 수학은 중급 단계를 통과한 뒤 '
+                                         '배정될 수 있습니다. 영어 때문에 과학 수강을 기다리는 학생과 이미 수학을 듣는 학생의 출발점이 다르므로, 과학 '
+                                         '1:1에서는 개념을 영어로 설명하는 문장부터, 수학 1:1에서는 현재 단원의 영문 문제에서 조건을 읽고 풀이를 설명하는 '
+                                         '연습부터 시작합니다.',
+                                    'src': [{'url': 'https://www.apu.edu.vn/da-nang',
+                                             'label': 'APU 다낭 캠퍼스 과정 구분',
+                                             'checked': '2026-12-30',
+                                             'quote': 'BILINGUAL PROGRAM'},
+                                            {'url': 'https://apu.edu.vn/international-program',
+                                             'label': 'APU 국제과정 고등부 ELD 기준',
+                                             'checked': '2026-12-30',
+                                             'quote': 'prior to taking courses in English, Social Science, '
+                                                      'or Science'},
+                                            {'url': 'https://apu.edu.vn/international-program',
+                                             'label': 'APU 국제과정 수학 배정 조건',
+                                             'checked': '2026-12-30',
+                                             'quote': 'upon passing the Intermediate Level of ELD'}]},
+                                   {'h': 'IGCSE를 마치는 학년이 다른 두 학교',
+                                    'p': '싱가포르국제학교 다낭은 Year 9·10에 IGCSE를 운영하고, Year 11·12에 Cambridge '
+                                         'International AS/A Levels로 이어집니다. 다낭시 호이안떠이에 있는 호이안국제학교는 통상 Year '
+                                         '11 말에 IGCSE를 마치고 Year 12·13에 A Level을 운영합니다. 두 학교 사이를 옮긴다면 같은 Year '
+                                         '11이라도 한쪽은 AS Level, 다른 쪽은 IGCSE 단계에 해당하므로, 수학 1:1은 학년 숫자가 아니라 학생이 '
+                                         '실제로 등록한 시험과 학교에서 이미 다룬 단원을 기준으로 맞춥니다.',
+                                    'src': [{'url': 'https://danang.sis.edu.vn/academic/international-programme',
+                                             'label': 'SIS 다낭 IGCSE 연차',
+                                             'checked': '2026-12-30',
+                                             'quote': 'In Year 9 and Year 10, students will undertake the '
+                                                      'Cambridge 2-year'},
+                                            {'url': 'https://danang.sis.edu.vn/academic/international-programme',
+                                             'label': 'SIS 다낭 AS/A Level 연차 및 과목',
+                                             'checked': '2026-12-30',
+                                             'quote': 'For Year 11 and Year 12, students can pursue the '
+                                                      'Cambridge International AS / A Levels'},
+                                            {'url': 'https://hais.edu.vn/curriculum/upper-secondary-igcse/',
+                                             'label': '호이안국제학교 IGCSE 운영 학년',
+                                             'checked': '2026-12-30',
+                                             'quote': 'completing their studies at the end of Year 11'},
+                                            {'url': 'https://hais.edu.vn/',
+                                             'label': '호이안국제학교 A Level 학년',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Year 12 - Year 13'},
+                                            {'url': 'https://hais.edu.vn/admissions-overview',
+                                             'label': '호이안국제학교 입학 안내의 주소',
+                                             'checked': '2026-12-30',
+                                             'quote': '24 Phan Ba Phien, Hoi An Tay, Da Nang'}]},
+                                   {'h': '오디세이에서 확인된 IB 과정과 그다음 선택지',
+                                    'p': '오디세이 국제학교가 공식 발표한 IB 인가 범위는 PYP와 MYP이며, 대학 진학 단계인 DP는 도입 준비 중이고 '
+                                         '학교는 2029년까지 시작할 예정이라고 밝힙니다. 중등과정 안내는 현재 Year 8까지 운영하며 해마다 한 학년씩 '
+                                         '늘린다고 설명하므로, 다음 학년 진학이 임박했다면 예정 과정과 실제 개설 학년을 구분하고 APU의 Grade 6–12나 '
+                                         '싱가포르국제학교 다낭의 케임브리지 과정도 함께 비교할 수 있습니다. 오디세이 MYP 수학 1:1은 DP 선행보다 학생의 '
+                                         '현재 단원에서 풀이 근거를 설명하는 데 초점을 둡니다.',
+                                    'src': [{'url': 'https://www.odyssey.edu.vn/post/official-announcement-odyssey-is-now-a-fully-authorized-ib-world-school-for-pyp-myp',
+                                             'label': '오디세이의 PYP·MYP 인가 공식 발표',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Odyssey is now fully authorized for both the Primary '
+                                                      'Years Programme (PYP)'},
+                                            {'url': 'https://www.odyssey.edu.vn/',
+                                             'label': '오디세이 DP 도입 상태',
+                                             'checked': '2026-12-30',
+                                             'quote': 'we are in the process of introducing the IB Diploma '
+                                                      'Programme (DP)'},
+                                            {'url': 'https://www.odyssey.edu.vn/middle-school',
+                                             'label': '오디세이 개설 학년과 DP 예정 시기',
+                                             'checked': '2026-12-30',
+                                             'quote': 'continuing to add one new grade each year ... '
+                                                      'expecting to launch the IBDP by 2029'},
+                                            {'url': 'https://www.apu.edu.vn/da-nang',
+                                             'label': 'APU 다낭 중·고등과정',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Middle School - High School (6-12)'},
+                                            {'url': 'https://danang.sis.edu.vn/academic/international-programme',
+                                             'label': 'SIS 다낭 케임브리지 과정',
+                                             'checked': '2026-12-30',
+                                             'quote': 'students can undertake the Cambridge International AS '
+                                                      '/ A Levels'}]},
+                                   {'h': '다낭 오후 4시는 한국 오후 6시',
+                                    'p': '싱가포르국제학교 다낭의 Year 1–A Level 공식 시간표를 보면 마지막 수업은 현지 오후 4시에 끝납니다. 다낭은 '
+                                         '한국보다 2시간 늦으므로, 귀가한 뒤 다낭 오후 5시에 IGCSE 수학 화상수업을 한다면 한국에서는 오후 7시입니다. '
+                                         '학기 중 수업 일정을 짤 때는 APU의 2026–27학년도 첫 등교일이 8월 17일이고 싱가포르국제학교 다낭도 8월 '
+                                         '중순에 새 학년을 시작하지만 연간 일정을 네 학기로 나눈다는 차이를 반영합니다.',
+                                    'src': [{'url': 'https://danang.sis.edu.vn/school-life/class-timetable',
+                                             'label': 'SIS 다낭 공식 일과표',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Normally commencing at 8:15 am and concluding at 4:00 '
+                                                      'pm'},
+                                            {'url': 'https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=19',
+                                             'label': '대한민국 외교부 베트남 시차',
+                                             'checked': '2026-12-30',
+                                             'quote': '시차: 한국시간 -2시간'},
+                                            {'url': 'https://www.apu.edu.vn/calendar',
+                                             'label': 'APU 2026–27학년도 학사력: 8월 17일',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Aug 17 Teacher Orientation Day/ Student Orientation '
+                                                      'Day/ First Day of School'},
+                                            {'url': 'https://danang.sis.edu.vn/school-life/school-calendar',
+                                             'label': 'SIS 다낭 학년도 시작과 학기 구성',
+                                             'checked': '2026-12-30',
+                                             'quote': 'the academic year starts in mid-August, includes four '
+                                                      'terms'}]},
+                                   {'h': '세인트 니콜라스의 미국식 졸업장 경로',
+                                    'p': '세인트 니콜라스 스쿨을 운영하는 EQuest는 2021~2022년 발표에서 미국식 과정 이수 후 미국 고교 졸업장을 '
+                                         '받는 경로와, 베트남 교육과정에 미국 과정의 핵심 학점 이수를 결합하는 통합 이중언어 과정을 구분해 소개했습니다. 반면 '
+                                         '싱가포르국제학교 다낭의 AS/A Level은 과목을 골라 공부하고 AS 학년 말에 케임브리지 평가를 치른 뒤 Year '
+                                         '12에 A Level을 마치는 과목별 자격입니다. 미국식 과정 학생은 학교 수학 과제와 교과 진도에, 케임브리지 과정 '
+                                         '학생은 자신이 응시하는 A Level Mathematics 범위에 맞춰 1:1 수업을 구성합니다.',
+                                    'src': [{'url': 'https://equest.vn/truong-st-nicholas-tro-thanh-thanh-vien-thu-18-cua-equest-group',
+                                             'label': 'EQuest의 세인트 니콜라스 미국 고교 졸업장 안내(2021)',
+                                             'checked': '2026-12-30',
+                                             'quote': 'các em sẽ được nhận bằng Tốt nghiệp THPT của Mỹ'},
+                                            {'url': 'https://equest.vn/equest-phoi-hop-dang-cai-to-chuc-cuoc-thi-tranh-bien-quoc-te-world-scholars-cup-2022',
+                                             'label': 'EQuest의 세인트 니콜라스 통합 이중언어 과정 설명(2022)',
+                                             'checked': '2026-12-30',
+                                             'quote': 'chương trình phổ thông Song ngữ Tích hợp'},
+                                            {'url': 'https://danang.sis.edu.vn/academic/international-programme',
+                                             'label': 'SIS 다낭 A Level 과목과 평가 안내',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Students will take a Cambridge Assessment at the end '
+                                                      'of the AS level year'}]}],
+                         'faq': [{'q': '한국 국적 아이가 APU나 싱가포르국제학교 다낭에 지원할 수 있나요?',
+                                  'a': '두 학교의 공식 안내에서 외국 국적 학생을 받는 과정이 확인됩니다. APU는 학교 공식 발표에서 베트남 교육훈련부로부터 '
+                                       '베트남 학생과 외국 학생에게 미국식 과정을 가르칠 허가를 받았다고 밝힙니다. 싱가포르국제학교 다낭은 외국인과 베트남 학생을 '
+                                       '모두 받으며, 국제과정 학년은 나이를 기준으로 배치시험 결과와 학급 여석을 함께 고려해 배정합니다.',
+                                  'src': [{'url': 'https://apu.edu.vn/apu-american-international-schools-affirms-global-education-quality-empowers-students-for-success',
+                                           'label': 'APU의 외국 학생 대상 미국식 교육과정과 허가 설명',
+                                           'checked': '2026-12-30',
+                                           'quote': 'to teach the US program to Vietnamese students and '
+                                                    'foreign students in Vietnam'},
+                                          {'url': 'https://danang.sis.edu.vn/admissions/admission-policy-requirements',
+                                           'label': 'SIS 다낭 외국인 입학 대상',
+                                           'checked': '2026-12-30',
+                                           'quote': 'Enrols Both Foreign and Vietnamese Students'},
+                                          {'url': 'https://danang.sis.edu.vn/admissions/admission-policy-requirements',
+                                           'label': 'SIS 다낭 편입 학년 배정 기준',
+                                           'checked': '2026-12-30',
+                                           'quote': 'placed in a specific year level according to age after '
+                                                    'consideration of the placement test results'}]},
+                                 {'q': '다낭에도 한국학교나 한글학교가 있나요?',
+                                  'a': '교육부 재외교육기관포털의 베트남 목록에서 한국학교는 하노이한국국제학교와 호치민시한국국제학교, 한국교육원은 하노이·호치민시 '
+                                       '두 곳이며 다낭 소재 기관은 이 목록에 없습니다. 주다낭 대한민국 총영사관은 2026년 9월 5일 다낭 주말한글학교 '
+                                       '개교식에 총영사가 참석했다고 밝혔고, 12월 19일 다낭 재외동포 자녀 교육 행사에서 다낭한국국제학교 설립 추진 경과를 '
+                                       '논의했다고 전했습니다. 재외국민교육법상 한글학교는 한국어·한국역사·한국문화를 가르치는 비정규학교로, 이수하면 국내 학력이 '
+                                       '인정되는 한국학교 교육과정과는 다릅니다. 한국국제학교 설립은 논의 단계로 소개됐을 뿐 개교 일정은 이 게시글에 나와 있지 '
+                                       '않습니다.',
+                                  'src': [{'url': 'https://okep.moe.go.kr/koschl/orgInfo/orgSearch/search.do',
+                                           'label': '교육부 베트남 재외교육기관 목록',
+                                           'checked': '2026-12-30',
+                                           'quote': '하노이한국국제학교 호치민시한국국제학교'},
+                                          {'url': 'https://overseas.mofa.go.kr/vn-danang-ko/brd/m_22966/view.do?seq=207&page=1',
+                                           'label': '주다낭 총영사관 다낭 주말한글학교 개교식 참석(2026.9.7 게시)',
+                                           'checked': '2026-12-30',
+                                           'quote': '9.5(토) 다낭 주말한글학교 개교식에 참석했습니다'},
+                                          {'url': 'https://overseas.mofa.go.kr/vn-danang-ko/brd/m_22966/view.do?seq=244&page=1',
+                                           'label': '주다낭 총영사관 「다낭 재외동포 자녀 교육의 방향과 미래」 행사',
+                                           'checked': '2026-12-30',
+                                           'quote': '다낭한국국제학교 설립 추진 경과 및 향후 발전 방향 등을 논의하였습니다'},
+                                          {'url': 'https://law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20250814&lsiSeq=273357',
+                                           'label': '재외국민교육법 제2조 한글학교 정의와 한국학교 학력 인정',
+                                           'checked': '2026-12-30',
+                                           'quote': '재외공관의 장에게 등록한 비정규학교'}]},
+                                 {'q': '자녀가 다낭에서 중·고교를 다니는 동안 부모의 근무 기간도 재외국민전형에서 따지나요?',
+                                  'a': '교육부 재외교육기관포털 기준으로 3년 유형은 고교과정 1개 학년을 포함한 중·고교 3년 이상 이수에 더해 부모의 해외근무 '
+                                       '기간과 학생·부모의 체류일수 요건을 함께 보므로, 다낭 국제학교 재학 기간만으로 자격이 정해지지는 않습니다. 주다낭 '
+                                       '대한민국 총영사관이 2026년 12월 19일 다낭 거주 가정을 대상으로 연 자녀 교육 행사에서도 재외국민 특별전형을 통한 '
+                                       '한국 대학 진학 준비가 논의 주제로 다뤄졌습니다.',
+                                  'src': [{'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                           'label': '교육부 재외국민전형 지원자격',
+                                           'checked': '2026-12-30',
+                                           'quote': '고교과정 1개 학년 포함 중·고교 과정 3년 이상'},
+                                          {'url': 'https://overseas.mofa.go.kr/vn-danang-ko/brd/m_22966/view.do?seq=244&page=1',
+                                           'label': '주다낭 총영사관 자녀 교육 행사 논의 주제',
+                                           'checked': '2026-12-30',
+                                           'quote': '재외국민 특별전형을 통한 한국 대학 진학 준비'}]}],
+                         'links': [('school/apu-international-school.html', 'APU International School 과외'),
+                                   ('city/vietnam-1.html', '하노이 국제학교 과외'),
+                                   ('city/vietnam-2.html', '호치민 국제학교 과외'),
+                                   ('region/vietnam.html', '베트남 국제학교 과외')],
+                         'columns': ['three-year-overseas-special-admission-2028-eligibility',
+                                     'map-test-international-school-admission-rit-2027-28'],
+                         'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
+                                  '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/uzbekistan-1.html': {'intro': '1994년 유엔과 주우즈베키스탄 한국 대사관 등이 설립에 참여한 타슈켄트 국제학교(TIS)는 유아부부터 12학년까지 IB를 '
+                                     '운영합니다. 브리티시 스쿨 오브 타슈켄트(BST)는 영국식 Year 13까지 운영하며, Year 10·11의 IGCSE를 거쳐 '
+                                     'Year 12·13에서 A-level을 공부합니다. 중등 전학을 앞두고 있다면 TIS의 Grade와 BST의 Year 숫자를 '
+                                     '그대로 맞추기보다, 새 학교에서 바로 시작할 과정과 지금까지 이수한 과목을 나란히 놓고 비교합니다.',
+                            'schools': [{'name': '타슈켄트 국제학교',
+                                         'name_en': 'Tashkent International School',
+                                         'kind': '비영리 사립 국제학교',
+                                         'curriculum': 'IB PYP(유아부~5학년), MYP(6~10학년), DP(11~12학년)',
+                                         'grades': '유아부~12학년',
+                                         'url': 'https://www.tashschool.org/',
+                                         'src': {'url': 'https://www.tashschool.org/about-the-school',
+                                                 'label': 'TIS 학교 소개',
+                                                 'checked': '2026-12-30',
+                                                 'quote': 'Tashkent International School offers the full IB '
+                                                          'curriculum'},
+                                         'page': 'school/tashkent-international-school.html'},
+                                        {'name': '브리티시 스쿨 오브 타슈켄트',
+                                         'name_en': 'The British School of Tashkent',
+                                         'kind': '사립 국제학교',
+                                         'curriculum': '영국 국가 교육과정, IGCSE, A-level',
+                                         'grades': 'Early Years(생후 18개월)~Year 13',
+                                         'url': 'https://www.nordangliaeducation.com/bst-tashkent',
+                                         'src': {'url': 'https://www.nordangliaeducation.com/bst-tashkent/faqs',
+                                                 'label': 'BST 공식 FAQ: 교육과정과 연령',
+                                                 'checked': '2026-12-30',
+                                                 'quote': 'All our students follow the English National '
+                                                          'Curriculum'},
+                                         'page': 'school/the-british-school-of-tashkent.html'},
+                                        {'name': '옥스브리지 국제학교',
+                                         'name_en': 'Oxbridge International School',
+                                         'kind': '사립 국제학교',
+                                         'curriculum': '영어로 진행하는 IB PYP·MYP·DP와 별도 러시아어 과정(1~11학년); 캠퍼스별 IB '
+                                                       '과정 상이',
+                                         'grades': '만 2세 유아부~만 18세, IB 고등과정 11~12학년',
+                                         'url': 'https://oxbridgeschool.uz/en',
+                                         'src': {'url': 'https://oxbridgeschool.uz/en',
+                                                 'label': '옥스브리지 공식 학교 소개',
+                                                 'checked': '2026-12-30',
+                                                 'quote': 'the IB programme in English (PYP, MYP, DP) and '
+                                                          'the Russian programme'}},
+                                        {'name': '인벤토 우즈베키스탄 국제학교',
+                                         'name_en': 'Invento the Uzbek International School',
+                                         'kind': 'IB 국제학교',
+                                         'curriculum': 'IB Early Years, PYP(1~5학년), MYP(6~10학년), DP(11~12학년)',
+                                         'grades': '만 2세 유아부~12학년',
+                                         'url': 'https://www.invento.uz/',
+                                         'src': {'url': 'https://www.invento.uz/',
+                                                 'label': '인벤토 공식 학년별 프로그램',
+                                                 'checked': '2026-12-30',
+                                                 'quote': 'from the age of 2 and support them all the way to '
+                                                          'a successful graduation'}},
+                                        {'name': '케임브리지 국제학교 타슈켄트',
+                                         'name_en': 'Cambridge International School (CIS Tashkent)',
+                                         'kind': 'Cambridge 국제교육 인가 사립 국제학교(학교 공식 안내)',
+                                         'curriculum': 'Cambridge Primary·Secondary, IGCSE, AS & A Level',
+                                         'grades': '만 2세 유아부~만 18세(Year 12~13 Sixth Form까지)',
+                                         'url': 'https://uz.cisedu.com/',
+                                         'src': {'url': 'https://uz.cisedu.com/',
+                                                 'label': 'CIS 타슈켄트 공식 교육과정·연령표',
+                                                 'checked': '2026-12-30',
+                                                 'quote': 'Cambridge education in Tashkent for children aged '
+                                                          '2–18'}}],
+                            'facts': [{'h': 'TIS에서 MYP가 끝나는 학년',
+                                       'p': 'TIS에서는 6~10학년이 IB MYP에 속하고, 대학 진학을 준비하는 DP는 11학년부터 시작합니다. 학교는 이 '
+                                            '단계에서 정규 IB Diploma를 목표로 하는 경로와 개별 DP 과목을 이수하는 경로를 구분하므로, 같은 '
+                                            '11학년이라도 무엇을 이수하는지에 따라 준비가 달라집니다. 인터튜터는 DP 학생이 Extended Essay를 '
+                                            '준비할 때 연구 질문의 범위를 줄이고, 모아 둔 자료가 자신의 주장을 뒷받침하는지 학생이 직접 검토하도록 '
+                                            '돕습니다.',
+                                       'src': [{'url': 'https://www.tashschool.org/about-the-school',
+                                                'label': 'TIS 학교 소개: 학년과 IB 과정',
+                                                'checked': '2026-12-30',
+                                                'quote': 'the Middle Years Programme (MYP) for grades 6 '
+                                                         'through 10'},
+                                               {'url': 'https://www.tashschool.org/dp-coordinators-welcome',
+                                                'label': 'TIS DP 코디네이터: 이수 경로와 Extended Essay',
+                                                'checked': '2026-12-30',
+                                                'quote': 'either a Diploma or Courses route of study'},
+                                               {'url': 'https://www.tashschool.org/dp-coordinators-welcome',
+                                                'label': 'TIS DP 코디네이터: 연구 에세이',
+                                                'checked': '2026-12-30',
+                                                'quote': 'a cohort model approach to guiding our Extended '
+                                                         'Essay programme'}]},
+                                      {'h': 'BST의 Year 11과 Year 12에서 달라지는 과목 선택',
+                                       'p': 'BST는 Year 10·11의 IGCSE에서 영어·수학·과학을 필수로 두며, 대학 진학을 준비하는 Year '
+                                            '12·13에는 보통 A-level 세 과목 또는 네 과목을 공부합니다. Sixth Form에서 수학·물리·화학 '
+                                            '등을 고를 수 있어, 전학 시에는 이전 학교에서 공부한 과목과 BST에서 이어갈 과목을 따로 적어 비교하면 흐름을 '
+                                            '잡기 쉽습니다. 예를 들어 IGCSE 수학에서 A-level 수학으로 넘어가는 학생이라면, 인터튜터는 실제로 '
+                                            '풀었던 문제를 바탕으로 계산 실수와 개념이 비어 있는 부분을 구분해 보완합니다.',
+                                       'src': [{'url': 'https://www.nordangliaeducation.com/bst-tashkent/academic-excellence/gcse',
+                                                'label': 'BST 중등 과정: IGCSE 학년 및 필수과목',
+                                                'checked': '2026-12-30',
+                                                'quote': 'In Years 10 and 11, our students study for their '
+                                                         'IGCSE exams.'},
+                                               {'url': 'https://www.nordangliaeducation.com/bst-tashkent/academic-excellence/gcse',
+                                                'label': 'BST 중등 과정: 필수 교과',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Alongside compulsory English, maths, and science'},
+                                               {'url': 'https://www.nordangliaeducation.com/bst-tashkent/academic-excellence/sixth-form',
+                                                'label': 'BST Sixth Form 과정과 과목 수',
+                                                'checked': '2026-12-30',
+                                                'quote': 'typically studying for three or four A-levels.'},
+                                               {'url': 'https://www.nordangliaeducation.com/bst-tashkent/academic-excellence/sixth-form',
+                                                'label': 'BST Sixth Form 개설과목',
+                                                'checked': '2026-12-30',
+                                                'quote': 'chemistry, English literature, geography, history, '
+                                                         'maths, computer science'}]},
+                                      {'h': '같은 IB 학교라도 캠퍼스가 다릅니다',
+                                       'p': '옥스브리지는 미르조울루그벡 캠퍼스에 PYP·MYP·DP를, 야슈노보드 캠퍼스에는 PYP·DP를 운영한다고 '
+                                            '안내합니다. 인벤토는 타슈켄트시티 캠퍼스에서 2~6세 유아 과정, 아슈가바트 캠퍼스에서 1~12학년을 운영합니다. '
+                                            '유아부와 중등 자녀가 함께 전학한다면 학교 이름 하나로 통학지를 정하지 말고, 각 자녀가 들어갈 캠퍼스를 기준으로 '
+                                            '이동 시간을 따로 계산합니다. 영국식 시험 과정이 필요하다면 케임브리지 IGCSE와 AS·A Level을 운영하는 '
+                                            'CIS 타슈켄트도 비교 대상입니다.',
+                                       'src': [{'url': 'https://oxbridgeschool.uz/en',
+                                                'label': '옥스브리지 캠퍼스별 IB 과정',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Mirzo-Ulugbek: PYP, MYP and DP. Yashnobod (No. '
+                                                         '064510): PYP and DP'},
+                                               {'url': 'https://www.invento.uz/',
+                                                'label': '인벤토 타슈켄트시티·아슈가바트 캠퍼스 학년표',
+                                                'checked': '2026-12-30',
+                                                'quote': 'years Tashkent City Campus'},
+                                               {'url': 'https://www.invento.uz/',
+                                                'label': '인벤토 아슈가바트 DP 학년표',
+                                                'checked': '2026-12-30',
+                                                'quote': 'grade Ashgabat Campus'},
+                                               {'url': 'https://cisedu.com/en-gb/campuses/tashkent/',
+                                                'label': 'CIS 타슈켄트 캠퍼스의 시험 과정',
+                                                'checked': '2026-12-30',
+                                                'quote': 'our students progress towards IGCSE, AS and A '
+                                                         'Levels'}]},
+                                      {'h': 'TIS 하교 시각과 BST 8월 개학',
+                                       'p': '타슈켄트는 한국보다 4시간 늦어 TIS 일반 하교 시각인 현지 15시 20분은 한국 19시 20분입니다. TIS '
+                                            '입학 FAQ는 방과후 활동을 현지 15시 30분~16시 30분으로 안내하므로, 활동이 있는 날에는 한국 20시 '
+                                            '30분 이후로 수업을 조율합니다. BST의 2026/27학년도 공식 학사력은 8월 17일을 1학기 시작일로 '
+                                            '안내하므로, 한국 여름방학에 이사하는 가정은 이삿날과 타슈켄트 첫 등교일을 별도로 잡습니다.',
+                                       'src': [{'url': 'https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=116',
+                                                'label': '외교부 우즈베키스탄 국가정보: 시차',
+                                                'checked': '2026-12-30',
+                                                'quote': '시차: 우리시간 -4'},
+                                               {'url': 'https://www.tashschool.org/wp-content/uploads/2026/09/School-Profile-WS-2026-27-ENG.pdf',
+                                                'label': 'TIS 2026/27 학교 프로필: 공식 일과',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Classes begin at 08:20 everyday and students are '
+                                                         'dismissed at 15:20.'},
+                                               {'url': 'https://www.tashschool.org/admissions_2024/faq_admissions',
+                                                'label': 'TIS 공식 입학 FAQ: 일과와 방과후 활동 시간',
+                                                'checked': '2026-12-30',
+                                                'quote': 'After School Activities run from 15:30-16:30.'},
+                                               {'url': 'https://www.nordangliaeducation.com/bst-tashkent/parent-essentials/calendar',
+                                                'label': 'BST 2026/27 공식 학사력: Start of Term 1',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Monday 17 Aug 2026'}]},
+                                      {'h': '미라바드의 타슈켄트한국교육원',
+                                       'p': '미라바드 구역 탈리마르조느 거리 3번지의 타슈켄트한국교육원은 1992년 5월에 문을 열었고, 2018년 3월 '
+                                            '한국어능력시험(TOPIK) 전담 부서를 설치했습니다. 교육원은 한국어를 정규 교과로 채택한 현지 학교에 교과서 '
+                                            '지원과 한국어 교사 소개도 합니다. 한편 TIS 2026/27 학교 프로필은 중등 교과의 Language & '
+                                            'Literature에 영어·러시아어와 함께 한국어를 두고 있어, TIS 재학생은 교육원 강좌와 별개로 학교 안에서 '
+                                            '한국어를 문학 과목으로 이어갈 수 있는지 살펴볼 수 있습니다.',
+                                       'src': [{'url': 'https://www.tashkec.uz/kr/about/contact-info',
+                                                'label': '타슈켄트한국교육원 공식 주소',
+                                                'checked': '2026-12-30',
+                                                'quote': '미라바드 구역, 탈리마르조느 거리, 3번지'},
+                                               {'url': 'https://www.tashkec.uz/kr/about/our-history',
+                                                'label': '타슈켄트한국교육원 개원과 TOPIK 부서 연혁',
+                                                'checked': '2026-12-30',
+                                                'quote': '한국어능력시험(TOPIK) 전담 부서 설치'},
+                                               {'url': 'https://tashkec.uz/kr/universities/10056',
+                                                'label': '타슈켄트한국교육원 한국어 채택학교 지원',
+                                                'checked': '2026-12-30',
+                                                'quote': '교과서 지원과 한국어 교사 소개 등의 지원을 하고 있습니다.'},
+                                               {'url': 'https://tashkec.uz/kr/about/faq',
+                                                'label': '타슈켄트한국교육원 공식 한국어 강좌 FAQ',
+                                                'checked': '2026-12-30',
+                                                'quote': 'О курсах корейского языка'},
+                                               {'url': 'https://www.tashschool.org/wp-content/uploads/2026/09/School-Profile-WS-2026-27-ENG.pdf',
+                                                'label': 'TIS 2026/27 학교 프로필: 중등 교과',
+                                                'checked': '2026-12-30',
+                                                'quote': 'English, Korean & Russian Language & '
+                                                         'Literature'}]}],
+                            'faq': [{'q': '영어가 익숙하지 않은 아이가 TIS 8학년이나 9학년으로 지원하면 기준이 같은가요?',
+                                     'a': '다릅니다. TIS의 공식 FAQ에 따르면 1~8학년은 영어 학습 지원(ELL)을 운영해 지원 시 최소 영어 요건을 '
+                                          '두지 않지만, 영어가 모국어가 아닌 예비 중등학생은 언어 평가를 받습니다. 입학 절차 페이지는 9~12학년 지원자에게 '
+                                          '유창한 영어를 요구하므로, 두 학년 사이에서 배정이 달라질 수 있다면 지원 학년과 영어 요건을 함께 문의합니다.',
+                                     'src': [{'url': 'https://www.tashschool.org/admissions_2024/faq_admissions',
+                                              'label': 'TIS 공식 입학 FAQ: 1~8학년과 언어 평가',
+                                              'checked': '2026-12-30',
+                                              'quote': 'There is no minimum English language requirement for '
+                                                       'applicants to Grades 1-8'},
+                                             {'url': 'https://www.tashschool.org/admissions_2024/faq_admissions',
+                                              'label': 'TIS 공식 입학 FAQ: 중등 언어 평가',
+                                              'checked': '2026-12-30',
+                                              'quote': 'whose mother tongue language is not English will '
+                                                       'take a Languages assessment.'},
+                                             {'url': 'https://www.tashschool.org/admissions_2024/admission_process',
+                                              'label': 'TIS 공식 입학 절차: 9~12학년 영어 요건',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Fluent English is required for high school '
+                                                       'applicants (Grades 9-12).'}]},
+                                    {'q': '한국 국적 자녀가 학기 중에 옥스브리지로 전학할 수 있나요?',
+                                     'a': '옥스브리지는 외국 국적 자녀의 지원을 받으며, 해당 반에 자리가 있으면 학년 도중에도 입학할 수 있다고 안내합니다. '
+                                          '전학에는 이전 학교의 퇴학·전출 확인서와 성적표가 필요하며, 외국 국적 가정은 자녀 여권과 양쪽 부모의 우즈베키스탄 '
+                                          '개인식별번호(PINFL)를 제출합니다. IB DP 11~12학년 지원이라면 별도의 입학시험도 치릅니다.',
+                                     'src': [{'url': 'https://oxbridgeschool.uz/en/how-to-apply',
+                                              'label': '옥스브리지 공식 입학 FAQ: 외국 국적 서류',
+                                              'checked': '2026-12-30',
+                                              'quote': "Add your child's international passport and the "
+                                                       'PINFL of both parents'},
+                                             {'url': 'https://oxbridgeschool.uz/en/how-to-apply',
+                                              'label': '옥스브리지 공식 입학 FAQ: 학년 중 전학 서류',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Yes, if the class has a place. For a transfer you '
+                                                       'need the leaving slip'},
+                                             {'url': 'https://oxbridgeschool.uz/en/how-to-apply',
+                                              'label': '옥스브리지 공식 입학 안내: DP 입학시험',
+                                              'checked': '2026-12-30',
+                                              'quote': 'IB grades 11–12 (DP) have a separate admission '
+                                                       'test.'}]},
+                                    {'q': 'TIS와 BST를 오가며 전학하면 재외국민 전형에서 재학 기간은 어떻게 따지나요?',
+                                     'a': '자격은 IB·A-level 같은 졸업 과정 이름이 아니라 재학 기간으로 정해지며, 교육부 재외교육기관포털은 이른바 '
+                                          '‘3년 특례’의 고교 1개 학년을 포함한 중·고교 3년 이상 이수와 부모 근무·체류 요건을 ‘전 교육과정 이수자’ '
+                                          '요건과 구분합니다. TIS의 Grade 표기와 BST의 Year 표기를 오가는 전학이라면, 학교별 재학증명서와 '
+                                          '성적증명서에 실제 재학 학기가 어떻게 기록되는지 살펴봅니다.',
+                                     'src': [{'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                              'label': '교육부 재외교육기관포털: 재외국민 공통지원자격',
+                                              'checked': '2026-12-30',
+                                              'quote': '고교과정 1개 학년 포함 중·고교 과정 3년 이상'},
+                                             {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                              'label': '교육부 재외교육기관포털: 전 교육과정 이수자와 제출 서류',
+                                              'checked': '2026-12-30',
+                                              'quote': '전 교육과정 이수자 (｢고등교육법 시행령｣ 제29조제2항제7호)'}]}],
+                            'links': [('school/tashkent-international-school.html',
+                                       'Tashkent International School(TIS) 과외'),
+                                      ('school/the-british-school-of-tashkent.html',
+                                       'The British School of Tashkent 과외'),
+                                      ('region/uzbekistan.html', '우즈베키스탄 국제학교 과외'),
+                                      ('subject/english.html', '국제학교 영어과외')],
+                            'columns': ['foreign-vs-overseas-korean-special-admission-2028',
+                                        'three-year-overseas-special-admission-2028-eligibility'],
+                            'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                     '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/malaysia-4.html': {'intro': '코타키나발루에서 영국식 Sixth Form까지 이어지는 학교는 키나발루 국제학교(KIS)와 제셀턴 국제학교로, 두 곳 모두 '
+                                   'IGCSE를 마친 뒤 Year 12~13에 A Level을 둡니다. 임페리움 국제중등학교는 공식 학과 안내에 Year 7~9의 '
+                                   'Cambridge Lower Secondary와 Year 10~11의 IGCSE를 따로 공개하므로, 중등 편입을 준비한다면 들어갈 '
+                                   '학년뿐 아니라 Year 11 이후의 과정도 함께 비교할 수 있습니다.',
+                          'schools': [{'name': '키나발루 국제학교',
+                                       'name_en': 'Kinabalu International School',
+                                       'kind': '국제학교',
+                                       'curriculum': 'Key Stage 3(Year 7~9), IGCSE(Year 10~11), Cambridge '
+                                                     'International A Levels(Year 12~13)',
+                                       'grades': '입학 안내 기준 만 2~18세, Year 13까지',
+                                       'url': 'https://www.kis.edu.my/',
+                                       'src': {'url': 'https://www.kis.edu.my/application-process',
+                                               'label': 'KIS 학년별 과정 및 입학 안내',
+                                               'checked': '2026-12-30',
+                                               'quote': 'A Levels run from Year 12 to Year 13'},
+                                       'page': 'school/kinabalu-international-school.html'},
+                                      {'name': '제셀턴 국제학교',
+                                       'name_en': 'Jesselton International School',
+                                       'kind': '국제학교',
+                                       'curriculum': '영국식 교육과정, IGCSE, Cambridge 및 Edexcel A Level',
+                                       'grades': '유치부부터 Year 13까지(학교 안내 만 4~18세)',
+                                       'url': 'https://jisgroup.edu.my/',
+                                       'src': {'url': 'https://jisgroup.edu.my/',
+                                               'label': '제셀턴 국제학교 공식 학교 소개',
+                                               'checked': '2026-12-30',
+                                               'quote': 'from kindergarten to Year 11 IGCSE, Year 12 and '
+                                                        'Year 13 A Level.'}},
+                                      {'name': '임페리움 국제중등학교',
+                                       'name_en': 'Imperium International Secondary School',
+                                       'kind': '국제중등학교',
+                                       'curriculum': 'Cambridge Lower Secondary, Cambridge IGCSE',
+                                       'grades': '공식 학과 안내에서 확인되는 범위: Year 7~11',
+                                       'url': 'https://iiss.edu.my/',
+                                       'src': {'url': 'https://iiss.edu.my/',
+                                               'label': '임페리움 학교 공식 홈페이지',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Lower Secondary (Year 7-9)'}}],
+                          'facts': [{'h': '키나발루 국제학교는 Year 9 마지막 학기에 과목을 고릅니다',
+                                     'p': '키나발루 국제학교(KIS)는 Year 9의 3학기에 IGCSE 과목을 선택하고, Year 10~11에 2년간 해당 '
+                                          '과정을 공부합니다. 필수는 English Literature와 English Language, Mathematics, '
+                                          'Bahasa Malaysia·French·Mandarin 중 한 언어, 시험 없는 PE이며, 선택과목 다섯 개 중 '
+                                          '적어도 하나는 과학이어야 합니다. 중등 교사가 학기 초마다 보내는 과목별 Curriculum Statement를 '
+                                          '출발점으로 삼아, 예를 들어 English Literature의 인용 근거 쓰기와 Mathematics의 풀이 과정 '
+                                          '설명을 서로 다른 과제로 1:1로 다룹니다.',
+                                     'src': [{'url': 'https://www.kis.edu.my/secondary/curriculum-academics/',
+                                              'label': 'KIS 중등과정: Year 9 과목 선택',
+                                              'checked': '2026-12-30',
+                                              'quote': 'select their IGCSE subjects during their third term'},
+                                             {'url': 'https://www.kis.edu.my/secondary/curriculum-academics/',
+                                              'label': 'KIS 중등과정: IGCSE 필수·선택 과목 구성',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Students choose five options from the following '
+                                                       'subjects, one of which must be a Science'},
+                                             {'url': 'https://www.kis.edu.my/secondary/curriculum-academics/',
+                                              'label': 'KIS 중등과정: 필수 언어 과목',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Bahasa Malaysia, French or Mandarin'},
+                                             {'url': 'https://www.kis.edu.my/secondary/curriculum-academics/',
+                                              'label': 'KIS 중등과정: 학기별 Curriculum Statements',
+                                              'checked': '2026-12-30',
+                                              'quote': 'send out ‘Curriculum Statements’ for each subject at '
+                                                       'the beginning of each term'}]},
+                                    {'h': '같은 IGCSE라도 과학 과목표가 다릅니다',
+                                     'p': '제셀턴의 Year 10~11은 English, Mathematics, Biology를 필수로 안내합니다. 임페리움은 '
+                                          'Year 7~9의 Cambridge Lower Secondary 뒤에 Year 10~11 IGCSE를 안내하며, 이 '
+                                          '학년의 과목표에는 Physics, Chemistry, Biology가 각각 올라 있습니다. 제셀턴 Biology를 '
+                                          '따라가는 학생은 학교 과제에 나온 도표를 문장으로 해석하는 데 시간을 쓰고, 임페리움 학생은 실제로 공부하는 과학 '
+                                          '과목과 단원을 받아 그 진도에 맞춰 1:1로 복습합니다.',
+                                     'src': [{'url': 'https://jisgroup.edu.my/secondary',
+                                              'label': '제셀턴 중등과정: Year 10~11 필수 과목',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Students are required to take English, Mathematics, '
+                                                       'and Biology.'},
+                                             {'url': 'https://iiss.edu.my/academics',
+                                              'label': '임페리움 학과 안내: Year 7~9 및 Year 10~11 과목표',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Cambridge International Lower Secondary'}]},
+                                    {'h': '한국에서 KIS에 지원할 때는 배치평가와 체류 서류를 나눠 준비합니다',
+                                     'p': '키나발루 국제학교는 해외 가정의 지원을 받으며, 비자 서류는 입학 제안을 수락한 직후부터 준비하라고 안내합니다. '
+                                          '말레이시아 시민권이나 영주권이 없는 학생은 Student Pass가 필요하고, 학교는 이 과정에 필요한 '
+                                          '교육부(MOE) 승인 서한에 2~2.5개월이 걸린다고 밝힙니다. 말레이시아 이민국의 학교 단계 제출 서류에는 '
+                                          '사바·사라왁 주정부의 국제학생 입학 승인서 사본도 들어 있습니다. KIS는 최소 2년치 성적표와 영어가 아닌 성적표의 '
+                                          '영문 번역본을 요구하므로, 입학이 정해지면 1:1 영어·수학 수업에서는 학교 자료를 받아 이전에 배운 내용과 새 '
+                                          '단원의 용어를 연결합니다.',
+                                     'src': [{'url': 'https://www.kis.edu.my/about-us/admissions',
+                                              'label': 'KIS 해외 가정 입학 안내',
+                                              'checked': '2026-12-30',
+                                              'quote': 'We welcome families from all over the world'},
+                                             {'url': 'https://www.kis.edu.my/321248-2',
+                                              'label': 'KIS 국제학생 Student Pass 안내',
+                                              'checked': '2026-12-30',
+                                              'quote': 'must hold a valid Student Pass'},
+                                             {'url': 'https://www.kis.edu.my/321248-2',
+                                              'label': 'KIS MOE 승인 서한 소요 기간',
+                                              'checked': '2026-12-30',
+                                              'quote': 'The MOE application process takes between 2- 2.5 '
+                                                       'months'},
+                                             {'url': 'https://www.imi.gov.my/index.php/en/main-services/pass/student-pass?format=pdf',
+                                              'label': '말레이시아 이민국 학교 단계 Student Pass 제출 서류',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Approval Letter for the Admission of International '
+                                                       'Students from the Sabah/Sarawak'},
+                                             {'url': 'https://www.kis.edu.my/application-process',
+                                              'label': 'KIS 지원 서류: 성적표와 영문 번역',
+                                              'checked': '2026-12-30',
+                                              'quote': 'A minimum of 2 years’ reports are required.'}]},
+                                    {'h': 'KIS 개학일과 임페리움의 평일 학교 시간',
+                                     'p': '키나발루 국제학교의 1학기 시작일은 2026~27학년도에는 9월 1일이지만, 2027~28학년도 공식 학사력에는 8월 '
+                                          '23일로 나옵니다. 코타키나발루는 한국보다 한 시간 늦으므로 임페리움이 공개한 평일 학교 시간의 종료 시각인 현지 '
+                                          '오후 3시 30분은 한국 오후 4시 30분에 해당합니다. 통학과 방과 후 활동을 반영해 학생이 현지 오후 5시에 '
+                                          'IGCSE Mathematics 수업을 시작할 수 있다면 한국에서는 오후 6시로 잡습니다.',
+                                     'src': [{'url': 'https://www.kis.edu.my/calendars',
+                                              'label': 'KIS 2026~27학년도 학기 일정',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Term 1 – Tue 1 September to Fri 11 Dec'},
+                                             {'url': 'https://www.kis.edu.my/kisnewsletter/wp-content/uploads/2026/12/2027-2028-Academic-Calendar.pdf',
+                                              'label': 'KIS 2027~28학년도 공식 학사력',
+                                              'checked': '2026-12-30',
+                                              'quote': 'First day of Term 1 Mon 23 Aug'},
+                                             {'url': 'https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=14',
+                                              'label': '외교부 말레이시아 기본정보: 시차',
+                                              'checked': '2026-12-30',
+                                              'quote': '시차: 우리보다 1시간 늦음'},
+                                             {'url': 'https://iiss.edu.my/contact',
+                                              'label': '임페리움 공식 School Hours',
+                                              'checked': '2026-12-30',
+                                              'quote': '8AM – 3.30PM'},
+                                             {'url': 'https://iiss.edu.my/academics',
+                                              'label': '임페리움 IGCSE 과목 목록',
+                                              'checked': '2026-12-30',
+                                              'quote': 'Mathematics'}]},
+                                    {'h': '아시아시티의 주말 한글학교와 국제학교 과제를 구분합니다',
+                                     'p': '말레이시아 한국교육원은 주말한글학교 항목의 현황표에 코타키나발루 아시아시티(Kompleks Asia City) 주소의 '
+                                          '‘말레이시아 코타키나발루 한글학교’와 ‘코타키나바루 한국인학교’를 올려 두고 있습니다. 같은 페이지는 한글학교를 '
+                                          '재외국민에게 한국어·한국역사·한국문화 등을 가르치기 위해 재외공관에 등록한 비정규학교로 설명합니다. 예를 들어 제셀턴 '
+                                          '초등 재학생이 평일 Mathematics나 Science 과제에서 영어 표현 때문에 막힌다면, 주말 한국어 학습과는 '
+                                          '별도로 학교 교재의 용어와 답안 쓰기를 1:1로 연습합니다.',
+                                     'src': [{'url': 'https://kecmy.com/ko/sub/weekendschool',
+                                              'label': '말레이시아 한국교육원 주말한글학교 현황',
+                                              'checked': '2026-12-30',
+                                              'quote': '말레이시아 코타키나발루 한글학교'},
+                                             {'url': 'https://kecmy.com/ko/sub/weekendschool',
+                                              'label': '말레이시아 한국교육원 아시아시티 소재 기관 표기',
+                                              'checked': '2026-12-30',
+                                              'quote': '코타키나바루 한국인학교'},
+                                             {'url': 'https://kecmy.com/ko/sub/weekendschool',
+                                              'label': '말레이시아 한국교육원 한글학교 정의',
+                                              'checked': '2026-12-30',
+                                              'quote': '재외공관의 장에게 등록한 비정규학교'},
+                                             {'url': 'https://jisgroup.edu.my/primary/',
+                                              'label': '제셀턴 초등과정: 핵심 교과',
+                                              'checked': '2026-12-30',
+                                              'quote': 'The Core Subjects include:'}]}],
+                          'faq': [{'q': '한국에 살면서 KIS Year 8 편입 평가를 볼 수 있나요?',
+                                   'a': 'KIS는 해외 거주 가정이 현재 거주국에서 평가를 치르는 방법을 입학팀과 협의할 수 있다고 안내합니다. Year 8이 '
+                                        '속한 Year 7~10 지원 절차에는 온라인 평가, CAT4, 중등부 담당자와의 면담이 들어가며, 필요하면 추가 평가를 '
+                                        '요청할 수 있습니다. 지원할 수 있다는 것과 학년 배정이나 자리 제공이 확정됐다는 것은 다릅니다.',
+                                   'src': [{'url': 'https://www.kis.edu.my/application-process',
+                                            'label': 'KIS 해외 거주 지원자의 배치평가',
+                                            'checked': '2026-12-30',
+                                            'quote': 'the assessment to be taken in your country of '
+                                                     'residence'},
+                                           {'url': 'https://www.kis.edu.my/application-process',
+                                            'label': 'KIS Year 7~10 지원 평가',
+                                            'checked': '2026-12-30',
+                                            'quote': 'an online assessment, CAT 4 and meet with a key '
+                                                     'member'}]},
+                                  {'q': 'Year 11을 마친 뒤 KIS와 제셀턴 중 어디에서 A Level을 이어갈 수 있나요?',
+                                   'a': '두 학교 모두 후속 과정을 안내하지만, 시험기관까지 똑같지는 않습니다. KIS Sixth Form은 Cambridge '
+                                        'International A Levels를 안내하고, 제셀턴은 Mathematics를 Cambridge, '
+                                        'Biology·Chemistry·Physics를 Edexcel International Advanced Level '
+                                        '과목으로 안내합니다. 학교를 옮길 경우에는 같은 A Level이라는 이름만 보고 교재를 고르지 말고, 실제 수강 과목에 '
+                                        '해당하는 시험기관의 자료로 준비합니다.',
+                                   'src': [{'url': 'https://www.kis.edu.my/curriculum-academics',
+                                            'label': 'KIS Sixth Form의 시험기관',
+                                            'checked': '2026-12-30',
+                                            'quote': 'CAMBRIDGE INTERNATIONAL A LEVELS'},
+                                           {'url': 'https://jisgroup.edu.my/a-level',
+                                            'label': '제셀턴 A Level 시험기관별 과목표',
+                                            'checked': '2026-12-30',
+                                            'quote': 'Edexcel International Advanced Level (IAL)'}]},
+                                  {'q': 'KIS A Level 성적으로 해외 대학과 한국 대학을 같은 방식으로 지원하나요?',
+                                   'a': 'Cambridge International A Level은 해외 대학 지원에 사용할 수 있는 자격이지만 대학과 과정에 '
+                                        '따라 입학 요건은 다릅니다. 한국 대학 재외국민 특별전형은 A Level 성적이 아니라 코타키나발루 같은 해외 학교에서 '
+                                        '보낸 중·고교 기간(고교 1개 학년 포함 3년 이상)과 부모의 해외근무·체류 조건, 또는 초·중·고 전 과정을 해외에서 '
+                                        '마쳤는지로 유형을 나눕니다(교육부 안내). 코타키나발루에서 학교를 옮길 계획이라면 수강 과목표와 별도로 학교별 재학일과 '
+                                        '성적표도 남겨 둡니다.',
+                                   'src': [{'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/recognition-and-acceptance/schools-and-students/routes-to-university',
+                                            'label': 'Cambridge International 대학 지원 자격 안내',
+                                            'checked': '2026-12-30',
+                                            'quote': 'Every university and course is different'},
+                                           {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                            'label': '교육부 재외교육기관포털 대학입학전형기본사항',
+                                            'checked': '2026-12-30',
+                                            'quote': '고교과정 1개 학년 포함 중·고교 과정 3년 이상'},
+                                           {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                            'label': '교육부 전 교육과정 이수자 구분',
+                                            'checked': '2026-12-30',
+                                            'quote': '전 교육과정 이수자'}]}],
+                          'links': [('school/kinabalu-international-school.html',
+                                     'Kinabalu International School(KIS) 과외'),
+                                    ('city/malaysia-1.html', '쿠알라룸푸르 국제학교 과외'),
+                                    ('city/malaysia-3.html', '페낭 국제학교 과외'),
+                                    ('subject/math.html', '국제학교 수학과외')],
+                          'columns': ['three-year-overseas-special-admission-2028-eligibility',
+                                      'twelve-year-overseas-special-admission-2028-requirements'],
+                          'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
+                                   '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/indonesia-3.html': {'intro': '수라바야 서부 치트라랜드 일대에는 IB 연속 과정의 치푸트라 스쿨과 미국식 교육과정에 AP를 더한 수라바야 인터컬처럴 '
+                                    '스쿨(SIS)이 있고, 치타 하티 크리스천 스쿨은 동부 파쿠원시티와 서부 치트라랜드에 캠퍼스를 따로 둡니다. 치푸트라는 10학년 '
+                                    '때 11·12학년 경로 선택 상담을 진행하고, SIS는 고등부에서 AP 과목을 운영합니다. 삼비케렙에 중·고등부 건물이 있는 '
+                                    '수라바야 케임브리지 스쿨은 10학년 IGCSE, 11학년 AS Level, 12학년 A Level로 이어지는 시험 일정을 '
+                                    '안내합니다.',
+                           'schools': [{'name': '치푸트라 스쿨 수라바야',
+                                        'name_en': 'Sekolah Ciputra',
+                                        'kind': '인도네시아 교육협력학교(SPK)',
+                                        'curriculum': 'IB PYP, MYP(7~10학년), DP(11~12학년); 11~12학년에는 IB '
+                                                      'Courses 및 학교 자체 Courses 경로도 운영',
+                                        'grades': '플레이그룹~12학년',
+                                        'url': 'https://www.sekolahciputra.sch.id/',
+                                        'src': {'url': 'https://www.sekolahciputra.sch.id/',
+                                                'label': '치푸트라 스쿨 과정 개요',
+                                                'checked': '2026-12-30',
+                                                'quote': 'IB authorised learning experience from Play Group '
+                                                         'to Grade 12'},
+                                        'page': 'school/sekolah-ciputra-surabaya.html'},
+                                       {'name': '수라바야 인터컬처럴 스쿨(SIS)',
+                                        'name_en': 'Surabaya Intercultural School',
+                                        'kind': '국제학교',
+                                        'curriculum': '초등부(K~5학년) IB PYP, 중등부(6~8학년) 미국 교육 기준, 고등부(9~12학년) '
+                                                      '미국 교육 기준·AP·AP Capstone',
+                                        'grades': 'K(유치부)~12학년',
+                                        'url': 'https://sis.sch.id/',
+                                        'src': {'url': 'https://sis.sch.id/elementary-school',
+                                                'label': 'SIS 초등부 학년 안내',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Elementary School(Kindergarten - Grade 5)'},
+                                        'page': 'school/surabaya-intercultural-school.html'},
+                                       {'name': '치타 하티 크리스천 스쿨',
+                                        'name_en': 'Cita Hati Christian School',
+                                        'kind': '기독교계 사립학교(IB 연속 과정)',
+                                        'curriculum': 'IB PYP·MYP·DP 연속 과정(학교 소개 기준), 고등부 IB DP는 11~12학년',
+                                        'grades': '초등부(SD)~고등부(SMA), 수라바야 동부 파쿠원시티·서부 치트라랜드 캠퍼스',
+                                        'url': 'https://bchati.sch.id/citahati/',
+                                        'src': {'url': 'https://bchati.sch.id/citahati/',
+                                                'label': '치타 하티 학교 소개',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Primary Years Programme (PYP), Middle Years '
+                                                         'Programme (MYP), and Diploma'}},
+                                       {'name': '수라바야 케임브리지 스쿨(SCS)',
+                                        'name_en': 'Surabaya Cambridge School',
+                                        'kind': '사립 교육협력학교(SPK)',
+                                        'curriculum': '케임브리지·인도네시아 교육과정 병행, IGCSE·AS Level·A Level',
+                                        'grades': '유아부~12학년',
+                                        'url': 'https://surabayacambridge.sch.id/',
+                                        'src': {'url': 'https://surabayacambridge.sch.id/profile',
+                                                'label': 'SCS 공식 학교 소개',
+                                                'checked': '2026-12-30',
+                                                'quote': 'a private school for boys and girls from Preschool '
+                                                         'to Grade 12'}}],
+                           'facts': [{'h': 'SIS는 6학년부터 미국 교육 기준을 적용합니다',
+                                      'p': 'SIS의 K~5학년은 IB PYP 탐구 단원으로 영어·수학·과학·사회 등을 배우고, 6~8학년은 미국 교육 기준을 '
+                                           '따릅니다. 9~12학년에는 학교가 밝힌 기준으로 AP 38과목 중 13과목이 열리며, AP Capstone을 '
+                                           '구성하는 두 과목은 AP Seminar와 AP Research입니다. 6학년으로 옮긴 학생이라면 수학이나 과학에서 '
+                                           '답만 구하기보다 풀이 과정과 관찰 결과를 영어 문장으로 설명하는 연습부터 시작합니다.',
+                                      'src': [{'url': 'https://sis.sch.id/elementary-school',
+                                               'label': 'SIS 초등부 교육과정',
+                                               'checked': '2026-12-30',
+                                               'quote': 'core subjects (English Language Arts, math, '
+                                                        'science, and social studies)'},
+                                              {'url': 'https://sis.sch.id/middle-school',
+                                               'label': 'SIS 중등부 교육과정',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Our curriculum is based on standards from the '
+                                                        'United States.'},
+                                              {'url': 'https://sis.sch.id/high-school',
+                                               'label': 'SIS 고등부 AP 과목 수',
+                                               'checked': '2026-12-30',
+                                               'quote': 'SIS currently offers 13 out of 38 courses.'},
+                                              {'url': 'https://sis.sch.id/high-school',
+                                               'label': 'SIS 고등부 AP Capstone',
+                                               'checked': '2026-12-30',
+                                               'quote': 'AP Seminar and AP Research'}]},
+                                     {'h': '치푸트라에서는 10학년에 졸업 경로를 고릅니다',
+                                      'p': '치푸트라는 10학년 11월부터 이듬해 2월까지 11·12학년 경로 상담을 운영하며, 학생은 10학년 1학기에 각 '
+                                           '경로의 입학 기준을 충족해야 합니다. 학교는 해외 대학이나 인도네시아 일부 대학·학부를 염두에 둔 IB '
+                                           'Diploma, 정해진 과목 조합이나 수준과 다르게 IB 과목을 듣는 IB Courses, 인도네시아 대학 진학을 '
+                                           '고려한 Sekolah Ciputra Courses를 구분합니다. DP 수학을 골랐다면 Analysis and '
+                                           'Approaches와 Applications and Interpretations를 한 과목으로 묶지 않고, 학생이 '
+                                           '택한 과목과 HL·SL 수준에 맞춰 문제 풀이를 연습합니다.',
+                                      'src': [{'url': 'https://www.sekolahciputra.sch.id/ib-diploma-programme-dp',
+                                               'label': '치푸트라 11·12학년 경로 상담',
+                                               'checked': '2026-12-30',
+                                               'quote': 'In Grade 10 from November to February'},
+                                              {'url': 'https://www.sekolahciputra.sch.id/ib-diploma-programme-dp',
+                                               'label': '치푸트라 경로별 입학 기준',
+                                               'checked': '2026-12-30',
+                                               'quote': 'students must meet the admission standards in '
+                                                        'Semester 1 of Grade 10'},
+                                              {'url': 'https://www.sekolahciputra.sch.id/ib-diploma-programme-dp',
+                                               'label': '치푸트라 IB DP 과목 목록',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Mathematics: Analysis and Approaches, Applications '
+                                                        'and Interpretations'}]},
+                                     {'h': '치타 하티의 동·서부 캠퍼스',
+                                      'p': '치타 하티는 동부 파쿠원시티와 서부 치트라랜드 양쪽에 초등부·중등부·고등부를 두고, 두 고등부 모두 11·12학년 '
+                                           'IB DP를 안내합니다. 학교 연혁에 따르면 2025년에 PYP·MYP·DP 인가를 모두 갖춘 IB 연속 과정 '
+                                           '학교가 되었습니다. 이미 DP에 재학 중이라면 학교가 설명하는 내부평가와 외부평가를 나눠, 1:1에서 구술 발표의 '
+                                           '근거를 정리하는 연습과 필기시험 답안을 쓰는 연습을 따로 잡습니다.',
+                                      'src': [{'url': 'https://bchati.sch.id/citahati/cita-hati-sma-pakuwon-city-campus/',
+                                               'label': '치타 하티 동부 파쿠원시티 고등부와 캠퍼스 목록',
+                                               'checked': '2026-12-30',
+                                               'quote': 'International Baccalaureate Diploma Programme '
+                                                        '(IBDP) for grades 11-12'},
+                                              {'url': 'https://bchati.sch.id/citahati/cita-hati-sma-citraland-campus',
+                                               'label': '치타 하티 서부 치트라랜드 고등부',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Cita Hati SMA Citraland Campus in West Surabaya'},
+                                              {'url': 'https://bchati.sch.id/citahati/',
+                                               'label': '치타 하티 연혁 2025년',
+                                               'checked': '2026-12-30',
+                                               'quote': 'With full authorization for the IB Primary Years '
+                                                        'Programme (PYP)'},
+                                              {'url': 'https://bchati.sch.id/citahati/curriculum-ib-dp/',
+                                               'label': '치타 하티 IB DP 내부평가 안내',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Internal assessments include coursework, projects, '
+                                                        'and oral presentations'},
+                                              {'url': 'https://bchati.sch.id/citahati/curriculum-ib-dp/',
+                                               'label': '치타 하티 IB DP 외부평가 안내',
+                                               'checked': '2026-12-30',
+                                               'quote': 'External assessments consist primarily of written '
+                                                        'examinations'}]},
+                                     {'h': '케임브리지 시험을 해마다 나눠 준비합니다',
+                                      'p': '수라바야 케임브리지 스쿨은 삼비케렙의 중·고등부 건물에 시험센터(ID295)를 두고, 이곳에서 10학년 IGCSE, '
+                                           '11학년 AS Level, 12학년 A Level 시험을 치릅니다. 11·12학년은 과학 또는 사회과학 계열을 '
+                                           '고르며, 12학년에는 정규 A Level 시험까지 이어갈 수 있습니다. 예를 들어 과학 계열에서 AS Level '
+                                           'Physics를 준비하는 학생은 1:1에서 앞서 배운 IGCSE 물리 개념을 짚은 뒤, 계산에 쓴 식과 가정을 영문 '
+                                           '답안으로 설명합니다.',
+                                      'src': [{'url': 'https://surabayacambridge.sch.id/contact/',
+                                               'label': 'SCS 중·고등부 주소',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Jl. Raya Jelidro II No. 36, Sambikerep, Surabaya '
+                                                        'Barat'},
+                                              {'url': 'https://surabayacambridge.sch.id/school',
+                                               'label': 'SCS 중·고등부 시험센터 안내',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Grade 10 IGCSE, Grade 11 AS Level and Grade 12 A '
+                                                        'Level examination'},
+                                              {'url': 'https://surabayacambridge.sch.id/academics/secondary-curriculum',
+                                               'label': 'SCS 계열 선택 및 AS Level 과목',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Physics, Chemistry, Biology (for the Science '
+                                                        'stream)'}]},
+                                     {'h': '7월의 치푸트라·SCS, 8월의 SIS',
+                                      'p': '학교가 공개한 2026~2027학년도 학사력 초안에는 치푸트라의 첫 수업일이 7월 27일, SIS의 첫 수업일이 '
+                                           '8월 4일로 표시되고, 수라바야 케임브리지 스쿨은 학년도가 7월 둘째 또는 셋째 주에 시작한다고 소개합니다. '
+                                           '수라바야는 서부 인도네시아 시간(WIB, UTC+7)을 써서 한국보다 2시간 늦습니다. 치푸트라의 '
+                                           '2024~2025학년도 고등부 일과표에 나온 마지막 교시 종료 시각인 현지 오후 3시는 한국 오후 5시에 '
+                                           '해당합니다. 실제 화상수업은 이번 학기 시간표와 귀가 시간을 받아 잡고, DP 수학을 새로 시작하는 학생은 첫 '
+                                           '단원부터 따라갈 수 있게 맞춥니다.',
+                                      'src': [{'url': 'https://sekolahciputra.sch.id/wp-content/uploads/2026/01/Academic_Calendar.pdf',
+                                               'label': '치푸트라 2026~2027학년도 학사력 초안 7월 칸',
+                                               'checked': '2026-12-30',
+                                               'quote': '27 First day of Students'},
+                                              {'url': 'https://sis.sch.id/files/images/School%20calendar%202026-2027%20rev.Sep_.2026.jpg',
+                                               'label': 'SIS 2026~2027학년도 학사력 8월 칸(공개 초안)',
+                                               'checked': '2026-12-30',
+                                               'quote': '4 - First day of School'},
+                                              {'url': 'https://surabayacambridge.sch.id/profile',
+                                               'label': 'SCS 학년도 안내',
+                                               'checked': '2026-12-30',
+                                               'quote': 'The academic year runs from the second or third '
+                                                        'week of July'},
+                                              {'url': 'https://data.go.id/dataset/dataset/peta-wilayah-waktu-indonesia',
+                                               'label': '인도네시아 기상기후지구물리청(BMKG) 표준시간대 자료',
+                                               'checked': '2026-12-30',
+                                               'quote': 'Waktu Indonesia Barat dengan tolok GMT +7 jam'},
+                                              {'url': 'https://www.sekolahciputra.sch.id/wp-content/uploads/2024/06/High-School-Student-Parent-Handbook-2024-2025.pdf',
+                                               'label': '치푸트라 2024~2025 고등부 핸드북 18쪽',
+                                               'checked': '2026-12-30',
+                                               'quote': '2:05 pm – 3:00 pm Period 6'}]}],
+                           'faq': [{'q': '한국 여권으로 치푸트라 10학년에 지원하려면 무엇을 준비합니까?',
+                                    'a': '치푸트라는 인도네시아 교육협력학교(SPK)로, 한국 국적 학생은 학교가 공개한 외국 국적 학생 절차에 따라 지원합니다. '
+                                         '학교는 학생과 부모의 여권·체류허가(KITAS/ITAS) 등을 요구하며, 학생의 체류허가를 대신 후원하지 않는다고 '
+                                         '안내합니다. 10학년 지원 예시에서는 8·9학년 성적표를 준비하도록 안내하고, 외국 국적 학생용 서류표에는 이전 학교 '
+                                         '공식 성적증명서의 영어 번역본도 명시합니다. 서류를 낸 뒤에는 관찰 또는 입학 시험을 거치며, 결과는 시험 후 최소 '
+                                         '1주 뒤에 나옵니다.',
+                                    'src': [{'url': 'https://www.sekolahciputra.sch.id/spk-authorisation',
+                                             'label': '치푸트라 SPK 공식 안내',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Satuan Pendidikan Kerjasama (SPK)'},
+                                            {'url': 'https://www.sekolahciputra.sch.id/procedures-and-requirements',
+                                             'label': '치푸트라 입학 절차와 10학년 지원 예시',
+                                             'checked': '2026-12-30',
+                                             'quote': 'e.g. applying for Grade 10: Grade 8 and 9 reports'},
+                                            {'url': 'https://www.sekolahciputra.sch.id/procedures-and-requirements',
+                                             'label': '치푸트라 입학 결과 안내',
+                                             'checked': '2026-12-30',
+                                             'quote': 'The result is given at least one week after the '
+                                                      'observation or enrolment test.'},
+                                            {'url': 'https://www.sekolahciputra.sch.id/wp-content/uploads/2025/05/Data-Requirements-International-Students.jpg',
+                                             'label': '치푸트라 외국 국적 학생 서류표',
+                                             'checked': '2026-12-30',
+                                             'quote': '(officially translated English version)'},
+                                            {'url': 'https://www.sekolahciputra.sch.id/wp-content/uploads/2025/05/Data-Requirements-International-Students.jpg',
+                                             'label': '치푸트라 외국 국적 학생 체류허가 안내',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Sekolah Ciputra is unable to sponsor students for '
+                                                      'their KITAS/ITAS/KITAP.'}]},
+                                   {'q': '수라바야에서 국제학교와 한국어 공부를 병행할 곳이 있습니까?',
+                                    'a': '재외동포청 스터디코리안에는 동부자바한인회부설수라바야토요한글학교가 주인도네시아대사관 관할 한글학교로 올라 있습니다. 학기 '
+                                         '중 한국어 공부를 병행할 때 참고할 곳으로, 국내 초·중등 교육과정을 운영하는 재외한국학교와는 구분합니다. 교육부의 '
+                                         '인도네시아 재외교육기관 목록에는 자카르타한국학교와 인도네시아한국교육원이 올라 있으며, 교육원의 주소도 자카르타입니다.',
+                                    'src': [{'url': 'https://mstudy.korean.net/joinMgmt/hischool_list.do?search_word=%EC%88%98%EB%9D%BC%EB%B0%94%EC%95%BC',
+                                             'label': '재외동포청 스터디코리안 수라바야 한글학교 검색 결과',
+                                             'checked': '2026-12-30',
+                                             'quote': '동부자바한인회부설수라바야토요한글학교'},
+                                            {'url': 'https://okep.moe.go.kr/koschl/orgInfo/orgSearch/search.do',
+                                             'label': '교육부 재외교육기관포털 인도네시아 목록',
+                                             'checked': '2026-12-30',
+                                             'quote': '자카르타한국학교'},
+                                            {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=15&menu_seq=112',
+                                             'label': '교육부 인도네시아한국교육원 소재지',
+                                             'checked': '2026-12-30',
+                                             'quote': 'Jl. Jendral Gatot Subroto Kav. 57, Jakarta'}]},
+                                   {'q': '치푸트라의 IB DP나 SIS의 AP를 이수하면 한국 대학 재외국민 전형에 지원할 수 있습니까?',
+                                    'a': 'IB DP나 AP라는 과정 이름은 자격 기준이 아닙니다. 수라바야 학교에서 보낸 기간이 고교 한 학년을 포함해 '
+                                         '중·고교를 통틀어 세 학년 이상인지, 부모가 해외에서 근무·체류했는지가 3년 전형의 기준이고, 전 교육과정 이수자 '
+                                         '전형은 우리 초·중등교육에 해당하는 과정을 모두 외국에서 마쳤는지를 봅니다. 제출 서류에 초·중·고 재학증명서와 '
+                                         '성적증명서가 모두 들어가므로, 치푸트라·SIS·치타 하티 사이를 옮겼다면 학교마다 증명서를 받아 둡니다.',
+                                    'src': [{'url': 'https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=412034&mode=2&ofiClsCd=350109',
+                                             'label': '교육부 재외국민 특별전형 질의 회신',
+                                             'checked': '2026-12-30',
+                                             'quote': '외국에서 우리나라 초ㆍ중등교육에 상응하는 교육과정을 전부 이수한 사람'},
+                                            {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                             'label': '교육부 재외교육기관포털 대학입학전형기본사항',
+                                             'checked': '2026-12-30',
+                                             'quote': '고교과정 1개 학년 포함 중·고교 과정 3년 이상'}]}],
+                           'links': [('school/sekolah-ciputra-surabaya.html', 'Sekolah Ciputra 과외'),
+                                     ('school/surabaya-intercultural-school.html',
+                                      'Surabaya Intercultural School(SIS) 과외'),
+                                     ('city/indonesia-1.html', '자카르타 국제학교 과외'),
+                                     ('region/indonesia.html', '인도네시아 국제학교 과외')],
+                           'columns': ['jis-jakarta-ib-ap-ibcp-pathways',
+                                       'three-year-overseas-special-admission-2028-eligibility'],
+                           'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                    '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/saudi-arabia-2.html': {'intro': '제다에서는 미국식 졸업과정에 AP를 더하는 AISJ와, IGCSE를 마친 뒤 IB·A Level·BTEC으로 갈라지는 '
+                                       'BISJ를 비교할 수 있습니다. 초등 때부터 IB를 이어 가는 제다 날리지 국제학교도 있고, 한국 교육과정으로 수업하는 '
+                                       '교육부 인가 젯다한국학교도 있습니다. 다만 젯다한국학교의 2026년 3월 학생 현황에는 초등 과정만 잡혀 있어, 중학생 '
+                                       '이상 자녀는 영어로 수업하는 국제학교의 학년 체계까지 함께 보게 됩니다.',
+                              'schools': [{'name': '아메리칸 인터내셔널 스쿨 오브 제다 (AISJ)',
+                                           'name_en': 'American International School of Jeddah',
+                                           'kind': '미국식 국제학교',
+                                           'curriculum': '미국식 교육과정, Grades 9~12 AP 및 AP Capstone',
+                                           'grades': 'Pre-K~Grade 12',
+                                           'url': 'https://aisj.edu.sa/',
+                                           'src': {'url': 'https://aisj.edu.sa/learn/high-school',
+                                                   'label': 'AISJ 고등과정',
+                                                   'checked': '2026-12-30',
+                                                   'quote': 'One comprehensive American curriculum, more '
+                                                            'than one route through it.'},
+                                           'page': 'school/american-international-school-of-jeddah.html'},
+                                          {'name': '브리티시 인터내셔널 스쿨 오브 제다 (BISJ)',
+                                           'name_en': 'The British International School of Jeddah',
+                                           'kind': '사우디 교육 당국 허가 국제학교',
+                                           'curriculum': '초등 IPC, Years 10~11 IGCSE, Years 12~13 IB '
+                                                         'Diploma·A Level·BTEC',
+                                           'grades': 'Nursery~Year 13',
+                                           'url': 'https://bis-jeddah.com/',
+                                           'src': {'url': 'https://bis-jeddah.com/',
+                                                   'label': 'BISJ 공식 학년별 과정 안내',
+                                                   'checked': '2026-12-30',
+                                                   'quote': 'Most students follow the International '
+                                                            'Baccalaureate (IB) Diploma Programme'},
+                                           'page': 'school/british-international-school-of-jeddah.html'},
+                                          {'name': '제다 날리지 국제학교 (JKS)',
+                                           'name_en': 'Jeddah Knowledge International School',
+                                           'kind': '국제학교 (CIS·NEASC 인증)',
+                                           'curriculum': 'IB PYP·MYP·Diploma Programme, 전원 American Diploma '
+                                                         '졸업',
+                                           'grades': 'Nursery~Grade 12',
+                                           'url': 'https://www.jks.edu.sa/',
+                                           'src': {'url': 'https://www.jks.edu.sa/',
+                                                   'label': 'JKS 공식 교육과정 소개',
+                                                   'checked': '2026-12-30',
+                                                   'quote': 'Primary Years Programme, Middle Years Programme '
+                                                            'and Diploma Programme.'}},
+                                          {'name': '뉜 아카데미',
+                                           'name_en': 'Nün Academy',
+                                           'kind': '영어·아랍어 이중언어 학교 (CIS 인증)',
+                                           'curriculum': 'Cambridge(CIE) 과정, Year 11 IGCSE, Year 13까지 IB '
+                                                         'Diploma Programme',
+                                           'grades': '만 3~18세 (Girls·Boys 캠퍼스)',
+                                           'url': 'https://www.nunacademy.com/',
+                                           'src': {'url': 'https://www.nunacademy.com/who-we-are',
+                                                   'label': 'Nün Academy 학교 소개',
+                                                   'checked': '2026-12-30',
+                                                   'quote': 'Nün Academy is a CIS-accredited bilingual '
+                                                            'school in Jeddah, Saudi Arabia.'}},
+                                          {'name': '젯다한국학교',
+                                           'name_en': 'Korean International School of Jeddah',
+                                           'kind': '교육부 인가 재외한국학교',
+                                           'curriculum': '한국 초등 교육과정',
+                                           'grades': '초등과정 (교육부 재외교육기관포털 2026년 3월 학생 현황 기준)',
+                                           'url': 'https://www.jeddahschool.kr/',
+                                           'src': {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=14&menu_seq=102',
+                                                   'label': '교육부 재외교육기관포털 사우디아라비아 한국학교 현황',
+                                                   'checked': '2026-12-30',
+                                                   'quote': '교육부 1976.9.18 사우디 1996.5.29'}}],
+                              'facts': [{'h': 'AISJ: 학교 졸업과 AP Capstone은 별개입니다',
+                                         'p': 'AISJ의 미국식 고등과정은 Grade 9~12에 AP를 열어 둡니다. AP Capstone Diploma는 '
+                                              '학교 졸업 요건 자체가 아니라 AP Seminar와 AP Research, 그 밖의 AP 네 과목에서 기준 '
+                                              '점수를 받아 얻는 별도 자격입니다. 학교는 지원하려는 대학의 입학 방침에 맞춰 AP와 선택과목을 계획하도록 '
+                                              '안내합니다. AP Seminar를 듣는 학생과는 출처마다 주장을 뒷받침하는 근거가 얼마나 강한지 비교하고, '
+                                              'AP Research 학생과는 질문을 조사 가능한 범위로 좁히는 연습을 합니다.',
+                                         'src': [{'url': 'https://aisj.edu.sa/learn/high-school',
+                                                  'label': 'AISJ 고등과정과 졸업 경로',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Advanced Placement opportunities in Grades 9-12'},
+                                                 {'url': 'https://aisj.edu.sa/learn/advanced-placement',
+                                                  'label': 'AISJ AP 자격 요건과 대학 진학 과목 선택 안내',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'AP Research, AP Seminar, and four other AP '
+                                                           'courses with qualifying scores.'}]},
+                                        {'h': 'BISJ: Year 11 다음에는 세 갈래가 있습니다',
+                                         'p': '사우디 교육 당국의 운영 허가를 받은 BISJ는 Years 10~11에 2년제 IGCSE를 운영합니다. '
+                                              'Years 12~13에는 기존 IB Diploma에 더해 2026/27학년도부터 A Level과 직업·실무 '
+                                              '중심의 BTEC 경로를 연다고 안내합니다. 대학 진학을 염두에 두고 수학을 고른다면 A Level '
+                                              'Mathematics와 IB Mathematics AA·AI는 이름부터 다른 선택지입니다. 1:1로 수학을 '
+                                              '공부할 때도 학생이 실제로 등록한 과목의 문제를 펼쳐 풀이 과정과 답안 서술을 맞춰 연습합니다.',
+                                         'src': [{'url': 'https://www.bis-jeddah.com/about-us/welcome-to-bisj',
+                                                  'label': 'BISJ 학교의 운영 허가 설명',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'licensed to operate by the Ministry of Education '
+                                                           'in Saudi Arabia'},
+                                                 {'url': 'https://bis-jeddah.com/secondary/upper-school',
+                                                  'label': 'BISJ Years 10~11 과정',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'In Years 10 and 11, students aged 14-16 study a '
+                                                           'two-year programme'},
+                                                 {'url': 'https://www.bis-jeddah.com/secondary/sixth-form?lowvis',
+                                                  'label': 'BISJ Sixth Form 진로별 과정과 개설 과목',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'A-Level and BTEC pathways will be available from '
+                                                           'the 2026/27 academic year.'}]},
+                                        {'h': 'JKS와 뉜 아카데미는 IB에 들어가는 시점이 다릅니다',
+                                         'p': 'JKS는 Grades 1~5에서 PYP, Grades 6~10에서 MYP, Grades 11~12에서 '
+                                              'Diploma Programme을 운영하며, Full IB를 택한 학생도 모두 American Diploma를 '
+                                              '함께 받고 졸업합니다. 과목은 Grade 10에 고르고, Grade 11 첫 주가 지나면 바꿀 수 없습니다. '
+                                              '뉜 아카데미는 Cambridge(CIE) 과정을 따라 Year 11에 IGCSE 시험을 치르고 Year '
+                                              '13까지 IB Diploma Programme을 밟습니다. 그래서 뉜 아카데미 Year 11의 1:1 수학은 '
+                                              'IGCSE 문항의 조건을 읽고 식을 세우는 연습부터, JKS Grade 11은 학생이 고른 '
+                                              'Precalculus·Math AA SL·Math AI SL·Math AA HL 가운데 실제 과목에 맞춰 '
+                                              '시작합니다.',
+                                         'src': [{'url': 'https://www.jks.edu.sa/frequently-asked-questions-dp',
+                                                  'label': 'JKS 학년별 IB 과정과 졸업 디플로마',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'All students enrolled at JKS will graduate with '
+                                                           'the American diploma'},
+                                                 {'url': 'https://www.jks.edu.sa/frequently-asked-questions-dp',
+                                                  'label': 'JKS Grade 11 과목 선택',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Math (Algebra/Precalculus/ Math AA SL/Math AI '
+                                                           'SL/ Math AA HL)'},
+                                                 {'url': 'https://www.nunacademy.com/who-we-are',
+                                                  'label': 'Nün Academy의 IGCSE와 IB 순서',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'followed by the IB Diploma Programme in Year '
+                                                           '13.'}]},
+                                        {'h': '젯다한국학교 정규 초등과 토요 한글학교는 다릅니다',
+                                         'p': '교육부는 1976년에 젯다한국학교를 인가했고, 재외교육기관포털의 2026년 3월 기준 학년별 학생 현황에는 '
+                                              '중·고등 학생이 잡혀 있지 않습니다. 「재외국민의 교육지원 등에 관한 법률」 제9조에 따라 한국학교의 '
+                                              '교육과정을 이수하면 국내 초·중등학교의 해당 과정과 동등한 학력을 인정받습니다. 학교가 따로 운영하는 '
+                                              '한글학교는 성격이 다릅니다. 2025년 영문 모집 안내는 한국어를 배우려는 외국인을 대상으로 토요일 오후반을 '
+                                              '열었고, 2026학년도 개강 공지도 한국인 학생과 현지인을 함께 대상으로 했습니다.',
+                                         'src': [{'url': 'https://okep.moe.go.kr/koschl/orgInfo/info/view.do?edu_inst_id=000700210001',
+                                                  'label': '교육부 재외교육기관포털 젯다한국학교 학생 현황',
+                                                  'checked': '2026-12-30',
+                                                  'quote': '학년별 학생 수 ※ 조사기준일 : 당해년도 3월'},
+                                                 {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=14&menu_seq=102',
+                                                  'label': '교육부 재외한국학교 인가 현황',
+                                                  'checked': '2026-12-30',
+                                                  'quote': '교육부 1976.9.18 사우디 1996.5.29'},
+                                                 {'url': 'https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20250814&lsiSeq=273357',
+                                                  'label': '국가법령정보센터 재외국민교육법 제9조',
+                                                  'checked': '2026-12-30',
+                                                  'quote': '해당교육과정을 이수한 사람과 동등한 학력을 가진 것으로 본다.'},
+                                                 {'url': 'https://www.jeddahschool.kr/default/menu2/menu2_2.php?com_board_basic=read_form&com_board_id=26&com_board_idx=37&menu=2&sub=1',
+                                                  'label': '젯다한국학교 2025년 한글학교 모집 안내',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Open to foreigner interested in learning Korean '
+                                                           'language and culture'},
+                                                 {'url': 'https://www.jeddahschool.kr/default/menu2/menu2_2.php?com_board_basic=read_form&com_board_id=26&com_board_idx=37&menu=2&sub=1',
+                                                  'label': '젯다한국학교 2025년 토요일반 시간',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Saturday Afternoon Class(14:00~15:40)'},
+                                                 {'url': 'https://jeddahschool.kr/default/menu2/menu2_2.php?menu=2&sub=1&com_board_basic=read_form&com_board_idx=47&com_board_id=26',
+                                                  'label': '젯다한국학교 2026학년도 한글학교 개강 공지',
+                                                  'checked': '2026-12-30',
+                                                  'quote': '우리 한국인 학생 뿐 아니라 현지인들에게 한글학교 개강 소식을 전하고자'}]},
+                                        {'h': 'BISJ 목요일 픽업은 한국 저녁 8시 45분입니다',
+                                         'p': '제다(UTC+3)는 한국보다 6시간 느립니다. BISJ 2026/27 일과표의 방과후 활동 전환·픽업 시각은 '
+                                              '일~수요일 현지 오후 2시 30분(한국 오후 8시 30분), 목요일 현지 오후 2시 45분(한국 오후 8시 '
+                                              '45분)입니다. 화상수업을 잡을 때는 이 시각을 수업 시작점으로 보지 않고, 방과후 활동이나 귀가에 걸리는 '
+                                              '시간을 더해 정합니다. 2026/27학년도 첫 등교일은 AISJ가 8월 18일, BISJ가 8월 23일로, 둘 '
+                                              '다 8월이지만 시작 날짜는 다릅니다.',
+                                         'src': [{'url': 'http://archive.acc.go.kr/infoResManage/infoResManageView.do?ifmrsId=819972',
+                                                  'label': '국립아시아문화전당 사우디아라비아 시간대',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'GMT + 3시간(한국보다 6시간 늦음)'},
+                                                 {'url': 'https://www.bis-jeddah.com/about-us/welcome-to-bisj',
+                                                  'label': 'BISJ 2026/27 일~수 픽업 안내',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Transition to CCA/Pick up: 2.30 pm'},
+                                                 {'url': 'https://www.bis-jeddah.com/about-us/welcome-to-bisj',
+                                                  'label': 'BISJ 2026/27 목요일 픽업 안내',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Transition to CCA/Pick up: 2.45 pm'},
+                                                 {'url': 'https://aisj.edu.sa/calendar',
+                                                  'label': 'AISJ 2026/27 학사력 첫 등교일',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Aug 18, 2026First day for scholars'},
+                                                 {'url': 'https://www.bis-jeddah.com/news-dates-media/term-dates',
+                                                  'label': 'BISJ 2026/27 학사력 첫 학기',
+                                                  'checked': '2026-12-30',
+                                                  'quote': 'Students commence - Monday, 23 August 2026'}]}],
+                              'faq': [{'q': '한국 여권으로 제다 국제학교에 지원할 수 있나요?',
+                                       'a': 'AISJ는 입학 과정에서 출신 국가로 차별하지 않는다고 밝히며, 연중 지원을 받되 학년별 자리가 있어야 합니다. '
+                                            '최근 2년 성적표와 출생증명서 또는 여권 인적사항 면을 요구하고, Grade 6 이상이면 교사 추천서도 받습니다. '
+                                            'JKS는 비사우디 지원자에게 거주증(Iqama) 사본을 요구하고, 1학년부터 영어와 함께 아랍어로도 수업 설명을 '
+                                            '알아들을 수준을 입학 요건으로 적고 있어 두 학교의 준비 사항이 다릅니다.',
+                                       'src': [{'url': 'https://aisj.edu.sa/apply/application-process',
+                                                'label': 'AISJ 지원 자격 안내',
+                                                'checked': '2026-12-30',
+                                                'quote': 'AISJ does not discriminate on the basis of '
+                                                         'national origin'},
+                                               {'url': 'https://aisj.edu.sa/apply/application-process',
+                                                'label': 'AISJ 편입 서류 안내',
+                                                'checked': '2026-12-30',
+                                                'quote': 'The two most recent years of school reports'},
+                                               {'url': 'https://www.jks.edu.sa/general-information-admission-admission-guidelines',
+                                                'label': 'JKS 입학 서류와 거주증 요건',
+                                                'checked': '2026-12-30',
+                                                'quote': 'A copy of Saudi ID or Residency ID (Iqama) for '
+                                                         'non-Saudis'},
+                                               {'url': 'https://www.jks.edu.sa/general-information-admission-admission-guidelines',
+                                                'label': 'JKS 학년별 아랍어 요건',
+                                                'checked': '2026-12-30',
+                                                'quote': 'sufficient listening and speaking proficiency in '
+                                                         'Arabic to follow instructions'}]},
+                                      {'q': '젯다한국학교에서 초등과정을 마치고 제다에 남으면 어디로 옮길 수 있나요?',
+                                       'a': '제다 안에서 AISJ의 Grades 6~8이나 BISJ의 Years 7~9를 중등 단계의 후보로 비교할 수 '
+                                            '있습니다. 두 학교의 표기만 보고 한국 초등 6학년과 다음 학년을 일대일로 대응시키지는 않습니다. BISJ는 '
+                                            '생년월일을 바탕으로 지원 학년을 가늠할 수 있는 도구를 제공하고, AISJ는 연령 기준과 함께 학교 기록 및 평가 '
+                                            '결과를 학년 배정에 활용합니다.',
+                                       'src': [{'url': 'https://aisj.edu.sa/learn/middle-school',
+                                                'label': 'AISJ 중학교 학년 범위',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Every Middle School course for Grades 6-8'},
+                                               {'url': 'https://bis-jeddah.com/',
+                                                'label': 'BISJ 중등 학년 범위',
+                                                'checked': '2026-12-30',
+                                                'quote': 'Years 7 -9'},
+                                               {'url': 'https://www.bis-jeddah.com/admissions/how-to-apply-to-bisj?highvis',
+                                                'label': 'BISJ 지원 학년 계산 안내',
+                                                'checked': '2026-12-30',
+                                                'quote': 'use our Age Calculator to identify the most '
+                                                         'suitable year group'},
+                                               {'url': 'https://aisj.edu.sa/apply/application-process',
+                                                'label': 'AISJ 학년 배정 기준',
+                                                'checked': '2026-12-30',
+                                                'quote': 'uses the assessment and submitted records to '
+                                                         'support placement.'}]},
+                                      {'q': '젯다한국학교 초등을 거쳐 제다 국제학교에서 고교를 마치면 재외국민 전형에서 어떤 기간이 계산되나요?',
+                                       'a': '졸업 장소보다 학년별 재학 이력이 기준입니다. 교육부 재외교육기관포털에 따르면 3년 유형은 중·고교 6년 중 고교 '
+                                            '1개 학년을 포함한 3개 학년 이상을 해외에서 이수했는지와 부모의 해외근무·체류 요건을, 전 교육과정 이수자 '
+                                            '유형은 해외에서 초·중등 전 과정을 이수했는지를 봅니다. 지원 때 초·중·고 재학증명서와 성적증명서를 모두 '
+                                            '내므로, 젯다한국학교와 국제학교의 증명서를 학교별로 받아 둡니다.',
+                                       'src': [{'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                                'label': '교육부 재외교육기관포털 공통 지원자격',
+                                                'checked': '2026-12-30',
+                                                'quote': '고교과정 1개 학년 포함 중·고교 과정 3년 이상'},
+                                               {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                                'label': '교육부 재외교육기관포털 전 교육과정 이수자 요건',
+                                                'checked': '2026-12-30',
+                                                'quote': '학제가 다른 해외 2개 학교 이상에서 전 교육과정을 이수한 자'},
+                                               {'url': 'https://okep.moe.go.kr/html/page.do?htmlId=18&menu_seq=21',
+                                                'label': '교육부 재외교육기관포털 제출서류',
+                                                'checked': '2026-12-30',
+                                                'quote': '초·중·고등학교 재학증명서'}]}],
+                              'links': [('school/american-international-school-of-jeddah.html',
+                                         'American International School of Jeddah(AISJ) 과외'),
+                                        ('school/british-international-school-of-jeddah.html',
+                                         'British International School of Jeddah 과외'),
+                                        ('city/saudi-arabia-1.html', '리야드 국제학교 과외'),
+                                        ('region/saudi-arabia.html', '사우디아라비아 국제학교 과외')],
+                              'columns': ['twelve-year-overseas-special-admission-2028-requirements',
+                                          'foreign-vs-overseas-korean-special-admission-2028'],
+                              'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                       '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'}}
