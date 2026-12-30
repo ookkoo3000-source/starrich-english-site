@@ -2470,7 +2470,18 @@
   "file": "img/schools/north-jakarta-intercultural-school.jpg"
  },
  "sekolah-pelita-harapan-lippo-village": null,
- "australian-independent-school-indonesia": null,
+ "australian-independent-school-indonesia": {
+  "title": "File:New Campus 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Campus_2021.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Henri Bemelmans",
+  "credit": "Own work",
+  "file": "img/schools/australian-independent-school-indonesia.jpg",
+  "modified": false,
+  "alt": "주황색 테두리의 3층 교사 건물 앞에 출발대가 놓인 실외 수영장과 붉은 바닥이 보이는 호주 독립학교 인도네시아(AIS) 자카르타 캠퍼스 새 건물",
+  "caption": "호주 독립학교 인도네시아(AIS) 자카르타 캠퍼스의 새 건물과 수영장(촬영 2021년 3월, 공사 중 모습으로 현재와 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "binus-school-simprug": null,
  "global-jaya-school": {
   "score": 10,

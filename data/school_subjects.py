@@ -6652,7 +6652,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1789700511/jiseduorg/gchchaxuafvlzdes220g/High-School-Course-Description-Guide.pdf", "label": "JIS 공식 2026–27 High School Course Description Guide (고등부 페이지 연결 · 인쇄면 6쪽 졸업 요건, 9~11쪽 IB·AP 규정, 43쪽 수학 흐름도, 44~48쪽 수학 과목 설명)", "checked": "2026-12-14"},
             {"url": "https://resources.finalsite.net/images/v1789529985/jiseduorg/jiseduorg/uvvubmldi6vguq1dtmxl/JakartaInterculturalSchool-HighSchoolProfile2026-27.pdf", "label": "JIS 공식 2026–27 High School Profile (2쪽 졸업 요건, 3쪽 과목 목록)", "checked": "2026-12-14"},
             {"url": "https://www.jisedu.or.id/academics/high-school", "label": "JIS 공식 High School 페이지 (고등과정 구조, Grade 9~10·11~12 운영 개요)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -6968,7 +6968,7 @@ PAGES += [
             {"url": "https://njis.org/dp1-2/", "label": "NJIS 공식 DP 1-2 페이지 (DP 과목 그룹·Group 5 수학 AA/AI HL·SL, Internal Assessment, 학생 지원·대학 상담)", "checked": "2026-12-14"},
             {"url": "https://njis.org/myp1-5/", "label": "NJIS 공식 MYP 1-5 페이지 (5년 과정 구조, 교과군별 수업 시간, Personal Project)", "checked": "2026-12-14"},
             {"url": "https://njis.org/wp-content/uploads/2025/08/NJIS-Parent-Student-Handbook-25-26.pdf", "label": "NJIS 공식 Parent-Student Handbook 2025–26 PDF (16쪽 IB Continuum, 33쪽 과제량, 50~51쪽 MYP·DP 지원 단계·과외 안내, 52쪽 성적 환산·MAP, 53~54쪽 MYP 성적표)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SPH Lippo Village ib-math
     {
@@ -7094,7 +7094,7 @@ PAGES += [
             {"url": "https://www.ais-indonesia.com/assesment-jakarta", "label": "AIS 공식 자카르타 Assessment 페이지 (내부 평가, A~E·IB 1~7 성적 표기, NAPLAN·ACER)", "checked": "2026-12-14"},
             {"url": "https://www.ais-indonesia.com/hybrid-program", "label": "AIS 공식 Hybrid Program 페이지 (AIS High School Diploma + IB Certificate)", "checked": "2026-12-14"},
             {"url": "https://www.ais-indonesia.com/ais-at-a-glance", "label": "AIS 공식 AIS at a Glance 페이지 (남반구 학사력, 학년 구분)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SIS Jakarta igcse-math
     {
@@ -29144,4 +29144,887 @@ PAGES += [
                   'label': 'SISC 학생·학부모 공지 2026–27 1호 pp.4–5 · ManageBac·핸드북 링크',
                   'checked': '2026-12-30'}],
      'photo': True},
+    # ---------------------------------------------------------------- ACG 자카르타 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'acg-school-jakarta',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(IGCSE English as a First Language·English as a Second Language·English – Literature·IB English A: Language and '
+                     'Literature·English B)',
+     'title': 'ACG 스쿨 자카르타(ACG) 영어 과외 · IGCSE English as a First Language·English as a Second Language·English – Literature·IB English A: Language and '
+              'Literature·English B',
+     'head_title': 'ACG 스쿨 자카르타 영어 과외 · IGCSE English First/Second·IB English A/B',
+     'desc': 'ACG 스쿨 자카르타 영어 과외. IGCSE English as a First Language·English as a Second Language 읽기·작문, IB English A: Language and Literature·English B '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['Years 7~11 영어 지원(ELS)·작문 수업', 'Years 10~11 IGCSE English First/Second·Literature', 'Years 12~13 IB English A·B(SL/HL)'],
+     'answer': 'ACG 자카르타 Year 10 시간표에 English as a Second Language가 적혀 있다면, 영어 소설을 읽는 것부터 시작해야 할까요? 학교 IGCSE 과목표에서 이 과목은 English as a First Language와 둘 '
+               '중 하나로 듣는 필수 영어이고, English – Literature는 적합한 학생에 한해 따로 표시돼 있어 소설 읽기가 첫 순서일 필요는 없습니다. 인터튜터 1:1 화상수업으로 하는 ACG English as a Second Language '
+               '과외에서는 공지문에서 꼭 전달할 내용과 덧붙여도 될 내용을 한국어로 가른 뒤, 같은 내용을 친구에게 보내는 영어 메시지와 담당자에게 보내는 영어 이메일로 각각 써 봅니다.',
+     'curr_line': 'Years 7~9 영어·영어 지원(ELS) → Years 10~11 Cambridge IGCSE 영어·문학 → Years 12~13 IB DP English A: Language and Literature·English B',
+     'facts': [('Years 7~9 영어', '학교 Prospectus(2023년 8월 정보)는 이 단계를 Cambridge Lower Secondary로 소개하고, 과목표에 English or English language support를 적었습니다.', 1),
+               ('IGCSE 영어·문학 편성',
+                '학교 IGCSE 페이지에서 English as a First Language와 English as a Second Language는 필수 영어의 두 경로입니다. English – Literature에는 적합한 경우(if '
+                'appropriate)라는 조건이 붙습니다.',
+                0),
+               ('2026/2027 IGCSE 영어 과목',
+                '올해 School Profile은 Year 10·11의 IGCSE English 묶음에 English First Language, English Literature, English as a Second Language 세 과목을 싣고 '
+                '있습니다.',
+                5),
+               ('2027년 모의고사와 시험',
+                '학교 행사 달력(2026년 8월 18일 갱신)에는 Year 11·13 모의고사가 2월 17~19일과 22~24일, IGCSE 시험 시작이 4월 19일, IBDP 시험 시작이 4월 28일로 적혀 있습니다.',
+                10),
+               ('중등 영어 지원(ELS)',
+                'Years 7~9에는 별도의 소그룹 영어 수업과 교과 시간의 어휘·평가 지원이 있습니다. Years 10~11은 영어 수준에 맞는 과정에 배치되며, Years 7~11 ELS 학생은 추가 작문 수업을 듣습니다.',
+                2),
+               ('IB DP 영어 과목표',
+                '2026/2027 School Profile은 Group 1에 English A: Language and Literature, Group 2에 English B를 두고 둘 다 SL과 HL로 표기합니다. DP를 이수하지 않는 학생의 Year '
+                '12~13 수업도 IBDP 수업으로 진행한다고 밝힙니다.',
+                5),
+               ('IBO 명부의 과정과 과목',
+                'IBO 학교 명부(003770)에 등록된 과정은 PYP와 2017년 7월 5일 승인된 DP입니다. 학교 IB 소개 페이지에 언급된 MYP는 이 명부에 없습니다. DP 재학생 등록 과목에는 ENGLISH A LAL과 ENGLISH B가 '
+                '있습니다.',
+                4)],
+     'courses': [('Years 7~9', 'English', 'Cambridge Lower Secondary 단계. 과목표 표기는 English or English language support.'),
+                 ('Years 10~11', 'English as a First Language', '학교 과목표의 필수 영어 경로. English as a Second Language와 둘 중 하나.'),
+                 ('Years 10~11', 'English as a Second Language', '학교 과목표의 필수 영어 경로. English as a First Language와 둘 중 하나.'),
+                 ('Years 10~11', 'English – Literature', '적합한 학생에 한해 편성(if appropriate). 2026/2027 School Profile 표기는 English Literature.'),
+                 ('Years 12~13 · IB DP', 'English A: Language and Literature', 'Group 1, 언어와 문학. 2026/2027 School Profile에 SL/HL 표기.'),
+                 ('Years 12~13 · IB DP', 'English B', 'Group 2, 언어 습득. 2026/2027 School Profile에 SL/HL 표기.')],
+     'general': [('Cambridge IGCSE: 영어와 문학의 읽기는 다릅니다',
+                  'First Language는 독자에게 뜻이 명확히 전해지도록 영어를 구사하는 데, Second Language는 여러 상황에서 영어를 이해하고 활용하는 데 중점을 둡니다. Literature in English에서는 시·산문·희곡의 표현이 '
+                  '어떤 효과를 내는지 읽고 해석합니다.'),
+                 ('IB DP: English A와 English B에서 요구하는 답',
+                  'Language A: Language and Literature는 문학과 비문학을 분석하며, 시험에는 처음 보는 비문학 분석이 포함됩니다. Language B의 외부 시험은 Paper 1 글쓰기와 Paper 2 듣기·읽기로 나뉘고, 개인 '
+                  '구술은 학교 내부평가로 치릅니다.')],
+     'lesson': ['ACG 자카르타 Years 7~11의 ELS 작문 수업에 맞춰, 학교에서 이번 주 다루는 글의 종류부터 확인합니다. 보고서 쓰기를 배우는 주라면 연습용 관찰 기록에서 관찰한 사실만 추려 영어 보고 문장으로 바꾸고, 그 사실에서 끌어낸 해석은 '
+                '다음 줄에 따로 적습니다.',
+                'ACG English as a First Language 과외에서는 영어 글이 같은 독자에게 처음과 끝에서 무엇을 요구하는지 살펴봅니다. 요청의 강도가 바뀌는 이유를 한국어로 짚고, 학생이 표현 두 곳을 표시한 뒤 영어로 각각의 효과를 '
+                '설명합니다.',
+                '학교가 적합한 학생에게 편성하는 English – Literature의 경우, 연습용 희곡에서 대사와 지문이 서로 어긋나는 장면을 고릅니다. 등장인물이 말한 것과 실제로 한 행동을 나누어 적고, 그 차이가 인물을 보는 관객의 판단을 어떻게 '
+                '바꾸는지 한 단락으로 풀어 봅니다.',
+                'Year 11은 1월 7일 3학기 첫날부터 2월 17일 모의고사까지를 한 구간으로 잡습니다. 이때는 First Language나 Second Language 답안에서 점수가 빠지는 이유를 찾고, 모의고사 뒤에는 4월 19일 IGCSE 시험 '
+                '시작 전까지 같은 유형을 시간을 재며 다시 풉니다. 날짜가 바뀌면 학교 공지에 맞춰 조정합니다.',
+                'Year 12 English B는 5월 25~28일 학년말 시험을 앞두고 글쓰기부터 점검합니다. 같은 제안을 교장에게 보내는 글과 학생회 블로그에 올리는 글로 나누어, 어떤 격식이 필요한지 한국어로 정리한 뒤 영어 첫 문단을 두 가지로 '
+                '씁니다.'],
+     'faq': [('Year 8 과학 시간에 지시문을 놓치는 것도 ACG 자카르타 ELS에서 다루나요?',
+              '학교는 Years 7~9 ELS에 별도 영어 소그룹 수업뿐 아니라 교과 담당 교사의 어휘 지원과 과제·평가 안내도 포함한다고 밝힙니다. 이 학년의 ELS 학생은 조정된 평가를 치르고, 필요하면 시험 편의도 받습니다. 추가 작문 수업은 Years '
+              '7~11 ELS 학생이 등교 전이나 방과 후에 듣습니다.'),
+             ('ACG 자카르타로 Year 10에 전학하면 First Language와 Second Language 중 어디에 배치되는지 어떻게 정해지나요?',
+              '학교는 Years 10~11 학생을 영어 수준에 맞는 과정에 배치한다고만 밝히고, 두 과목을 가르는 점수는 공개하지 않았습니다. 입학 단계에서는 교장이나 학사 책임진과의 면담, 이전 학교 기록으로 영어를 살피며 영어 평가를 따로 요청할 수도 '
+              '있습니다. 면담 때 배정될 영어 과목명과 English – Literature 수강 여부를 함께 물어보세요.'),
+             ('한국어가 모국어인 아이는 ACG 자카르타 DP에서 English A와 English B 중 무엇을 듣나요?',
+              '2026/2027 School Profile은 DP 첫 과목을 Group 1에서, 둘째 과목을 Group 1이나 2에서 고르게 합니다. English A는 Group 1, English B는 Group 2입니다. Group 1에는 학교 지원 '
+              '자기주도 언어(SSST)도 적혀 있고, IBO 명부의 재학생 등록 과목에는 KOREAN A LIT이 있습니다. 한국어를 Group 1로 들을 수 있는지에 따라 영어 선택이 달라지니, 지원 학년의 개설 여부를 IBDP Coordinator에게 먼저 '
+              '확인하세요.'),
+             ('ACG English B 과외를 알아보는데, 문학 작품도 준비해야 하나요?',
+              '레벨에 따라 다릅니다. 학교는 English B를 SL과 HL로 모두 안내합니다. IBO 기준으로 HL은 영어로 쓰인 문학 작품 두 편을 공부하고 개인 구술도 그 작품의 일부에서 출발하지만, SL 구술은 시각 자료를 보고 시작합니다. 그래서 '
+              'HL이라면 학교에서 읽는 작품 이름부터 알려 주세요.'),
+             ('ACG 자카르타 DP 영어에서 제출용 분석문을 과외에 가져가도 되나요?',
+              '제출할 글을 고치거나 대신 쓰는 수업은 하지 않습니다. 2021년에 공개된 학교 핸드북은 DP 학생이 과제와 내부평가를 본인 작업으로 제출하겠다는 선언서에 서명하고, 전자 제출한 내부평가에는 Turnitin 확인 보고서를 포함한다고 안내했습니다. '
+              '과외에서는 교사가 준 평가 기준을 함께 읽고, 제출물과 다른 연습 글에서 근거 찾는 법을 익힙니다. 현행 규정은 학교에 확인해 주세요.')],
+     'teachers': ['T001', 'T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 English as a Second Language (독자에 따라 이메일 말투 바꾸기), Year 13 English A: Language and Literature SL (2월 모의고사 전 비문학 분석 연습)',
+     'sources': [{'url': 'https://www.jakarta.acgedu.com/cambridge-IGCSE', 'label': 'ACG 자카르타 Cambridge IGCSE 과목 페이지 (학년도 미표기)', 'checked': '2026-12-30'},
+                 {'url': 'https://www.jakarta.acgedu.com/sites/school64/files/2024-06/acg-jakarta-prospectus-2024.pdf',
+                  'label': 'ACG 자카르타 Prospectus 2024 파일 (학교 명시 정보 기준 2023년 8월, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.jakarta.acgedu.com/education/learning-support',
+                  'label': 'ACG 자카르타 Learning Support: ELS (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.jakarta.acgedu.com/admissions/faqs', 'label': 'ACG 자카르타 Admissions FAQs (학년도 미표기)', 'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/en/school/003770',
+                  'label': 'IBO Find an IB World School: ACG School Jakarta 003770 (등록 목록, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://issuu.com/acgschools/docs/school_profile_-_short_simple_version_-_october_20',
+                  'label': 'ACG 자카르타 School Profile 2026/2027 (ACG Schools 발행, 2026-10-06 공개)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/english',
+                  'label': 'Cambridge English for every learner (교육과정·코드 안내, 시험연도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IBO Language A: language and literature (2026-02-19 갱신, 일반 기준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b',
+                  'label': 'IBO Language B (2026-10-20 갱신, 일반 기준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://issuu.com/acgschools/docs/parent_student_handbook/s/13037760',
+                  'label': 'ACG 자카르타 Parent and Student Handbook: Assessment Policy (ACG Schools 발행, 2021-08-06 공개본)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://issuu.com/acgschools/docs/acgsj_academic_events_calendar_2026-2027',
+                  'label': 'ACG 자카르타 Academic & Events Calendar 2026-2027 (2026-08-18 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.jakarta.acgedu.com/admissions/admissions-process',
+                  'label': 'ACG 자카르타 Admissions Process (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.jakarta.acgedu.com/ib-international-baccalaureate',
+                  'label': 'ACG 자카르타 IB 소개 페이지 (학년도 미표기)',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- AIS 인도네시아 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'australian-independent-school-indonesia',
+     'key': 'ib-english',
+     'hub': 'english',
+     'subject': 'IB 영어',
+     'subject_full': 'IB 영어(Year 7~10 호주 교육과정 English·IB English Language and Literature SL/HL·English B SL/HL·General English·EAL)',
+     'title': '호주 독립학교 인도네시아(AIS 자카르타) IB 영어 과외 · English Language and Literature·English B·Year 7~10 English',
+     'head_title': 'AIS 자카르타 IB 영어 과외 · English Language and Literature·English B',
+     'desc': '호주 독립학교 인도네시아(AIS 자카르타)에서 Year 10 English의 문학 읽기 뒤 비문학 분석이 막히나요? English Language and Literature·English B·General English 과목별 1:1 화상수업과 '
+             '20분 무료 테스트를 안내합니다.',
+     'chips': ['Year 7~10 English · Language·Literature·Literacy',
+               'IB English Language and Literature·English B (각 SL·HL)',
+               '학교 영어 지원(EAL) · 학교 과정 General English'],
+     'answer': 'AIS 자카르타 Year 10 English에서 소설과 시를 읽었다면, Year 11 English Language and Literature의 비문학 분석은 어떻게 준비할까요? 학교의 Year 7~10 English 안내는 문학 기법과 글의 '
+               '독자·목적을 모두 다룹니다. 2026 Senior Student Handbook의 English Language and Literature(영어 언어와 문학) Paper 1은 처음 보는 비문학 지문을 분석하는 시험이라, 줄거리를 잘 설명하는 '
+               '것과는 다른 연습이 필요합니다. AIS 자카르타 English Language and Literature 과외는 인터튜터 1:1 화상수업에서 글의 목적과 표현의 효과를 구분하는 법을 한국어로 짚고, 처음 보는 연습용 안내문에서 표현 하나를 골라 '
+               '그 효과를 영어 문단으로 설명하는 순서로 진행합니다.',
+     'curr_line': 'Year 7~10 English는 호주 교육과정(Australian Curriculum) 기반 · Year 11~12 영어 과목은 자카르타 2026 Senior Student Handbook 기준',
+     'facts': [('Year 7~10 English의 세 영역',
+                '학교 고등부 English 페이지는 Foundation부터 Year 10까지의 영어를 Language(영어에 대한 지식), Literature(문학 감상·분석·창작), Literacy(영어 사용 폭 넓히기) 세 영역으로 나누고, '
+                '듣기·읽기·보기(viewing)·말하기·쓰기를 함께 기른다고 설명합니다.',
+                1),
+               ('고등부 영어의 무게중심',
+                '같은 페이지는 고등부(High School)에서 창의적 글쓰기, 어휘, 비판적 사고를 강조하고, 소설·희곡·시를 읽으며 문학 기법과 해석을 배우며, 글마다 목적과 독자를 가려 여러 유형의 글을 쓴다고 적습니다.',
+                1),
+               ('호주 교육과정과 수업 언어',
+                '자카르타 고등부는 Year 7~10에 Australian Curriculum을 바탕으로 가르칩니다. 이 학년대 교육과정 안내는 Advanced Indonesian을 영어 수업의 예외로 들며, EAL(English as an Additional '
+                'Language)이 영어에 익숙하지 않은 학생의 일반 교과 참여를 돕는다고 설명합니다.',
+                2),
+               ('EAL 진단과 배치',
+                '학교 English Support Program 페이지는 EAL을 학업용 영어 실력을 키우는 프로그램으로 소개하고, 진단·배치 평가와 교사 관찰, 수업 과제 평가를 적절한 시기에 실시하며 학생 필요에 따라 여러 통합 방식으로 일반 '
+                '수업(mainstream class) 참여를 돕는다고 밝힙니다.',
+                3),
+               ('입학 평가의 용도',
+                '자카르타 캠퍼스 FAQ는 입학 과정에서 Literacy and Numeracy 평가를 보지만 입학 선별용이 아니라 배치를 돕기 위한 것이라고 설명하고, EAL 지원은 EAL 교사의 심층 관찰을 거친 뒤 제공된다고 적습니다.',
+                4),
+               ('English 과제와 문해 평가',
+                '학교는 Year 10까지 교사가 내는 과제의 내용과 평가 기준을 학생에게 미리 알립니다. 교내 과제와 별도로 Year 7·9의 NAPLAN과 매년 시행하는 ACER 검사에서도 문해력(Literacy)을 살핍니다.',
+                5),
+               ('Year 11~12 과목표의 영어 과목',
+                '자카르타 2026 핸드북 과목표(인쇄면 3쪽)에서 English Language and Literature는 Group 1, English B는 Group 2의 IB 과목입니다. 두 과목에는 SL과 HL에 체크가 있지만 같은 Group 2 '
+                '구역의 General English에는 School Based에만 체크가 있습니다. 과목을 실제로 운영하려면 최소 수강 인원이 필요합니다.',
+                0),
+               ('English Language and Literature 평가',
+                '핸드북(인쇄면 10쪽)에 따르면 Paper 1은 처음 보는 비문학 지문을 분석하는 Guided Textual Analysis, Paper 2는 네 문제 중 하나를 골라 문학 작품 두 편을 비교하는 에세이입니다. 내부평가 Individual '
+                'Oral은 문학 작품 하나와 비문학 작품군 하나가 같은 global issue를 어떻게 다루는지 말하는 과제이고, HL에는 1,200~1,500단어 Written Coursework Essay가 더해집니다. 비중은 SL이 35·35·30%, '
+                'HL이 35·25·20·20%입니다.',
+                0),
+               ('English B 평가',
+                '핸드북(인쇄면 12~13쪽)은 Paper 1 쓰기 25%, Paper 2 읽기·듣기 50%, Individual Oral 25%로 안내합니다. 구술은 SL이 시각 자료, HL이 수업에서 읽은 문학 작품 발췌문을 바탕으로 교사와 대화한 뒤 다른 '
+                '주제로 이어지며, HL은 분량 제한이 더 길고 문학 작품 두 편이 들어갑니다.',
+                0),
+               ('General English(School Based)',
+                '핸드북(인쇄면 9쪽)은 School Based 과목이 보통 IB 대응 과목의 교육과정을 따른다고 설명하지만, General English는 별도로 가르치는 예외 목록에 넣습니다. 이 과목에는 IB 영어 교육과정이 아니라 핸드북이 '
+                'Australian Senior School Curriculum이라고 부르는 교육과정이 적용됩니다.',
+                0),
+               ('Group 1의 다른 언어',
+                '같은 과목표의 Group 1에는 Indonesian·Japanese·Korean Literature가 School Based·SL·HL로 함께 올라 있고, 핸드북(인쇄면 5쪽)은 IB Diploma 학생이 Group 1~5에서 한 과목씩 '
+                '고른다고 안내합니다.',
+                0),
+               ('IB의 학생 등록 목록', '자카르타 2026 핸드북에 별도 과목으로 나오지 않는 ENGLISH A LIT은 IBO 050364의 학생 등록 목록에는 나타납니다.', 6)],
+     'courses': [('Year 7~10', 'English (Australian Curriculum 기반)', 'Language·Literature·Literacy · 소설·희곡·시 읽기와 독자·목적에 맞춘 글쓰기'),
+                 ('입학 과정·재학 중 영어 지원', 'EAL (English as an Additional Language)', '입학 문해·수리 평가는 학교 배치에 참고 · 지원 제공 전 EAL 교사 관찰 · 재학 중 지원은 학생 필요에 따라 다름'),
+                 ('Year 11~12 (2년)', 'English Language and Literature SL / HL (IB Group 1)', 'Paper 1 비문학 분석과 Paper 2 문학 비교 · HL은 별도 에세이 추가'),
+                 ('Year 11~12 (2년)', 'English B SL / HL (IB Group 2)', '영어를 배운 경험이 있는 학생을 대상으로 설계된 언어 습득 과목 · 쓰기·읽기·듣기·구술 평가'),
+                 ('Year 11~12', 'General English (School Based)', '호주 Senior School 교육과정을 따르는 학교 과목 · IB English B와 별도 수업')],
+     'general': [('IB Language A: language and literature',
+                  'IB가 정한 이 과정은 17개 언어로 개설되며, HL은 문학 작품 6편, SL은 4편을 서로 다른 형식·시대·지역에서 고르고, 일부는 번역본으로 읽습니다. 문학 작품 외에 다양한 유형의 비문학 텍스트와 작품군(body of work)도 '
+                  '함께 공부해, 텍스트와 독자, 목적 사이의 관계를 분석하는 능력을 기릅니다.'),
+                 ('IB Language B',
+                  'IB Language B는 목표 언어를 어느 정도 배운 학생을 위한 언어 습득 과정으로, Identities, Experiences, Human Ingenuity, Social Organization, Sharing the Planet '
+                  '다섯 주제로 짜여 있습니다. Paper 2는 듣기 지문 세 개와 읽기 지문 세 개로 나뉘고, HL은 그 언어로 처음 쓰인 문학 작품 두 편을 반드시 공부합니다. IB는 2029년 첫 시험부터 적용되는 새 Language B 개요도 공개해 '
+                  '두었습니다.')],
+     'lesson': ['AIS 자카르타 Year 7~10 English 과외에서는 학교가 고등부 영어에서 강조하는 창의적 글쓰기와 문학 해석을 한 묶음으로 다룹니다. 연습용 단편의 한 장면에서 시점과 비유를 찾아 효과를 설명하고, 같은 장면을 다른 인물의 눈으로 '
+                '다시 써 보며 방금 찾은 기법을 직접 써먹게 합니다.',
+                'AIS 자카르타 English B 과외에서는 Identities 주제로 SL용 사진과 HL용 연습 문학 발췌문을 따로 씁니다. SL은 사진의 세부를, HL은 발췌문의 표현을 영어 답변의 근거로 삼고, 두 경우 모두 질문에서 벗어난 부분은 '
+                '한국어로 짚은 뒤 영어로 다시 답합니다.',
+                'AIS가 EAL 지원에서 수업 과제도 살핀다는 점에 맞춰, 학생이 일반 교과에서 어려워하는 지시어를 골라 연습합니다. 예를 들어 compare를 보고 무엇을 비교해야 하는지 표시한 뒤, 연습용 설명문 두 편에서 공통점과 차이점을 찾아 영어로 '
+                '한 문장씩 답합니다.',
+                'English Language and Literature 구술 연습에서는 단편 한 편과 같은 캠페인의 광고 여러 편에서 공통 주제를 찾습니다. 주제 이름만 반복하는 대신, 소설의 시점과 광고의 이미지 배치가 그 주제를 어떻게 다르게 드러내는지 '
+                '각각 설명해 봅니다.',
+                'AIS 자카르타의 2027학년도 Term 1은 1월 25일 시작입니다. Year 12 English Language and Literature 학생은 학교에서 받은 구술 일정과, HL이라면 별도 에세이 마감일까지 확인한 뒤 말하기 연습 주간과 '
+                'Paper 1·2 필기 연습 주간을 나눠 잡습니다.'],
+     'faq': [('AIS 자카르타에서 English B를 선택하면 Korean Literature도 들어야 하나요?',
+              'IB Diploma 경로에서 English B는 Group 2를 채우므로 Group 1 과목을 따로 선택합니다. 2026 과목표의 Korean Literature SL·HL은 Group 1 선택지 중 하나이지 필수 과목은 아닙니다. 실제 조합은 '
+              '수강 신청 전에 학교에 확인하세요.'),
+             ('AIS 자카르타의 입학 영어 평가로 EAL 지원이나 Year 11 영어 과목이 정해지나요?',
+              '학교 FAQ에서 입학 문해·수리 평가는 합격 선별이 아닌 배치 참고용입니다. EAL은 담당 교사가 심층 관찰한 뒤 제공되는 지원이고, 공개 자료에서 Year 11 영어 과목별 진입 점수나 EAL 종료 기준은 확인되지 않습니다. 2026 핸드북은 '
+              '과목 선택을 담당 교사와 상의하라고 권합니다.'),
+             ('AIS General English는 English B와 무엇이 다른가요?',
+              '2026 과목표에서 General English에는 School Based에만 체크가 있습니다. 학교는 이 과목을 IB와 별도로 가르치며, IB English B는 쓰기 25%, 읽기·듣기 50%, 구술 25%로 평가한다고 안내합니다. '
+              'General English는 전체 IB Diploma에 필요한 IB 6과목 중 하나로 계산되지 않습니다.'),
+             ('IBO 사이트의 ENGLISH A LIT은 AIS 자카르타 개설 과목이라는 뜻인가요?',
+              'IBO 050364의 표제는 학생이 등록된 과목을 뜻합니다. 자카르타 2026 핸드북은 Group 1 영어 과목으로 English Language and Literature만 명시하고, ENGLISH A LIT에 해당하는 별도 영어 문학 과목은 '
+              '명시하지 않습니다. 2027학년도 실제 개설 여부와 SL·HL 선택 가능 여부는 학교 IB 코디네이터에게 확인하세요.'),
+             ('AIS 자카르타 English Language and Literature 과외에서 HL 에세이와 구술은 어떻게 연습하나요?',
+              '핸드북의 HL 에세이와 구술 평가에 맞춰, 제출에 쓰지 않는 연습 작품에서 인용한 부분마다 왜 근거가 되는지 학생이 직접 설명합니다. 평가에 낼 문장이나 발표 개요는 학생이 작성하고, 튜터가 작성·편집하지 않습니다. 별도로 IB 학업 정직성 '
+              '지침은 AI 생성물을 평가물에 직접 또는 바꿔 써서 넣을 경우 본문과 참고문헌에 출처를 밝히도록 하며, 인용에 프롬프트와 생성 날짜를 넣으라고 안내합니다.')],
+     'teachers': ['T025', 'T201', 'T001'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 English (소설 분석 문단에서 기법 설명이 짧음), Year 11 English B SL과 English Language and Literature SL 중 고민',
+     'sources': [{'url': 'https://fliphtml5.com/aisindonesia/2026-AIS-Senior-Student-Handbook/2026_AIS_Senior_Student_Handbook',
+                  'label': "AIS 자카르타 2026 Senior Student Handbook (FlipHTML5 'AIS Indonesia' 계정 2026-03-24 게시 · 인쇄면 1쪽 3개 경로, 3쪽 과목표, 5쪽 IB 과목 선택, 9쪽 "
+                           'School Based, 10쪽 English Language and Literature A, 12~13쪽 Language B: English / Indonesian)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ais-indonesia.com/highschool-english-jakarta',
+                  'label': 'AIS 공식 자카르타 고등부 English 페이지 (Language·Literature·Literacy, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ais-indonesia.com/high-school-curriculum-jakarta',
+                  'label': 'AIS 공식 자카르타 High School Curriculum 페이지 (수업 언어, EAL 프로그램, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ais-indonesia.com/english-support-program-jakarta',
+                  'label': 'AIS 공식 자카르타 English Support Program(EAL) 페이지 (진단·배치 평가, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ais-indonesia.com/faq-jakarta',
+                  'label': 'AIS 공식 자카르타 FAQ (입학 Literacy·Numeracy 평가, EAL 관찰, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ais-indonesia.com/assesment-jakarta',
+                  'label': 'AIS 공식 자카르타 Assessment 페이지 (내부 평가, A~E 등급, NAPLAN·ACER)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/school/050364/',
+                  'label': 'IB 공식 학교 목록: Australian Independent School Indonesia (Jakarta Campus) (DP 인가·11월 시험·등록 과목, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IB 공식 DP Language A: language and literature (2026-02-19 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b/',
+                  'label': 'IB 공식 DP Language B (2026-10-20 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf',
+                  'label': 'IB Academic integrity policy (AI 도구 사용 지침 부록)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ais-indonesia.com/cfind/source/files/2027-school-calendar-jakarta-1.pdf',
+                  'label': 'AIS 공식 자카르타 Academic Calendar 2027 (1쪽 Term 1 시작일)',
+                  'checked': '2026-12-30'}],
+     'photo': True},
+    # ---------------------------------------------------------------- BSJ 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'british-school-jakarta',
+     'key': 'ib-english',
+     'hub': 'english',
+     'subject': 'IB 영어',
+     'subject_full': 'IB 영어(MYP English Language and Literature·English Language Acquisition, DP English A: Language and Literature·English A: '
+                     'Literature·English B)',
+     'title': '브리티시 스쿨 자카르타(BSJ) 영어 과외 · MYP English Language and Literature·IB English A: Language and Literature·English A: Literature·English B',
+     'head_title': '브리티시 스쿨 자카르타(BSJ) 영어 과외 · IB English A·English B·MYP English',
+     'desc': '브리티시 스쿨 자카르타(BSJ) 영어 과외. Year 10~11 MYP English Language and Literature에서 Year 12~13 IB English A 두 과목·English B까지, 1:1 화상수업 방향을 20분 무료 '
+             '테스트로 잡습니다.',
+     'chips': ['Year 7~11 MYP · 2024–25학년도부터 IGCSE 미운영', 'Year 12~13 English A 두 과목 · English B', 'EAL Academy · 조건에 따른 WIDA 평가'],
+     'answer': 'BSJ Year 10에서 English Language Acquisition(영어 습득)을 들으면 언어와 문학은 어떤 언어로 공부할까요? 학교 MYP 4·5 안내서 4쪽은 Language and Literature(언어와 문학)를 가능하면 '
+               '영어로 듣되, 아직 이 과정이 어려운 일부 학생에게는 별도 안내를 한다고 설명합니다. English Language Acquisition을 듣는 학생은 Indonesian 또는 Korean Language and Literature 중 하나를 '
+               '함께 선택합니다. BSJ English Language Acquisition 과외는 1:1 화상으로 진행하며, 한국어로 읽은 주장과 근거를 어떻게 구별하는지 짚은 뒤 익숙한 주제의 짧은 영어 지문을 읽고 핵심을 영어로 다시 말해 봅니다.',
+     'curr_line': 'IB MYP(Year 7~11, 2024–25학년도부터 IGCSE 미운영) · IB Diploma Programme/IB Courses(Year 12~13) 영어 (2026년 2월 MYP 4·5 Subject Guide, 2026년 11월 '
+                  'Year 12 & 13 Curriculum Guide 기준)',
+     'facts': [('IGCSE 영어는 이제 없음',
+                'BSJ 2025–26 School Profile은 2024–25학년도부터 IGCSE 과정을 운영하지 않고 Year 7~11 전원이 IB MYP를 따른다고 밝힙니다. 같은 프로필이 종전 필수 과목으로 적은 English (Language and '
+                'Literature)는 이전 IGCSE 과정의 과목입니다. 지금 Year 10~11 영어 과목은 MYP 4·5 안내서에서 확인합니다.',
+                3),
+               ('Year 10~11 영어 배정 규칙',
+                '2026년 2월 19일 갱신된 MYP 4·5 Subject Guide 4쪽은 Language and Literature를 가능하면 English로 듣고, 영어가 제2언어라 지금은 그럴 수 없는 일부 학생은 별도 안내를 받는다고 적습니다. '
+                'English Language Acquisition을 듣는 학생은 Indonesian 또는 Korean Language and Literature를 골라야 합니다.',
+                1),
+               ('MYP English 단원 예시',
+                '같은 안내서 19쪽에 따르면 Language and Literature는 English·Indonesian·Korean 세 과정이 있고 해당 언어가 유창한 학생이 듣습니다. English 단원 예시는 시가 사회 문제에 맞서 행동을 촉구하는 '
+                '방식을 살피는 단원과, ‘보고 듣는 것을 늘 믿어야 하는가’라는 질문으로 문학 작품 분석력을 키우는 단원입니다.',
+                1),
+               ('MYP 평가 방식과 외부 시험',
+                '안내서 28쪽에 따르면 과목마다 네 기준을 연 2회씩 평가해 기준별 1~8점을 줍니다. 네 기준의 평가에 두 번씩 모두 응시하면 학년 말 1~7 등급을 받습니다. 평가·피드백·결과는 ManageBac에서 확인하며, 안내서는 MYP 4·5에 '
+                '외부 시험이 없다고 밝힙니다.',
+                1),
+               ('Literacy Booster 선택 과목',
+                '안내서 30~31쪽의 Literacy Booster는 영어가 모국어든 추가 언어든 읽기 이해, 학술 어휘, 문장 구조, 격식 있는 글쓰기와 글 계획·수정 전략을 다지는 선택 과목입니다. 세 번째 과학 자리를 채우는 선택지 가운데 하나입니다. '
+                '비MYP 과목이어서 Literacy Booster 자체의 기준별 점수나 최종 등급은 공식 성적으로 보고하지 않습니다.',
+                1),
+               ('EAL Academy와 수업 안 지원',
+                '학교 IB MYP 페이지는 EAL·Learning Diversity·Wellbeing 팀이 함께 학생을 지원한다고 소개합니다. 입학 시 평가를 거쳐 필요에 따라 EAL Academy에서 하루 중 일부 시간에 별도의 단기 집중 수업을 받을 수 '
+                '있습니다. 학생에 따라 정규 교실 안에서 지원하는 방식도 안내합니다.',
+                2),
+               ('입학 영어 평가와 진급 조건',
+                '2026년 11월 18일 승인된 입학 정책(3판)은 GL 어휘 점수가 낮거나 영어 수업 학교에 2년 이상 다니지 않은 지원자에게 영어 능력과 필요한 지원 수준을 확인하는 WIDA 평가를 요구합니다. 입학 최소 점수는 상위 학년일수록 높다고 '
+                '명시합니다. 재학생 중 EAL 프로그램 참여자는 진급에 필요한 진전 기준을 충족해야 하며, 이 기준에 못 미치면 같은 학년을 다시 다닌다고 입학 정책은 설명합니다.',
+                4),
+               ('Year 12~13 Group 1·2 영어 과목',
+                '2026년 11월 4일 갱신된 Year 12 & 13 Curriculum Guide 6쪽의 Group 1에는 English A: Language and Literature와 English A: Literature가, Group 2에는 '
+                'English B가 있습니다. DP에서 Group 1을 한 과목 선택하면 Group 2를 한 과목 더 선택하고, Group 1을 두 과목 선택하면 Group 2는 선택하지 않습니다. 14쪽은 두 언어의 Group 1 과목을 공부하면 요건에 '
+                '따라 Bilingual IB Diploma를 받을 수 있다고 안내합니다.',
+                0),
+               ('IB 등록 과목과 학교 개설 안내',
+                'IBO의 BSJ 학교 코드 000761 조회 결과, Diploma 등록 과목에 ENGLISH A LAL, ENGLISH A LIT, ENGLISH B가 나옵니다. 등록 기록만으로 실제 수강이 확정된 것은 아닙니다. BSJ 안내서 5·7쪽을 '
+                '보면 학생 신청이 적거나 담당 교사 배정이 어려운 과목은 최종 시간표에서 빠질 수 있습니다.',
+                8),
+               ('English B를 고르는 학생',
+                '안내서 14쪽은 Language B SL을 해당 언어를 전에 배운 학생을 위한 과정으로 소개하고 GCSE는 그 경험의 예로 듭니다. 모국어 화자나 이미 유창하거나 거의 유창한 학생에게 SL은 적절한 난도가 아니라고 설명합니다. HL에는 문학도 '
+                '일부 포함되며, 모국어 화자라도 격식 있는 언어 또는 학술적·문어적 표현에 자신이 없다면 적합할 수 있다고 덧붙입니다.',
+                0),
+               ('DP와 IB Courses의 영어 선택', 'Guide 5쪽에 적힌 DP 진입 기대치는 MYP 여섯 과목의 4점 이상과 HL로 고른 과목의 6점입니다. DP와 다른 경로인 IB Courses에서도 영어와 수학은 보통 포함됩니다(9쪽).', 0),
+               ('입학 정책의 HL 점수',
+                '2026년 11월 승인된 입학 정책에는 BSJ 재학생과 MYP 출신 지원자가 선택할 과목마다 4점, HL로 선택할 과목은 최소 5점이라고 적혀 있습니다. Guide의 6점과 일치하지 않으므로, 지원 연도와 희망 영어 과목에 어느 기준을 '
+                '적용하는지 학교에 확인하세요.',
+                4)],
+     'courses': [('Year 7~9 (MYP 1~3)', 'Language and Literature 과목군', 'Language Acquisition 포함 8개 과목군을 해마다 수강 · 확인한 안내서에 Year 7~9 영어 단원 미기재'),
+                 ('Year 10~11 (MYP 4~5)', 'English Language and Literature', '가능한 학생은 영어로 수강 · 학교 기준별 평가 1~8, 학년 말 등급 1~7'),
+                 ('Year 10~11 (MYP 4~5)', 'English Language Acquisition', 'MYP 4·5 안내서 4쪽에 명시 · Indonesian 또는 Korean Language and Literature와 함께 선택'),
+                 ('Year 10~11 (MYP 4~5)', 'Literacy Booster (비MYP 선택 과목)', '과학을 두 과목 택한 학생의 선택지 · 기준별 점수와 최종 등급 미보고'),
+                 ('Year 12~13 · DP Group 1', 'English A: Language and Literature (SL/HL)', '문학과 비문학 · 2025년 학교 결과표에 HL·SL 모두 기재'),
+                 ('Year 12~13 · DP Group 1', 'English A: Literature (SL/HL)', '문학 작품 중심 · 2025년 학교 결과표에 HL·SL 모두 기재'),
+                 ('Year 12~13 · DP Group 2', 'English B (SL/HL)', 'SL은 기존 학습 경험, HL은 일부 문학 포함 · 2025년 학교 결과표에 HL·SL 기재')],
+     'general': [('MYP Language and Literature의 네 평가 기준',
+                  '한 글의 표현이 독자에게 어떤 반응을 일으키는지 설명하는 건 A(Analysing), 같은 독자를 의식해 자기 글의 표현을 고르는 건 C(Producing text)에서 보는 능력입니다. 생각과 근거를 배열하고 출처를 올바르게 밝히는 '
+                  'B(Organizing), 상황에 맞는 말과 문장을 쓰는 D(Using language)까지, IB는 네 기준에 같은 비중을 둡니다.'),
+                 ('DP English A 두 과목의 시험 구조',
+                  '개인 구술에서 하나의 국제적 쟁점을 놓고 사진 연작과 소설을 비교하는 건 Language and Literature의 조합입니다. Literature에서는 가령 번역으로 읽은 소설과 그 과목의 언어로 쓰인 희곡을 같은 쟁점으로 연결합니다. '
+                  '두 과정 모두 HL에서는 1,200~1,500단어의 별도 에세이도 씁니다.')],
+     'lesson': ['BSJ MYP English Language and Literature 과외에서는 Year 7~9 학생에게 Year 10~11 안내서의 단원을 그대로 적용하지 않고, 현재 읽는 글의 갈래와 평가 피드백부터 확인합니다. Year 10~11에서 '
+                '시로 사회 문제에 맞서는 단원을 공부한다면, 별도의 연습용 시에서 명령문·반복·청자를 부르는 말을 찾습니다. 그 표현이 독자에게 무엇을 하라고 압박하는지 짚은 뒤, Criterion A(분석) 기준에 맞춰 인용과 해석이 이어진 영어 문단 '
+                '하나를 완성합니다.',
+                'BSJ의 ‘Should we always believe what we see and hear?’ 단원에서는 같은 사건을 서로 다르게 묘사한 두 짧은 연습 지문을 대조합니다. ManageBac 피드백에서 근거 해석을 보완하라는 지적을 받았다면, '
+                '한 화자가 빠뜨린 단서가 독자의 판단을 어떻게 바꾸는지 인용과 함께 영어 두 문장으로 써 봅니다.',
+                'BSJ IB English B 과외는 문법과 어휘 차이를 한국어로 짚고, 연습은 English B 공통 테마인 Identities·Sharing the planet·Social organization 가운데 하나를 골라 영어로만 진행합니다. '
+                'SL은 사진 같은 시각 자료로, HL은 문학 발췌문으로 시작하는 개인 구술 형식에 맞춰 발표를 녹음하고, 다시 들으며 빠진 연결어를 찾습니다.',
+                'BSJ에서 Korean A: Literature와 English A: Language and Literature를 함께 듣는 학생이라면, 한쪽은 문학 지문에서 시점을, 다른 쪽은 비문학 지문에서 독자를 향한 표현을 찾는 식으로 Paper 1 '
+                '연습을 나눕니다. English A: Language and Literature는 SL 1시간 15분, HL 2시간 15분의 시험 시간에 맞춰 각각 지문 읽기와 답안 점검에 쓸 시간을 정해 봅니다.',
+                'BSJ 2026–27 학사력에서 Term 2 수업 기간(2027년 1월 6일~2월 26일)과 Term 3 수업 기간(3월 15일~6월 25일)을 확인하고, 그 안에서 학생의 ManageBac 평가 일정에 맞춰 연습 순서를 잡습니다. Year '
+                '7~13 정규 수업 종료는 보통 오후 2시 45분, 화요일은 오후 1시 50분(현지 시각)이므로 방과 후 활동에 참여하는 학생은 그 일정까지 보고 시간을 정합니다.'],
+     'faq': [('BSJ Year 10에 English Language Acquisition으로 배정되면 한국어 과목도 꼭 들어야 하나요?',
+              '꼭 한국어일 필요는 없습니다. MYP 4·5 Subject Guide 4쪽은 Indonesian 또는 Korean Language and Literature 중 하나를 선택하라고 안내합니다. Korean 과정의 단원 예시는 광고와 의견 글쓰기, '
+              '한국 시와 번역 시입니다. English Language Acquisition의 세부 단계나 WIDA 점수와 과목 배정의 관계는 공개 안내서에서 확인되지 않으므로, 배정 상담 때 학교에 확인하세요.'),
+             ('예전 BSJ 자료에 IGCSE English Language·Literature가 보이는데, 지금도 IGCSE 영어를 준비해야 하나요?',
+              'BSJ Year 10~11의 자체 과정에는 해당하지 않습니다. 2025–26 School Profile은 2024–25학년도부터 IGCSE를 더 이상 운영하지 않는다고 밝히고, MYP 4·5 안내서 28쪽도 외부 시험은 없다고 설명합니다. 다른 '
+              '학교에서 IGCSE를 마치고 BSJ Year 12의 IB Diploma Programme에 지원한다면, 입학 정책이 제시한 별도 최소 기준인 B(숫자 등급 5 또는 6) 세 과목과 C(숫자 등급 4) 세 과목을 확인하세요.'),
+             ('BSJ English A: Literature 과외를 알아보고 있는데, Korean A: Literature도 들으면 English B를 골라야 하나요?',
+              '꼭 English B를 골라야 하는 건 아닙니다. 학교 안내서에는 Korean A: Literature를 Group 1로, English B를 Group 2로 택하는 경로가 있습니다. English A: Literature 또는 English '
+              'A: Language and Literature를 두 번째 Group 1 과목으로 고르면 Group 2는 선택하지 않고, 이중언어 디플로마(Bilingual IB Diploma) 요건을 충족할 수 있습니다. Group 1은 선택한 언어에 자신 '
+              '있거나 유창한 학생에게 맞는다고 안내서가 설명하므로 영어 과목과 레벨은 학교와 상의해 정하세요.'),
+             ('BSJ에서 MYP 영어가 5점이면 Year 12의 English A HL에 들어갈 수 있나요?',
+              '5점만으로는 확정할 수 없습니다. 2026년 11월자 Curriculum Guide는 HL 희망 과목에 MYP 6점을 기대하고, 같은 달 승인된 입학 정책은 BSJ 재학생과 MYP 출신 지원자에게 HL 과목 5점 이상을 요구합니다. 영어에서 어느 '
+              'MYP 성적을 보는지, 희망 English A 과목과 레벨에 어느 기준을 적용하는지 BSJ에 직접 확인하세요.'),
+             ('BSJ 영어 과제나 에세이를 과외 선생님이 고쳐 주거나 AI로 다듬어도 되나요?',
+              'BSJ Academic Integrity Policy는 과제를 튜터·가족 등 제3자에게 맡긴 뒤 자기 작업으로 내는 일을 대리 작성 부정행위(contract cheating)로 보고, 학생에게 작업 과정의 증거를 남기라고 요구합니다. AI 정책은 '
+              '제출물에 AI를 쓴 경우 그 사용 사실을 밝히고 인용하라고 합니다. 출처를 밝히더라도 정식 평가는 평가기관 지침, 교내 평가는 교사 지침에 어긋나면 안 됩니다. 인터튜터 수업에는 제출용 원고의 대필·첨삭을 포함하지 않으며, 별도 연습 글로 '
+              '중등부에서 가르치는 MLA 본문 인용과 Works Cited 작성법을 연습합니다.')],
+     'teachers': ['T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 English Language Acquisition (짧은 지문의 핵심을 영어로 다시 말하기), Year 12 English A: Language and Literature SL (Paper 1 비문학 지문 시간 배분)',
+     'sources': [{'url': 'https://online.flippingbook.com/view/235671231/',
+                  'label': 'BSJ 공식 Year 12 & 13 Curriculum Guide (2026년 11월 4일 갱신 · 5쪽 진입 기준, 6~7쪽 과목 목록과 개설 조건, 9쪽 IB Courses, 14쪽 언어 선택, 16~19쪽 '
+                           'Language A, 24~26쪽 Language B)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://online.flippingbook.com/view/201132708/',
+                  'label': 'BSJ 공식 MYP Years 4 and 5 Subject Guide (2026년 2월 19일 갱신 · 4쪽 과목 선택, 17쪽 Language Acquisition, 19쪽 Language & Literature, 28쪽 '
+                           '평가, 30~31쪽 Literacy Booster)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.bsj.sch.id/learning/ib-myp',
+                  'label': 'BSJ 공식 IB MYP 페이지 (Supporting Every Learner: EAL Academy·수업 내 지원, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://online.flippingbook.com/view/200037095/',
+                  'label': 'BSJ 공식 School Profile 2025–2026 (1쪽 IGCSE 미운영, 2쪽 이전 (I)GCSE 과정, 3쪽 2025년 IB 과목 결과표)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://online.flippingbook.com/view/431543/',
+                  'label': 'BSJ 공식 Admissions Policy and Guidelines (3판, 2026년 11월 18일 승인 · WIDA·EAL 진급·DP 진입 기준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.bsj.sch.id/admissions/apply',
+                  'label': 'BSJ 공식 How to Apply (Secondary 입학 평가 CAT4·NGRT·WIDA, 2026–27 지원 안내)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://online.flippingbook.com/view/547801/',
+                  'label': 'BSJ 공식 Academic Integrity Policy (5판, 2025년 3월 19일 승인 · contract cheating·AI 오용·MLA 인용)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://online.flippingbook.com/view/217932506/',
+                  'label': 'BSJ 공식 Artificial Intelligence Policy (1판, 2025년 6월 25일 승인 · 제출물 AI 사용 표시)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/school/000761/',
+                  'label': 'IBO British School Jakarta (학교 코드 000761 · DP 1994년·MYP 2021년 인가, DP 등록 과목 ENGLISH A LAL·ENGLISH A LIT·ENGLISH B, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://online.flippingbook.com/view/427454017/',
+                  'label': 'BSJ 공식 School Calendar 2026–2027 (학기 날짜·수업 시간, 2026년 10월 26일 기준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/brochures-and-infographics/pdfs/myp-brief-language-literature-en.pdf',
+                  'label': 'IBO MYP Language and literature subject brief (평가 기준 A~D, 2014년 과정 기준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IBO DP Language A: language and literature (과정·평가 안내, 2026년 2월 19일 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature/',
+                  'label': 'IBO DP Language A: literature (과정·평가 안내, 2026년 10월 20일 갱신)',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- JIS 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'jakarta-intercultural-school',
+     'key': 'english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(English 9·10·11·12, English 9 LE·English 10 LE, AP Language and Composition·AP Literature and Composition, IB English A '
+                     'Literature·IB English A Language and Literature·IB English B)',
+     'title': '자카르타 인터컬처럴 스쿨(JIS) 영어 과외 · English 9·10·AP Language and Composition·AP Literature and Composition·IB English A Literature·IB English A '
+              'Language and Literature·IB English B',
+     'head_title': '자카르타 인터컬처럴 스쿨(JIS) 영어 과외 · English 9·10·AP 영어·IB English A·B',
+     'desc': '자카르타 인터컬처럴 스쿨(JIS) 영어 과외. English 9·10 읽기와 쓰기부터 AP Language and Composition의 비문학 논증, IB English A Language and Literature의 문학·비문학 분석까지. '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['Cilandak 고등부 · 졸업 영어 4학점', 'English 9·10과 Language Enhanced(LE)', 'AP 영어 2과목 · IB English A 두 갈래 및 English B HL'],
+     'answer': 'JIS에서 English 10 LE를 듣고 있는데, Grade 11에는 IB English B만 선택해야 할까요? 2026–27 고등부 과목표는 English 10 LE를 English 11은 물론 IB English A Literature와 '
+               'IB English A Language and Literature 첫해의 선수 과목으로도 적고 있어, English B가 유일한 길은 아닙니다. IB H1 English B는 영어가 모국어가 아닌 학생을 위한 과정이며 English 10 LE '
+               '이수 또는 교사 추천이 조건입니다. JIS IB English A Language and Literature 과외에서는 인터튜터 1:1 화상수업에서 같은 사건을 다룬 기사와 소설 장면의 독자와 맥락을 한국어로 짚고, 각각의 표현 선택이 어떤 '
+               '인상을 만드는지 학생이 영어로 설명합니다.',
+     'curr_line': 'Grade 9~10 English 9·10 / LE → Grade 11~12 English 11·12, AP 영어 또는 IB DP 영어 (Cilandak 고등부 2026–27 과목표)',
+     'facts': [('English 9·10에서 기르는 읽기와 쓰기',
+                'JIS 졸업에는 영어 4학점이 필요합니다. English 9는 목표 설정·성찰·면담이 있는 독립 읽기를 운영하고, English 10은 시·희곡·소설·비문학을 오가며 글의 장르에 맞게 정식 글과 비격식 글을 씁니다.',
+                0),
+               ('Grade 9·10 LE 시간표',
+                'Language Enhanced(LE)는 영어를 배우는 중인 중급·중상급 학생을 위한 과정입니다. Grade 9 LE 학생은 English 9 LE, Social Studies 9 LE, Academic English 9를 함께 듣고, '
+                'Grade 10 LE 학생은 English 10 LE와 Academic English 10이 필수입니다.',
+                0),
+               ('Grade 11·12의 영어 지원',
+                'JIS EAL 안내 자료는 LE와 Academic English를 Grade 10에도 이어 들을 수 있고, Grade 11·12에는 일반 과목으로 옮겨 간다고 소개합니다. 고등부 내내 학생을 살피며 필요하면 일대일이나 소그룹으로 돕고, '
+                '중·고등부 입학에는 최소 영어 수준 요건이 있다고 적습니다.',
+                4),
+               ('AP 영어 두 과목의 출발점',
+                '비문학 비중이 큰 AP Language and Composition(언어와 작문)은 Grade 11·12, AP Literature and Composition(문학과 작문)은 Grade 12 과목입니다. 두 과목 모두 과목표의 선수 과목과 '
+                '더불어 이전 영어 담당 교사의 지지를 받는 학생에게 열려 있습니다.',
+                0),
+               ('College Board AP 영어 승인',
+                'College Board AP Course Ledger의 JIS 화면에는 2026–27학년도 승인 과목으로 English Language and Composition 4건, English Literature and Composition 2건이 '
+                '표시됩니다.',
+                3),
+               ('IB English A 두 과목의 차이',
+                'IB English A Literature(영문학)는 문화와 시대를 달리하는 문학 작품을 정독하고, IB English A Language and Literature(영어 언어와 문학)는 문학과 비문학을 함께 분석합니다. JIS 과목표에서 두 '
+                '과목 모두 HL은 6블록, SL은 5블록입니다.',
+                0),
+               ('IBO에 등록된 영어 과목',
+                'IBO의 JIS 학교 항목(000104)에는 English A Literature, English A Language and Literature, English B가 학생 등록 과목으로 표시됩니다. 이 목록에는 학년도와 SL·HL 구분이 '
+                '나오지 않습니다.',
+                2),
+               ('IB English A Literature는 개설 확인부터',
+                '2026–27 과목표에는 IB English A Literature의 SL·HL 설명이 모두 있지만, 같은 학년도 High School Profile의 영어 과목 목록에는 IB English A Lang & Lit와 IB English B만 '
+                '있습니다. 과목표도 실린 과목이 모두 열린다고 보장하지 않으므로, Literature를 원하면 과목 신청 전에 IB 코디네이터에게 확인하세요.',
+                1)],
+     'courses': [('Grade 9', 'English 9 / English 9 LE', 'English 9는 English 8 이수. English 9 LE는 Grade 8 교사 추천 또는 입학 배치 기준 충족.'),
+                 ('Grade 10', 'English 10 / English 10 LE', 'English 10은 English 9 또는 English 9 LE. English 10 LE는 English 9 LE 이수와 교사 추천, 또는 입학 기준 충족.'),
+                 ('Grade 9~12 선택학점',
+                  'Academic English 9 / Academic English 10 / Academic English 11-12',
+                  'Grade 9·10 LE 학생은 필수, 그 밖에는 학교가 배정하거나 학생이 신청. 주요 교과의 말하기·듣기·읽기·쓰기 평가를 돕는 과목입니다.'),
+                 ('Grade 11 → 12',
+                  'English 11 → English 12',
+                  'English 11은 English 10 또는 English 10 LE 이수, English 12는 English 11 이수. English 12에는 외부 평가 시험이 없습니다.'),
+                 ('Grade 11·12', 'AP Language and Composition', 'English 10 또는 English 11 이수 및 해당 영어 교사의 지지. 시간 제한이 있는 글쓰기와 없는 글쓰기를 모두 다룹니다.'),
+                 ('Grade 12', 'AP Literature and Composition', 'AP Language and Composition 또는 English 11 이수 및 Grade 11 영어 교사의 지지.'),
+                 ('Grade 11~12 (2년)',
+                  'IB English A Literature (SL / HL)',
+                  '1년 차(S1/H1)는 English 10 또는 English 10 LE, 2년 차(S2/H2)는 해당 1년 차 과목 이수. 2026–27 Profile 목록에는 없어 개설 확인 필요.'),
+                 ('Grade 11~12 (2년)',
+                  'IB English A Language and Literature (SL / HL)',
+                  '1년 차(S1/H1)는 English 10 또는 English 10 LE, 2년 차(S2/H2)는 해당 1년 차 과목 이수.'),
+                 ('Grade 11~12 (2년)', 'IB English B (H1 → H2, HL)', 'H1은 English 10 LE 이수 또는 교사 추천, H2는 IB H1 English B 이수 또는 교사 추천.')],
+     'general': [('AP 언어와 작문: 자료를 엮어 논증하기',
+                  'College Board의 Synthesis 문항은 시각·수치 자료를 포함해 주어진 여섯 자료 중 최소 세 개를 인용해 자기 주장을 뒷받침하는 글을 요구합니다. 자료를 하나씩 요약하기보다 주장에 따라 서로 다른 자료를 한 문단에 묶는 '
+                  '연습이 필요합니다.'),
+                 ('IB Language B HL: 문학 읽기와 개인 구술',
+                  'IB의 Language B HL은 처음부터 그 언어로 쓰인 문학 작품 두 편을 공부합니다. 개인 구술은 수업에서 공부한 작품의 발췌문을 발표하고 교사와 논의한 뒤, 과정의 지정 주제에 관한 대화로 이어집니다.')],
+     'lesson': ['English 9의 독립 읽기 면담을 앞두고는 학생이 읽은 범위를 점검하고, 연습용 책 한 대목에서 처음 예상과 달랐던 표현을 골라 왜 읽는 방향이 바뀌었는지 말해 봅니다.',
+                'JIS AP Language and Composition 과외에서는 보도 기사와 광고가 독자의 신뢰를 얻는 방식을 한국어로 구별한 뒤, 영어로 표현 선택과 효과를 연결하는 분석 문단을 씁니다. 학교에서 시간 제한 글쓰기를 앞두고 있다면 처음 '
+                '보는 연습 지문으로 개요와 작성 시간을 따로 재 봅니다.',
+                'JIS IB English A Literature 과외에서는 같은 갈등을 표현한 연습용 시와 희곡 장면을 나란히 읽습니다. 시대 배경을 나열하는 대신 각 작품에서 화자나 무대 지시가 독자의 판단을 바꾸는 대목을 표시해 비교합니다.',
+                'JIS IB English B는 H1과 H2 모두 학급 봉사·지역사회 프로젝트에 참여하고, H2 과목 설명은 말의 미묘한 차이를 가려내는 능력도 목표로 듭니다. 연습용 봉사 활동 소개문에서 help·support·serve를 바꿔 넣어 보고, '
+                '어느 동사가 상대를 대등하게 보이게 하는지 학생이 영어로 이유를 말합니다.',
+                'JIS의 제출물은 학생 자신의 분석과 문장이어야 합니다. 학교 에세이 마감과 구술 일정을 기준으로 연습 순서를 잡되, 제출용 글이나 발표 대본은 대신 쓰거나 고쳐 주지 않습니다.'],
+     'faq': [('Grade 9 시간표에 English 9 LE가 들어가면 영어 읽기만 따로 보충하나요?',
+              '아닙니다. JIS의 Grade 9 LE 시간표에는 English 9 LE와 Social Studies 9 LE, Academic English 9가 함께 있습니다. English 9 LE는 일반 English 9의 내용을 최대한 그대로 다루면서 '
+              '읽기·쓰기·말하기·듣기를 함께 기르고, 학습 진전에 따라 일반 과정으로 옮길 수 있습니다. EAL 프로그램에 들어갈 때는 이전 학교 기록과 배치 평가 결과를 봅니다.'),
+             ('Grade 11에 English 11을 골랐는데, Grade 12 AP Literature and Composition으로 바꿀 수 있나요?',
+              '학교 과목표에 따르면 AP Language and Composition을 먼저 듣지 않아도 됩니다. English 11도 AP Literature and Composition의 선수 과목이고, 이 경우 Grade 11 영어 담당 교사의 지지를 '
+              '받아야 합니다.'),
+             ('JIS IB English B 과외를 찾고 있는데, Grade 11부터 SL을 고를 수 있나요?',
+              '2026–27 고등부 영어 과목표에 나온 English B는 Grade 11의 H1과 Grade 12의 H2, 즉 HL 경로이며 SL은 실려 있지 않습니다. H1은 English 10 LE 이수 또는 교사 추천이 조건입니다.'),
+             ('Cilandak 캠퍼스에서 학교 점심시간에 1:1 화상과외를 받아도 되나요?',
+              'JIS 고등부 핸드북은 고등부 캠퍼스 내 과외와 학교 일과 중 과외를 모두 금지합니다. JIS 교사가 재학생을 따로 과외하는 것도 허용되지 않습니다. 학교 선생님에게 도움을 받을 수 있는 시간은 먼저 남겨 두고, 인터튜터 수업은 학교 일과가 끝난 '
+              '뒤 캠퍼스 밖에서 잡습니다.'),
+             ('JIS 과제에 서명하는 본인 작성 확인서(Authentic Work Declaration)는 과외와 AI 도움을 어디까지 허용하나요?',
+              '고등부 학업윤리 지침에 실린 수업 밖 과제용 확인서는 처음부터 끝까지 Google 앱에서 작성했고, 생성형 AI나 제3자의 도움은 교사가 명시적으로 허용한 범위에서만 받았으며, 쓴 도구와 자료를 모두 밝혔다고 확인하는 문구입니다. 같은 지침은 '
+              '과외 교사에게 과도한 도움을 구하는 것도 학업윤리에 어긋나는 예로 듭니다. AI 허용 수준은 과제마다 담당 교사에게 물어보세요. 인터튜터는 제출용 초고에 손대지 않고, 다른 글에서 근거가 주장에 맞는지 판단하는 법을 연습합니다.')],
+     'teachers': ['T025', 'T201', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Grade 10 English 10 LE (희곡 대사에서 인물 의도를 설명하기), Grade 11 AP Language and Composition (기사·광고의 설득 방식 비교)',
+     'sources': [{'url': 'https://resources.finalsite.net/images/v1789700511/jiseduorg/gchchaxuafvlzdes220g/High-School-Course-Description-Guide.pdf',
+                  'label': 'JIS 2026–27 High School Course Description Guide, 인쇄면 2·6·38–42쪽',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://resources.finalsite.net/images/v1789529985/jiseduorg/jiseduorg/uvvubmldi6vguq1dtmxl/JakartaInterculturalSchool-HighSchoolProfile2026-27.pdf',
+                  'label': 'JIS 2026–27 High School Profile, 3쪽 Course List',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/en/school/000104', 'label': 'IB World School 000104: DP 승인과 학생 등록 과목(학년도 미표기)', 'checked': '2026-12-30'},
+                 {'url': 'https://apcourseaudit.inflexion.org/ledger/school/ai/672090',
+                  'label': 'College Board AP Course Ledger: Jakarta Intercultural School(Cilandak) 2026–27 승인 과목',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://resources.finalsite.net/images/v1772691670/jiseduorg/jiseduorg/y6tj1u9cafj0sm1aqjif/JIS-EAL-Brochure.pdf',
+                  'label': 'JIS EAL Program 안내 PDF, 2쪽 High School(학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.jisedu.or.id/academics/student-support-services',
+                  'label': 'JIS Student Support Services: English as an Additional Language 입학 배치(학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sites.google.com/jisedu.or.id/highschoolhandbook/assessment-learning/private-tutoring',
+                  'label': 'JIS High School Handbook: Private Tutoring(학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sites.google.com/jisedu.or.id/highschoolhandbook/behavioural-expectations/academic-integrity-in-the-high-school',
+                  'label': 'JIS High School Handbook: 학업윤리, 외부 도움과 과제의 AI 사용(학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam',
+                  'label': 'College Board AP English Language and Composition: 시험 구성(학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-acquisition/language-b',
+                  'label': 'IB DP Language B 공식 과정·평가 설명(2026-10-20 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.jisedu.or.id/about/campus', 'label': 'JIS 공식 캠퍼스 안내: Cilandak 중·고등부(학년도 미표기)', 'checked': '2026-12-30'}],
+     'photo': True},
+    # ---------------------------------------------------------------- NJIS 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'north-jakarta-intercultural-school',
+     'key': 'ib-english',
+     'hub': 'english',
+     'subject': 'IB 영어',
+     'subject_full': 'IB 영어(MYP English Language and Literature·DP English A: Language and Literature HL/SL)',
+     'title': '노스 자카르타 인터컬처럴 스쿨(NJIS) IB 영어 과외 · MYP English Language and Literature·DP English A: Language and Literature HL/SL',
+     'head_title': '노스 자카르타 인터컬처럴 스쿨(NJIS) IB 영어 과외 · MYP·DP English Lang & Lit',
+     'desc': '노스 자카르타 인터컬처럴 스쿨(NJIS) IB 영어 과외. 아침 ELL과 MYP English Language and Literature의 차이, DP English A: Language and Literature HL/SL 읽기·쓰기를 다루는 '
+             '1:1 화상수업. 20분 무료 테스트.',
+     'chips': ['MYP · English Language and Literature', 'DP Group 1 · English A: Lang & Lit HL/SL', 'ELL · 대상 학생에게 아침 수업'],
+     'answer': 'Grade 7 자녀가 NJIS에서 아침 ELL 수업을 받으면 정규 영어 과목도 바뀌나요? 학교 언어 정책은 MYP 영어 과목으로 English Language and Literature(영어 언어와 문학)를 안내하고, 아침 ELL은 도움이 '
+               '필요한 학생을 위한 별도 지원으로 설명합니다. NJIS English Language and Literature 과외에서는 아침 ELL에서 보완할 영어 이해와 정규 과목의 분석을 구분해, 인터튜터 1:1 화상수업에서 연습용 대화에서 직접적인 '
+               '거절과 완곡한 거절의 차이를 한국어로 짚고, 대화 속 상대가 어느 말에서 거절을 알아차렸을지 학생이 영어로 설명해 봅니다.',
+     'curr_line': 'MYP 1~5(Grade 6~10) English Language and Literature · DP 1~2(Grade 11~12) English A: Language and Literature HL/SL (2026년 8월 개정 학교 '
+                  '정책, 학교 DP 1-2 과목표, IB 등록 목록 기준)',
+     'facts': [('MYP 언어 과목표',
+                '학교 언어 정책은 영어를 MYP 수업 언어로 안내합니다. 언어 과목 목록은 English Language and Literature, Indonesian language acquisition, Mandarin language '
+                'acquisition이며 English Language Acquisition은 이 목록에 없습니다.',
+                1),
+               ('IB에 등록된 영어 과목', 'IB 학교 목록에는 NJIS MYP의 ENGLISH LAL과 DP의 ENGLISH A LAL이 각각 현재 등록 과목으로 표시됩니다. DP에서 English B는 이 등록 목록에 표시되지 않습니다.', 5),
+               ('DP 과목표의 언어 선택지',
+                '학교 DP 1-2 과목표는 Group 1에 English A: Language and Literature(HL/SL)를, Group 2에는 Bahasa Indonesia(HL/SL)와 Pamoja 온라인 프랑스어·스페인어·중국어 ab '
+                'initio(SL)를 안내합니다. 이 과목표에는 English B가 없습니다.',
+                0),
+               ('MYP·DP 전입 시 언어 능력 확인', '학교는 MYP·DP 신입생의 언어 능력을 다른 입학 요소와 함께 살핍니다. 고등부에 들어갈 때 영어, 인도네시아어 또는 두 언어의 능력을 평가하는 경우가 있고, 결과는 학생 지원에 활용합니다.', 1),
+               ('ELL 지원 방식',
+                '학교는 제한적인 수업 내·분리(pull-out) ELL 지원을 제공하며, MAP 등 평가와 CEFR 같은 기준을 활용하고 도움이 될 학생에게 아침 ELL 수업을 제공합니다. 영어가 매우 낮거나 거의 없는 신입생에게는 단기 추가 지원을 '
+                '제공하고, MYP 영어 지원반은 수요에 따라 마련합니다.',
+                1),
+               ('학생별 언어 기록과 평가 지원',
+                '학교는 모든 학생의 Student Language Profile을 작성해 Toddle에 연결하도록 합니다. 평가 언어가 아직 익숙하지 않은 학생에게는 평가 목적을 해치지 않는 범위에서 지원할 수 있도록 교사가 ELL/MTSS 코디네이터와 '
+                '협의합니다.',
+                1),
+               ('MYP eAssessment 학교 지원',
+                '학교 평가 정책은 학생마다 MYP eAssessment 최소 한 과목의 응시를 학교가 지원한다고 안내합니다. 그 문서에 영어를 필수 응시 과목으로 적지는 않았으며, MYP Certificate에 필요한 나머지 요소를 마치도록 적극 권장합니다.',
+                4),
+               ('AI Traffic Light Level 0~3',
+                '과제마다 교사가 AI 사용 단계를 지정합니다. Level 0은 사용 금지이며 미지정 시 기본값입니다. Level 1은 개요 작성·아이디어 정리 등 보조, Level 2는 초안 일부를 제안받되 학생이 검토·수정해 자기 글에 반영하는 단계, '
+                'Level 3은 학생이 설정한 조건에 따라 AI가 과제의 주요 작업을 하는 단계입니다. 허용 범위에서 AI를 사용했어도 사용 사실을 밝히고 MLA 인용과 사용한 프롬프트 부록을 붙여야 합니다.',
+                2),
+               ('2027년 5월 교내 시험 주간', '2026–27 잠정 학사력은 2027년 5월 18~22일을 MYP 1~DP 1 시험 주간으로 안내합니다. 날짜가 바뀔 수 있고 이 표에는 영어 과목별 시험일이 적혀 있지 않습니다.', 6)],
+     'courses': [('Grade 6~10 (MYP 1~5)', 'English Language and Literature', 'MYP 언어 목록에 실린 정규 영어 과목 · IB 등록명 ENGLISH LAL'),
+                 ('MYP (수요에 따라)', 'English language support class', '정규 영어 과목과 구별되는 지원반 · 2026–27 실제 편성과 시간표는 학교에 확인'),
+                 ('지원 대상 학생', 'ELL 지원(아침 ELL, 수업 내·분리 지원)', '언어 능력을 살펴 지원 · 공개 정책에서 종료 점수 기준은 확인되지 않음'),
+                 ('Grade 11~12 (DP 1~2)', 'English A: Language and Literature (HL/SL)', '학교 DP 과목표의 Group 1 · English A HL/SL 배정 기준은 공개 자료에서 확인되지 않음')],
+     'general': [('해석과 글의 순서는 다른 평가 항목',
+                  'IB MYP 언어와 문학에서 표현 선택과 독자 반응을 근거로 해석하는 능력은 A(Analysing), 글의 순서와 형식으로 그 해석을 전달하는 능력은 B(Organizing)입니다. 말과 글을 목적에 맞게 만들어 내는 C(Producing '
+                  'text), 정확하고 다양한 표현을 쓰는 D(Using language)까지 네 기준은 비중이 같습니다.'),
+                 ('처음 보는 비문학과 수업에서 읽은 문학의 차이',
+                  'IB DP English A: Language and Literature의 Paper 1은 처음 접하는 비문학 지문 두 편을 주고, SL은 그중 하나를, HL은 둘 다 분석하게 합니다. Paper 2에서는 한 질문을 골라 공부한 문학 작품 '
+                  '두 편으로 비교 논지를 펼칩니다. 개인 구술은 하나의 글로벌 이슈를 문학 작품과 비문학 작품군 각각에서 어떻게 드러내는지 설명하는 평가입니다. HL은 수업에서 다룬 작품이나 작품군으로 1,200~1,500단어 에세이도 씁니다.')],
+     'lesson': ['NJIS English Language and Literature 과외에서는 아침 ELL 지원을 받는 학생이라면 연습 지문에서 뜻이 막히는 표현과 뜻은 알지만 근거로 고르지 못한 표현을 따로 표시합니다. 전자는 문맥 속 어휘로, 후자는 MYP '
+                'Criterion A가 요구하는 해석의 근거로 연습합니다.',
+                'NJIS MYP English Language and Literature에서 Criterion B(Organizing)를 연습할 때 MYP 1~3은 짧은 장면의 근거 두 개를 한국어로 배열한 뒤 영어 문장으로 연결합니다. MYP 4~5는 연습 '
+                '텍스트 두 편에서 근거를 뽑아, 작품 순서가 아니라 공통 질문의 논점별로 영어 문단을 나눕니다.',
+                'NJIS DP 1~2 과목표의 English A: Language and Literature에 맞춰 Paper 1 연습에서는 처음 보는 비문학 글의 제목과 마지막 문장 중 어디에 먼저 주석을 달지 정합니다. Paper 2 연습에서는 두 문학 '
+                '작품을 하나씩 요약하는 대신 공통 질문을 먼저 정하고, 그 질문에 대한 두 작품의 근거를 나란히 배치합니다.',
+                'NJIS의 AI Traffic Light 단계는 과제 안내에서 학생이 직접 확인하도록 안내합니다. 인터튜터는 제출 문서에 문장을 보태거나 바꿔 쓰지 않습니다. 학교가 학생 본인의 작업인지 확인하기 위해 논리나 어휘 선택을 물을 수 있으므로, '
+                '연습 지문에서 학생이 선택한 근거와 단어의 이유를 스스로 설명해 봅니다.',
+                'NJIS 학사력의 MYP 1~DP 1 교내 시험 주간(잠정 2027년 5월 18~22일)을 참고하되, 회차별 계획은 Toddle에 공지된 영어 평가 날짜와 교사 안내에 맞춰 조정합니다. MYP는 분석 답변의 근거 연결을, DP 1은 처음 보는 '
+                '지문에서 근거를 고르는 시간을 따로 점검합니다.'],
+     'faq': [('NJIS DP 과목표에서 안 보이는 English B가 언어 정책에는 왜 나오나요?',
+              '언어 정책에는 DP에서 영어를 A 또는 B 수준으로 공부할 수 있어야 한다는 문장과 Year 11 입학 시 English B를 감당할 수준을 언급한 문장이 있습니다. 같은 정책의 DP 언어 습득 진학 경로에는 Bahasa Indonesia '
+              'Language B가 적혀 있습니다. 학교 DP 1-2 과목표와 IB의 현재 등록 목록 모두 English B를 표시하지 않으므로, 정책 문구를 개설 안내로 보지 말고 지원 학년도에 실제 신청할 수 있는지 DP Coordinator에게 '
+              '확인하세요.'),
+             ('NJIS English A: Language and Literature 과외를 알아보는데, HL 3점이 반 배정 기준인가요?',
+              '공개된 3점 규정은 HL 배정이 아니라 풀 디플로마 과정 지속 조건의 일부입니다. 성적 산정 기간에 HL 과목 성적이 3점 미만이면 안 되고, 학기 성적 보고 때 여섯 과목 합계도 24점 이상이어야 합니다. HL은 SL보다 문학 읽기 분량이 늘고 '
+              '별도 에세이도 있으니, 레벨을 정하기 전에는 학생이 한 작품의 해석을 여러 근거로 이어 갈 수 있는지 살펴볼 수 있습니다.'),
+             ('NJIS 아침 ELL 대상과 정규 영어 수업 배치는 같은 사람이 정하나요?',
+              '학교 언어 정책에서 영어 수업 배치는 Language Specialist가 담당합니다. MYP ELL 지원 대상은 담임교사·Language Specialist·MYP Coordinator가 판별하며, 지원을 받는 학생의 진행 상황은 정기 학생 '
+              '지원 회의에서 점검합니다. 아침 수업 참여를 포함한 구체적인 지원 계획은 이 담당자들에게 확인하세요.'),
+             ('NJIS 영어 에세이에 AI 신호등이 표시되지 않으면 어떻게 하나요?',
+              '학교 규정상 지정이 없다면 Level 0이라 AI를 사용할 수 없습니다. AI가 허용된 MYP 과제에는 사용 방식을 밝히는 AI Disclosure Statement를 붙이도록 안내합니다. 학교는 가정에서 받는 도움도 학생 본인의 목소리를 '
+              '대신해선 안 된다고 밝힙니다. 학교가 공개한 Parent-Student Handbook은 외부 과외를 정하기 전에 교과 담당 교사와 상의하기를 권합니다.'),
+             ('NJIS MYP 5가 받는 eAssessment 지원에 영어도 포함되나요?',
+              '학교 정책의 약속은 최소 한 과목 응시 지원이며, 어느 과목을 지원할지는 공개 자료로 확인되지 않습니다. English Language and Literature는 IB 등록 목록에 있으며, 이 과목의 외부 eAssessment 자체는 IB가 '
+              '안내하는 2시간 화면 시험입니다. MYP Coordinator에게 문의할 때는 영어 응시 신청이 가능한지와 학교가 지원하는 과목이 무엇인지 나누어 물어보세요.')],
+     'teachers': ['T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'MYP 3(Grade 8) English Language and Literature (Criterion B 문단 구성), DP 1 English A: Language and Literature SL (처음 보는 비문학 지문에서 근거 '
+                     '고르기)',
+     'sources': [{'url': 'https://njis.org/dp1-2/', 'label': 'NJIS DP 1-2 과목표 (Group 1·2, 학년도 미표기)', 'checked': '2026-12-30'},
+                 {'url': 'https://docs.google.com/document/d/1oaQhjfnIKQn7LJNNGvf6QI-7M8wuqrYEdSeqgq2FGhE/edit?usp=sharing',
+                  'label': 'NJIS Whole School Language Policy (2026년 8월 개정, MYP 과목·ELL·DP 입학 언어 기준)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://docs.google.com/document/d/1jBLM52CUJ3lJ_t__aP5rvlWNIjxOoOq7ti1FODBgdcU/edit?usp=sharing',
+                  'label': 'NJIS Academic Integrity & Technology Policy (2026년 8월 개정, 적용 학년·AI Traffic Light·가정 학습 지원)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://docs.google.com/document/d/1uGeohmrYZHmgbzv9l92CB04ChSMI78d5seyQKtyLWSY/edit?tab=t.0',
+                  'label': 'NJIS Parent-Student Handbook (학교 메뉴 연결 수시 갱신판, 일부 2025년 날짜 표기, 외부 과외 안내)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://docs.google.com/document/d/151n4R9ZoRiOvOSzBlia-E3neHhQQA7UJpew9MgzXiU4/edit?usp=sharing',
+                  'label': 'NJIS Assessment Policy (2026년 8월 개정, MYP eAssessment·DP 지속 조건·Toddle 평가 공지)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/school/061837/',
+                  'label': 'IB 공식 학교 목록: North Jakarta Intercultural School (MYP·DP 등록 과목, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://njis.org/wp-content/uploads/2026/07/Whole-School-Calendar-2026-2027-NJIS.pdf',
+                  'label': 'NJIS 2026–27 Academic Calendar (잠정 일정)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IB DP Language A: language and literature (과정·평가, 2026년 2월 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/brochures-and-infographics/pdfs/myp-brief-language-literature-en.pdf',
+                  'label': 'IB MYP Language and literature subject brief (평가 기준 A~D, 2015년 판)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/middle-years-programme/assessment-and-exams/onscreen-examinations/',
+                  'label': 'IB MYP On-screen examinations (언어와 문학 시험, 2026년 2월 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/language-a-language-and-literature-first-assessment-2026.pdf',
+                  'label': 'IB DP Language A: language and literature 과목 가이드 (2026년 첫 평가, SL·HL 및 개인 구술)',
+                  'checked': '2026-12-30'}],
+     'photo': True},
+    # ---------------------------------------------------------------- SPH 리포 빌리지 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'sekolah-pelita-harapan-lippo-village',
+     'key': 'ib-english',
+     'hub': 'english',
+     'subject': 'IB 영어',
+     'subject_full': 'IB 영어(MYP Language and Literature · DP English A Language & Literature·English A Literature·English B)',
+     'title': 'SPH 리포 빌리지 영어 과외 · MYP Language and Literature·DP English A Language & Literature·English A Literature·English B',
+     'head_title': 'SPH 리포 빌리지 영어 과외 · MYP Language and Literature·DP English A/B',
+     'desc': 'SPH 리포 빌리지 영어 과외. MYP Language and Literature의 문학 읽기부터 DP English A Language & Literature의 비문학 분석, English A Literature·English B를 다루는 1:1 '
+             '화상수업. 20분 무료 테스트.',
+     'chips': ['Grade 7~10 MYP Language and Literature', 'IB 등록 과목: DP English A 두 과목·English B', '캠퍼스 EAL 전문 수업 K1~Grade 9'],
+     'answer': 'SPH 리포 빌리지에서 Grade 10까지 소설 분석을 해 왔는데, Grade 11에 English A Language & Literature를 택하면 어떤 글을 새로 연습해야 할까요? 리포 빌리지가 공개한 2022–24 입학생용 DP 과목 '
+               '선택 안내서는 이 과목이 문학과 함께 여러 매체의 비문학을 다루며, Paper 1은 비문학 분석, Paper 2는 문학 두 작품 비교라고 설명했습니다. 인터튜터 1:1 화상수업에서는 연습용 인터뷰 기사를 놓고 기자가 고른 질문 순서와 인용이 '
+               '인물의 인상을 어떻게 바꾸는지 한국어로 짚은 뒤, 소설의 서술자를 분석하던 방식과 무엇이 다른지 학생이 영어 문단으로 정리합니다.',
+     'curr_line': 'Grade 7~10 IB MYP Language and Literature(영어) → Grade 11~12 IB DP English A Language & Literature·English A Literature·English B (SPH '
+                  '공통 교육과정 안내와 리포 빌리지 IB 학생 등록 과목 기준)',
+     'facts': [('MYP 영어 과목명',
+                'SPH 공식 Middle School 페이지의 MYP 과목표는 Language and Literature와 Language Acquisition 두 과목군에 모두 영어와 인도네시아어를 적습니다. 리포 빌리지만의 시간표가 아니므로 Grade '
+                '7~10 영어가 실제로 어느 과목군에 배정되는지는 캠퍼스에서 확인하세요.',
+                0),
+               ('MYP에서 DP로 넘어가는 학년', '리포 빌리지는 학교의 Full IB Pathway에 해당하며, 학교 공식 IB 안내에서 MYP는 Grade 7~10, DP는 Grade 11~12입니다.', 1),
+               ('DP 영어 등록 과목 세 가지',
+                'IB 학교 검색에서 리포 빌리지(001163)의 DP 학생 등록 과목에 ENGLISH A LAL, ENGLISH A LIT, ENGLISH B가 확인됩니다. 학년도와 SL·HL은 표시되지 않아, 올해 어떤 레벨의 반이 열리는지까지 알려 주는 '
+                '자료는 아닙니다.',
+                2),
+               ('2022–24 과목표에 있던 영어 과목',
+                '리포 빌리지의 2022–24 입학생용 안내서(2021년 12월 발행)에서 영어로 듣는 Language A는 English Language & Literature(SL·HL) 하나였습니다. 당시 Literature는 인도네시아어와 한국어로, '
+                'Language B는 중국어와 인도네시아어로 안내돼, 지금 IB 등록 과목에 보이는 English A Literature와 English B는 그 과목표에 없습니다.',
+                3),
+               ('SPH 공통 고등 과목표의 영어 레벨',
+                'SPH 공식 High School 페이지의 DP 과목표는 English Literature를 SL, English Language and Literature를 HL·SL로 적고, Language B에는 English B HL과 English '
+                'Literature B SL이라는 표기를 함께 싣습니다. 캠퍼스별로 다를 수 있다는 단서가 붙은 표라서, 리포 빌리지의 해당 연도 레벨은 DP 오피스에 문의하는 편이 정확합니다.',
+                12),
+               ('English A Literature의 범위',
+                '리포 빌리지 도서관의 English Literature - IB DP 안내는 영어 원작과 다른 문화권의 번역 문학을 함께 분석하는 과목이라고 소개합니다. 안내 안에는 『Death of a Salesman』, 『Great Gatsby』, '
+                '『Pride and Prejudice』와 시인 Wilfred Owen 항목이 따로 있습니다.',
+                4),
+               ('EAL 지원이 명시된 학년',
+                '리포 빌리지 캠퍼스는 K1~Grade 9에 EAL(English as an Additional Language, 추가 언어로서의 영어) 전문 수업을 두고, 학생이 해당 학년 교과 내용을 배우면서 영어 실력을 기르도록 돕는다고 안내합니다.',
+                5),
+               ('MYP와 DP의 교내 평가', '2025–26 리포 빌리지 Grade 11·12 안내 책자는 MYP의 교내 평가가 교과별 기준을 따른다고 설명합니다. DP 언어 과목의 구술은 교사가 채점하는 내부평가(IA)의 한 예로 제시합니다.', 6)],
+     'courses': [('Grade 7~10', 'MYP Language and Literature (영어)', 'SPH 공통 중등 과목표 기준입니다. 리포 빌리지 Senior Library에는 Grade 7~10 영어 추천 독서 목록이 있습니다.'),
+                 ('K1~Grade 9 영어 지원', 'EAL (English as an Additional Language) Classes', '학년 수준의 교과 내용을 다루면서 영어 실력을 키우는 캠퍼스 지원 수업입니다.'),
+                 ('Grade 11~12', 'DP English A Language & Literature', 'IB 등록 과목에 있고, 2022–24 안내서에는 SL·HL이 모두 실렸습니다. 문학과 비문학을 함께 다룹니다.'),
+                 ('Grade 11~12', 'DP English A Literature', 'IB 등록 과목에 있으나 2022–24 안내서 과목표에는 없습니다. 영어 원작과 번역 작품을 분석합니다.'),
+                 ('Grade 11~12', 'DP English B', 'IB 등록 과목에 있으나 2022–24 안내서의 Language B에는 없습니다. EAL 지원 수업과는 별개입니다.')],
+     'general': [('MYP Language and Literature에서 보는 여섯 가지',
+                  'IB MYP 언어와 문학은 듣기·말하기·읽기·쓰기뿐 아니라 시각 자료 읽기(viewing)와 발표(presenting)도 다룹니다. 글의 내용뿐 아니라 이미지나 말이 청중에게 어떻게 전달되는지도 분석 대상입니다.'),
+                 ('DP English A의 Paper 1과 Paper 2',
+                  'IB의 2027년 채점 안내에서 Paper 1은 Literature라면 처음 보는 문학, Language and Literature라면 처음 보는 비문학을 분석합니다. Paper 2는 어느 과목이든 질문 하나에 맞춰 수업에서 읽은 두 문학 '
+                  '작품의 내용과 형식을 비교합니다.')],
+     'lesson': ['SPH 리포 빌리지 MYP Language and Literature 과외에서는 Grade 7 도서관 추천 목록의 『Love That Dog』처럼 화자의 목소리가 뚜렷한 책을 읽을 때, 같은 말이 반복되는 두 대목을 표시합니다. 반복된 말의 '
+                '뜻이 장면마다 어떻게 달라지는지 한국어로 짚고, 그 변화를 설명하는 영어 문장에 학생이 직접 짧은 인용을 붙여 봅니다.',
+                'SPH 리포 빌리지 English A Language & Literature 과외의 구술 연습에서는 연습용 문학 발췌문과 비문학 자료에서 같은 글로벌 이슈가 다르게 드러나는 지점을 찾습니다. 2022–24 안내서가 개인 구술을 10분 발표와 '
+                '교사 질문 5분으로 설명한 구성에 맞춰, 발표 흐름을 말로 세우는 날과 예상 밖의 질문에 답하는 날을 나눕니다.',
+                'SPH 리포 빌리지 English B 과외에서는 도서관 이용 시간을 늘리자는 의견 하나를 정해, 학교에 내는 제안서와 학생들이 읽는 기사로 나눠 씁니다. 제안서에서는 근거와 요청이 분명한지, 기사에서는 제목과 첫 문장이 읽는 이를 끌어들이는지 '
+                '살피고, 어색한 표현은 학생이 영어로 다시 고쳐 씁니다.',
+                '리포 빌리지의 학업 정직성 안내는 제출물에 학생 자신의 생각과 표현이 들어가야 한다고 명시합니다. DP 영어 과제 전에는 제출에 쓰지 않을 자료로 인용과 자기 해석을 구분하는 연습을 하고, 학교에 낼 원고는 학생이 직접 작성하도록 합니다.'],
+     'faq': [('리포 빌리지 Grade 9 전학을 준비 중인데, 영어 지원은 어느 학년까지 안내되나요?',
+              '캠퍼스 페이지가 명시한 EAL 전문 수업 범위는 K1~Grade 9입니다. 지원 수업의 목적은 영어를 따로 익히는 데서 끝나는 것이 아니라 학년 수준의 교과 내용을 따라가도록 돕는 것입니다. Grade 10 입학이라면 같은 EAL 반을 전제로 '
+              '시간표를 짜기보다, 지원 방식을 캠퍼스에 먼저 문의하세요.'),
+             ('DP에서 English A Literature와 English A Language & Literature를 놓고 고를 때, Paper 1에서 무엇이 달라지나요?',
+              '시험장에서 받는 글의 종류가 다릅니다. Literature에서는 시나 소설 같은 문학이, Language & Literature에서는 기사나 광고 같은 비문학이 나옵니다. Paper 2는 둘 다 문학 두 작품 비교입니다. IB 등록 과목에는 두 '
+              '과목이 모두 있지만 2022–24 안내서에는 영어 Literature가 없었으므로, 입학하는 해에 Literature 반이 열리는지부터 DP 오피스에 물어보세요.'),
+             ('리포 빌리지 DP의 English B를 선택하는 것과 EAL 도움을 받는 것은 같은 뜻인가요?',
+              '다릅니다. 학교의 EAL은 K1~Grade 9에 안내된 영어 학습 지원이고, English B는 IB 학교 검색의 리포 빌리지 등록 과목에 있는 DP 언어 습득 과목입니다. 다만 2022–24 안내서의 Language B는 중국어와 '
+              '인도네시아어뿐이어서 해마다 개설 여부를 확인해야 합니다. EAL 이력만으로 DP 과목이나 레벨이 정해진다고 보지 말고, Grade 11 과목 상담 때 Language A와 B를 어떤 조합으로 들을 수 있는지 확인하세요.'),
+             ('SPH 리포 빌리지 English A Language & Literature 과외에서 발표 대본을 대신 만들어 주나요?',
+              '대신 쓰지 않습니다. 리포 빌리지 도서관의 학업 정직성 안내는 다른 사람의 생각은 출처를 밝히고, 제출물은 학생 자신의 언어로 표현하도록 요구합니다. 구술 수업에서는 연습 자료에서 학생이 고른 근거로 튜터의 추가 질문에 답해 보고, 제출하는 '
+              '개요와 실제 발표 표현은 학생이 직접 정리합니다.')],
+     'teachers': ['T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Grade 9 MYP Language and Literature (인용 뒤 화자의 의도를 설명하기), Grade 11 English A Language & Literature (인터뷰 기사의 질문 순서와 인용 효과 분석), Grade '
+                     '11 English B (독자에 맞는 글 형식 선택)',
+     'sources': [{'url': 'https://sph.edu/learning/learning-pathways/middle-school',
+                  'label': 'SPH 공식 Middle School 과목표: MYP 영어 Language and Literature (통합 안내, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sph.edu/learning/programs/international-baccalaureate',
+                  'label': 'SPH 공식 IB 과정: 리포 빌리지 Full IB Pathway 및 중·고등 학년 구분 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/school/001163',
+                  'label': 'IB 공식 리포 빌리지 학교 검색 001163: MYP·DP 승인, DP 학생 등록 과목 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://library.sph.edu/ld.php?content_id=49991692',
+                  'label': 'SPH 리포 빌리지 DP Subject Selection Handbook 2022–24 (2021년 12월 발행, pp.14–19, 62)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://library.sph.edu/lv/english_dp',
+                  'label': 'SPH 리포 빌리지 Senior Library English Literature - IB DP (2025-03-24 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sph.edu/our-schools/lippo-village',
+                  'label': 'SPH 리포 빌리지 공식 캠퍼스: Student Support Services의 EAL 항목 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://library.sph.edu/ld.php?content_id=52544839',
+                  'label': 'SPH 리포 빌리지 2025–26 Grades 11 & 12 Informational Booklet (2025년 7월 발행, pp.5, 8–9, 15)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://library.sph.edu/lv/sl/myp-books',
+                  'label': 'SPH 리포 빌리지 중고등부 도서관 MYP Grade 7~10 추천 독서 (지정 교재 아님, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://library.sph.edu/lv_senior/academic_honesty',
+                  'label': 'SPH 리포 빌리지 중고등부 도서관 공개 Academic Honesty 안내 (IBO 2009년 문서 인용, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/middle-years-programme/curriculum/language-and-literature',
+                  'label': 'IB 공식 MYP Language and Literature (2026-02-19 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2027_e&part=8',
+                  'label': 'IB 공식 Examiner Instructions 2027: DP Language A Paper 1·2',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/language-b-guide.pdf',
+                  'label': 'IB 공식 Language B Guide: 독자·목적에 따른 쓰기 평가 (교과 공통 안내)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sph.edu/learning/learning-pathways/high-school',
+                  'label': 'SPH 공식 High School 과목표: IB DP Language A·B 영어 (여러 캠퍼스 공통 안내, 학년도 미표기)',
+                  'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- SIS 자카르타 영어 (인도네시아, 2026-12-30 칼럼 루틴 18:30)
+    {'school': 'singapore-intercultural-school-jakarta',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(Primary English·Secondary English Language/ESOL·Cambridge IGCSE 과정 English/ESOL·English Literature·IB English A Language and '
+                     'Literature·English B)',
+     'title': '싱가포르 인터컬처럴 스쿨 자카르타(SIS) 영어 과외 · IGCSE 영어·English Literature·IB English A Language and Literature·English B',
+     'head_title': '싱가포르 인터컬처럴 스쿨 자카르타(SIS) 영어 과외 · IGCSE 영어·IB English A/B',
+     'desc': '싱가포르 인터컬처럴 스쿨 자카르타(SIS South Jakarta) 영어 과외. IGCSE 과정의 English/ESOL·English Literature부터 IB English A Language and Literature·English B까지 '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['SIS South Jakarta · 옛 Bona Vista', 'Secondary English/ESOL·English Literature', 'IB DP English A Language and Literature·English B'],
+     'answer': 'Secondary 2 아이가 SIS English Literature 과외를 시작하려는데, 시간표의 Literature가 윗학년 English Literature와 같은 수업일까요? South Jakarta 학교 안내는 Secondary '
+               '1~2의 Literature를 English Language/ESOL과 따로 적고, Upper Secondary에는 English Literature를 선택 목록에 둡니다. Junior College의 IB 학생 등록 목록에는 English A '
+               'Language and Literature(언어와 문학)와 English B가 올라 있습니다. 인터튜터 1:1 화상수업에서는 Literature에서 사건을 요약하는 것과 표현을 해석하는 것의 차이를 한국어로 짚고, 학생이 연습 지문의 한 구절로 '
+               '영어 해석을 뒷받침해 봅니다.',
+     'curr_line': 'South Jakarta(옛 Bona Vista): 싱가포르식 Primary English → 싱가포르·Cambridge Secondary의 English/ESOL·문학, Checkpoint·IGCSE → Junior College IB '
+                  'DP 영어',
+     'facts': [('싱가포르 과정의 초등 영어',
+                'South Jakarta의 Primary는 싱가포르 교육과정을 바탕으로 하며 English는 핵심 과목입니다. Lower Primary에서는 담임이 이 핵심 과목들을 맡고, Upper Primary에선 전담 교사가 맡는 과목이 더 늘어납니다.',
+                0),
+               ('Secondary 1~2의 영어와 문학',
+                '캠퍼스의 Lower Secondary 과목 목록은 English Language/ESOL과 별도로 Literature를 둡니다. XESOL(Extra English for Speakers of Other Languages)은 '
+                '중국어·인도네시아어·프랑스어와 같은 묶음에 적혀 있습니다.',
+                0),
+               ('Upper Secondary 과목명',
+                '캠퍼스는 Upper Secondary 과목 선택 목록에 English/ESOL과 English Literature를 나란히 올리고, 중등 외부 평가로 Cambridge Checkpoint와 IGCSE를 안내합니다.',
+                0),
+               ('학교에서 제공하는 ESOL',
+                'South Jakarta의 ESOL Program은 읽기·쓰기·듣기·말하기뿐 아니라 영어로 배우는 다른 과목도 따라갈 수 있도록 돕는다고 설명합니다. 캠퍼스 시설 소개에는 ESOL Language Laboratory도 나옵니다.',
+                0),
+               ('Cambridge 시험 센터 등록',
+                'Cambridge의 공식 자카르타 학교 검색에는 Singapore Intercultural School, South Jakarta가 다른 SIS 캠퍼스와 별도로 올라 있습니다. 학교도 공식 채용 안내의 South Jakarta 소개에서 이 '
+                '캠퍼스를 Cambridge 시험 센터라고 적습니다.',
+                10),
+               ('Cambridge 시험과 교내 평가 일정', '지난 2025–26 캠퍼스 달력에는 교내 Semester Assessment Week와 Lower Sec Check Point, IGCSE Exam이 각각 따로 잡혀 있었습니다.', 3),
+               ('Junior College의 IB 영어 등록',
+                'South Jakarta 캠퍼스는 Junior College를 IB Diploma Programme으로 안내합니다. IB 학교 검색의 학교 코드 049534는 DP를 2013년 9월 30일 승인한 것으로 표시하며, 학생 등록 과목에는 '
+                'ENGLISH A LAL과 ENGLISH B가 올라 있습니다. 등록 과목 목록이라 올해 개설 여부와 SL·HL 구분까지는 나오지 않습니다.',
+                1)],
+     'courses': [('Primary', 'English', '싱가포르식 초등과정의 핵심 과목'),
+                 ('Secondary 1~2', 'English Language/ESOL', 'Lower Secondary 영어 과목군 표기'),
+                 ('Secondary 1~2', 'Literature', 'English Language/ESOL과 따로 기재'),
+                 ('Secondary 1~2', 'XESOL', 'Extra English for Speakers of Other Languages · 추가 언어 과목 묶음에 기재'),
+                 ('Secondary 3~4', 'English/ESOL', 'Cambridge IGCSE로 이어지는 Upper Secondary 과목 목록 표기'),
+                 ('Secondary 3~4', 'English Literature', 'Upper Secondary 영문학 선택 목록에 기재'),
+                 ('Junior College 1~2', 'English A Language and Literature', 'IB 등록 약칭 ENGLISH A LAL · 문학·비문학 분석 과목'),
+                 ('Junior College 1~2', 'English B', 'IB 학생 등록 목록에 있는 언어 습득 과목')],
+     'general': [('Cambridge Checkpoint 성적표에서 볼 것',
+                  'Cambridge는 Lower Secondary Checkpoint 영어 성적표에 과목 점수뿐 아니라 영역과 세부 기능별 성취도도 제공합니다. 같은 총점이라도 어떤 읽기나 쓰기 기능을 다시 연습해야 하는지는 세부 결과를 보는 편이 '
+                  '정확합니다.'),
+                 ('2027년 8월에 시작하는 새 IB Language B 과정',
+                  'IB는 개정된 Language B 과정을 2027년 8월부터 가르치기 시작해 2029년 5월에 첫 시험을 치른다고 안내합니다. 2026년에 DP를 시작한 학생이 2028년 5월에 시험을 본다면 지금 과정으로, 2027년 8월 이후에 '
+                  '시작하는 학생은 새 과정으로 English B를 배우게 되므로, 기출문제와 교재를 고를 때 첫 시험 연도부터 맞춰 보아야 합니다.')],
+     'lesson': ['Secondary 1~2 수업에서는 SIS 과목표의 English Language/ESOL과 Literature를 나눠 봅니다. 예를 들어 짧은 안내문에서 마감일을 찾아 전달하는 연습과, 소설의 결말 직전에서 긴장감을 만드는 표현을 짚는 '
+                '연습을 별도로 진행합니다.',
+                'Upper Secondary English Literature에서는 인물의 행동을 설명한 문장에 밑줄을 긋고, 그 행동을 평가할 근거가 같은 문장에 있는지 앞뒤 대사에 있는지 구분합니다. 확인한 근거로 한 문단을 쓰고, 학교가 Semester '
+                'Assessment Week의 범위를 공지하면 거기에 맞춰 연습 글의 길이와 시간을 조정합니다.',
+                'SIS IB English A Language and Literature 과외에서는 English Literature를 공부하며 쓰던 인용 방식이 비문학 분석에서 어떻게 달라지는지 살핍니다. 연습용 포스터의 글자 크기와 문구가 어떤 독자에게 '
+                '말을 거는지 한국어로 정리하고, 학생이 구체적인 시각 요소를 짚어 영어 분석문으로 씁니다.',
+                'English B를 듣는 Junior College 학생과는 IB의 글쓰기·듣기·읽기 평가를 나눠 연습합니다. 예를 들어 영어 공지 음성에서 바뀐 장소와 변경 이유를 각각 메모한 뒤, 같은 내용을 재학생에게 알리는 짧은 영어 메시지를 '
+                '씁니다.'],
+     'faq': [('SIS South Jakarta에서 ESOL은 영어 시간에만 도움을 주나요?',
+              '아닙니다. 학교는 ESOL Program이 영어 네 기능을 기르면서 다른 교과도 따라가도록 돕는다고 설명하고, 이런 지원은 학원에 기대지 않고 학교가 맡을 일이라고 밝힙니다. 과외를 정하기 전에 아이가 학교에서 받을 수 있는 ESOL 지원부터 '
+              '확인해 보세요. Secondary 1~2 과목표에는 English Language/ESOL 외에 추가 언어 목록의 XESOL도 있으니, 전학 상담 때 해당 학년에서 두 항목이 시간표에 어떻게 반영되는지 물어보세요.'),
+             ('SIS IGCSE 영어 과외를 준비하는데, English/ESOL과 English Literature는 같은 시험인가요?',
+              'South Jakarta 과목표에서는 서로 다른 과목입니다. Cambridge IGCSE도 제1언어 영어(First Language English), 제2언어 영어(English as a Second Language), 영문학(Literature '
+              'in English)을 별개 과목으로 둡니다. 다만 SIS의 English/ESOL 수업이 이 가운데 어느 시험으로 이어지는지는 공개 안내에 없으니, 과외를 시작하기 전에 학교에서 과목명과 시험 코드를 확인해 주세요.'),
+             ('Secondary 2에서 ESOL을 들으면 Junior College 영어는 English B로 이어지나요?',
+              '자동으로 이어진다는 규정은 공개 자료에서 확인되지 않습니다. ESOL은 학교의 영어 지원 과정이고 English B는 IB의 언어 습득 과목이라 성격도 다릅니다. IB의 South Jakarta 등록 과목에는 English A Language '
+              'and Literature와 Korean A Literature(한국어 문학)도 있습니다. 한국어 A와 English B를 함께 듣고 싶다면 두 과목이 그해에 열리는지, 어떤 레벨로 들을 수 있는지 Junior College에 문의하세요.'),
+             ('SIS IB English B 과외에서 개인 구술 대본을 미리 써 주나요?',
+              '써 드리지 않습니다. English B 개인 구술은 정해진 준비 시간(SL 15분, HL 20분)에 짧은 메모를 만들어 말하는 평가이고, IB는 그 메모를 준비한 연설문처럼 읽지 못하게 합니다. 과외 교사에게 허용 범위를 넘는 작성·편집 도움을 '
+              '받는 것도 금지합니다. 수업에서는 학교 평가와 무관한 사진이나 짧은 글로 메모를 만들고, 예상하지 못한 질문에 이유와 예시를 붙여 답하는 연습을 합니다.')],
+     'teachers': ['T001', 'T025', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Secondary 2 English Language/ESOL (말로 설명한 이유가 영어 글에서 빠짐), Secondary 4 English Literature (인용 뒤 해석 쓰기), JC 1 English A Language and '
+                     'Literature (포스터의 독자와 목적 분석)',
+     'sources': [{'url': 'https://sisschools.org/sis-southjakarta',
+                  'label': 'SIS South Jakarta 공식 캠퍼스 안내: Primary·Secondary·Junior College 및 ESOL Program 탭 (과정 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/en/school/049534',
+                  'label': 'IB 공식 World School 049534: South Jakarta의 DP 승인·학생 등록 영어 과목 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sisschools.org/career#SIS-South-Jakarta',
+                  'label': 'SIS 공식 Career: South Jakarta 캠퍼스의 Cambridge 시험센터·교육과정 소개 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sisschools.org/assets/school-calendar/SIS-South-Jakarta-School-Calendar-2025-2026.pdf',
+                  'label': 'SIS South Jakarta 공식 2025–26 School Events Calendar 1쪽 (지난 학년도, 2026-02-20 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://sisschools.org/age-grade-guidelines',
+                  'label': 'SIS 그룹 공식 Age & Grade Guidelines: Secondary 1~4·Junior College 1~2 단계 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-lower-secondary/assessment/cambridge-checkpoint/',
+                  'label': 'Cambridge 공식 Lower Secondary Checkpoint 및 Learner report (일반 과정, 학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IB 공식 DP Language A: language and literature (일반 과정, 2026-02-19 갱신)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://ibpublishing.ibo.org/exinst/apps/exinst/index.html?chapter=1&doc=EX_instructions_2026_e&part=9',
+                  'label': 'IB 공식 Examiner Instructions 2026, Language B: 개인 구술 준비 시간·메모 규정과 Paper 1·2 구성',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf',
+                  'label': 'IB 공식 Academic integrity policy: 학생의 평가물 작성·편집 책임 (2026년 공개)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/all-dp-subjects-list-en.pdf',
+                  'label': 'IB 공식 2026 DP 전체 과목 목록: English A Language and Literature·English B 정식명',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/why-choose-us/find-a-cambridge-school/?Location=Indonesia&City=Jakarta',
+                  'label': 'Cambridge 공식 Find a Cambridge school: 인도네시아 자카르타 South Jakarta 등재 (학년도 미표기)',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.ibo.org/university-admission/latest-curriculum-updates/language-b-updates',
+                  'label': 'IB 공식 Language B updates: 2027년 8월 첫 수업·2029년 5월 첫 시험',
+                  'checked': '2026-12-30'},
+                 {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/subjects/',
+                  'label': 'Cambridge 공식 IGCSE 과목 목록: First Language English·English as a Second Language·Literature in English (일반 과정)',
+                  'checked': '2026-12-30'}]},
 ]
