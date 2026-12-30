@@ -897,14 +897,186 @@
       "quote": "Group 5 – Mathematics Mathematics: Analysis and Approaches – SL & HL Mathematics: Applications and Interpretation – SL & HL"
      }
     ]
+   },
+   {
+    "q": "NLCS 제주 입학시험은 무엇을 보나요?",
+    "a": "NLCS 제주 안내에 따르면 Reception은 모의 수업 관찰, Year 1~2는 영어·수학 지필평가와 모의 수업 관찰을 합니다. 학교 상세 PDF에서 Year 3은 CAT4와 PTE 영어 또는 MAP Growth, Year 4~5는 CAT4·PTE 영어·PTM 수학 또는 MAP Growth, Year 6~9는 CAT4·PTM 수학·Pearson 영어 레벨 테스트 또는 MAP Growth·Pearson 영어 레벨 테스트로 안내합니다. Year 10은 CAT4·PTM 수학·Pearson 영어 레벨 테스트, Year 12는 CAT4·Pearson 영어 레벨 테스트와 영어·수학 지필평가를 보며, Year 3~10과 Year 12의 2차는 1차 결과에 따라 진행되는 온라인 1:1 영어 인터뷰입니다. 웹 요약과 상세 PDF는 일부 시험 조합의 표기가 다르므로, 실제 응시 항목은 지원 학년을 적어 학교 입학처에 확인하세요. 인터튜터는 실제 시험 문항이 아닌 연습 자료로 영어 지문을 읽고 요약문을 쓰거나 말하는 연습과, 수학 문제의 풀이 근거를 설명하는 연습을 진행합니다.",
+    "src": [
+     {
+      "url": "https://www.nlcsjeju.co.kr/ko/admissions/assessment/",
+      "label": "NLCS 제주 공식 · 입학 시험(모의 수업·영어 및 수학 지필)",
+      "checked": "2026-12-30",
+      "quote": "영어 및 수학 지필 시험"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/ko/admissions/assessment/",
+      "label": "NLCS 제주 공식 · 입학 시험(온라인 영어 면접과 2차 진행 조건)",
+      "checked": "2026-12-30",
+      "quote": "1차 시험 결과에 따라 2차 시험이 진행되지 않을 수 있으며"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/08/Assessments-Information-August-2026-onwards-_-Updated.pdf",
+      "label": "NLCS 제주 공식 · Assessment Information, PDF 1쪽(Reception, Year 1~2)",
+      "checked": "2026-12-30",
+      "quote": "English test (10 mins) & Math test (10 mins)"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/08/Assessments-Information-August-2026-onwards-_-Updated.pdf",
+      "label": "NLCS 제주 공식 · Assessment Information, PDF 2쪽(Year 3~5 평가 조합)",
+      "checked": "2026-12-30",
+      "quote": "CAT4 (60 mins), PTM test (40-60 mins) & PTE (60-75 mins) Or ● MAP Growth"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/08/Assessments-Information-August-2026-onwards-_-Updated.pdf",
+      "label": "NLCS 제주 공식 · Assessment Information, PDF 2–3쪽(Year 6~9 평가 조합)",
+      "checked": "2026-12-30",
+      "quote": "MAP Growth & Pearson GSE English Level Test"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/08/Assessments-Information-August-2026-onwards-_-Updated.pdf",
+      "label": "NLCS 제주 공식 · Assessment Information, PDF 3쪽(Year 10·12 및 온라인 면접)",
+      "checked": "2026-12-30",
+      "quote": "Written English test (paper based, 75 min)"
+     }
+    ]
+   },
+   {
+    "q": "NLCS 제주 Year는 한국 몇 학년이고 IGCSE·IB DP는 몇 Year에 하나요?",
+    "a": "NLCS 제주 2026–27 공식 연령표의 한국 공립학교 열은 2026년 3월 현재 학년을 기준으로 비교하므로, 이 표에서는 Year 7이 초6에, Year 10이 중3에 해당합니다. 학교는 지원자의 생년월일을 국제학교 기준이나 한국 학교 기준과 대조하며, 한국 학교 기준은 한국 여권 소지자만 이용할 수 있다고 안내합니다. 학교 과정은 Year 10~11이 IGCSE, Year 12~13이 IB DP이며, 아래의 한국 학년은 해당 연령표를 읽는 참고이지 모든 지원자에게 적용되는 고정 환산표가 아닙니다. 2027–28 연령표는 2026년 8월 현재 학년을 기준으로 해 같은 2014년생 초6 학생이 Year 8에 해당하므로, 지원하는 학년도의 연령표로 확인하세요. 인터튜터에서는 Year 10~11의 IGCSE 영어·수학과 Year 12~13의 DP 과목을 학생이 실제로 이수하는 과정에 맞춰 지도합니다.",
+    "src": [
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/01/2026-27-Year-Group-Entry-1.pdf",
+      "label": "NLCS 제주 공식 · 2026–27 연령표(한국 공립학교 현재 학년은 2026년 3월 기준)",
+      "checked": "2026-12-30",
+      "quote": "International School Korean Public School 현재학년 (2026.03 기준)"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/01/2026-27-Year-Group-Entry-1.pdf",
+      "label": "NLCS 제주 공식 · 2026–27 연령표(Year 10 예시)",
+      "checked": "2026-12-30",
+      "quote": "Year 10 01.09.2011 ~ 31.08.2012 01.01.2011 ~ 31.12.2011 중3"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/08/2027-28-Year-Group-Entry.pdf",
+      "label": "NLCS 제주 공식 · 2027–28 연령표(2026년 8월 현재 학년 기준, 2014년생 초6 = Year 8)",
+      "checked": "2026-12-30",
+      "quote": "Year 8 01.09.2014 ~ 31.08.2015 01.01.2014 ~ 31.12.2014 초6"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/02/MD002-English-Admissions-Policy_January-2026.pdf",
+      "label": "NLCS 제주 공식 · 2026년 1월 입학 정책, PDF 2쪽(First School·Lower School·Senior School)",
+      "checked": "2026-12-30",
+      "quote": "● First School (Reception, Year 1, Year 2) ● Lower School (Year 3-6)"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/02/MD002-English-Admissions-Policy_January-2026.pdf",
+      "label": "NLCS 제주 공식 · 2026년 1월 입학 정책, PDF 2쪽(Year 7~9 교육과정)",
+      "checked": "2026-12-30",
+      "quote": "Year 7 to Year 9 (predominantly single sex teaching groups by subject ) – linked NLCS London curricula"
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/02/MD002-English-Admissions-Policy_January-2026.pdf",
+      "label": "NLCS 제주 공식 · 2026년 1월 입학 정책, PDF 5쪽(지원 연령 구분)",
+      "checked": "2026-12-30",
+      "quote": "Only Korean passport holders can apply via the Korean Local School route."
+     },
+     {
+      "url": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf",
+      "label": "NLCS 제주 공식 · School Profile 2026–27, PDF 1쪽(IGCSE·IB DP)",
+      "checked": "2026-12-30",
+      "quote": "IGCSE (Cambridge, AQA, Pearson, and other examination boards) (Year 10–11) 2. International Baccalaureate Diploma Programme (Year 12–13)"
+     }
+    ],
+    "table": {
+     "caption": "2026–27 학교 공식 연령표의 한국 공립학교 열(2026년 3월 현재 학년)과 NLCS 제주 과정을 대조한 참고표입니다. 지원 Year의 최종 배정을 뜻하지 않습니다.",
+     "head": [
+      "Year",
+      "한국 학년(나이 기준 대략)",
+      "과정"
+     ],
+     "rows": [
+      [
+       "Reception",
+       "해당 없음",
+       "Junior School · First School"
+      ],
+      [
+       "Year 1",
+       "해당 없음",
+       "Junior School · First School"
+      ],
+      [
+       "Year 2",
+       "초1",
+       "Junior School · First School"
+      ],
+      [
+       "Year 3",
+       "초2",
+       "Junior School · Lower School"
+      ],
+      [
+       "Year 4",
+       "초3",
+       "Junior School · Lower School"
+      ],
+      [
+       "Year 5",
+       "초4",
+       "Junior School · Lower School"
+      ],
+      [
+       "Year 6",
+       "초5",
+       "Junior School · Lower School"
+      ],
+      [
+       "Year 7",
+       "초6",
+       "Senior School · NLCS London 연계 교육과정"
+      ],
+      [
+       "Year 8",
+       "중1",
+       "Senior School · NLCS London 연계 교육과정"
+      ],
+      [
+       "Year 9",
+       "중2",
+       "Senior School · NLCS London 연계 교육과정"
+      ],
+      [
+       "Year 10",
+       "중3",
+       "IGCSE"
+      ],
+      [
+       "Year 11",
+       "고1",
+       "IGCSE"
+      ],
+      [
+       "Year 12",
+       "고2",
+       "IB DP"
+      ],
+      [
+       "Year 13",
+       "고3",
+       "IB DP"
+      ]
+     ]
+    }
    }
   ],
   "columns": [
    "tanglin-igcse-first-language-english-exam",
    "gsis-hongkong-igcse-to-ib-math",
-   "korea-ib-schools-list-international-school-curriculum-2026-27"
+   "korea-ib-schools-list-international-school-curriculum-2026-27",
+   "international-school-grade-placement-age-chart-2027-28",
+   "jeju-international-schools-comparison-2026-27"
   ],
-  "scope": "NLCS 제주 공식 2026–27 학부모 핸드북과 School Profile, Sixth Form 안내를 2026-12-28에 확인했으며, 마지막 두 문장은 인터튜터 과목 안내와 1:1 수업 방식에 관한 일반 설명입니다."
+  "scope": "NLCS 제주의 공식 입학평가 웹 안내와 상세 PDF, 입학 정책, 2026–27·2027–28 연령표, 2026–27 School Profile을 2026-12-30에 대조했습니다."
  },
  "school/branksome-hall-asia.html": {
   "qa": [
@@ -1143,7 +1315,32 @@
       "checked": "2026-12-29",
       "quote": "English: All students take International GCSE First Language English and International GCSE Literature (English)."
      }
-    ]
+    ],
+    "table": {
+     "caption": "각 구간 시작 Year의 9월 1일 기준 나이와 미국식 Grade 예시입니다. 미국식 Grade는 한국 학년이 아닙니다.",
+     "head": [
+      "덜위치 서울 Year",
+      "시작 Year의 나이·미국식 Grade",
+      "과정"
+     ],
+     "rows": [
+      [
+       "Year 7~9",
+       "Year 7: 11세 · Grade 6",
+       "Senior School · English National Curriculum 기반 덜위치 교육과정"
+      ],
+      [
+       "Year 10~11",
+       "Year 10: 14세 · Grade 9",
+       "Senior School · IGCSE"
+      ],
+      [
+       "Year 12~13",
+       "Year 12: 16세 · Grade 11",
+       "Senior School · IB DP"
+      ]
+     ]
+    }
    },
    {
     "q": "덜위치 서울 IB DP 과목은 어떻게 고르나요?",
@@ -1227,5 +1424,50 @@
    "concordia-shanghai-ap-english-essay"
   ],
   "scope": "ICSU 공식 지원 페이지의 입학 중단 공지와 2026–27 High School Profile p.2의 AP 목록을 2026-12-29에 확인했으며, 마지막 문장은 인터튜터 재학생 수업과 상담 안내에 관한 일반 설명입니다."
+ },
+ "school/gwangju-international-school.html": {
+  "qa": [
+   {
+    "q": "광주외국인학교(Kwangju Foreign School)와 같은 학교인가요?",
+    "a": "네, 같은 학교입니다. 학교의 1월 공식 안내문에 따르면 광주외국인학교(Kwangju Foreign School)는 2026년 1월 22일자로 광주국제외국인학교(Gwangju International School)로 이름을 바꿨습니다. 외국인학교 정보공시도 두 이름을 같은 학교의 이전·현재 교명으로 안내하지만, 변경 시점은 2026년 3월로 적고 있습니다. 광주외국인학교 AP Calculus AB 과외를 찾으셨다면 같은 학교 수업이므로, 인터튜터의 광주국제외국인학교 AP 수학 과외(Geometry·Algebra II·Precalculus Honors·AP Calculus AB)와 영어 과외(English Literature I~IV) 안내에서 1:1 화상수업 방향을 확인할 수 있습니다.",
+    "src": [
+     {
+      "url": "https://drive.google.com/file/d/1DXpsfVv2tSLNypupwgSdvc6W5-Uux2Bi/view?usp=sharing",
+      "label": "광주국제외국인학교 공식 · Parent Information Letter nr. 23(2026년 1월 14일, 학교 News 페이지 게시), PDF 5쪽(교명 변경 효력일)",
+      "checked": "2026-12-30",
+      "quote": "2026년 1월 22일자로 광주외국인학교는 아래 교명으로 변경됩니다."
+     },
+     {
+      "url": "https://drive.google.com/file/d/1DXpsfVv2tSLNypupwgSdvc6W5-Uux2Bi/view?usp=sharing",
+      "label": "광주국제외국인학교 공식 · Parent Information Letter nr. 23(2026년 1월 14일, 학교 News 페이지 게시), PDF 1쪽(새 영문 교명)",
+      "checked": "2026-12-30",
+      "quote": "Effective 22 January 2026, KFS will be known as: Gwangju International School"
+     },
+     {
+      "url": "https://isi.go.kr/schl/info/SinfoView.do?schoolId=29&schoolType=ST01",
+      "label": "외국인학교 정보공시 · 광주국제외국인학교 학교소개",
+      "checked": "2026-12-30",
+      "quote": "기존 광주외국인학교(Kwangju Foreign School)에서 2026년 3월부터 광주국제외국인학교(Gwangju International School, GIS)로 교명을 변경하였다."
+     },
+     {
+      "url": "https://drive.google.com/file/d/1vkzdFF0qzeLrArw-6DIm60sl7E46-GLz/view",
+      "label": "광주국제외국인학교 공식 · 2026–27 학생·학부모 핸드북, PDF 16쪽(고등부 핵심 영어)",
+      "checked": "2026-12-30",
+      "quote": "English Literature I English Literature II English Literature III English Literature IV"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1vkzdFF0qzeLrArw-6DIm60sl7E46-GLz/view",
+      "label": "광주국제외국인학교 공식 · 2026–27 학생·학부모 핸드북, PDF 16쪽(고등부 핵심 수학)",
+      "checked": "2026-12-30",
+      "quote": "Geometry Algebra II Precalculus Honors AP Calculus AB"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "foreign-international-school-admission-eligibility-korea-2026-27",
+   "international-school-grade-placement-age-chart-2027-28"
+  ],
+  "scope": "학교의 2026년 1월 교명 공지, 외국인학교 정보공시 학교소개, 2026–27 학생·학부모 핸드북의 고등부 핵심 과목표를 2026-12-30에 확인했습니다."
  }
 }

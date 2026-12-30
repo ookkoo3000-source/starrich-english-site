@@ -1093,7 +1093,15 @@ def boost_qa_html(path, rel):
             for s in x.get("src", []))
         foot = (f'<ul class="evidence-src" style="margin-top:8px;font-size:13.5px">{lis}</ul>' if lis else
                 f'<p class="about-note" style="margin-top:8px">{BRAND} 수업 운영 기준입니다.</p>')
-        cards += f'<div class="card"><h3>{esc(x["q"])}</h3><p>{esc(x["a"])}</p>{foot}</div>'
+        tb = x.get("table")
+        tbl = ""
+        if tb:
+            # 선택: 답 아래 표 1개 (공식 자료로 확인되는 칸만, 2026-12-30)
+            th = "".join(f'<th scope="col">{esc(c)}</th>' for c in tb["head"])
+            trs = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in tb["rows"])
+            cap = f'<caption style="text-align:left;padding:0 0 6px;font-weight:600">{esc(tb["caption"])}</caption>' if tb.get("caption") else ""
+            tbl = f'<div class="ss-table-wrap" style="margin-top:10px"><table class="ss-table">{cap}<thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>'
+        cards += f'<div class="card"><h3>{esc(x["q"])}</h3><p>{esc(x["a"])}</p>{tbl}{foot}</div>'
     return f"""
 <section id="parent-qa"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">학부모 질문</span><h2>{esc(b.get("qa_title") or "학부모님이 실제로 묻는 질문")}</h2><p>답 아래에 공식 출처와 확인일을 적었습니다. 출처가 없는 답은 {BRAND} 수업 운영 기준입니다. 학교·시험 기관 안내는 바뀔 수 있으니 최종 판단 전에는 공식 안내를 다시 확인해 주세요.</p></div>
