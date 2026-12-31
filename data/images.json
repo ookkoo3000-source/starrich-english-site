@@ -271,7 +271,18 @@
  },
  "hong-qiao-international-school": null,
  "smic-private-school-international-division": null,
- "international-school-of-beijing": null,
+ "international-school-of-beijing": {
+  "title": "File:East gate of the International School of Beijing (20200901113323).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:East_gate_of_the_International_School_of_Beijing_(20200901113323).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "N509FZ",
+  "credit": "Own work",
+  "file": "img/schools/international-school-of-beijing.jpg",
+  "modified": false,
+  "alt": "'北京顺义国际学校 International School of Beijing' 글자가 붙은 담장과 'WELCOME TO ISB' 간판이 달린 경비실, 차단기와 횡단보도가 보이는 인터내셔널 스쿨 오브 베이징(ISB) 순이 캠퍼스 동문",
+  "caption": "인터내셔널 스쿨 오브 베이징(ISB) 순이 캠퍼스 동문(2020년 9월 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "western-academy-of-beijing": {
   "score": 10,
   "title": "File:High school section of the Western Academy of Beijing (20220222115613).jpg",
@@ -306,7 +317,18 @@
   "credit": "https://www.tes.com/jobs/employer/dulwich-college-beijing-1057433",
   "file": "img/schools/dulwich-college-beijing.jpg"
  },
- "harrow-international-school-beijing": null,
+ "harrow-international-school-beijing": {
+  "title": "File:Hegezhuang Campus Academic Building.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hegezhuang_Campus_Academic_Building.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ianuxb",
+  "credit": "Own work",
+  "file": "img/schools/harrow-international-school-beijing.jpg",
+  "modified": true,
+  "alt": "흰 아치형 지붕 현관 위에 HARROW 교표가 붙은 회색 벽돌 3층 학업동과 앞쪽 원형 잔디밭이 보이는 해로우 인터내셔널 스쿨 베이징 허거좡 캠퍼스",
+  "caption": "해로우 인터내셔널 스쿨 베이징 허거좡(Hegezhuang) 캠퍼스 학업동(2022년 11월 촬영한 360도 파노라마 사진의 가운데 부분, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "the-british-school-of-beijing-shunyi": {
   "score": 14,
   "title": "File:The British School of Beijing, Shunyi (20220331143903).jpg",
