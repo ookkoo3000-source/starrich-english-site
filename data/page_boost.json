@@ -417,8 +417,37 @@
       "label": "SFS 공식 · IB Diploma Programme → Mathematics - Group 5 (학년도 미표기)",
       "checked": "2026-12-29",
       "quote": "Mathematics: Analysis and Approaches SL/HL Mathematics: Applications and Interpretation SL/HL"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1618794882/seoulforeignorg/qfxz7kg0vmwcnnyicwqg/HS_Profile.pdf",
+      "label": "SFS 공식 · High School Profile for Universities 2026–27 (DP 운영 학년)",
+      "checked": "2026-12-31",
+      "quote": "Offers the IB Diploma for Grades 11-12"
      }
-    ]
+    ],
+    "table": {
+     "caption": "SFS MYP·DP 영어·수학 과목 비교(학년도 미표기 공식 페이지 기준, 2026-12-31 확인)",
+     "head": [
+      "Grade",
+      "SFS 과정",
+      "영어",
+      "수학"
+     ],
+     "rows": [
+      [
+       "중등부~Grade 10 (고등부 Grade 9~10 포함)",
+       "MYP",
+       "Language & Literature (과목 영역)",
+       "Mathematics (과목 영역); Grade 10: G10 Standard Math / G10 Extended Math"
+      ],
+      [
+       "Grade 11~12",
+       "DP",
+       "English – Language and Literature SL/HL / English – Literature SL/HL",
+       "Mathematics: Analysis and Approaches SL/HL / Mathematics: Applications and Interpretation SL/HL"
+      ]
+     ]
+    }
    }
   ],
   "columns": [
@@ -556,6 +585,191 @@
       "quote": "New Students : Applicable for only who enroll before October 16, 2026 … 5% of the overdue balance within 1 to 15 business days, 10% of the overdue balance within 16 to 30 business days, 15% of the overdue balance within 31 to 60 business days"
      }
     ]
+   },
+   {
+    "q": "KIS 판교 Grade는 한국 몇 학년이고, AP는 몇 학년부터 듣나요?",
+    "a": "한국 학교는 출생연도(1~12월생), KIS 판교는 9월부터 이듬해 8월까지의 출생을 한 학년으로 묶으므로 같은 Grade 안에서도 한국 학년이 갈릴 수 있습니다. 예를 들어 2026–27학년도 KIS Grade 10 가운데 2010년 9~12월생은 한국 일반 취학 기준 고1, 2011년 1~8월생은 중3에 해당합니다. KIS 판교 2026–27 고등부 프로필은 AP 수강 상한을 Grade 10에서 2과목, Grade 11에서 3과목, Grade 12에서 4과목으로 두고, Grade 12는 조건을 충족하면 1과목을 더 들을 수 있다고 안내합니다. 첫 AP 시기는 과목마다 달라서, 2027–28 수강 안내서 기준으로 AP Calculus AB·AP Biology 등은 Grade 10부터, AP Chinese·French·Spanish Language and Culture는 Grade 9부터 수강 대상 학년에 들어 있습니다. 인터튜터의 KIS 판교 English 9 과외는 1:1 화상으로 진행하며, 세계문학 연습 지문에서 근거를 골라 분석 문단을 학생이 직접 쓰도록 돕습니다.",
+    "src": [
+     {
+      "url": "https://www.kis.or.kr/academics/elementary-school",
+      "label": "KIS 판교 공식 · Elementary School (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "Elementary Grades K-5"
+     },
+     {
+      "url": "https://www.kis.or.kr/academics/middle-school",
+      "label": "KIS 판교 공식 · Middle School (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "Grades 6-8"
+     },
+     {
+      "url": "https://www.kis.or.kr/academics/high-school",
+      "label": "KIS 판교 공식 · High School (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "Grades 9-12"
+     },
+     {
+      "url": "https://www.kis.or.kr/admissions/admissions-criteria",
+      "label": "KIS 판교 공식 · School Year Age Chart 2026–27",
+      "checked": "2026-12-31",
+      "quote": "10 2010/09 - 2011/08"
+     },
+     {
+      "url": "https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001300&lsClsCd=L&lsNm=%EC%B4%88%E3%86%8D%EC%A4%91%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95&mode=4",
+      "label": "국가법령정보센터 · 초·중등교육법 제13조 (2026-11-20 시행)",
+      "checked": "2026-12-31",
+      "quote": "6세가 된 날이 속하는 해의 다음 해 3월 1일에 그 자녀 또는 아동을 초등학교에 입학시켜야 하고"
+     },
+     {
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032276043",
+      "label": "국가법령정보센터 · 초·중등교육법 제24조 (2026-11-20 시행)",
+      "checked": "2026-12-31",
+      "quote": "학교의 학년도는 3월 1일부터 시작하여 다음 해 2월 말일까지로 한다."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1792129129/kiskr/l5he1xzmtohxzo89ceek/2026-27KISSchoolProfile_1.pdf",
+      "label": "KIS 판교 공식 · High School Profile 2026–27, p. 2 (AP 수강 상한)",
+      "checked": "2026-12-31",
+      "quote": "Students may take two AP classes in 10th grade, three in 11th grade, and four in 12th grade. Grade 12 students who meet certain requirements may be allowed to take an additional AP class."
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP Calculus AB 수강 학년)",
+      "checked": "2026-12-31",
+      "quote": "AP Calculus AB | 1 credit … Grade(s): 10, 11, 12"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP Biology 수강 학년)",
+      "checked": "2026-12-31",
+      "quote": "AP Biology … Grades: 10, 11, 12"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP 외국어 수강 학년)",
+      "checked": "2026-12-31",
+      "quote": "AP French Language and Culture | 1 credit … Grades: 9, 10, 11, 12"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP Calculus BC 수강 학년)",
+      "checked": "2026-12-31",
+      "quote": "AP Calculus BC | 1 credit … Grade(s): 11, 12"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1792129129/kiskr/l5he1xzmtohxzo89ceek/2026-27KISSchoolProfile_1.pdf",
+      "label": "KIS 판교 공식 · High School Profile 2026–27, p. 3 (영어 과목명)",
+      "checked": "2026-12-31",
+      "quote": "English 9 (World Lit.)"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (English 9)",
+      "checked": "2026-12-31",
+      "quote": "This course is a survey of world literature and composition."
+     }
+    ],
+    "table": {
+     "caption": "KIS 판교 2026–27 과정과 AP 수강 기준. 한국 학년은 나이 기준 참고(한국 2026학년도, 초·중등교육법 제13조 일반 취학 기준·조기입학/유예 제외)이며 KIS 공식 환산표가 아닙니다. 2027년 3월부터는 한국 학년이 한 단계 올라갑니다.",
+     "head": [
+      "Grade",
+      "한국 학년 참고: 9~12월생 / 1~8월생",
+      "학교 과정",
+      "AP 수강 상한(2026–27 프로필) · 첫 AP 예(2027–28 안내서)"
+     ],
+     "rows": [
+      [
+       "Kindergarten",
+       "취학 전 / 취학 전",
+       "Elementary School",
+       "해당 없음"
+      ],
+      [
+       "Grade 1~5",
+       "초1~초5 / 취학 전~초4",
+       "Elementary School",
+       "해당 없음"
+      ],
+      [
+       "Grade 6~8",
+       "초6~중2 / 초5~중1",
+       "Middle School",
+       "해당 없음"
+      ],
+      [
+       "Grade 9",
+       "중3 / 중2",
+       "High School",
+       "상한 표기 없음 · AP Chinese/French/Spanish Language and Culture 수강 대상"
+      ],
+      [
+       "Grade 10",
+       "고1 / 중3",
+       "High School",
+       "최대 2과목 · AP Calculus AB·AP Biology 등 수강 대상 시작"
+      ],
+      [
+       "Grade 11",
+       "고2 / 고1",
+       "High School",
+       "최대 3과목 · AP Calculus BC 등 수강 대상 시작"
+      ],
+      [
+       "Grade 12",
+       "고3 / 고2",
+       "High School",
+       "기본 최대 4과목(조건 충족 시 1과목 추가 가능)"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "KIS 판교 수학 과목은 어떤 순서로 듣나요?",
+    "a": "KIS 판교 공식 「High School Curriculum & Course Guide 2027–28」(2027–28 개설 예정 과목 기준)에 따르면 Algebra I이 Geometry의 선수과목이고, Algebra II는 Algebra I과 Geometry가 필요하지만 Geometry와 동시에 들을 수 있습니다. Precalculus는 Algebra II가 선수과목이고, AP Calculus AB는 Precalculus 두 학기 모두 B 학점을 받았거나 Calculus를 이수해야 합니다. AP Calculus BC는 AP Calculus AB 연간 평균 B가 필요하며, 대안으로 Precalculus 두 학기 모두 A를 받고 KIS 독립학습 프로그램의 학습 목표를 충족하는 경로도 안내됩니다. 같은 안내서의 수강 학년은 AP Calculus AB가 Grade 10~12, AP Calculus BC가 Grade 11~12로 적혀 있어, 9학년에 어느 수학 과목에 배치되는지가 이후 AP 시기를 좌우합니다. 인터튜터의 KIS 판교 AP Calculus AB 과외는 1:1 화상으로 진행하며, 연습 문제에서 함수 그래프와 도함수의 부호를 연결해 풀이 근거를 설명하도록 돕습니다.",
+    "src": [
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (개설 예정 안내)",
+      "checked": "2026-12-31",
+      "quote": "the courses listed in this guide represent anticipated offerings and are subject to change"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (Geometry)",
+      "checked": "2026-12-31",
+      "quote": "Prerequisite: Algebra I"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (Algebra II)",
+      "checked": "2026-12-31",
+      "quote": "Prerequisite: Algebra I and Geometry (Algebra II can be taken concurrently with Geometry)"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (Precalculus)",
+      "checked": "2026-12-31",
+      "quote": "Prerequisite: Algebra II"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP Calculus AB)",
+      "checked": "2026-12-31",
+      "quote": "Prerequisite: Precalculus with a letter grade of B in both semesters or the completion of Calculus."
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP Calculus BC)",
+      "checked": "2026-12-31",
+      "quote": "AP Calculus AB with a letter grade of B average for the year or an A in Precalculus both semesters and successful completion of learning objectives outlined in the KIS independent study program"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1tQMbNrzIvETph_DgDq5I6gtRzTUWk561SxMdtCY-_S0/edit?usp=sharing",
+      "label": "KIS 판교 공식 · High School Curriculum & Course Guide 2027–28 (AP Calculus BC 수강 학년)",
+      "checked": "2026-12-31",
+      "quote": "AP Calculus BC | 1 credit … Grade(s): 11, 12"
+     }
+    ]
    }
   ],
   "columns": [
@@ -563,7 +777,7 @@
    "international-school-grade-placement-age-chart-2027-28",
    "international-school-transfer-guide-korea-2026-27"
   ],
-  "scope": "추가한 출처는 KIS 판교 캠퍼스 2026–27 학비 PDF(수업료·신입생 비용·납부 기한)와 입학 기준·입학 FAQ 페이지를 2026-12-26에 확인한 범위이며, 학교 판단이 필요한 개별 학년 배정은 학교 심사를 따릅니다."
+  "scope": "추가한 출처는 KIS 판교 캠퍼스 2026–27 학비 PDF(수업료·신입생 비용·납부 기한)와 입학 기준·입학 FAQ 페이지를 2026-12-26에 확인한 범위이며, 학교 판단이 필요한 개별 학년 배정은 학교 심사를 따릅니다. KIS 판교 공식 2026–27 연령표·고등부 프로필과 2027–28 수강 안내서(개설 예정 과목), 초·중등교육법 제13조·제24조를 2026-12-31에 대조했으며, 2026–27 세부 선수조건의 동일 여부와 개별 배정·수강 승인은 확인 범위에 포함하지 않았습니다."
  },
  "city/korea-1.html": {
   "qa": [
@@ -1469,5 +1683,174 @@
    "international-school-grade-placement-age-chart-2027-28"
   ],
   "scope": "학교의 2026년 1월 교명 공지, 외국인학교 정보공시 학교소개, 2026–27 학생·학부모 핸드북의 고등부 핵심 과목표를 2026-12-30에 확인했습니다."
+ },
+ "city/vietnam-1.html": {
+  "qa": [
+   {
+    "q": "하노이 국제학교별로 어떤 영어·수학 과목 과외를 하나요?",
+    "a": "하노이에서는 영국식 IGCSE, IB 디플로마(DP), 미국식 고교의 AP 등 과정에 따라 영어·수학 과목명이 달라집니다. BIS 하노이와 BVIS 하노이의 IGCSE 영어 안내에는 모두 First Language(0500)가 있지만, Second Language 코드는 각각 4XES2와 0510으로 다릅니다. UNIS 하노이와 HIS의 DP 수학에는 Analysis and Approaches와 Applications and Interpretation이 있고, 콘코디아와 세인트폴 하노이의 고교 AP 목록에는 각각 AP Calculus AB와 AP Calculus BC가 있습니다. BIS 하노이 IGCSE English First Language 과외를 알아본다면 학교에서 안내받은 과정과 과목 코드(0500)가 맞는지 먼저 확인해 주세요. 인터튜터 1:1 화상수업은 학생의 과목에 맞춰, 예를 들어 0500에서는 지문의 핵심을 골라 학생이 직접 요약하는 연습을 하고, 수업 시간은 하노이 현지 시각(한국보다 2시간 늦음)에 맞춰 조율합니다.",
+    "src": [
+     {
+      "url": "https://www.unishanoi.org/academics/secondary/ib-diploma-english-language-options",
+      "label": "UNIS 하노이 공식 IB Diploma Studies in Language and Literature (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "In this English language and literature course students will learn about the complex and dynamic nature of language"
+     },
+     {
+      "url": "https://www.unishanoi.org/academics/secondary/ib-diploma-english-language-options",
+      "label": "UNIS 하노이 공식 IB Diploma Studies in Language and Literature · Language A Literature (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "Students can study Vietnamese, Korean and English."
+     },
+     {
+      "url": "https://www.unishanoi.org/academics/secondary/ib-diploma-maths-options",
+      "label": "UNIS 하노이 공식 IB Diploma Mathematics Options (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "Analysis & Approaches"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks4-curriculum-booklet-2026-2027.pdf",
+      "label": "BIS 하노이 공식 KS4 Curriculum Booklet 2026–27 p.2, p.10",
+      "checked": "2026-12-31",
+      "quote": "IGCSE English First Language (0500)"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks5-ib-curriculum-booklet---class-of-2029.pdf",
+      "label": "BIS 하노이 공식 KS4 Curriculum Booklet 2026–27 pp.2, 9–10",
+      "checked": "2026-12-31",
+      "quote": "English A: Language and Literature"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/igcse-booklets/eng-igcse-options-information.pdf?rev=5fb6a7e1425c42298f638925406f4497&hash=68334E373FC21332B2F844E7B99C1C7C",
+      "label": "BVIS 하노이 공식 2026–27 IGCSE Options Information pp.8, 10, 26, 28",
+      "checked": "2026-12-31",
+      "quote": "Cambridge IGCSE English as a Second Language (Speaking endorsement) (0510)"
+     },
+     {
+      "url": "https://sites.google.com/hisvietnam.com/his-ibdp/course-information/group-1-language-a",
+      "label": "HIS 공식 IBDP 교육과정 사이트 Group 1 (Language A) (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "As HIS we are proud to offer Language and Literature at HL and SL in English, Korean, and Japanese, and Vietnamese"
+     },
+     {
+      "url": "https://sites.google.com/hisvietnam.com/his-ibdp/course-information/group-5-mathematics",
+      "label": "HIS 공식 IBDP 교육과정 사이트 Group 5 (Mathematics) (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "At HIS we offer Maths A&I at standard level."
+     },
+     {
+      "url": "https://gamudagardens.sis.edu.vn/academic/international-programme/",
+      "label": "SIS @ Gamuda Gardens(하노이) 공식 International Programme (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "For Year 11 and Year 12, students can pursue the Cambridge International AS / A Levels."
+     },
+     {
+      "url": "https://gamudagardens.sis.edu.vn/academic/international-programme/",
+      "label": "SIS @ Gamuda Gardens(하노이) 공식 International Programme 개설 과목 (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "English General Paper (offered only at AS level)"
+     },
+     {
+      "url": "https://www.concordiahanoi.org/learn/high-school",
+      "label": "콘코디아 하노이 공식 고등부 High School Course Catalog · Humanities 및 AP Courses (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "AP English Language and Composition"
+     },
+     {
+      "url": "https://www.concordiahanoi.org/learn/high-school",
+      "label": "콘코디아 하노이 공식 고등부 High School Course Catalog · STEM 및 AP Courses (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "AP Calculus AB"
+     },
+     {
+      "url": "https://stpaulhanoi.com/learn/middle-school-and-high-school/",
+      "label": "세인트폴 하노이(SPASH) 공식 고등부 AP Advanced Placement Classes 2026–27",
+      "checked": "2026-12-31",
+      "quote": "AP ENGLISH LANGUAGE & COMPOSITION"
+     }
+    ],
+    "table": {
+     "caption": "하노이 7개 학교의 영어·수학 과목 예시(2026-12-31 공식 자료 확인). SIS는 Gamuda Gardens 캠퍼스 기준입니다. IGCSE, IB DP, AP 등 과정과 과목 코드가 시간표에 적힌 것과 같은지 확인해 주세요.",
+     "head": [
+      "학교",
+      "영어 공식 과목명",
+      "수학 공식 과목명"
+     ],
+     "rows": [
+      [
+       "UNIS 하노이",
+       "IB DP Language and Literature (영어), Language A Literature (영어 선택 가능)",
+       "IB DP Mathematics: Analysis & Approaches, Mathematics: Applications & Interpretation"
+      ],
+      [
+       "BIS 하노이",
+       "IGCSE(2026–27): English First Language (0500), English Second Language (4XES2), English Literature (0475) / IB DP(Class of 2029): English A: Language and Literature, English B",
+       "IGCSE(2026–27): Mathematics (0580), Additional Mathematics (0606) / IB DP(Class of 2029): Mathematics: Analysis and Approaches, Mathematics: Applications and Interpretation"
+      ],
+      [
+       "BVIS 하노이",
+       "Cambridge IGCSE English - First Language (0500), English as a Second Language (Speaking endorsement) (0510), Literature in English (0475)",
+       "Cambridge IGCSE Mathematics (0580), Mathematics - Additional (0606)"
+      ],
+      [
+       "HIS (하노이 국제학교)",
+       "IB DP Language and Literature (영어, HL·SL)",
+       "IB DP Mathematics: Analysis and Approaches (HL·SL), Mathematics: Applications and Interpretation (SL)"
+      ],
+      [
+       "SIS 하노이 (Gamuda Gardens)",
+       "IGCSE(Year 9~10): English (First Language or Second Language) / AS·A Level(Year 11~12) 목록: English Literature, English General Paper (AS만)",
+       "IGCSE(Year 9~10): Mathematics, Additional Mathematics / AS·A Level(Year 11~12): Mathematics"
+      ],
+      [
+       "콘코디아 하노이",
+       "English 9, Literature and Composition, World Literature (G10), AP English Language and Composition, AP English Literature and Composition",
+       "Geometry, Algebra 2, Precalculus, AP Calculus AB, AP Calculus BC, AP Statistics"
+      ],
+      [
+       "세인트폴 하노이 (SPASH)",
+       "AP English Language & Composition, AP English Literature & Composition (2026–27 AP 목록)",
+       "AP Calculus AB, AP Calculus BC, AP Statistics (2026–27 AP 목록)"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "하노이 국제학교의 IGCSE 영어 과목 배정과 EAL 지원은 어떻게 다른가요?",
+    "a": "BIS 하노이의 2026–27 KS4 안내서는 교사와 학교 운영진이 정규 평가와 수업 활동에서 얻은 기초 평가 결과로 핵심 과목 경로를 정한다고 설명합니다. BVIS 하노이의 2026–27 안내에서는 First Language와 Second Language 중 하나를 배정하며, Second Language가 너무 어려운 일부 학생은 대신 English as An Additional Language(0472)로 갈 수 있다고 설명합니다. BIS 하노이의 Class of 2029 IB 안내서에 따르면, IGCSE에서 First Language English를 이수한 학생에게는 DP English B가 선택지로 제공되지 않습니다. 세인트폴 하노이의 SPELL은 이와 달리 6~10학년 영어 발달을 지원하는 프로그램으로, 해당 안내에는 반 배정 기준이 적혀 있지 않습니다. BIS 하노이 IGCSE English Second Language 과외에서는 학교가 안내한 과목 코드가 4XES2인지 확인하고, 학생이 읽은 글의 요점을 찾아 자기 문장으로 답하는 연습을 합니다.",
+    "src": [
+     {
+      "url": "https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks4-curriculum-booklet-2026-2027.pdf",
+      "label": "BIS 하노이 공식 KS4 Curriculum Booklet 2026–27 p.6 Core Subjects Overview",
+      "checked": "2026-12-31",
+      "quote": "the teachers, alongside school leadership will use baseline assessments taken both in formal assessment and through class activities to determine the right core pathway for your young person"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bvis-hanoi/-/media/bvis-hanoi/academic-excellence/2026-27/igcse-booklets/eng-igcse-options-information.pdf?rev=5fb6a7e1425c42298f638925406f4497&hash=68334E373FC21332B2F844E7B99C1C7C",
+      "label": "BVIS 하노이 공식 2026–27 IGCSE Options Information pp.8, 10",
+      "checked": "2026-12-31",
+      "quote": "Some students might take English as An Additional Language (0472) instead of Second Language English if the course becomes too challenging."
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bis-hanoi/-/media/bis-hanoi/documents-and-pdfs/2026-27/ks5-ib-curriculum-booklet---class-of-2029.pdf",
+      "label": "BIS 하노이 공식 IB Diploma Programme Booklet, Class of 2029 p.11",
+      "checked": "2026-12-31",
+      "quote": "English B is not available as an option to students who have taken First Language English at IGCSE."
+     },
+     {
+      "url": "https://stpaulhanoi.com/learn/english-spell/",
+      "label": "세인트폴 하노이(SPASH) 공식 English Language Learners (SPELL) 안내 (학년도 미표기)",
+      "checked": "2026-12-31",
+      "quote": "The Secondary School English Language Program offers language development classes in grades 6 through 10."
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "unis-hanoi-ib-english-b",
+   "bis-hanoi-year11-igcse-exam-plan",
+   "unis-hanoi-myp-math-to-dp-aa-ai-choice"
+  ],
+  "scope": "2026-12-31에 하노이 7개 학교의 공식 과목 안내와 영어 배정·지원 문구를 확인했으며, 학년도가 적힌 자료는 해당 안내 범위에 한해 인용했습니다."
  }
 }

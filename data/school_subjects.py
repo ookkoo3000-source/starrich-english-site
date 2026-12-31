@@ -478,7 +478,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1790041080/hanoi/pvtxql5sy3du0z2s4eux/UNISHighSchoolProfile2026-2027.pdf", "label": "UNIS 하노이 공식 High School Profile 2026–2027 p.1 (졸업 학점)", "checked": "2026-12-09"},
             {"url": "https://www.unishanoi.org/academics/secondary/diploma/discover-dp", "label": "UNIS 하노이 공식 DP 소개 (Grade 10 Course Selection Carousel)", "checked": "2026-12-09"},
             {"url": "https://www.unishanoi.org/admissions/how-to-apply/policies-and-placement", "label": "UNIS 하노이 공식 입학 정책·배치 (풀 디플로마 등록 조건)", "checked": "2026-12-09"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SAS 상하이 AP 수학 (중국 상하이, 미국식+AP+IB)
     {
@@ -536,7 +536,7 @@ PAGES += [
             {"url": "https://www.saschina.org/sites/default/files/2026-10/SAS_Puxi_College_Profile_2627.pdf", "label": "SAS 푸시 2026–27 College Profile p.1 (IB 디플로마·AP Capstone·조합 경로)", "checked": "2026-12-09"},
             {"url": "https://www.saschina.org/admissions", "label": "SAS 공식 입학 안내 (과목은 개설 여부·입학 후 배치고사에 따름)", "checked": "2026-12-09"},
             {"url": "https://www.saschina.org/academics/high-school", "label": "SAS 공식 고등부 안내 (IB·AP 병행, 푸동·푸시 과목 안내서 연결)", "checked": "2026-12-09"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BIS 하노이 IGCSE 수학 (베트남 하노이, 영국식+IB)
     {
@@ -1662,7 +1662,7 @@ PAGES += [
         "sources": [
             {"url": "https://www.concordiashanghai.org/academics/high-school", "label": "Concordia Shanghai 공식 High School 교육과정 (학년도 표기 없음)", "checked": "2026-12-10"},
             {"url": "https://doc.concordiashanghai.cn/ciss-website/prod/Public/ACADEMICS/HS/High%20School%20Course%20Guide%20%E2%80%93%202026-2027%20Final.pdf", "label": "Concordia Shanghai 공식 2026–27 High School Course Guide pp. 5, 8, 16–19 (인쇄 쪽수: 배정·과목표·수학 경로·선수 조건)", "checked": "2026-12-10"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Dulwich Pudong IB math (Shanghai, IGCSE->IBDP)
     {
@@ -2039,7 +2039,7 @@ PAGES += [
             {"url": "https://oss.wellingtoncollege.cn/wellington/20260311/1773229740974_05744526853902219.pdf", "label": "Wellington Shanghai 공식 입학 안내서 Applying to Wellington 2025–26 pp. 28–33, 46 (인쇄 쪽수: 예시 시간표·IGCSE/IB 옵션·입학 평가)", "checked": "2026-12-11"},
             {"url": "https://wellington-prod.oss-cn-shanghai.aliyuncs.com/wellington/20260717/1784259956185_07044148311862988.pdf", "label": "Wellington Shanghai 공식 대학 진학 안내서 Applying to University 2025–26 pp. 15, 24 (HL 수학 선택·전공별 과목 예시)", "checked": "2026-12-11"},
             {"url": "https://cmsstatic.wellingtoncollege.cn/wellington_college_international_shanghai/WCIS%20School%20Profile%202025-26.pdf", "label": "Wellington Shanghai 공식 School Profile 2025–26 p. 3 (IBDP 수학 SL/HL 표기·IGCSE 성적 척도)", "checked": "2026-12-11"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- NAIS Pudong IB math (Shanghai, IGCSE->IBDP)
     {
@@ -2097,7 +2097,7 @@ PAGES += [
             {"url": "https://publuu.com/flip-book/204179/504342", "label": "NAIS Pudong 공식 IB Subject Guide(2025–27 과목 개설, 학교 Parent Essentials 페이지 링크) 플립북 pp. 12, 28–30 (DP 구성·Group 5 수학·평가)", "checked": "2026-12-11"},
             {"url": "https://publuu.com/flip-book/204179/504344", "label": "NAIS Pudong 공식 IGCSE 과목 안내서(2025–27 과목 개설, 학교 Parent Essentials 페이지 링크) 플립북 pp. 4, 6, 9 (CIE·수학 필수·가속 경로·Core/Extended 평가)", "checked": "2026-12-11"},
             {"url": "https://www.nordangliaeducation.com/nais-pudong/faqs", "label": "NAIS Pudong 공식 FAQ (학년별 과정, 학년도 표기 없음)", "checked": "2026-12-11"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ISHCMC American Academy AP math (HCMC, US diploma/AP)
     {
@@ -3107,7 +3107,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1792118070/wabedu/hr4zyltnrk73avgxdj1a/WABHSProfile_2026-2027.pdf", "label": "WAB 공식 High School Profile 2026–2027 p. 2 (졸업 학점·성적), p. 3 (2026–27 수학 개설 과목·HL 상한)", "checked": "2026-12-12"},
             {"url": "https://wab-press.wab-edu.cn/high-school-course-program-overview/", "label": "WAB 공식 High School Course Guide(WAB Press) High School Program 페이지 (Grade 11 과목 선택 절차·배치 시험)", "checked": "2026-12-12"},
             {"url": "https://www.wab-edu.cn/whats-happening/learning-news/view-page/~board/news/post/building-foundations-fostering-independence", "label": "WAB 공식 Learning News 'Building Foundations, Fostering Independence in High School Math' (2025-11-20)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BCIS IB math
     {
@@ -3168,7 +3168,7 @@ PAGES += [
             {"url": "https://www.bcis.cn/Public/Uploads/uploadfile/files/20260827/2627schoolprofilecopy.pdf", "label": "BCIS 공식 School Profile 2026년 8월(2026–27) p. 1 (학기·Grade 9 과목 선택), p. 2 (성적 척도·졸업 학점)", "checked": "2026-12-12"},
             {"url": "https://www.bcis.cn/Public/Uploads/uploadfile/files/20261021/iDeateshouce2627.pdf", "label": "BCIS 공식 IDEATE 안내 책자 2026–27 p. 13 (SY26-27 선택지·교내 IDEATE 과목)", "checked": "2026-12-12"},
             {"url": "https://www.bcis.cn/Public/Uploads/uploadfile/files/20241210/huanying25-26.pdf", "label": "BCIS 공식 New Teacher Orientation Guide(2024년 12월 게시) PDF p. 19·인쇄 15쪽 (2024–25 IBDP 과목표), PDF p. 20·인쇄 16쪽 (IDEATE 과목 목록)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Dulwich Beijing IGCSE math
     {
@@ -3234,7 +3234,7 @@ PAGES += [
             {"url": "https://beijing.dulwich.org/dulwich-life/igcse-results-awards-2025", "label": "DCB 공식 IGCSE 관련 기사 (2026-01-07, IGCSE International Mathematics 과목명)", "checked": "2026-12-12"},
             {"url": "https://beijing.dulwich.org/dulwich-life/alevels-programme-pathway-introduction", "label": "DCB 공식 A Level 경로 도입 발표 (2024-10-24, A Level 개설 과목)", "checked": "2026-12-12"},
             {"url": "https://beijing.dulwich.org/dulwich-life/a-levels", "label": "DCB 공식 'What makes A Levels at DCB special?' (2025-09-12, 시험 보드·AS/A2 일정)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Harrow Beijing A Level math
     {
@@ -3356,7 +3356,7 @@ PAGES += [
             {"url": "https://backupweb.keystoneacademy.cn/Public/Uploads/uploadfile/files/20260826/DPHdbookEnglish26-28V4_watermark.pdf", "label": "키스톤 아카데미 공식 IB Diploma Curriculum Handbook 2026–2028 p. 9 (교내 진학 기준), pp. 10–12 (이수 경로·개설 과목), pp. 82–83 (수학 평가), pp. 113–114 (HL 유지 조건)", "checked": "2026-12-12"},
             {"url": "https://backupweb.keystoneacademy.cn/Public/Uploads/uploadfile/files/20260826/MYPCurriculumGuidezhongxuexiangmukechengzhinan26-27V6budaichuxue_watermark.pdf", "label": "키스톤 아카데미 공식 2026–27 MYP 과정 안내(Grades 6–10) pp. 36–38 (Grade 8~10 수학·레벨 배정), p. 56 (진급·성적표 기준)", "checked": "2026-12-12"},
             {"url": "https://www.keystoneacademy.cn/Public/Uploads/uploadfile/files/20251017/HSProfile2025-2026gaozhongjianjie.pdf", "label": "키스톤 아카데미 공식 2025–26 High School Profile p. 2 (수업 언어)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- YCIS Beijing IGCSE math
     {
@@ -3419,7 +3419,7 @@ PAGES += [
             {"url": "https://www.ycis-bj.com/en/article/news/charting-future-students-igcse-ib-journeys-ycis-beijing", "label": "YCIS Beijing 공식 뉴스 'Charting the Future' (2025-10-24, Year 9·Year 11 IGCSE·IBDP 과목 선택 설명회)", "checked": "2026-12-12"},
             {"url": "https://osswebsite.ycyw.com/ycis-bj/res/bj/docs/lower_secondary_school_quick_facts.pdf", "label": "YCIS Beijing 공식 Lower Secondary Learning Communities 안내 PDF p. 5 (IGCSE 시작 학년 표기), p. 6 (Year 7 수학 공동 수업) · 발행 연도 미표기", "checked": "2026-12-12"},
             {"url": "https://www.ycis-bj.com/en/admissions", "label": "YCIS Beijing 공식 입학 안내 페이지 (IGCSE·IB 과정 편입 제한)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- CISB IB math
     {
@@ -3551,7 +3551,7 @@ PAGES += [
             {"url": "https://www.nordangliaeducation.com/bsb-shunyi/parent-essentials/parent-handbook", "label": "BSB Shunyi 공식 Parent Handbook 페이지 (KS3·KS4·IB 가이드 링크 목록)", "checked": "2026-12-12"},
             {"url": "https://www.nordangliaeducation.com/bsb-shunyi/academic-excellence/ib-diploma", "label": "BSB Shunyi 공식 IB Diploma 페이지 (HL 3·SL 3, TOK·EE·CAS)", "checked": "2026-12-12"},
             {"url": "https://book.yunzhan365.com/hpbhl/vljc/mobile/index.html", "label": "BSB Shunyi 공식 Key Stage 3 Curriculum Guide(학교 Parent Handbook 페이지에 링크된 전자책, 학년도 표기 없음) p. 12 (Mathematics)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -4128,7 +4128,7 @@ PAGES += [
             {"url": "https://sites.google.com/gardenschool.edu.my/igcseoptionchoices/core", "label": "GIS 공식 IGCSE Option Choices 사이트 Core 페이지 (수학 4개 경로 배정, Projects 제한)", "checked": "2026-12-12"},
             {"url": "https://www.gardenschool.edu.my/wp-content/uploads/2025/07/GIS-Sixth-Form-Advantage-FA-Digital.pdf", "label": "GIS 공식 Sixth Form 안내서 'The GIS Sixth Form Advantage' p. 8 (AS·A Level 구조), p. 24 (Mathematics·Further Mathematics 시험 보드) · 2025년 7월 게시, 학년도 미표기", "checked": "2026-12-12"},
             {"url": "https://www.cambridgeinternational.org/Images/745681-2028-2030-syllabus.pdf", "label": "Cambridge International 공식 IGCSE Mathematics 0580 실러버스 2028–2030 pp. 8–9 (일반 설명용)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- M'KIS ib-math
     {
@@ -4507,7 +4507,7 @@ PAGES += [
             {"url": "https://his.edu.my/secondary/", "label": "HELP International School 공식 Secondary 페이지 (Key Stage 3·4, IGCSE 필수·선택 과목, 시험 보드, 작성 연도 미표기)", "checked": "2026-12-12"},
             {"url": "https://his.edu.my/a-level/", "label": "HELP International School 공식 Sixth Form(A-Level) 페이지 (과목 수·선택 과목, 작성 연도 미표기)", "checked": "2026-12-12"},
             {"url": "https://sites.google.com/kl.his.edu.my/sixthformhis/our-model/content/2728-subjects-overview", "label": "HELP International School 공식 Sixth Form 안내 사이트 2027/28 Subject Choices (과목 조건·배정 원칙)", "checked": "2026-12-12"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SJIIM a-level-math
     {
@@ -4769,7 +4769,7 @@ PAGES += [
             {"url": "https://www.marlboroughcollegemalaysia.org/wp-content/uploads/2025/10/MCM_School-Profile-2025.pdf", "label": "MCM 공식 School Profile 2025–2026 p. 1 (Senior School 5년 구조), p. 2 (Shell IGCSE 과목 선택)", "checked": "2026-12-13"},
             {"url": "https://www.marlboroughcollegemalaysia.org/pre-ib-programme/", "label": "MCM 공식 Pre-IB 페이지 게시 'Pre-IB Booklet AUG26' (전자책) pp. 1, 3 (대상), p. 4 (입학 요건), p. 6 (일정), p. 7 (2026–2028 IB Diploma 과목표)", "checked": "2026-12-13"},
             {"url": "https://www.marlboroughcollegemalaysia.org/academic/curriculum/", "label": "MCM 공식 Curriculum 페이지 (IGCSE 응시 시기·조기 응시, 작성 연도 미표기)", "checked": "2026-12-13"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Nexus ib-math
     {
@@ -6192,7 +6192,7 @@ PAGES += [
             {"url": "https://www.sais.edu.sg/wp-content/uploads/sites/28/2022/08/SAIS-High-School-profile-2025_Digital.pdf", "label": "SAIS 공식 HIGH SCHOOL PROFILE 25|26 p. 3 (성적 척도·성적 보고 방식)", "checked": "2026-12-14"},
             {"url": "https://www.sais.edu.sg/academics/high-school", "label": "SAIS 공식 High School 페이지 (Grade 9~12 학년 구조·졸업 경로, 학년도 표기 없음)", "checked": "2026-12-14"},
             {"url": "https://www.sais.edu.sg/wp-content/uploads/sites/28/2022/08/HS.Stamford-Course-Description-Handbook-25-26-V3-40.pdf", "label": "SAIS 공식 2025–26 HS Course Description Handbook p. 43 (표지 'Updated October 15, 2024' · 이전 DP 수학 선수 조건)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- CIS Singapore ib-math
     {
@@ -6454,7 +6454,7 @@ PAGES += [
             {"url": "https://www.chatsworth.com.sg/academics/ib-diploma-programme", "label": "채츠워스 공식 IB Diploma Programme 페이지 (Group 5 수학 과목표, IB Diploma·DP Course 구분 · 학년도 표기 없음)", "checked": "2026-12-14"},
             {"url": "https://www.chatsworth.com.sg/sites/default/files/2025-10/QP34-F03%20IBDP%20Information%20Booklet%202025-27.pdf", "label": "채츠워스 공식 Year 12 & 13 Information Booklet 2025–2027 Rev 9 (10쪽 AA HL 배치고사·MYP5 조건, 13쪽 HL 적합성 기준)", "checked": "2026-12-14"},
             {"url": "https://www.chatsworth.com.sg/sites/default/files/2026-10/SEC%20-%20Chatsworth%20Student%20%26%20Parent%20Handbook%202026-27%20%281%29.pdf", "label": "채츠워스 공식 Secondary Student & Parent Handbook 2026–2027 V1.1 (12쪽 졸업 학점, 28쪽 계산기)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- AIS Singapore ib-math
     {
@@ -6585,7 +6585,7 @@ PAGES += [
             {"url": "https://parentzone.nexus.edu.sg/wp-content/uploads/2026/08/Nexus-IB-Curriculum-Booklet-AY-2026-2027-v1.0-@-31-Jul-2026-1.pdf", "label": "Nexus Singapore 공식 IB Curriculum Booklet 2026–27 v1.0(2026-07-31) pp. 7, 13, 31–34 (DP 진입·HL 기준, IB Courses Programme, Group 5 수학 과목)", "checked": "2026-12-14"},
             {"url": "https://parentzone.nexus.edu.sg/wp-content/uploads/2026/08/Nexus-Year-9-Curriculum-Booklet-AY-2026-2027-v1.0-@-12-Aug-2026.pdf", "label": "Nexus Singapore 공식 Year 9 MYP Curriculum Booklet 2026–27 v1.0(2026-08-12) pp. 7–8, 62–63 (평가 기준, Standard·Extended 반)", "checked": "2026-12-14"},
             {"url": "https://www.nexus.edu.sg/igcse", "label": "Nexus Singapore 공식 IGCSE Programme 페이지 (시험 기관·권장 과목 수, 학년도 표기 없음)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- JIS ib-math
     {
@@ -7416,7 +7416,7 @@ PAGES += [
             {"url": "https://heyzine.com/flip-book/sixthformhandbook-harrowbkk.html", "label": "해로우 방콕 공식 Sixth Form Handbook (version 05.10.2026, 학년도 표기 없음, 학교 Sixth Form 페이지 연결 · 9쪽 진학 기준, 10쪽 AS·A Level 선택과 재응시, 27쪽 Mathematics·Further Mathematics)", "checked": "2026-12-14"},
             {"url": "https://heyzine.com/flip-book/e06f1d49d1.html", "label": "해로우 방콕 공식 Remove and Fifth Form Handbook (version 06.10.2026, 학년도 표기 없음, 학교 Shell Remove and Fifth Form 페이지 연결 · 30~31쪽 IGCSE Mathematics, 36~37쪽 GCSE Statistics)", "checked": "2026-12-14"},
             {"url": "https://heyzine.com/flip-book/8932032481.html", "label": "해로우 방콕 공식 Shell Handbook (version 01.10.2026, 학년도 표기 없음, 학교 Shell Remove and Fifth Form 페이지 연결 · 12쪽 Mathematics)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Shrewsbury Bangkok a-level-math
     {
@@ -7539,7 +7539,7 @@ PAGES += [
             {"url":"https://www.rism.ac.th/wp-content/uploads/2026/09/RIS-High-School-Profile-2026-2027-Counseling-Office.pdf", "label":"RIS 민부리 공식 2026–27 High School Profile, PDF 3쪽 (고등부 수학 과목표)", "checked":"2026-12-14"},
             {"url":"https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf", "label":"RIS 민부리 공식 2026–27 High School Program of Studies, 본문 3·9~12·28~32쪽 (Grade 11~12 경로·AP/IB 과목 목록·수학 과목과 선수 조건)", "checked":"2026-12-14"},
             {"url":"https://www.rism.ac.th/wp-content/uploads/2026/11/HS-Program-of-Studies-2027-2028.pdf", "label":"RIS 민부리 공식 2027–28 High School Program of Studies 공개본, 본문 29~32쪽 (Grade 9~10 과목명과 AP·IB 선수 조건)", "checked":"2026-12-14"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- St Andrews Bangkok ib-math
     {
@@ -7664,7 +7664,7 @@ PAGES += [
             {"url": "https://issuu.com/brightoncollegebangkok/docs/bcb_senior_and_sixthform", "label": "BCB 크룽텝 크리타 2024–25 Senior School Prospectus (학교 발행 · 인쇄 8~9쪽, 뷰어 5쪽 Key Stage Four)", "checked": "2026-12-14"},
             {"url": "https://issuu.com/brightoncollegebangkok/docs/key_stage_4_curriculum_guide_2023-24_2_", "label": "BCB 크룽텝 크리타 2023–24 Key Stage 4 Curriculum Guide (학교 발행 · 본문 36쪽 Mathematics)", "checked": "2026-12-14"},
             {"url": "https://brightoncollege.ac.th/krungthep-kreetha/senior/academic1/years9-1111", "label": "BCB 크룽텝 크리타 공식 Years 10 and 11 (Year 9 IGCSE 선택 · 학년도 미표기)", "checked": "2026-12-14"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -7732,7 +7732,7 @@ PAGES += [
             {"url": "https://suzhou.dulwich.org/dulwich-life/a-collaborative-approach-empowering-ib-option-at-dcsz", "label": "DCSZ 공식 기사 'A Collaborative Approach: Empowering IB Option at DCSZ' (2025년 3월 12일 · IB 과목 선택 절차)", "checked": "2026-12-15"},
             {"url": "https://suzhou.dulwich.org/dulwich-life/lighting-all-future-paths-igcse-and-ib-info-session", "label": "DCSZ 공식 기사 'IGCSE and IB Info Session' (2026년 3월 10일 · Year 9·11 과목 선택 설명회)", "checked": "2026-12-15"},
             {"url": "https://suzhou.dulwich.org/admissions/apply/admissions-criteria", "label": "DCSZ 공식 Admissions Criteria 페이지 (학년 배치표, Year 12·13 입학 평가, 웹페이지)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SSIS Suzhou ib-math
     {
@@ -7797,7 +7797,7 @@ PAGES += [
             {"url": "https://www.suzhousinternationalschool.com/uploaded/file/DP_Handbook_2026.pdf", "label": "SSIS 공식 Grade 11&12 Handbook of Studies (2026년 9월 개정, 학년도 표기 없음, PDF 2·8~9·25~26쪽: 적용 범위·수학 선택·평가)", "checked": "2026-12-15"},
             {"url": "https://www.suzhousinternationalschool.com/learning/secondary-school/ib-diploma-g11-12", "label": "SSIS 공식 The IB Diploma Programme (웹페이지, 학년도 표기 없음: 과목 개설 조건)", "checked": "2026-12-15"},
             {"url": "https://www.suzhousinternationalschool.com/uploaded/file/SSIS_G11-12_Handbook_of_Studies_2020-2021.pdf", "label": "SSIS 공식 2020–21 IB and High School Diploma Handbook of Studies (PDF 10·21~22쪽: 당시 수학 선택·권장 기준)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ISQ ap-math
     {
@@ -7921,7 +7921,7 @@ PAGES += [
             {"url": "https://www.qingdaoamerasia.org/art-meets-mathematics-in-the-ibdp-at-qingdao-amerasia-international-school/", "label": "QAIS 공식 Art Meets Mathematics in the IBDP (2025–26학년도, 2025년 11월 게시)", "checked": "2026-12-15"},
             {"url": "https://www.qingdaoamerasia.org/wp-content/uploads/International-Mindedness-2024-2025-s.pdf", "label": "QAIS 공식 International Mindedness 2024–25 (인쇄 23쪽, PDF 26쪽 · MYP 4 수학 수업 사례)", "checked": "2026-12-15"},
             {"url": "https://www.qingdaoamerasia.org/idu-interdisciplinary-unit-in-the-ib-myp/", "label": "QAIS 공식 IDU in the IB MYP (2025–26학년도, 2026년 3월 게시)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- YCIS Qingdao igcse-math
     {
@@ -8234,7 +8234,7 @@ PAGES += [
             {"url": "https://tis-web-assets.oss-cn-hangzhou.aliyuncs.com/documents/2026-2027/admissions-packet-2026-2027-eng.pdf", "label": "TIS 공식 2026–27 Admissions Information Packet, 영문 (PDF 3쪽: 편입 학점 서류·입학 평가, 14쪽: 교육과정)", "checked": "2026-12-15"},
             {"url": "https://tis-web-assets.oss-cn-hangzhou.aliyuncs.com/annual-report-2025-26_tianjin_online.pdf", "label": "TIS 공식 2025–26 Annual Report (PDF 13쪽: 중고등부 학년, 18쪽: 재학생 MAP 수학, 19쪽: AP 시험 과목 도표)", "checked": "2026-12-15"},
             {"url": "https://tiseagles.com/explaining-ap-ap-capstone-and-sat", "label": "TIS 공식 AP 과정 설명 (웹페이지, 2026년 2월 6일 게시: 교내 AP Statistics)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- AISG ib-math
     {
@@ -8359,7 +8359,7 @@ PAGES += [
             {"url": "https://utahloy.cn/gz/learning/secondary-school/dp/", "label": "UISG 공식 Diploma Programme (웹 과목 목록, 학년도 표기 없음)", "checked": "2026-12-15"},
             {"url": "https://utahloy.cn/gz/wp-content/uploads/2022/06/uisg-high-school-profile-2021-2022.pdf", "label": "UISG 2021–22 High School Profile (PDF 1쪽: Group 5 수학 과목·레벨)", "checked": "2026-12-15"},
             {"url": "https://utahloy.cn/gz/admissions/admission-procedures/", "label": "UISG 공식 How to Apply (웹 안내, 학년도 표기 없음)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BSG igcse-math
     {
@@ -8542,7 +8542,7 @@ PAGES += [
             {"url": "https://www.sis-shekou.org.cn/wp-content/uploads/2026/08/Final-Secondary-Student-Parent-Handbook-2026-27.pdf", "label": "SIS 공식 Secondary Student & Parent Handbook 2026–27 (PDF 25~26쪽: 주기당 수업 수, 27쪽: 교육과정 기준, 35~36쪽: DP 등록 최저 성적·추천 보고서)", "checked": "2026-12-15"},
             {"url": "https://www.sis-shekou.org.cn/wp-content/uploads/2026/09/High-School-Profile.pdf", "label": "SIS 공식 2026–27 High School Profile (PDF 1쪽: Grade 9~10 교육과정·1~7 성적, 3쪽: Group 5 개설 과목·졸업 학점)", "checked": "2026-12-15"},
             {"url": "https://www.sis-shekou.org.cn/learn-with-us/high-school/", "label": "SIS 공식 High School 페이지 (Net Valley 캠퍼스·캠퍼스 구성, 날짜 표기 없음)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SCIE a-level-math
     {
@@ -8609,7 +8609,7 @@ PAGES += [
             {"url": "https://www.scie.com.cn/jobs-maths", "label": "SCIE 공식 수학 교사 채용 공고 (2026년 8월 1일 부임 조건, 학년별 수학 진도 설명)", "checked": "2026-12-15"},
             {"url": "https://www.scie.com.cn/a-levels/", "label": "SCIE 공식 AS/A Level 안내 페이지 (AS·A2 구성, AS 과목 수, 날짜 표기 없음)", "checked": "2026-12-15"},
             {"url": "https://www.scie.com.cn/academic-departments", "label": "SCIE 공식 Academic departments 페이지 (수학 항목의 A Level 시작 학년 표기, 날짜 표기 없음)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Harrow Qianhai a-level-math
     {
@@ -8805,7 +8805,7 @@ PAGES += [
             {"url": "https://shenzhen.qsi.org/learn-with-us/secondary-school/ap-program", "label": "QSI 선전 공식 Advanced Placement Program (학년도 미표기, Available AP Courses)", "checked": "2026-12-15"},
             {"url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab", "label": "College Board AP Calculus AB 과정 안내 (일반 설명, 학년도 미표기)", "checked": "2026-12-15"},
             {"url": "https://apcentral.collegeboard.org/courses/ap-statistics", "label": "College Board AP Statistics 과정 안내 (일반 설명, 2026–27 개정판)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ISNS ib-math
     {
@@ -8868,7 +8868,7 @@ PAGES += [
             {"url": "https://www.isnsz.com/Private/Files/Curriculum%20Guide/G9.pdf", "label": "ISNS 공식 MYP Course Guide Grade 9 (학년도 표기 없음·2023년 게시, PDF 17쪽 수학)", "checked": "2026-12-15"},
             {"url": "https://www.isnsz.com/ISNS/g12-requirements-for-new-brunswick-canada.html", "label": "ISNS 공식 Grade 12 Requirements for New Brunswick Canada (학년도 표기 없음, 졸업 학점 요건)", "checked": "2026-12-15"},
             {"url": "https://www.isnsz.com/academics/programmes.html", "label": "ISNS 공식 Academics 프로그램 안내 (학년별 IB 과정·졸업장)", "checked": "2026-12-15"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BASIS Shenzhen ap-math
     {
@@ -9311,7 +9311,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/1s8cubfB0ArDirUbjmAHv1VrdmuY2Rf4o/view", "label": "ASIJ 공식 2026–27 High School Learning Framework (고등부 페이지에서 연결, PDF 6쪽: 졸업 요건·AP 권장 성적, 16쪽: 수학 과목표·Integrated Math 전환·배치 절차, 17쪽: 여름 과정·계산기·Integrated Math·Algebra 2·Precalculus·Advanced Precalculus·Calculus·수학 진행표, 18쪽: AP Calculus AB/BC·AP Statistics)", "checked": "2026-12-16"},
             {"url": "https://drive.google.com/file/d/1FnqgFB34J7ay6IP1SaXzw-4WdBva0bQB/view", "label": "ASIJ 공식 2026–27 High School Profile (고등부 페이지의 High School Academic Profile 링크, PDF 2쪽: 성적 산정·졸업 요건·과목 번호·2026–27 개설 과목)", "checked": "2026-12-16"},
             {"url": "https://www.asij.ac.jp/our-spaces/our-campuses", "label": "ASIJ 공식 Our Campuses (조후 캠퍼스·롯폰기 Early Learning Center, 학년도 표기 없음)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- BST ib-math
     {
@@ -9429,7 +9429,7 @@ PAGES += [
             {"url": "https://www.seisen.com/join-us/faq#fs-panel-10771", "label": "세이센 공식 입학 FAQ (Curriculum, MYP·DP 학년 범위, 학년도 표기 없음)", "checked": "2026-12-16"},
             {"url": "https://resources.finalsite.net/images/v1661134341/seisencom/ixztftdjli3ggdqmhvxt/DPHandbook.pdf", "label": "세이센 공식 2022–23 IB Diploma Handbook (2022 검토, PDF 1쪽 표지, 7쪽 과목 선택, 11쪽 수학 과목 수준)", "checked": "2026-12-16"},
             {"url": "https://www.seisen.com/academics/international-baccalaureate#fs-panel-17048", "label": "세이센 공식 IB 교육과정 안내 (Three Pathways, 학년도 표기 없음)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- St. Mary's Tokyo ib-math
     {
@@ -9491,7 +9491,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/19r-X7e23ckBg_5YPFVF75cmHZeKL1NUv/view", "label": "SMIS 공식 2026–27 Middle School Program of Studies (PDF 1쪽 표지·5쪽 Grade 6~8 수학)", "checked": "2026-12-16"},
             {"url": "https://public.smis.ac.jp/smis/high/program_of_studies.pdf", "label": "SMIS 공식 2026–27 High School Program of Studies (PDF 1쪽 표지·3~5쪽 과목 상담과 졸업 요건·12쪽 수학 과목표·22~24쪽 수학 과목 설명과 선수 조건)", "checked": "2026-12-16"},
             {"url": "https://drive.google.com/file/d/1uiC4-iR_xeOjmjKonqz-BTJFFp3HGVSL/view?usp=drive_link", "label": "SMIS 공식 2027–29 IB Guide (PDF 1쪽 표지·29쪽 IB AI 평가 방식)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- CAJ ap-math
     {
@@ -9555,7 +9555,7 @@ PAGES += [
             {"url": "https://caj.ac.jp/about/filingcabinet/High_School_Profile.pdf?1", "label": "CAJ 공식 2026–27 High School Profile (PDF 1쪽: 고등부 수학 과목표, 2쪽: 졸업학점·AP 편성)", "checked": "2026-12-16"},
             {"url": "https://web.archive.org/web/20260607233812/https://caj.ac.jp/info/index.php/Course_Catalog#Mathematics", "label": "CAJ 공식 Course Catalog의 인터넷 아카이브(Wayback Machine) 보존본 (학교 원래 주소 caj.ac.jp/info/index.php/Course_Catalog는 2026-12-16 확인 시 열리지 않음 · 학년도 미표기 · 2026년 6월 7일 UTC 캡처 · Mathematics)", "checked": "2026-12-16"},
             {"url": "https://caj.ac.jp/about/index.php", "label": "CAJ 공식 학교 소개 (히가시쿠루메 본교·Parallel Educational Services, 학년도 미표기)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- KIST ib-math
     {
@@ -9618,7 +9618,7 @@ PAGES += [
             {"url": "https://www.kist.ed.jp/learning-at-kist/academic-performance/", "label": "KIST 공식 Academic Performance (2024년 6월 IGCSE 표의 과목명만 참고)", "checked": "2026-12-16"},
             {"url": "https://www.kist.ed.jp/learning-at-kist/dp/diploma-subject-options/", "label": "KIST 공식 IB Diploma Subject Options 2025–2027 (Group 5 수학·개설 조건)", "checked": "2026-12-16"},
             {"url": "https://www.kist.ed.jp/wp-content/uploads/2026/09/KIST-School-Profile-2026-2027.pdf", "label": "KIST 공식 2026–27 School Profile (PDF 1쪽: 도쿄 고토구 주소·DP 과목 및 평가 일정)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Aoba-Japan ib-math
     {
@@ -9680,7 +9680,7 @@ PAGES += [
             {"url": "https://7d433ad93870de954ca04be52db5b30a.cdn.bubble.io/f1761028815265x709072591097276400/Aoba%20Online%20IBDP%202026-2027.pdf", "label": "Aoba Global Campus 공식 Online IBDP 2026–27 (PDF 17쪽/인쇄 16쪽 Group 5 수학 과목표)", "checked": "2026-12-16"},
             {"url": "https://learn.aobajapan.jp/courses", "label": "Aoba 공식 온라인 학습 플랫폼 공개 과목 목록 (Class of 2027 AA·AI HL/SL, 학년도 표기 없음)", "checked": "2026-12-16"},
             {"url": "https://japaninternationalschool.com/uploads/01_Aoba_Admissions_Policy_optimized_pdfresizer_com_f872c741e4.pdf", "label": "A-JIS 공식 Admissions Policy (PDF 3쪽 Grade 11 IB DP 중도 전학, 학년도 표기 없음)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- YIS ib-math
     {
@@ -9743,7 +9743,7 @@ PAGES += [
             {"url": "https://yis.ac.jp/learning/high-school/", "label": "YIS 공식 High School 페이지 (Grade 9~12 과정 안내, 학년도 표기 없음)", "checked": "2026-12-16"},
             {"url": "https://yis.ac.jp/admissions/admissions-faqs/", "label": "YIS 공식 Admissions FAQ (학년 배정·면담 안내, 학년도 표기 없음)", "checked": "2026-12-16"},
             {"url": "https://www.ibo.org/en/school/000339", "label": "IBO 공식 학교 정보 페이지 Yokohama International School (학교 코드 000339, DP 등록 과목 목록, 날짜 표기 없음)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -9874,7 +9874,7 @@ PAGES += [
             {"url": "https://docs.google.com/document/d/1xXnQWCyyeON3lJNh207TxnZCYL9ifNLW1wFyY3hP6hs/export?format=pdf", "label": "Saint Maur 공식 Secondary School Course Overviews (2026년 5월판, 학년도 표기 없음; 학교 브로슈어의 QR 링크; PDF 4·11·19쪽 중등 수학, 29~31·40~41쪽 IGCSE·개설 목록, 49·51~52·66~67쪽 DP 선택·선수 조건)", "checked": "2026-12-16"},
             {"url": "https://drive.google.com/file/d/13KeWdS0oiPXNVOhPdQd1dNmkKCOFG9H8/view?usp=sharing", "label": "Saint Maur 공식 Secondary School Brochure (학년도 표기 없음; PDF 4·8쪽 과정표, 9쪽 고등부 졸업 요건)", "checked": "2026-12-16"},
             {"url": "https://www.stmaur.ac.jp/about-us/school/frequently-asked-questions", "label": "Saint Maur 공식 FAQ (웹, 학년도 표기 없음; Advanced Placement Courses)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- TIS Tokyo ib-math
     {
@@ -9935,7 +9935,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/1YQdJvuTWmeRyExUv1hiBW2lPFLLbE-Zz/view?usp=sharing", "label": "TIS 공식 MYP Guide (학교 MYP 페이지 연결 PDF, 학년도 미표기, 4쪽 과목·평가 기준, 6쪽 계산기 준비물)", "checked": "2026-12-16"},
             {"url": "https://tokyois.com/wp-content/uploads/2025/04/GRADE-LEVEL-GUIDE-Grade-Eight.pdf", "label": "TIS 공식 Grade Eight Grade Level Guide (PDF, 학년도 미표기·2025/04 업로드 경로, 5쪽 Mathematics)", "checked": "2026-12-16"},
             {"url": "https://drive.google.com/file/d/1TsijnF13DNYa5KVKIU0d0e1rFazZd6OG/view?usp=sharing", "label": "TIS 공식 2026–27 DP Guide (학교 DP 페이지 연결 PDF, 2쪽 학년, 4쪽 과목표·조합 상담, 5~6쪽 학교 시험, 8쪽 계산기)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ISSH ap-math
     {
@@ -10058,7 +10058,7 @@ PAGES += [
             {"url": "https://www.horizon.ac.jp/academic/high-school", "label": "HJIS 공식 High School – DP (웹페이지, 학년도 표기 없음)", "checked": "2026-12-16"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IB 공식 Maths in the DP (IB 일반 교육과정 설명만, 학교 개설표 아님)", "checked": "2026-12-16"},
             {"url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/mathematics", "label": "IB 공식 Maths in the MYP (IB 일반 교육과정 설명만)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- HKIS ap-math
     {
@@ -10137,7 +10137,7 @@ PAGES += [
             {"url": "https://handbook.hkis.edu.hk/mathematics/advanced-algebra-honors", "label": "HKIS 공식 High School Handbook 과목 페이지: Advanced Algebra (Honors)", "checked": "2026-12-16"},
             {"url": "https://handbook.hkis.edu.hk/mathematics/foundations-of-precalculus", "label": "HKIS 공식 High School Handbook 과목 페이지: Foundations of Precalculus", "checked": "2026-12-16"},
             {"url": "https://handbook.hkis.edu.hk/mathematics/calculus", "label": "HKIS 공식 High School Handbook 과목 페이지: Calculus", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- CDNIS ib-math
     {
@@ -10193,7 +10193,7 @@ PAGES += [
             {"url": "https://www.cdnis.edu.hk/upload/brochures/1/pdf_1/US_Profile_26_27_digital.pdf", "label": "CDNIS 공식 2026–27 Upper School Profile (PDF 1쪽: 학년별 IB 과정·OSSD·HL 과목 수, 2쪽: OSSD 수학 학점, 3쪽: DP 수학 SL·HL 목록과 OSSD 대응 과목, 4쪽: 애버딘 주소)", "checked": "2026-12-16"},
             {"url": "https://cdnis.edu.hk/upload/page/23/self/Upper_School_Brochure_ENG.pdf", "label": "CDNIS 공식 Upper School Brochure (2026-08-01 발행, 학년도 별도 표기 없음, PDF 2쪽: 발행일, 3쪽: Grade 6~8, 4쪽: Grade 9~10 수학·평가, 6쪽: DP 과목 선택·수학 목록, 7쪽: 개방형 DP 등록)", "checked": "2026-12-16"},
             {"url": "https://www.cdnis.edu.hk/en/our-programmes/graduate-outcomes/", "label": "CDNIS 공식 Graduate Outcomes / University Destinations (Grade 10 IB 과목 선택 세미나, 학년도 표기 없음)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- KGV ib-math
     {
@@ -10578,7 +10578,7 @@ PAGES += [
             {"url": "https://rchk.esf.edu.hk/parent/upload/page/120/self/6aa9ee5046c52.pdf", "label": "RCHK 공식 IBDP Prospectus 2026년 9월판 (PDF 1쪽 표지 2026–28, 본문 머리말 2027–29, 5쪽 과목 상담)", "checked": "2026-12-16"},
             {"url": "https://rchk.esf.edu.hk/parent/upload/page/125/self/6ab622e695eb0.pdf", "label": "RCHK 공식 Secondary School Profile 2026–27 (PDF 1쪽 Year 12~13 교육과정)", "checked": "2026-12-16"},
             {"url": "https://rchk.esf.edu.hk/upload/files/1/file/68ca472eebfe5.pdf", "label": "RCHK 공식 IBCP Prospectus 2026–28 (2025년 10월, PDF 1쪽 표지, 6쪽 Diploma Courses)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Discovery College ib-math
     {
@@ -10638,7 +10638,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/1YZIOh8p2raTPi1vxu3FlLwm0JL4YINK2/view?usp=sharing", "label": "Discovery College 공식 2026–27 MYP Curriculum Guide (PDF 8쪽: 기말시험, 16쪽: 수학 트랙·조건, 64쪽: Year 9, 79·81쪽: Year 10, 102~103쪽: Year 11 수학)", "checked": "2026-12-16"},
             {"url": "https://drive.google.com/file/d/1cbHgrknX9ZQeqtS2No8q3rSRbchg2SdZ/view?usp=sharing", "label": "Discovery College 공식 2026–27 MYP Assessment Guidance Handbook (PDF 31쪽: 학년별 MYP 평가 기준)", "checked": "2026-12-16"},
             {"url": "https://www.discovery.esf.edu.hk/en/outstanding_education/curriculum/learning_pathway", "label": "Discovery College 공식 Learning Pathway (Diploma Programme Group 5 수학 과목표, 학년도 표기 없음)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Harrow HK a-level-math
     {
@@ -10698,7 +10698,7 @@ PAGES += [
             {"url": "https://issuu.com/harrowhongkong/docs/year_12-13_information_booklet_2026-27", "label": "해로우 홍콩 공식 2026–27 Years 12–13 Information Booklet (학교 Sixth Form 페이지 내장 자료, 10~11쪽 진입 요건, 53~54쪽 Mathematics, 56쪽 Further Mathematics)", "checked": "2026-12-16"},
             {"url": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf", "label": "Pearson Edexcel International GCSE Mathematics A 공식 명세 Issue 2 (2017년 11월, 학년도 표기 없음, 표지·인쇄 51쪽: 4MA1 코드, 일반 설명)", "checked": "2026-12-16"},
             {"url": "https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/mathematics-a-2024-modular.html", "label": "Pearson Edexcel International GCSE Mathematics A 모듈형 공식 안내 (2024년 도입, 학년도 표기 없음, 일반 설명)", "checked": "2026-12-16"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- YCIS HK igcse-math
     {
@@ -10758,7 +10758,7 @@ PAGES += [
             {"url":"https://www.ycis-hk.com/en/academics/secondary?tab_timeline=ib-pathway","label":"YCIS 홍콩 공식 Secondary: IB Pathway (Year 11 대상·필수 과목, 학년도 표기 없음)","checked":"2026-12-16"},
             {"url":"https://www.cambridgeinternational.org/Images/662472-2025-2027-syllabus.pdf","label":"Cambridge 공식 International Mathematics (0607), 2025–2027 시험용 (PDF 8~10쪽, 과정 일반 설명만)","checked":"2026-12-16"},
             {"url":"https://www.cambridgeinternational.org/Images/662470-2025-2027-syllabus.pdf","label":"Cambridge 공식 Additional Mathematics (0606), 2025–2027 시험용 (PDF 8~9쪽, 과정 일반 설명만)","checked":"2026-12-16"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -10820,7 +10820,7 @@ PAGES += [
             {"url":"https://www.vsa.edu.hk/learning/bilingualism","label":"VSA 공식 Bilingualism (MYP 수업 언어, 학년도 표기 없음)","checked":"2026-12-17"},
             {"url":"https://resources.finalsite.net/images/v1756364825/vsaeduhk/oboiguzh05tiolpnkiqu/VSAAdmissionsPolicyandProcedures_202509.pdf","label":"VSA 공식 Admissions Policy and Procedures (2025년 8월판, PDF 4쪽: Year 6~11 편입 지필평가, 별도 학년도 표기 없음)","checked":"2026-12-17"},
             {"url":"https://ibo.org/programmes/diploma-programme/curriculum/mathematics","label":"IB 공식 DP Mathematics (AA·AI SL/HL과 수학 한 과목 원칙, 일반 기준, 2026년 9월 갱신)","checked":"2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- SIS HK ib-math
     {
@@ -10887,7 +10887,7 @@ PAGES += [
             {"url": "https://www.singapore.edu.hk/assessments/", "label": "SISHK 공식 IBDP Assessments 페이지 (DP 1·2년차 평가 일정, 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://www.singapore.edu.hk/ib-diploma-admissions/", "label": "SISHK 공식 IB Diploma Admissions 페이지 (DP1 입학 필기 평가)", "checked": "2026-12-17"},
             {"url": "https://ibo.org/en/school/006294", "label": "IBO 공식 학교 정보 Singapore International School (Hong Kong) (학교 코드 006294, DP 등록 과목 목록, 날짜 표기 없음)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- AISHK ib-math
     {
@@ -10954,7 +10954,7 @@ PAGES += [
             {"url": "https://dhanara.aishk.edu.hk/_files/ugd/fb98b1_9f786ec9b81a4a268474c8e4163d5f24.pdf", "label": "AISHK 공식 2026 Year 12 HSC Assessment Guidelines and Schedules (PDF 2쪽 목차, 54~61쪽 수학)", "checked": "2026-12-17"},
             {"url": "https://ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IB 공식 DP Mathematics (과목 공식 명칭과 수학 한 과목 원칙, 일반 기준)", "checked": "2026-12-17"},
             {"url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-extension-2-11-12-2024/overview/course", "label": "NSW NESA 공식 Mathematics Extension 2 11–12 Syllabus (2024), Course overview (선수·동시 수강 요건, 일반 기준)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- FIS ib-math
     {
@@ -11017,7 +11017,7 @@ PAGES += [
             {"url": "https://fis.edu.hk/_files/ugd/fecce6_2dc0845a35f544f3a5f685bd9a5a64c2.pdf", "label": "FIS 공식 International Stream Assessment Format (학년도 표기 없음, PDF 실제 8쪽: Year 7~12 입학 평가)", "checked": "2026-12-17"},
             {"url": "https://ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IB 공식 DP Mathematics (IB 공통 과목·선택 규칙, 2026년 9월 갱신)", "checked": "2026-12-17"},
             {"url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-0580/", "label": "Cambridge 공식 IGCSE Mathematics (0580) 일반 안내 (FIS 응시 코드 확인용이 아님)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- HKA ib-math
     {
@@ -11211,7 +11211,7 @@ PAGES += [
             {"url": "https://www.nordangliaeducation.com/nais-hong-kong/-/media/nais-hong-kong/parent-essentials/curriculum-policy.pdf?rev=aa7e9c736b5846389b856023ed70cf7f", "label": "NAIS HK 공식 Curriculum Policy (2025년 10월 개정, 3~4쪽: Key Stage 3·4와 IB 학년 구조, 4쪽: Year 9 IGCSE 선택 면담)", "checked": "2026-12-17"},
             {"url": "https://www.nordangliaeducation.com/nais-hong-kong/academic-excellence/secondary/mathematics", "label": "NAIS HK 공식 Secondary Mathematics 페이지 (Key Stage 3 수학 영역과 rich tasks · 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://www.nordangliaeducation.com/nais-hong-kong/academic-excellence/a-levels", "label": "NAIS HK 공식 A Levels 페이지 (Sixth Form 경로, A Level Mathematics·Further Mathematics · 학년도 표기 없음)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Malvern HK ib-math
     {
@@ -11268,7 +11268,7 @@ PAGES += [
             {"url": "https://malverncollege.org.hk/senior/myp-curriculum/", "label": "말번 칼리지 홍콩 공식 MYP Curriculum (Hundred Extended Mathematics 선택, 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://malverncollege.org.hk/sixth-form/ibdp-curriculum/mathematics/", "label": "말번 칼리지 홍콩 공식 DP Mathematics (AA·AI 과목명, 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://malverncollege.org.hk/sixth-form/ibdp-curriculum/", "label": "말번 칼리지 홍콩 공식 IBDP Curriculum (2년제 DP·과목군, 학년도 표기 없음)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -11590,7 +11590,7 @@ PAGES += [
             {"url": "https://www.lpcuwc.edu.hk/_files/ugd/7d72e8_2f0fffc04e34480daf167d97769182b5.pdf", "label": "LPCUWC 공식 2026–27 Information Booklet (PDF 1쪽 표지, 7~8쪽 과목 선택 양식, 17쪽 계산기, 18쪽 수업 전 튜터 면담)", "checked": "2026-12-17"},
             {"url": "https://www.lpcuwc.edu.hk/admissions", "label": "LPCUWC 공식 Admissions (마온산 2년 기숙 과정·전원 IB DP, 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://www.lpcuwc.edu.hk/admissions-faq", "label": "LPCUWC 공식 Admissions FAQ (UWCHK 경로 Year 1 입학 안내, 학년도 표기 없음)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Stamford HK math
     {
@@ -11711,7 +11711,7 @@ PAGES += [
             {"url": "https://issuu.com/dbis3/docs/2025-27_dbis_y10-11_igcse_btec_l2_curriculum_han", "label": "DBIS 공식 2025–27 Years 10–11 (I)GCSE & BTEC L2 Curriculum Handbook (Issuu 4·12쪽, 인쇄 2·10쪽)", "checked": "2026-12-17"},
             {"url": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf", "label": "Pearson Edexcel International GCSE Mathematics A(4MA1) 시험 명세서 (인쇄 5~6쪽, 과정 일반 설명)", "checked": "2026-12-17"},
             {"url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/international-a-level-maths-spec.pdf", "label": "Pearson Edexcel International AS/A Level Mathematics 계열 시험 명세서 (인쇄 6~9쪽, 과정 일반 설명)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- CIS HK ib-math
     {
@@ -11777,7 +11777,7 @@ PAGES += [
             {"url": "https://sites.google.com/a/cis.edu.hk/course-outlines/years-12-13-course-overviews", "label": "CIS 공식 Years 12 & 13 Course Overviews (AA·AI SL/HL 목록, 목록 자체의 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://docs.google.com/document/d/1h4Oh6Wg2tZg-pbCgsn1fKmWHEdRrcDH7tc1GDgZhZlw/edit?usp=sharing", "label": "CIS 공식 2026–27 Years 12–13 DP Mathematics: Analysis and Approaches HL (PDF 내보내기 1쪽: 권장 역량)", "checked": "2026-12-17"},
             {"url": "https://docs.google.com/document/d/1-h0wwcKoLlELrDBlUFPDKRgxWY1RMXhZKkcjK-NofMc/edit?usp=sharing", "label": "CIS 공식 2026–27 Years 12–13 DP Mathematics: Applications and Interpretation HL (PDF 내보내기 1쪽: 권장 역량)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -11906,7 +11906,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/1pSWu1JR8m8FHeGMI3z_0lA1MioV9yjRc/view", "label": "AIS 공식 2026–27 High School Profile (PDF 1쪽: 미국 기준·학년도, 2쪽: 수학 과목표·졸업 학점, 4쪽: 까우룽통 주소)", "checked": "2026-12-17"},
             {"url": "https://www.ais.edu.hk/learning/high-school/", "label": "AIS 공식 High School 페이지 (Grade 9~12·수학 졸업 학점·개설 변동 안내, 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://www.ais.edu.hk/admissions/contact/", "label": "AIS 공식 Admissions FAQ & Inquiry (졸업 학점 상이 표기, 학년도 표기 없음)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- CAIS math
     {
@@ -12150,7 +12150,7 @@ PAGES += [
             {"url": "https://gsis-storage.s3.ap-southeast-1.amazonaws.com/prod/20261015-GSIS-University-School-Profile_2026-27_Final-Version_vhFIbhyQiQ.pdf", "label": "GSIS 공식 2026–27 School Profile (PDF 2쪽: IGCSE·가속 수학 과정·DP 수학 과목)", "checked": "2026-12-17"},
             {"url": "https://www.gsis.edu.hk/en/academics/english-international-stream/secondary/lower-secondary", "label": "GSIS 공식 영어 스트림 Lower Secondary 페이지 (Year 7~9 교육과정·수준별 반, 학년도 표기 없음)", "checked": "2026-12-17"},
             {"url": "https://www.gsis.edu.hk/en/academics/english-international-stream/secondary/IGCSE", "label": "GSIS 공식 영어 스트림 IGCSE 페이지 (필수 과목·Additional Mathematics, 학년도 표기 없음)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ASD ap-math
     {
@@ -12273,7 +12273,7 @@ PAGES += [
             {"url": "https://issuu.com/dubaicollege/docs/a_level_options_booklet_2027-28", "label": "Dubai College 공식 A Level Options Booklet 2027–2028 (학교 Curriculum 페이지 링크, Issuu 2026-10-21 게시, 인쇄 쪽번호 1쪽: 과목별 시험 기관·코드, 21~22쪽: Mathematics, 23쪽: Further Mathematics)", "checked": "2026-12-17"},
             {"url": "https://issuu.com/dubaicollege/docs/a_level_options_overview_2027-28", "label": "Dubai College 공식 A Level Options Overview 2027–2028 (학교 Curriculum 페이지 링크, Issuu 2026-10-21 게시, 인쇄 쪽번호 4쪽: Mathematics·Further Mathematics 진입 기준)", "checked": "2026-12-17"},
             {"url": "https://issuu.com/dubaicollege/docs/gcse_options_booklet_2027-2028", "label": "Dubai College 공식 GCSE Options Booklet 2027–2028 (학교 Curriculum 페이지 링크, Issuu 2026-10-21 게시, 인쇄 쪽번호 1쪽: 과목별 시험 기관·코드, 15~16쪽: Mathematics·Level 2 Further Mathematics)", "checked": "2026-12-17"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -12460,7 +12460,7 @@ PAGES += [
             {"url": "https://www.wellingtoninternationalschool.com/-/media/project/gems/wis_gems_wellington_international_school/key-documents/booklets/ib-options-booklet-2025-26.pdf", "label": "WIS 공식 Sixth Form IB Options Guide, Academic Year 2025–2026 (PDF 10쪽: IBDP 구성·HL 수학 HL 4과목, 19쪽: 개설 과목, 23~24쪽: GCSE 진입 기준, 26쪽: MYP 진입 기준, 49쪽: 수학 평가·계산기)", "checked": "2026-12-18"},
             {"url": "https://www.wellingtoninternationalschool.com/-/media/project/gems/wis_gems_wellington_international_school/parent-handbook/parent-handbooks-25-26/post-16-handbook-2025-26.pdf", "label": "WIS 공식 Post 16 Parent Handbook 2025–26 (PDF 4쪽: Post 16 경로)", "checked": "2026-12-18"},
             {"url": "https://www.wellingtoninternationalschool.com/-/media/project/gems/wis_gems_wellington_international_school/key-documents/booklets/ib-options-booklet-2024-25.pdf", "label": "WIS 공식 Sixth Form IB Options Guide, Academic Year 2024–2025 (PDF 26쪽: 이전 연도 수학 진입 기준, IB Pathways 페이지 연결 판)", "checked": "2026-12-18"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Jumeirah College a-level-math
     {
@@ -13450,7 +13450,7 @@ PAGES += [
             {"url": "https://www.ibo.org/programmes/middle-years-programme/curriculum/mathematics/", "label": "IB 공식 MYP Mathematics (일반 설명)", "checked": "2026-12-18"},
             {"url": "https://ibo.org/programmes/diploma-programme/curriculum/mathematics/", "label": "IB 공식 DP Mathematics (일반 설명)", "checked": "2026-12-18"},
             {"url": "https://issuu.com/risabudhabi/docs/raha_kcc_myp_curriculum_handbook", "label": "Khalifa City 공식 2025–26 MYP Curriculum Handbook (학교 발행 Issuu판 10~11쪽, 인쇄 20~21쪽 펼침: Mathematics)", "checked": "2026-12-18"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- TAS ap-math
     {
@@ -13513,7 +13513,7 @@ PAGES += [
             {"url": "https://publuu.com/flip-book/998853/2365376", "label": "TAS 공식 2026–2027 Upper School Course Catalog (학교 Upper School Curriculum 페이지에 삽입된 온라인 책자; 7쪽 졸업 요건, 19쪽 AP 과목표, 36~37·39~40쪽 수학 과목 설명, 38쪽 Mathematics Flow Chart)", "checked": "2026-12-18"},
             {"url": "https://www.tas.edu.tw/academics/upper-school/curriculum/upper-school-curriculum-posts/~board/upper-school-curriculum/post/mathematics-overview", "label": "TAS 공식 Upper School Curriculum 'Mathematics Overview' 게시물 (2026년 2월 게시, 계산기·풀이 규정)", "checked": "2026-12-18"},
             {"url": "https://www.tas.edu.tw/academics/upper-school", "label": "TAS 공식 Upper School 페이지 (Grade 9~12 과정 선택 안내, 학년도 표기 없음)", "checked": "2026-12-18"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- TES ib-math
     {
@@ -13691,7 +13691,7 @@ PAGES += [
             {"url": "https://www.astaichung.com/assets/AST_School_Profile-221d2076960156f80ada6d843926e52cef052d2c70b9454ce1deb81bc2de817a.pdf", "label": "AST 공식 2026–27 School Profile (PDF 3쪽: 타이중 캠퍼스·미국식 고등부, 4쪽: 감독형 온라인 AP·GPA·졸업 학점, 5쪽: AP 개설표)", "checked": "2026-12-18"},
             {"url": "https://www.astaichung.com/assets/SECONDARY%20Parent%20-%20Student%20Handbook%2026-27-062171f0a478027404763155f71f85d3076e5dae5e4d6ddd7fde9f7056a3a600.pdf", "label": "AST 공식 2026–27 Secondary Parent-Student Handbook (2026년 8월 개정, PDF 6쪽: GPA 가중치 조건, 8쪽: 졸업 학점, 9쪽: 학기 학점·재평가, 10쪽: AP 수강·시험; 인쇄면 5·7~9쪽)", "checked": "2026-12-18"},
             {"url": "https://astaichung.com/policies_procedures", "label": "AST 공식 Policies and Procedures (영어 수학 입학시험과 신입생 시간표, 학년도 표기 없음)", "checked": "2026-12-18"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- KAS ib-math
     {
@@ -13747,7 +13747,7 @@ PAGES += [
             {"url": "https://www.kas.tw/learning-at-kas/mathematics", "label": "KAS 공식 Our Curriculum: Mathematics (고등부 수학 과목 설명·선수 조건, 학년도 표기 없음)", "checked": "2026-12-18"},
             {"url": "https://www.kas.tw/wp-content/uploads/2026/12/KAS-School-Profile-2026-2027.pdf", "label": "KAS 공식 2026–27 High School Profile (PDF 1쪽: 표지·학년도, 2쪽: Class of 2027 과목표·수학 졸업 학점·온라인 수강, 4쪽: 학교 소재지)", "checked": "2026-12-18"},
             {"url": "https://www.kas.tw/high-school", "label": "KAS 공식 High School (미국식 교육과정 틀·MYP와 DP 학년 구간, 학년도 표기 없음)", "checked": "2026-12-18"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -13823,7 +13823,7 @@ PAGES += [
             {"url": "https://www.dishs.tp.edu.tw/Admission/COURSE-CURRICULUM-24-25.pdf", "label": "DIS 타이베이 공식 Course Curriculum / Subject Offerings 2024–25 (PDF 1쪽: 고등부 과목별·전체 졸업 학점)", "checked": "2026-12-19"},
             {"url": "https://apcentral.collegeboard.org/courses/ap-statistics/future-revisions", "label": "College Board AP Statistics Revisions (2026–27 적용, 시험 범위·형식 일반 기준)", "checked": "2026-12-19"},
             {"url": "https://apstudents.collegeboard.org/courses/ap-statistics", "label": "College Board AP Statistics 과정 안내 (통계적 추론과 주장 설명)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Morrison Academy Taichung ap-math
     {
@@ -13888,7 +13888,7 @@ PAGES += [
             {"url": "https://docs.google.com/document/d/1kMvERHehGAQKipLNIvbHHPgCRHQflPi5tF-uOTckLiY/edit?tab=t.0", "label": "Morrison Academy Taichung 공식 2026–2027 High School Course Handbook (타이중 Courses 페이지 링크 Google 문서, 페이지 번호 없음: Graduation Requirements·Mathematics·Math Course Progression 차트·Math Course Policies·AP Courses·Online Courses 절)", "checked": "2026-12-19"},
             {"url": "https://docs.google.com/document/d/1uQfl5mnrlwv9I7KHbhGO1xz6skSQqU9RTYD8xQpGkXQ/edit?tab=t.0", "label": "Morrison Academy Taichung 공식 MAC High School 2026–2027 Course Listing (타이중 Courses 페이지 링크 Google 문서, Mathematics 칸)", "checked": "2026-12-19"},
             {"url": "https://taichung.ma.org.tw/wp-content/uploads/sites/2/2026/08/2027-mac-hs-profile-web-v01.pdf", "label": "Morrison Academy Taichung 공식 Class of 2027 Profile (2026–27, PDF 1쪽 캠퍼스 소개, 2쪽 AP 과목·수강 상한·졸업 학점)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Morrison Academy Kaohsiung ap-math
     {
@@ -13952,7 +13952,7 @@ PAGES += [
             {"url": "https://kaohsiung.ma.org.tw/wp-content/uploads/sites/4/2026/04/2025-26-mak-course-catalog-v20260428.pdf", "label": "Morrison Academy Kaohsiung 공식 High School Course Catalog (표지 2026–2027, 파일명 2025-26·v20260428; PDF 1쪽 표지, 2쪽 졸업 요건, 16~18쪽 수학, 24~29쪽 Online 표시 과목, 31쪽 AP·온라인 과목 규정, 34쪽 전학생 배정 시험)", "checked": "2026-12-19"},
             {"url": "https://kaohsiung.ma.org.tw/wp-content/uploads/sites/4/2023/04/2027-mak-hs-profile-web-01.pdf", "label": "Morrison Academy Kaohsiung 공식 Class of 2027 Profile (2026–27; PDF 2쪽 캠퍼스 대면 AP 목록·AP 수강 상한·졸업 요건)", "checked": "2026-12-19"},
             {"url": "https://www.ma.org.tw/academics/high-school/overview", "label": "Morrison Academy 본부 공식 High School Overview (세 캠퍼스 비교, 조직 공통 자료, 학년도 표기 없음)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- I-Shou International School ib-math
     {
@@ -14011,7 +14011,7 @@ PAGES += [
             {"url": "https://www.iis.kh.edu.tw/admissions/admissions-overview", "label": "IIS 공식 2026–27 Admissions Overview (학년별 국제과정·지원 서류·면접과 시험)", "checked": "2026-12-19"},
             {"url": "https://www.iis.kh.edu.tw/academics/g6-g8", "label": "IIS 공식 Middle Years G6–G8 (MYP 수학·과정 기준, 학년도 표기 없음)", "checked": "2026-12-19"},
             {"url": "https://www.iis.kh.edu.tw/academics/igcse-g9-g10", "label": "IIS 공식 IGCSE G9–G10 (2년 과정의 핵심·선택 과목, 학년도 표기 없음)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Hsinchu International School ap-math
     {
@@ -14520,7 +14520,7 @@ PAGES += [
         "sources": [
             {"url": "https://issuu.com/asbindia.org/docs/hs_program_of_studies_2026", "label": "ASB 공식 High School Program of Studies 2026–2027 (2026년 2월판, 학교 High School Curriculum 페이지에 링크된 Issuu 문서; 5쪽 졸업 학점, 7쪽 예시 4년 계획, 8~9쪽 수학 배정·ASB Diploma, 11쪽 IB 과목, 40~45쪽 Mathematics)", "checked": "2026-12-19"},
             {"url": "https://www.asbindia.org/curriculum-learning/high-school/hs-curriculum", "label": "ASB 공식 High School Curriculum 페이지 (졸업 경로 세 가지, 학년도 표기 없음)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- DAIS Mumbai ib-math
     {
@@ -14716,7 +14716,7 @@ PAGES += [
             {"url": "https://www.woodstockschool.in/wp-content/uploads/2025/11/School_Profile_2025_compressed.pdf", "label": "우드스톡 스쿨 공식 School Profile 2025–2026 (PDF 1쪽: IB 개설 과목·졸업 요건·성적 환산표)", "checked": "2026-12-19"},
             {"url": "https://www.woodstockschool.in/middle-years/myp-curriculum", "label": "우드스톡 스쿨 공식 Middle Years Curriculum 페이지 (MYP Grade 6~10·DP Grade 11~12)", "checked": "2026-12-19"},
             {"url": "https://www.ibo.org/en/school/060325", "label": "IBO 공식 학교 정보 페이지 Woodstock School (학교 코드 060325, MYP·DP 등록 과목, 날짜 표기 없음)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -14910,7 +14910,7 @@ PAGES += [
             {"url": "https://ibo.org/programmes/middle-years-programme/assessment-and-exams/onscreen-examinations", "label": "IBO 공식 MYP On-screen examinations (시험 일반 설명, 학년도 표기 없음)", "checked": "2026-12-19"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IBO 공식 Maths in the DP (DP 수학 과목 및 레벨 일반 설명, 학년도 표기 없음)", "checked": "2026-12-19"},
             {"url": "https://www.ibo.org/en/school/002272", "label": "IBO 공식 IB World School 디렉터리: Indus International School, Bangalore (학교 코드 002272, DP·MYP 현재 등록 과목과 코디네이터 주소)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- TISB ib-math
     {
@@ -14974,7 +14974,7 @@ PAGES += [
             {"url": "https://www.cambridgeinternational.org/Images/662466-2025-2027-syllabus.pdf", "label": "Cambridge 공식 IGCSE Mathematics 0580 (2025~2027 시험, PDF 1·9쪽: 코드와 Extended 시험)", "checked": "2026-12-19"},
             {"url": "https://www.cambridgeinternational.org/Images/662470-2025-2027-syllabus.pdf", "label": "Cambridge 공식 IGCSE Additional Mathematics 0606 (2025~2027 시험, PDF 1·9쪽: 코드와 계산기 규정, 11쪽: 전제 지식)", "checked": "2026-12-19"},
             {"url": "https://www.cambridgeinternational.org/Images/662472-2025-2027-syllabus.pdf", "label": "Cambridge 공식 IGCSE International Mathematics 0607 (2025~2027 시험, PDF 1·9~10쪽: 코드와 Extended 시험)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- AISC Chennai ib-math
     {
@@ -15036,7 +15036,7 @@ PAGES += [
             {"url": "https://drive.google.com/file/d/18vdZWMq7yapssLC8vZHIXt-Yf6cnnaSZ/view", "label": "AISC 공식 HS Learning Framework and Course Guide 2026–2027 (High School 페이지 링크 Google Drive PDF, 9·11·12·19·20·23·24·65~71쪽: 졸업 요건·학년 배정·IB/AP 안내·수학 과목 설명)", "checked": "2026-12-19"},
             {"url": "https://www.aischennai.org/about-aisc/aisc-in-brief", "label": "AISC 공식 AISC in Brief 페이지 (교육과정 개요, 학년도 표기 없음)", "checked": "2026-12-19"},
             {"url": "https://www.ibo.org/en/school/003159", "label": "IBO 공식 학교 정보 페이지 American International School-Chennai (학교 코드 003159, DP 등록 과목 목록, 날짜 표기 없음)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- International School of Hyderabad ib-math
     {
@@ -15157,7 +15157,7 @@ PAGES += [
             {"url": "https://www.uwcmahindra.org/learning/ib-diploma-programme/university-guidance-counselling", "label": "UWC Mahindra 공식 University Guidance Counselling(UGCO) 페이지 (Year 1 과목 선택 확정, 학년도 표기 없음)", "checked": "2026-12-19"},
             {"url": "https://www.ibo.org/en/school/000969", "label": "IBO 공식 학교 정보 페이지 Mahindra United World College (학교 코드 000969, DP 등록 과목·시험 시기, 날짜 표기 없음)", "checked": "2026-12-19"},
             {"url": "https://www.uwcmahindra.org/admissions/nominations-acceptance", "label": "UWC Mahindra 공식 Nominations & Acceptance 페이지 (8월 도착·오리엔테이션, 학년도 표기 없음)", "checked": "2026-12-19"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Mercedes-Benz International School Pune ib-math
     {
@@ -15282,7 +15282,7 @@ PAGES += [
             {"url": "https://www.ispp.edu.kh/join-ispp/admissions-overview/", "label": "ISPP 공식 Admissions Overview (비선발 입학·입학 시 학업 평가 안내, 학년도 표기 없음)", "checked": "2026-12-20"},
             {"url": "https://www.ispp.edu.kh/secondary/student-support-services/", "label": "ISPP 공식 Secondary Student Support Services (EAL 지원 학년 범위, 학년도 표기 없음)", "checked": "2026-12-20"},
             {"url": "https://www.ispp.edu.kh/secondary/ib-myp-programme/", "label": "ISPP 공식 Middle Years Programme 페이지 (FAQ: Grade 6~10 전원 MYP, 학년도 표기 없음)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Northbridge International School Cambodia ib-math
     {
@@ -15712,7 +15712,7 @@ PAGES += [
             {"url":"https://www.asu.edu.mn/ss-admission-policy","label":"ASU 공식 2026–27 Secondary School Admissions Policy (2026년 4월, 3.3항)","checked":"2026-12-20"},
             {"url":"https://www.asu.edu.mn/ss-academic-program","label":"ASU 공식 Secondary School Academic Program (Massachusetts·Common Core, 학년도 미표기)","checked":"2026-12-20"},
             {"url":"https://www.asu.edu.mn/ss-curriculum-blueprint","label":"ASU 공식 Curriculum Blueprint 안내 및 공개 과목표 연결 (학년도 미표기)","checked":"2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- The British School of Ulaanbaatar igcse-math
     {
@@ -15840,7 +15840,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1679446822/senriedjp/q5qoz9mpaz8hwmdfk8rt/SGOMaths_2023.pdf", "label": "OIS 공식 MYP Subject group overview: Maths (Middle & High Schools 페이지 'Curriculum Maps by Subject Group (G6-G10)' 링크, 파일명 2023, 1~3쪽 Grade 6, 4~6쪽 Grade 7, 7~10쪽 Grade 8, 11~13쪽 Grade 9, 14~16쪽 Grade 10)", "checked": "2026-12-20"},
             {"url": "https://resources.finalsite.net/images/v1787721151/senriedjp/urw3lzxr13x3vswxwtul/Schoolprofile2026-2027_forweb.pdf", "label": "OIS 공식 2026–2027 Profile for Colleges & Universities (1쪽: 개방형 IB 등록, 2쪽: OIS HS 졸업 요건·1~7점 평가)", "checked": "2026-12-20"},
             {"url": "https://resources.finalsite.net/images/v1758176441/senriedjp/h5p4phpctxzawutfdaxx/Educator_2025S_forweb.pdf", "label": "OIS 공식 소식지 Educator Spring 2025 (44~45쪽: MYP & DP Mathematics, Grades 8-12 그래프 계산기 안내)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Osaka YMCA International School ib-math
     {
@@ -16033,7 +16033,7 @@ PAGES += [
         "sources": [
             {"url": "https://d2e3a5v56wj8r4.cloudfront.net/files/CourseOfStudy.pdf", "label": "Phillips Academy 공식 Course of Study 2026–2027 (andover.edu Academic Curriculum 페이지 링크 PDF, 2026-08-26 기준, 인쇄 쪽 10: 0~6점 성적 척도, 12: 외부 과외·Peer Tutor 안내, 13~14: 학년 명칭·배치, 16: 졸업 요건표, 18~19: 과목 번호·T1~T3, 59~65: 수학·통계 과목)", "checked": "2026-12-20"},
             {"url": "https://www.andover.edu/learning/academic-curriculum", "label": "Phillips Academy 공식 Academic Curriculum 페이지 (Junior 수학 배치 안내, 학년도 표기 없음)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Choate Rosemary Hall math
     {
@@ -16166,7 +16166,7 @@ PAGES += [
             {"url": "https://deerfield.edu/wp-content/uploads/2026/03/Math-Course-Map_26-27_FINAL.pdf", "label": "Deerfield Academy 공식 2026–27 Math Course Map PDF (1쪽, Department Course Maps 페이지 링크)", "checked": "2026-12-20"},
             {"url": "https://docs.google.com/document/d/1yldfIlIAOJFU0Xun_uZnQ9ATSC9ETo1Eqwz3iSf8pVc/edit?usp=sharing", "label": "Deerfield Academy 수학과 과목별 선택 안내 문서 (Department Course Maps 페이지 링크 Google Docs, 작성 연도 표기 없음)", "checked": "2026-12-20"},
             {"url": "https://deerfield.edu/wp-content/uploads/2026/09/AAO-Policy-Book-AY26-27_StudentSection_FINAL_2026-09-11.pdf", "label": "Deerfield Academy 공식 Academic Affairs Office Handbook 2026–2027 (2026년 9월 갱신, 인쇄 20쪽: Academic Support·Independent Tutor Policy)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- The Hotchkiss School math
     {
@@ -16236,7 +16236,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1787582819/hotchkiss/cp6ciiljduwm82aieanf/2026-27-Almanac.pdf", "label": "하치키스 공식 2026–27 Almanac (Appendix A, PDF 58쪽/인쇄 57쪽: 졸업 요건)", "checked": "2026-12-20"},
             {"url": "https://resources.finalsite.net/images/v1787774208/hotchkiss/inpazrdevofsrdcsmnzg/26-27_Hotchkiss_College_Handbook.pdf", "label": "하치키스 공식 2026–27 College Handbook (PDF 37쪽/인쇄 36쪽: AP 정책)", "checked": "2026-12-20"},
             {"url": "https://course-selection.hotchkiss.org/guides-by-year-dept/for-math-computer-science", "label": "하치키스 공식 Course Selection 안내 (For Math & Computer Science: 재학생 수학 배정, 학년도 표기 없음)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- The Lawrenceville School math
     {
@@ -16630,7 +16630,7 @@ PAGES += [
             {"url": "https://www.loomischaffee.org/academic-office/math-acceleration", "label": "Loomis Chaffee 공식 Academic Office Math Acceleration 페이지 (여름 가속 승인·시험 기준, 학년도 표기 없음)", "checked": "2026-12-20"},
             {"url": "https://www.loomischaffee.org/parents-families/new-students", "label": "Loomis Chaffee 공식 New Students & Families 페이지 (2026–27학년도 신입생 수학 배치 안내)", "checked": "2026-12-20"},
             {"url": "https://publications.loomischaffee.org/view/543053012/", "label": "Loomis Chaffee 공식 Student Handbook 2026–27 (온라인 플립북, 13쪽 Academic Tutoring, 23쪽 Academic Dishonesty, 34쪽 Evening Study Hall)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -16768,7 +16768,7 @@ PAGES += [
             {"url":"https://www.thacher.org/admission/how-to-apply","label":"대처 스쿨 공식 How to Apply (2027년 가을 입학 안내, Math Requirement)","checked":"2026-12-20"},
             {"url":"https://thacher.org/ftpimages/148/download/download_11242895.pdf","label":"대처 스쿨 공식 2026–27 Academic Calendar (PDF 1쪽: 가을·겨울·봄 텀)","checked":"2026-12-20"},
             {"url":"https://www.thacher.org/community/honor-code","label":"대처 스쿨 공식 Honor Code (학년도 표기 없음: 11·12학년 무감독 시험)","checked":"2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- The Peddie School ap-math
     {
@@ -16839,7 +16839,7 @@ PAGES += [
             {"url": "https://peddie.org/get-ready/", "label": "페디 스쿨 공식 Get Ready 신입생 안내 (2026–2027 Welcoming Weeks: 온라인 배치시험·과목 배정 일정)", "checked": "2026-12-20"},
             {"url": "https://peddie.org/peddie-education/academics/mathematics/", "label": "페디 스쿨 공식 Mathematics and Computer Science 학과 페이지 (MPS·상위 과목, 학년도 표기 없음)", "checked": "2026-12-20"},
             {"url": "https://peddie.org/peddie-education/academics/academic-resources/", "label": "페디 스쿨 공식 Academic Resources (Math Center·Academic Support Office, 학년도 표기 없음)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Blair Academy math
     {
@@ -16908,7 +16908,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1790255858/blair/bqvhxu3zhugeyvejmzwt/Classof2027Profile.pdf", "label": "블레어 아카데미 공식 Class of 2027 School Profile (2026–27 교육과정, PDF 1~2쪽: AP 폐지·6.0 성적 환산)", "checked": "2026-12-20"},
             {"url": "https://resources.finalsite.net/images/v1784037262/blair/c8b0kfugqxuod3vwartx/2026-27_StudentHandbook.pdf", "label": "블레어 아카데미 공식 2026–27 Student Handbook (인쇄 50~51쪽/PDF 51~52쪽: 성적 기준, 인쇄 54쪽/PDF 55쪽: Academic Honor Code)", "checked": "2026-12-20"},
             {"url": "https://www.blair.edu/academics/academic-support", "label": "블레어 아카데미 공식 Academic Support 안내 (Tutoring Services 항목, 학년도 표기 없음)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- The Hill School ap-math
     {
@@ -17257,7 +17257,7 @@ PAGES += [
             {"url": "https://issuu.com/thewebbschools/docs/webb_course_catalog_2026-27", "label": "웹 스쿨스 공식 2026–27 Course Catalog (학교 사이트에 게시된 판, 4~8·10~11·14쪽: 학점·배치·여름·AP·과외·수학 과목표)", "checked": "2026-12-20"},
             {"url": "https://www.webb.org/curriculum-detail?fromId=298976&LevelNum=1273&DepartmentId=23778", "label": "웹 스쿨스 공식 Mathematics & Computer Science (2026–27 과정표 연결 웹 과목 설명, 내용 교차 확인)", "checked": "2026-12-20"},
             {"url": "https://www.webb.org/ftpimages/823/download/download_11767331.pdf", "label": "웹 스쿨스 공식 2026–27 College Guidance Profile (PDF 1~3쪽: 학교·학년·졸업 요건·심화과정)", "checked": "2026-12-20"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Kent School math
     {
@@ -17390,7 +17390,7 @@ PAGES += [
             {"url":"https://www.mxschool.edu/math-placement","label":"미들섹스 스쿨 공식 2026–27 Mathematics Department and Placement (배치 방식과 응시 규정)","checked":"2026-12-20"},
             {"url":"https://www.mxschool.edu/gradenine/courseregistration","label":"미들섹스 스쿨 공식 2026–27 Grade 9 Course Registration (첫 수학 과목과 Geometry)","checked":"2026-12-20"},
             
-        ],
+        ], "photo": True
     },
 ]
 
@@ -17528,7 +17528,7 @@ PAGES += [
         "sources": [
             {"url":"https://concordacademy.org/wp-content/uploads/2026/04/Course-Catalog-2026-27.pdf","label":"콩코드 아카데미 공식 2026–27 Program Catalog (2026-12-14 개정, PDF 6~7쪽: 학업 규정·AP, 9쪽: 컴퓨터과학, 28~33쪽: 수학)","checked":"2026-12-21"},
             {"url":"https://concordacademy.org/wp-content/uploads/2026/10/CA_Profile_2026%E2%80%9327.pdf","label":"콩코드 아카데미 공식 2026–27 School Profile (PDF 1쪽: 학교 유형·학년, 3쪽: AP 방침)","checked":"2026-12-21"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- The Hun School of Princeton ap-math
     {
@@ -17594,7 +17594,7 @@ PAGES += [
             {"url": "https://issuu.com/hunschool/docs/hun_upper_school_curriculum_guide_2026-2027", "label": "헌 스쿨 공식 2026–27 Upper School Program of Studies and Curriculum Guide (학교 홈페이지 Admission > Resources에 게시된 Issuu판, 인쇄 18~23쪽: 수학 졸업 요건·과목·선수 조건)", "checked": "2026-12-21"},
             {"url": "https://resources.finalsite.net/images/v1785272840/hunschoolorg/ehivo69zx0nn2wiodv43/Hun_USHandbook2026V2.pdf", "label": "헌 스쿨 공식 2026–27 Upper School Handbook (PDF 2쪽: 문의처, 9~12쪽: trimester·학점·Honors/AP, 11·14쪽: 학점 대체·교외 과정, 18~19쪽: Private Tutor Policy·Peer Tutoring Center, 34쪽: Honor Code와 숙제)", "checked": "2026-12-21"},
             {"url": "https://resources.finalsite.net/images/v1789066952/hunschoolorg/gtl0i2u9ejuoaigly3q5/Classof2027Profile-PublicUse.pdf", "label": "헌 스쿨 공식 Class of 2027 Profile (2026–27 대학 제출용, PDF 1~2쪽: 학교 형태·AP 수강 시기)", "checked": "2026-12-21"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Cheshire Academy ib-math
     {
@@ -17660,7 +17660,7 @@ PAGES += [
             {"url": "https://cheshireacademy.org/wp-content/uploads/2024/10/2025-2026-Curriculum-Guide.pdf", "label": "체셔 아카데미 공식 2025–26 Curriculum Guide (PDF 6쪽/인쇄 4쪽: IB HL·SL 배정, PDF 26~28쪽/인쇄 24~26쪽: 수학 과목 설명 · 2026–27·2027–28판은 Issuu 플립북으로만 공개)", "checked": "2026-12-21"},
             {"url": "https://cheshireacademy.org/wp-content/uploads/2026/10/Cheshire-Academy-Profile-2026-27.pdf", "label": "체셔 아카데미 공식 2026–27 School Profile (PDF 1쪽: 학교 형태·학기제·졸업 학점, 2쪽: 수학 과목 목록·Inactive 과목)", "checked": "2026-12-21"},
             {"url": "https://cheshireacademy.org/wp-content/uploads/2025/07/Cheshire-Academy-2026-2027-Textbook-List.pdf", "label": "체셔 아카데미 공식 2026–27 Textbook List (PDF 14~15쪽/인쇄 13~14쪽: 계산기·수학 교재)", "checked": "2026-12-21"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Westminster School ap-math
     {
@@ -17725,7 +17725,7 @@ PAGES += [
             {"url": "https://www.westminster-school.org/admissions/applying", "label": "웨스트민스터 스쿨 공식 Admissions Steps (Form과 학년, 학년도 표기 없음)", "checked": "2026-12-21"},
             {"url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/188/misc/misc_244562.pdf", "label": "웨스트민스터 스쿨 공식 2026–27 Academic Support Parent Resource Guide (PDF·인쇄 10~11쪽: 교내 도움·외부 튜터)", "checked": "2026-12-21"},
             {"url": "https://www.westminster-school.org/academics/summer-learning", "label": "웨스트민스터 스쿨 공식 Summer Learning (2027 일정 및 2026 SOCC 과목표)", "checked": "2026-12-21"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Emma Willard School math
     {
@@ -17787,7 +17787,7 @@ PAGES += [
             {"url": "https://resources.finalsite.net/images/v1721933917/emmawillardorg/vguob8jneo9snikxlflj/EWSSchoolProfile.pdf", "label": "엠마 윌라드 공식 2026–27 School Profile (PDF 2~3쪽: 학기와 과목표)", "checked": "2026-12-21"},
             {"url": "https://heyzine.com/flip-book/47785cc80b.html", "label": "엠마 윌라드 공식 2026–27 Fine Print 학생 핸드북 (인쇄 11~12·15~16쪽: AP Exam Policy·Academic Support·Academic Integrity)", "checked": "2026-12-21"},
             {"url": "https://www.emmawillard.org/about", "label": "엠마 윌라드 공식 About (학교 소재지·Grade 9~12·보딩 및 통학, 학년도 표기 없음)", "checked": "2026-12-21"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Miss Porter's School math
     {
@@ -17850,7 +17850,7 @@ PAGES += [
             {"url": "https://www.porters.org/academic-support-enrichment/", "label": "미스 포터스 스쿨 공식 Academic Support & Enrichment (Q Lab·Math REPS, 학년도 표기 없음)", "checked": "2026-12-21"},
             {"url": "https://issuu.com/missportersschool/docs/curriculum_guide_23-24_-final_for_print_-_20230414/25", "label": "미스 포터스 스쿨 발행 Curriculum Guide (본문에 2026년 9월 기준 과목 미리보기라고 명시, 재학생 수강신청용 아님; Issuu 주소의 23-24와 게시일 2023-04-14 표시는 이전 판 흔적; 뷰어 3·10·25~27쪽 = 인쇄 1·8·23~25쪽)", "checked": "2026-12-21"},
             
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Interlochen Arts Academy ap-math
     {
@@ -17913,7 +17913,7 @@ PAGES += [
             {"url": "https://www.interlochen.org/academy-students-and-families/student-support/academic-and-college-counseling/graduation", "label": "공식 Graduation Requirements (학년도 표기 없음)", "checked": "2026-12-21"},
             {"url": "https://docs.google.com/document/d/1gse4FO_415_4Iupjd8ZBqYk3n3npByH910Lx3yfoBFk/edit?usp=sharing", "label": "공식 2026–27 Student Handbook (PDF 내보내기 6쪽: Academic and Artistic Integrity, 11쪽: Non-Academy Courses·Online Course Policy)", "checked": "2026-12-21"},
             {"url": "https://www.interlochen.org/academy-students-and-families/student-support/academic-center-for-enrichment", "label": "공식 Academic Center for Enrichment: Office Hours·Math Center·승인 튜터(학년도 표기 없음)", "checked": "2026-12-21"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Culver Academies ap-math
     {
@@ -18103,7 +18103,7 @@ PAGES += [
             {"url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1142/misc/misc_298256.123dx", "label": "UCC 공식 2026–27 Upper School Academic Program Guide (Family Handbook에서 연결, PDF 9쪽 프로그램 개요, 62·65·67쪽 Academic Honesty·Receiving Tutoring, 84쪽 Peer Tutoring, 133~142쪽 Mathematics)", "checked": "2026-12-21"},
             {"url": "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/1142/misc/misc_297650.123dx", "label": "UCC 공식 Upper School Grade Placement 안내 (2027년 입학용, Office of Admission)", "checked": "2026-12-21"},
             {"url": "https://www.ucc.on.ca/ib-diploma-programme-pathway", "label": "UCC 공식 IB Diploma Programme Pathway 안내 (Year 11~12 과목 구성, 웹·작성일 표기 없음)", "checked": "2026-12-21"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -18182,7 +18182,7 @@ PAGES += [
             {"url": "https://docs.google.com/document/d/e/2PACX-1vQ_OGmIxX5-2BPdoqOTwLelQSBRPDpe3ba5QFfNqNYC1FIIDj1M-7x1U3JQ3bE1MFD-O7vRFiFJAKl8/pub", "label": "브랭섬 홀 공식 Academic Policies (Senior School Handbook에서 연결, 2026년 4월 갱신: 평가·보고 일정, Tutors)", "checked": "2026-12-22"},
             {"url": "https://docs.google.com/document/d/e/2PACX-1vRstHhxMSrSRHOdjnn3pGV2nfcsWj1wWtVnjTD-38HGJX2ST3ym_ndj7uKZQaucUVOKN4wznSuR7aty/pub", "label": "브랭섬 홀 공식 Professional Tutoring Policy (Academic Policies에서 연결, 2026년 5월 갱신)", "checked": "2026-12-22"},
             {"url": "https://www.ibo.org/en/school/001437", "label": "IB 공식 학교 정보: Branksome Hall (보조 자료, 수업 언어)", "checked": "2026-12-22"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Mulgrave School ib-math
     {
@@ -18314,7 +18314,7 @@ PAGES += [
             {"url": "https://issuu.com/saintsmag/docs/academic_handbook_2025-26", "label": "St. George’s School 공식 2025–26 Academic Handbook (학교 공식 Issuu, Senior School 페이지에서 연결, 16쪽 졸업 요건, 26쪽 수학 경로표, 75쪽 Grade 10 수학, 77쪽 ELL, 84쪽 AP 과목, 85쪽 외부 과정, 92~93쪽 Grade 11·12 수학)", "checked": "2026-12-22"},
             {"url": "https://www.stgeorges.bc.ca/", "label": "St. George’s School 공식 홈페이지 (학교 소개)", "checked": "2026-12-22"},
             {"url": "https://issuu.com/saintsmag/docs/code_of_conduct_for_students_and_di_9d905b01d7f481", "label": "St. George’s School 공식 Student Code of Conduct (2023년 12월 개정, 6쪽 Academic Integrity)", "checked": "2026-12-22"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Stratford Hall ib-math
     {
@@ -18512,7 +18512,7 @@ PAGES += [
             {"url": "https://www.wpga.ca/admissions/apply-to-wpga", "label": "WPGA 공식 Apply to WPGA (2027–28 모집 안내, 학년 수준 영어 요건)", "checked": "2026-12-22"},
             {"url": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/legislation-policy/public-schools/graduation-requirements", "label": "보충: BC주 교육부 Graduation Requirements (Dogwood·주 수학 학점·수리력 평가)", "checked": "2026-12-22"},
             {"url": "https://apcentral.collegeboard.org/courses/ap-calculus-bc", "label": "보충: College Board AP Calculus BC (2026–27 시험 안내·서술형 수학 역량)", "checked": "2026-12-22"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Redlands math
     {
@@ -18788,7 +18788,7 @@ PAGES += [
             {"url": "https://www.ibo.org/school/001010", "label": "보충: IB World School 001010, 영어 수업 및 두 DP 수학 과목 등록(학년도·등록 레벨 미표기)", "checked": "2026-12-22"},
             {"url": "https://www.trinity.nsw.edu.au/", "label": "학교 공식 홈페이지: 시드니 사립 남학교·Summer Hill 중등부(웹, 학년도 미표기)", "checked": "2026-12-22"},
             {"url": "https://trinity.nsw.edu.au/wp-content/uploads/2024/03/Overseas_Student_Handbook_v2024.pdf", "label": "학교 Overseas Student Handbook(본문 표기 2023, 2024 업로드), PDF 6~8쪽: 입학·영어·교내 지원", "checked": "2026-12-22"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Newington College math
     {
@@ -19007,7 +19007,7 @@ PAGES += [
             {"url": "https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/mathematical-methods/planning", "label": "VCAA 보조 자료: Mathematical Methods Planning (Units 1·2 구성)", "checked": "2026-12-23"},
             {"url": "https://ibo.org/university-admission/latest-curriculum-updates/dp-mathematics-analysis-and-approaches-updates", "label": "IB 보조 자료: Mathematics: analysis and approaches updates (2027년 8월 첫 수업·2029년 5월 첫 시험, 삭제 단원)", "checked": "2026-12-23"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IB 보조 자료: Mathematics in the DP (현행 과정 마지막 시험 2028년 11월)", "checked": "2026-12-23"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Carey Baptist Grammar School math
     {
@@ -19290,7 +19290,7 @@ PAGES += [
             {"url": "https://docs.google.com/document/d/14Qnv0lz4kcQXvG697RPRwZc-SBpbrHrdr9LbEbJn974/edit?usp=drive_link", "label": "ISWA 공식 Enrolment Policy (2026년 5월 개정, 4–5쪽 Enrolment Process·Year level Placement·IB Diploma Programme Admissions)", "checked": "2026-12-23"},
             {"url": "https://www.iswa.wa.edu.au/learning/senior-years-11-12-dp/", "label": "ISWA 공식 Senior Years (11–12) DP: High School Diploma 및 편입생 온라인 학점 (학년도 미표기)", "checked": "2026-12-23"},
             {"url": "https://www.ibo.org/en/school/003435", "label": "IB 공식 학교 등록 정보 003435: MYP와 DP 수업 언어 (보조 자료, 학년도 미표기)", "checked": "2026-12-23"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Presbyterian Ladies' College Perth math
     {
@@ -19358,7 +19358,7 @@ PAGES += [
             {"url": "https://issuu.com/presbyterianladiescollege/docs/ss_handbook", "label": "PLC 공식 Senior School Handbook (2026 Term Dates 수록판, 11쪽 Learning Hub·After School Tutoring, 17~19쪽 Assessment Policy)", "checked": "2026-12-23"},
             {"url": "https://www.ibo.org/en/school/003048", "label": "IB 공식 학교 정보: Presbyterian Ladies' College - Perth (보조 자료, 수업 언어·시험 시기)", "checked": "2026-12-23"},
             {"url": "https://plc.wa.edu.au/subject-courses-selection/years-11-to-12-wace-atar-pathway/", "label": "PLC 공식 Years 11 to 12 WACE ATAR 과목 페이지 (Mathematics Applications·Methods·Specialist의 Unit별 주제, 학년도 표기 없음)", "checked": "2026-12-23"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ACG Parnell College a-level-math
     {
@@ -19424,7 +19424,7 @@ PAGES += [
             
             {"url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-0580/", "label": "Cambridge International IGCSE Mathematics (0580) 개요 (보조 자료, 일반 설명)", "checked": "2026-12-23"},
             {"url": "https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf", "label": "Cambridge International AS & A Level Mathematics (9709) 2026~2027 시험 요강 (보조 자료, PDF 10~12쪽 시험 조합)", "checked": "2026-12-23"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Kristin School math
     {
@@ -19492,7 +19492,7 @@ PAGES += [
             {"url": "https://www.kristin.school.nz/documents/d/kristin-school-website/kri0056-international-brochure-eng-6pp-rollfold_final-digi", "label": "Kristin School 공식 International Brochure (2023년 6월판, 2쪽)", "checked": "2026-12-23"},
             {"url": "https://portal.kristin.school.nz/term-calendar", "label": "Kristin School 공식 Term Calendar (공개 페이지, 2026년 시험 일정·2027년 텀 날짜)", "checked": "2026-12-23"},
             {"url": "https://www.beehive.govt.nz/release/government-confirms-next-steps-new-senior-secondary-qualification", "label": "뉴질랜드 정부 발표 (일반 설명 근거: NCEA 개편 일정, 2026년 3월)", "checked": "2026-12-23"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Saint Kentigern College math
     {
@@ -19562,7 +19562,7 @@ PAGES += [
             {"url": "https://pub.saintkentigern.com/files/College/20261007_Term4_College_Calendar_2026.pdf", "label": "학교 공식 Term 4 College Calendar 2026 (PDF 2쪽: IB·NCEA 외부시험 기간)", "checked": "2026-12-23"},
             {"url": "https://tahurangi.education.govt.nz/senior-secondary-quals-finalised", "label": "뉴질랜드 교육부 보조 자료 (일반 설명 근거: NCEA Level 1 폐지와 NZCE·NZACE 도입 일정, 2026년 5월)", "checked": "2026-12-23"},
             {"url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/specifications/2027/91947-spc-2027.pdf", "label": "NZQA 보조 자료: Level 1 Mathematics and Statistics 외부평가 AS91947, 2027 시험 안내 PDF 1~2쪽", "checked": "2026-12-23"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Diocesan School for Girls math
     {
@@ -19994,7 +19994,7 @@ PAGES += [
             {"url": "https://www.tasisengland.org/", "label": "TASIS 잉글랜드 공식 홈페이지 (학교 소개·캠퍼스 위치, 학년도 표기 없음)", "checked": "2026-12-24"},
             {"url": "https://xmltwo.ibo.org/publications/EAD/2025_EN/GR5/GR5-Maths_AA_EN.pdf", "label": "보충: IB 공식 Mathematics: analysis and approaches guide (Internal assessment · Guidance and authenticity)", "checked": "2026-12-24"},
             {"url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_application_en.pdf", "label": "보충: IB 공식 Subject Brief Mathematics: applications and interpretation (First assessment 2029)", "checked": "2026-12-24"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Southbank International School ib-math
     {
@@ -20281,7 +20281,7 @@ PAGES += [
             {"url": "https://www.ibo.org/school/000057", "label": "IB 공식 학교 정보: International School of London (보조 자료, 수업 언어·남녀공학·day school)", "checked": "2026-12-24"},
             {"url": "https://www.ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "IB 공식 Academic integrity policy (보조 자료, 2019년 10월 발행·2026년 5월 개정, 학생 본인 작업 원칙)", "checked": "2026-12-24"},
             {"url": "https://www.ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IB 공식 DP Mathematics 페이지 (보조 자료, 현행 과정 2028년 11월 마지막 평가·2027년 새 과정, 일반 설명용)", "checked": "2026-12-24"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Halcyon London ib-math
     {
@@ -20417,7 +20417,7 @@ PAGES += [
             {"url": "https://marymountlondon.com/app/uploads/2026/08/Language-Policy.pdf", "label": "Marymount 공식 Language Policy (2024년 12월 승인·2025년 8월 검토, 1~3쪽 3.1·4.2항: 수업 언어)", "checked": "2026-12-24"},
             {"url": "https://www.marymountlondon.com/assessment/", "label": "Marymount 공식 Our Assessment Process (입학 평가, 학년도 표기 없음)", "checked": "2026-12-24"},
             {"url": "https://ibo.org/about-the-ib/what-it-means-to-be-an-ib-student/responsibilities-of-students-and-ib-world-schools/academic-integrity/", "label": "보충: IB 공식 Academic Integrity 안내 (학생 자신의 진짜 작업 요구)", "checked": "2026-12-24"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -20491,7 +20491,7 @@ PAGES += [
             {"url": "https://sites.google.com/fis.edu/grade-9-12-student-handbook/work/tests-and-exams", "label": "FIS Grade 9-12 Student Handbook - Tests and Exams (학교 Google Sites, 연도 표기 없음)", "checked": "2026-12-25"},
             {"url": "https://sites.google.com/fis.edu/grade-9-12-student-handbook/work/academic-honesty", "label": "FIS Grade 9-12 Student Handbook - Academic Honesty (학교 Google Sites, 연도 표기 없음)", "checked": "2026-12-25"},
             {"url": "https://ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "IB 공식 Academic integrity policy (14~15쪽 학생 책임: 개인 튜터 등으로부터 허용되지 않은 도움 금지, 보조 자료)", "checked": "2026-12-25"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Metropolitan School Frankfurt ib-math
     {
@@ -20688,7 +20688,7 @@ PAGES += [
             {"url": "https://www.berlin-international-school.de/wp-content/uploads/sites/8/2020/09/B.I.S.-Middle-Years-2020_2021.pdf", "label": "B.I.S. 공식 Grade 6-10 Middle Years Curriculum Guide 2020–21 (인쇄 8쪽 BBR·MSA, 10쪽 수학 배정; 2020–21 과거 자료)", "checked": "2026-12-25"},
             {"url": "https://www.ibo.org/en/school/001220", "label": "IB 공식 학교 검색: Berlin International School (DP·PYP 인가, 수업 언어, DP 등록 과목; 보조 자료)", "checked": "2026-12-25"},
             {"url": "https://ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "IB 공식 Academic integrity policy (학생 책임·개인 튜터의 허용되지 않은 도움 금지; 보조 자료)", "checked": "2026-12-25"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Berlin Metropolitan School ib-math
     {
@@ -20758,7 +20758,7 @@ PAGES += [
             {"url": "https://ibo.org/programmes/diploma-programme/curriculum/mathematics", "label": "IB 공식 DP Mathematics 안내 (AA·AI SL/HL 네 과목, 한 과목만 이수, 일반 설명)", "checked": "2026-12-25"},
             {"url": "https://www.ibo.org/globalassets/new-structure/programmes/dp/pdfs/sb_maths_analysis_en.pdf", "label": "IB 공식 Subject brief: Mathematics: analysis and approaches, First assessment 2029 (일반 설명)", "checked": "2026-12-25"},
             {"url": "https://ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "IB 공식 Academic integrity policy (보조 자료, IA 본인 작업 원칙)", "checked": "2026-12-25"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- JFKS Berlin math
     {
@@ -20832,7 +20832,7 @@ PAGES += [
             {"url": "https://web.archive.org/web/20251130121120/https://jfks.de/high-school/academics/departments/math/", "label": "JFKS 이전 공식 수학과 페이지 (현재 미게시, 2025-11-30 웹 아카이브 사본; Diploma 수학 과목·Abitur LK/GK 시수)", "checked": "2026-12-25"},
             {"url": "https://web.archive.org/web/20251011014052/https://jfks.de/pdf/transitions/Diploma-11-AP_Math_Options.pdf", "label": "JFKS 이전 공식 ‘Math Diploma Program Course Options’ 선택표 (현재 미게시, 2025-10-11 웹 아카이브 사본, 학년도 표기 없음)", "checked": "2026-12-25"},
             {"url": "https://www.jfks.de/admissions/apply/hs-admissions", "label": "JFKS 공식 HS Admissions 페이지 (지원 자격: 학생과 부모·보호자 1명 이상의 독일 또는 미국 국적, 언어 요건; 학년도 표기 없음)", "checked": "2026-12-25"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- Munich International School ib-math
     {
@@ -21035,7 +21035,7 @@ PAGES += [
             {"url": "https://www.isdcounselling.org/uploads/1/0/6/2/10624989/isd_grade_11-12_academic_handbook.pdf", "label": "ISD 공식 Grade 11-12 Academic Handbook 2025–2027 (본문 6~7쪽 경로, 10쪽 권장 성적, 12쪽 변경 일정, 15쪽 Academic Integrity·IA 진행, 16쪽 시험 자료, 17쪽 연장 기준, 20쪽 Academic Contract)", "checked": "2026-12-25"},
             {"url": "https://www.isdedu.de/admissions-faqs", "label": "ISD 공식 Admissions FAQs (수업 언어, EAL, 독일어 필수)", "checked": "2026-12-25"},
             {"url": "https://ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "IB 공식 Academic integrity policy (보조 자료, 허가받지 않은 외부 도움 금지)", "checked": "2026-12-25"},
-        ],
+        ], "photo": True
     },
     # ---------------------------------------------------------------- ISH Hamburg ib-math
     {
@@ -21099,7 +21099,7 @@ PAGES += [
             {"url": "https://www.ishamburg.org/faq-admission", "label": "ISH 공식 FAQ Admission (영어 placement test, 학년 배정, 수업 언어, 독일어 학습)", "checked": "2026-12-25"},
             {"url": "https://www.ishamburg.org/middle-years-programme-grade-6-10", "label": "ISH 공식 Middle Years Programme (Grade 6-10) 페이지 (Language and Identity: 두 언어 학습)", "checked": "2026-12-25"},
             {"url": "https://www.ibo.org/globalassets/new-structure/become-an-ib-school/pdfs/ib-academic-integrity-policy.pdf", "label": "IB 공식 Academic integrity policy (2019년 발행, 2026년 5월 갱신판; 15쪽 학생 책임·개인 튜터의 허용되지 않은 도움 금지, 보조 자료)", "checked": "2026-12-25"},
-        ],
+        ], "photo": True
     },
 ]
 
@@ -30027,4 +30027,1020 @@ PAGES += [
                  {'url': 'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/subjects/',
                   'label': 'Cambridge 공식 IGCSE 과목 목록: First Language English·English as a Second Language·Literature in English (일반 과정)',
                   'checked': '2026-12-30'}]},
+    # ---------------------------------------------------------------- bangkok-patana-school igcse-english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'bangkok-patana-school',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': 'IGCSE 영어',
+     'subject_full': 'IGCSE 영어·IB 영어(First Language English 0500·Literature in English 0475·English as a Second Language 0511·IB English A Language and '
+                     'Literature·English A Literature·English B)',
+     'title': '방콕 파타나 스쿨(Patana) 영어 과외 · IGCSE First Language English·Literature in English·IB English A Language and Literature·English A Literature',
+     'head_title': '방콕 파타나 스쿨(Patana) 영어 과외 · IGCSE English 0500·0475·IB English A',
+     'desc': '방콕 파타나 스쿨(Patana) 영어 과외. IGCSE First Language English·Literature in English에서 IB English A Language and Literature까지, 읽기·작문과 비교 에세이를 연습하는 '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['Year 10 Term 2부터 언어·문학 성적 분리', 'Cambridge 0500·0475와 별도 ESL 0511', 'Year 12~13 IB English A 두 과목·English B'],
+     'answer': '파타나 Year 10 시간표에는 영어 수업이 하나인데, Term 2 성적표에는 왜 IGCSE 영어 점수가 두 개로 나올까요? 학교는 First Language English(제1언어 영어)와 Literature in English(영문학)를 '
+               '같이 가르치지만 Year 10 Term 2부터 두 과목에 별도 성적을 부여합니다. 인터튜터 1:1 화상수업에서는 0500 요약 답안과 0475 문학 분석 답안이 무엇을 다르게 요구하는지 한국어로 먼저 비교한 뒤, 같은 연습용 산문 대목을 영어 '
+               '요약문 한 편과 인용 근거를 단 분석 문단 한 편으로 써 봅니다.',
+     'curr_line': 'Year 7~9 KS3 English → Year 10~11 Cambridge IGCSE 영어 → Year 12~13 IB DP 영어 (학교 프로필 2026/27, 과목·평가 세부는 2027/28 안내서 기준)',
+     'facts': [('영국식 Year와 Grade 환산',
+                '학교의 2026/27 프로필은 IGCSE 과정인 Year 10~11을 Grade 9~10으로, IB 과정인 Year 12~13을 Grade 11~12로 함께 표기합니다. 프로필은 IGCSE 영어 목록에 English Lang, English '
+                'Literature와 ESL을 각각 올려 두었습니다.',
+                0),
+               ('Year 7~9 English Learner Portfolio',
+                '파타나 KS3 English는 해마다 쓰기 과제 6편을 포트폴리오에 모읍니다. 3편은 담당 교사의 피드백을 받아 완성하고, 3편은 제한 시간 안에 씁니다. Year 9에는 대부분의 혼합 수준 반과 별도로 support group과 '
+                'language rich group을 한 반씩 두어 IGCSE 전환을 돕습니다.',
+                3),
+               ('같은 시간표, 두 개의 IGCSE 성적',
+                'Year 10~11의 Cambridge First Language English(0500)와 Literature in English(0475)는 한 과정 안에서 함께 배우며, 합쳐서 주당 80분 두 번과 40분 한 번을 배정합니다. Year '
+                '10 Term 2부터 두 과목의 IGCSE 성적이 따로 나옵니다.',
+                1),
+               ('First Language English: 요약과 목적에 맞춘 작문',
+                '학교 안내서는 0500을 읽기 중심 시험과 쓰기 중심 시험으로 안내하며, 각 2시간·50%로 적고 있습니다. 읽기에서는 요약과 표현 선택을, 쓰기에서는 제시문과 지시에 맞춘 글 및 묘사 또는 이야기 쓰기를 다룹니다.',
+                1),
+               ('Literature in English: 소설 시험이 달라지는 해',
+                '학교 안내서는 0475의 2027년 시험에서 산문 지문형과 작품 전체형 중 고르는 방식으로, 2028년부터는 책을 볼 수 있는 시험에서 작품 전체를 묻는 산문 문항 두 개 중 하나를 고르는 방식으로 안내합니다. 시험 연도에 따라 같은 소설도 '
+                '준비 방식이 달라집니다.',
+                1),
+               ('ESL은 Year 11에 먼저 시험을 봅니다',
+                'English as a Second Language(제2언어 영어, 0511)는 첫 기출 시험으로 수준을 보고 인원에 따라 최대 두 반을 편성할 수 있습니다. 2027/28 안내서의 응시 순서는 Year 11 Term 1(10~11월)에 '
+                'ESL, Term 3에 English Language와 Literature입니다.',
+                1),
+               ('IB English A: 읽는 자료와 진입 성적',
+                'Year 12~13의 English A Language and Literature(영어 언어와 문학)는 HL 기준 문학 작품 6편과 비문학 텍스트를, English A Literature(영문학)는 영어 원작과 번역 문학 작품을 읽습니다. '
+                '2027/28 안내서상 두 과목 모두 HL은 IGCSE A(7) 이상을 기대하며, English A Literature SL에는 C(5) 이상을 명시합니다.',
+                2),
+               ('English Language B의 Group 1 조건',
+                '파타나는 Group 1에서 영어가 아닌 Language A를 듣는 학생에게 English Language B를 안내합니다. 따라서 Year 11 ESL 수강 여부만으로 Year 12 영어 선택이 정해지지는 않습니다.',
+                2)],
+     'courses': [('Year 7~9 (KS3)', 'English', '해마다 English Learner Portfolio 6편 · Year 9에 support group, language rich group 각 1개'),
+                 ('Year 10~11 (KS4)', 'First Language English (Cambridge IGCSE 0500)', '0475와 통합 수업 · Year 10 Term 2부터 성적 별도'),
+                 ('Year 10~11 (KS4)', 'Literature in English (Cambridge IGCSE 0475)', '0500과 통합 수업 · 시험 연도에 따라 산문 문항 형식이 달라짐'),
+                 ('KS4, Year 11 Term 1 응시', 'English as a Second Language (Cambridge IGCSE 0511)', '첫 기출 시험으로 수준 확인 · 응시 뒤 ESL 수업에서 0500·0475 준비'),
+                 ('Year 12~13 (IB DP, SL·HL)', 'English A Language and Literature', 'SL 문학 4편·HL 6편과 비문학 · HL은 IGCSE A(7) 이상 권고'),
+                 ('Year 12~13 (IB DP, SL·HL)', 'English A Literature', '영어 원작과 번역 문학 포함 · IGCSE SL C(5) 이상, HL A(7) 이상 권고'),
+                 ('Year 12~13 (IB DP, SL·HL)', 'English Language B', 'Group 1에서 영어가 아닌 Language A 수강 · 기존 영어 학습 경험이 있는 학생 대상')],
+     'general': [('Cambridge IGCSE 0500: 두 시험지가 보는 능력',
+                  '2027~2029년 Cambridge First Language English의 Paper 1은 세 지문을 바탕으로 답하고, Paper 2는 목적에 맞춘 글과 작문을 평가합니다. Cambridge는 Paper 2 대신 Coursework '
+                  'Portfolio를 택하는 방식도 두므로, 과목 코드가 같아도 학교가 등록하는 평가를 먼저 확인합니다.'),
+                 ('IB English A: Paper 2는 두 문학 작품을 비교합니다',
+                  'IB의 Literature와 Language and Literature 모두 Paper 2에서 배운 문학 두 작품을 바탕으로 비교 에세이를 씁니다. 작품별 줄거리를 차례로 설명하기보다 질문의 핵심어 하나를 기준으로 두 작가의 선택을 한 '
+                  '문단에서 견주는 편이 문항에 맞습니다.')],
+     'lesson': ['파타나 KS3 English 포트폴리오의 피드백을 받은 글과 시간 안에 쓴 글을 학생과 나란히 봅니다. 다듬을 때 회복되는 부분과 시간 제한에서 빠지는 부분을 구분하고, 같은 주장을 3분 안에 개요로 만드는 데서 다음 연습을 시작합니다.',
+                'Patana IGCSE First Language English 과외에서는 한국어로 요약에서 빼야 할 사례와 남겨야 할 핵심을 구분한 뒤, 0500 연습 지문의 핵심만 영어로 다시 엮습니다. Year 11 Term 2가 시작될 무렵 치르는 '
+                '학교 모의시험(trial IGCSE exams) 전에는 읽기 답안과 제시문에 맞춘 작문을 따로 재어 어디서 시간이 밀리는지 봅니다.',
+                '0475 시험이 책을 볼 수 있는 산문 시험에 해당한다면, 처음부터 페이지를 뒤지는 대신 질문을 읽고 기억나는 장면을 두 개 고른 뒤 필요한 대목만 찾는 순서로 연습합니다. Year 11 ESL 응시생은 학생의 Term 1 시험 일정을 먼저 '
+                '보고, 시험 뒤에는 0500 작문과 0475 분석에 거는 시간을 재배분합니다.',
+                'Patana IB English A Language and Literature 과외에서는 학교 구술 일정을 확인한 뒤, 제출에 쓰지 않는 짧은 연설문과 문학 발췌로 하나의 글로벌 이슈를 설명해 봅니다. 연습 발표가 끝나면 두 글이 그 이슈를 '
+                '다르게 드러내는 표현을 묻고, 학생이 근거를 찾아 영어로 답합니다.',
+                '파타나 English A HL Essay를 준비할 때는 학교 마감에 맞춰 연습 일정을 역산하되 제출본과 구술 대본에는 손대지 않습니다. 연습용 글로 질문을 좁히고 인용과 해석이 맞물리는지 점검한 뒤, 실제 과제는 학생이 스스로 진행합니다.'],
+     'faq': [('Patana IGCSE English as a Second Language 과외를 찾고 있어요. ESL을 들으면 0500과 0475 시험은 안 보나요?',
+              '학교의 2027/28 안내서에 따르면 ESL 학생은 세 시험을 시기를 나눠 봅니다. Year 11 Term 1에 0511을 보고, 이후 ESL 수업에서도 Term 3의 English Language와 Literature를 준비한다고 설명합니다. '
+              '학생 본인의 응시 일정은 학교 등록표를 확인하세요.'),
+             ('파타나 Year 11 Literature 시험에서 소설책을 펼쳐 볼 수 있나요?',
+              '시험 연도를 먼저 확인하세요. 학교 안내서는 2027년 0475 산문을 책 없이, 2028년부터는 책을 볼 수 있는 방식으로 안내합니다. 보통 2026/27 Year 11은 2027년, Year 10은 2028년 시험에 해당합니다. 2028년 '
+              '산문에는 발췌 지문형 대신 작품 전체 질문이 나와, 해당 연도 학생은 작품 앞뒤의 장면을 함께 설명할 수 있어야 합니다.'),
+             ('파타나에서 IGCSE 영어 B라면 Year 12에 English A HL을 바로 고를 수 있나요?',
+              '2027/28 Senior Studies 안내서가 English A Language and Literature HL과 English A Literature HL에 제시한 기대 성적은 IGCSE A(7) 이상입니다. 같은 안내서에서 '
+              'Literature SL은 C(5) 이상입니다. 영어 언어·문학 성적 중 어느 것을 반영하는지는 안내서에 적혀 있지 않으니 Year 11 과목 선택 상담 때 물어보세요.'),
+             ('집에서 한국어를 쓰면 파타나에서 IB English B를 선택할 수 있나요?',
+              '집에서 어떤 언어를 쓰는지만으로 결정되지 않습니다. 학교는 Group 1에서 영어가 아닌 Language A를 선택하는 학생에게 English Language B를 안내하며, Language B는 해당 언어의 학습 경험을 전제로 합니다. 먼저 '
+              '학교에 Group 1 선택과 English B 레벨을 함께 확인하세요.'),
+             ('파타나 English A HL Essay에서 AI 번역이나 문장 도움을 받아도 되나요?',
+              '파타나 공개 AI 핸드북은 AI가 만든 내용을 본인 글로 내지 말고, 번역·피드백에 쓴 경우에도 도움을 표시하라고 안내합니다. 이 일반 지침이 HL Essay의 AI 사용 허가를 뜻하지는 않으니 실제 과제의 허용 범위는 과제를 낸 교사의 안내가 '
+              '기준입니다. 인터튜터 수업에서도 평가에 낼 HL Essay를 번역해 주거나 대신 쓰지 않습니다.')],
+     'teachers': ['T001', 'T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 First Language English 0500 (요약에서 예시를 덜어내기), Year 12 English A Language and Literature HL (구술에서 표현과 글로벌 이슈 연결하기)',
+     'sources': [{'url': 'https://www.patana.ac.th/wp-content/uploads/2026/11/BPS-School-Profile-2026-2027.pdf',
+                  'label': 'Bangkok Patana School Profile 2026/27, 1~2쪽 학년 대응과 IGCSE·IB 과목표',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.flipsnack.com/BB8966D6AED/key-stage-4-curriculum-guide-2027-28',
+                  'label': 'Bangkok Patana Key Stage 4 Curriculum Guide 2027/28, 5~7·13~15·26쪽 영어 통합 수업, 시험, ESL',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.flipsnack.com/BB8966D6AED/senior-studies-curriculum-guide-2027-28',
+                  'label': 'Bangkok Patana Senior Studies Curriculum Guide 2027/28, 30~37·43~44쪽 English A·B와 평가·수강 기준',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.flipsnack.com/BB8966D6AED/bangkok-patana-school-key-stage-3-curriculum-guide-2027-28',
+                  'label': 'Bangkok Patana Key Stage 3 Curriculum Guide 2027/28, 6·16쪽 English와 포트폴리오',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge First Language English 0500, 2027~2029 시험용 공식 실라버스 8·39쪽',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/743282-2028-2030-syllabus.pdf',
+                  'label': 'Cambridge Literature in English 0475, 2028~2030 시험용 공식 실라버스',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/721343-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge English as a Second Language 0511, 2027~2029 시험용 공식 실라버스 9·29쪽',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://ibpublishing.ibo.org/exinst/apps/exinst/pdf.html?doc=EX_instructions_2027_e&part=8',
+                  'label': 'IB Examiner Instructions 2027, Language A Paper 2',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://patana.fireflycloud.asia/resource.aspx?id=3527790',
+                  'label': 'Bangkok Patana 공개 AI 핸드북(Agreed Approaches V1 2025/26), PDF 8쪽',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/school/000765', 'label': 'IB World School 000765의 현재 등록 과목 목록(학년도 미표기)', 'checked': '2026-12-31'}]},
+    # ---------------------------------------------------------------- brighton-college-bangkok igcse-english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'brighton-college-bangkok',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(KS3 English·IGCSE English Language·English Literature·A Level English Language·English Literature)',
+     'title': '브라이튼 칼리지 방콕(BCB) 영어 과외 · IGCSE English Language·English Literature·A Level English Language·English Literature',
+     'head_title': '브라이튼 칼리지 방콕(BCB) 영어 과외 · IGCSE English·A Level English',
+     'desc': '브라이튼 칼리지 방콕(BCB) 크룽텝 크리타 영어 과외. IGCSE English Language·English Literature와 A Level English Language·English Literature의 독해·작문을 1:1 화상수업으로 '
+             '연습합니다. 20분 무료 테스트.',
+     'chips': ['크룽텝 크리타 Year 7~9 KS3 English', 'Year 10~11 IGCSE English Language·English Literature', 'Sixth Form A Level 영어 두 과목'],
+     'answer': '크룽텝 크리타에서 Year 9에 IGCSE 과목을 고를 때, 소설은 잘 읽지만 안내문 쓰기가 어려운 아이는 영어를 어디부터 준비하면 좋을까요? 학교는 Year 9에 학부모와 함께 IGCSE 과목을 고른다고 안내하며, 2023–24 KS3 '
+               '교과표는 Year 9 마지막 학기에 비문학 시험 준비와 실용 글쓰기(transactional writing)를 배치했습니다. 인터튜터 1:1 화상수업의 BCB IGCSE English Language 과외에서는 가상의 독서 행사 안내문과 참여를 '
+               '권하는 편지가 어떻게 다른지 한국어로 짚고, 아이가 각 독자에게 맞는 영어 첫 문장과 요청 문장을 직접 써 봅니다.',
+     'curr_line': '크룽텝 크리타 캠퍼스 · Year 7~9 KS3 English → Year 10~11 IGCSE English Language·English Literature → Year 12~13 A Level English '
+                  'Language·English Literature(선택 과목)',
+     'facts': [('Year 9에 고르는 IGCSE 과목',
+                '학교의 Years 10 and 11 페이지에 따르면 IGCSE 과목 선택은 Year 9에 학부모와 함께 합니다. 학생의 관심과 역량을 고려하며 교사와 담임, Key Stage 책임자가 학생을 지도한다고 설명합니다.',
+                5),
+               ('Year 10~11의 핵심 영어 과목',
+                '크룽텝 크리타 공식 중국어 안내는 Year 10~11의 핵심 과목으로 English Language(영어 언어)와 English Literature(영문학)를 함께 소개합니다. 학년도와 ESL(제2언어 영어) 적용 여부는 명시하지 않습니다.',
+                6),
+               ('KS3 영어의 읽기와 글쓰기',
+                '2023–24 KS3 진도표는 Year 7의 Private Peaceful, Year 8의 수사법과 Julius Caesar, Year 9의 Lord of the Flies와 비문학 시험 준비를 예로 들며, 이 시기의 읽기·쓰기 연습을 '
+                'IGCSE 언어와 문학 준비로 설명했습니다.',
+                3),
+               ('2023–24 IGCSE 영문학·언어 진도',
+                '당시 KS4 안내서는 Year 10 학생 다수가 Edexcel English Language Specification A(4EA1)와 English Literature(4ET1)를 함께 공부해 Year 11 말에 외부시험을 본다고 '
+                '안내했습니다. 당시 Year 10 문학 작품은 Of Mice and Men과 Macbeth였고, 언어 진도에는 coursework가 들어 있었습니다. 2026–27 시험기관·응시 방식·작품은 확인되지 않았습니다.',
+                1),
+               ('2023–24 ESL 과정 안내',
+                '당시 KS4 안내서에는 Edexcel IGCSE English as a Second Language(4ES2)가 따로 있었고, 그 과정 학생은 English Literature를 공부하지 않는다고 적혀 있었습니다. 당시 ESL 주제에는 '
+                'Year 10의 Food and Drink와 Year 11의 Transport가 있었습니다.',
+                1),
+               ('Sixth Form의 English Language',
+                '공식 Sixth Form 페이지는 A Level 선택 과목 22개 가운데 English Language와 English Literature를 따로 소개합니다. English Language는 IGCSE의 언어 분석을 이어 가며, 자료 분석과 '
+                '논증 에세이, 독자와 목적을 지정한 글쓰기(directed writing), 창작, 조사형 글쓰기를 평가 방식으로 소개합니다.',
+                0),
+               ('Sixth Form의 English Literature',
+                '같은 페이지는 시·산문·희곡을 최대 여덟 작품 읽고 미국 문학, 셰익스피어 희곡 한 편, 1900년 이전 시와 희곡 비교에 중점을 둔다고 소개합니다. 이 페이지의 설명만으로 해당 학년의 지정 작품이나 시험기관을 알 수는 없습니다.',
+                0),
+               ('Senior School 영어 토론과 작문', '학교 영어과는 토론을 통해 글에 대한 자기 해석을 근거와 함께 말하고, 분석적·창의적 글쓰기에서 논지를 발전시키도록 지도한다고 소개합니다.', 4)],
+     'courses': [('Year 7~9', 'English (KS3)', '2023–24 진도표에는 셰익스피어·소설·시·비문학을 통한 IGCSE 준비가 실렸습니다.'),
+                 ('Year 10~11', 'IGCSE English Language', '공식 캠퍼스 안내의 핵심 과목 · 2023–24 안내서의 시험기관·코드는 Edexcel 4EA1'),
+                 ('Year 10~11', 'IGCSE English Literature', '공식 캠퍼스 안내의 핵심 과목 · 2023–24 안내서의 시험기관·코드는 Edexcel 4ET1'),
+                 ('Year 10~11 (2023–24 안내서)', 'IGCSE English as a Second Language', '당시 Edexcel 4ES2 · 당시 문학 미수강 규정은 2026–27에 적용되는지 확인되지 않았습니다.'),
+                 ('Year 12~13', 'A Level English Language', '공식 소개: 자료 분석, 논증 에세이, 독자와 목적을 지정한 글쓰기'),
+                 ('Year 12~13', 'A Level English Literature', '공식 소개: 미국 문학, 셰익스피어 희곡, 1900년 이전 시와 희곡 비교')],
+     'general': [('Pearson Edexcel IGCSE English Language A의 시험과 coursework',
+                  'Pearson의 4EA1 명세에서는 비문학 독해와 실용 글쓰기(Component 1, 60%)가 공통입니다. 나머지 40%는 시·산문 독해와 창작 시험(Component 2) 또는 선집 Part 2의 시·산문에 대한 에세이와 창작을 '
+                  '제출하는 coursework(Component 3) 중 하나로 평가합니다. 브라이튼 방콕의 현행 응시 방식과는 별개인 시험기관 설명입니다.'),
+                 ('Pearson Edexcel IGCSE ESL의 2025년 단위형 평가',
+                  'Pearson의 단위형 IGCSE English as a Second Language는 읽기(4WES1), 듣기(4WES2), 쓰기(4WES3), 말하기(4WES4)를 각각 25%로 평가합니다. 네 단위를 따로 응시하거나 재응시할 수 있고 '
+                  '전체 성적을 합산할 때는 4XES2를 사용합니다. 이는 Pearson의 변경 사항이며 브라이튼 방콕의 현재 응시 코드를 뜻하지 않습니다.')],
+     'lesson': ['2023–24 KS3 진도표에는 Year 8에 수사법과 Julius Caesar가 각각 들어 있었습니다. BCB KS3 English 과외에서는 연설 속에서 반복되는 호칭에 밑줄을 긋고 청중의 반응이 달라지는 지점을 표시합니다. 학생은 같은 '
+                '장치를 써서 도서관 운영 시간을 늘리자는 영어 연설의 도입부를 만들어 봅니다.',
+                '2023–24 Year 10 문학 진도표에 있던 Of Mice and Men을 연습 예시로 삼아, 인물이 바라는 삶과 실제 처지가 대비되는 대목을 찾습니다. 학생이 줄거리 설명에서 멈추면 장면의 세부 묘사 하나를 골라 그 대비를 드러내는 영어 '
+                '문장으로 연결합니다. 실제 문학 시험을 앞뒀다면 학생이 받은 지정 작품으로 연습 대상을 바꿉니다.',
+                '2023–24 BCB IGCSE English as a Second Language의 Year 11 주제였던 Transport를 연습 예시로 쓸 수 있습니다. 가상의 셔틀 안내에서 변경 전후 시각이 섞이면 무엇을 들었는지 한국어로 짧게 '
+                '확인하고, 학생이 영어로 새 탑승 시각·장소·변경 이유를 담은 음성 메시지를 남깁니다.',
+                '학교가 A Level English Language의 평가 예시로 든 directed writing은 목표 독자가 바뀌면 함께 바뀌어야 할 정보를 찾는 데서 시작합니다. 같은 설문 결과를 학생회 공지와 학부모 안내로 써 보고, 어느 숫자를 '
+                '제목에 내세울지 학생이 이유를 설명합니다.',
+                '학교는 A Level English Literature를 1900년 이전 시와 희곡 비교를 포함하는 과목으로 소개합니다. 평가를 앞둔 학생과는 학교가 안내한 일정부터 확인하고, 두 장르에서 화자와 등장인물이 같은 갈등을 얼마나 직접적으로 '
+                '드러내는지 표로 정리해 비교 논지를 연습합니다.'],
+     'faq': [('BCB의 예전 ESL 진도표에 적힌 4ES2로 지금도 응시하나요?',
+              '크룽텝 크리타의 2023–24 KS4 안내서에 실린 English as a Second Language(제2언어 영어)의 코드는 4ES2였습니다. Pearson은 2025년부터 읽기·듣기·쓰기·말하기에 별도 코드를 부여하고 합산에는 4XES2를 '
+              '쓰도록 바꿨습니다. 이 변경만으로 현재 학교의 ESL 운영이나 응시 코드를 알 수는 없으니, 예전 교재를 고르기 전에 학생의 응시 안내를 확인하세요.'),
+             ('BCB IGCSE English Language 과외에서 학교 영어의 coursework 대비도 하나요?',
+              '2023–24 BCB 진도표는 Year 11 Term 1에 선집 글에 대한 응답과 창작을 coursework로 넣었습니다. 현재 평가도 coursework인지, 시험만 보는 경로인지는 학생의 응시 안내로 구분해야 합니다. coursework '
+              '경로라면 학교에 내는 글 대신 공통점과 차이가 뚜렷한 연습용 시·산문을 읽고, 학생이 비교 기준을 정하는 데 시간을 씁니다.'),
+             ('브라이튼 방콕 A Level English Literature의 미국 문학과 셰익스피어 희곡은 같은 방식으로 분석하나요?',
+              '크룽텝 크리타 Sixth Form 소개는 두 영역을 모두 강조하지만, 작품을 읽을 때는 장르부터 구분하는 편이 좋습니다. 미국 문학의 연습 지문이 소설이라면 누가 사건을 전하느냐부터 살피고, 셰익스피어 희곡에서는 관객이 아는 것과 인물이 아는 '
+              '것이 어긋나는 순간을 표시해 보세요. 예전 KS5 안내서의 Othello는 2023–24 작품이므로 지금도 지정작인지는 단정할 수 없습니다.'),
+             ('BCB A Level English Language에서 조사형 글쓰기를 준비할 때 제출 원고도 봐 주나요?',
+              '학교의 Sixth Form 소개는 조사형 글쓰기를 평가 예시로 들지만, 지금 따르는 시험기관이나 외부 도움 규칙은 밝히지 않습니다. 2023–24 안내의 OxfordAQA Language Exploration coursework에 해당한다면 '
+              '시험기관은 교사에게도 초안에 구체적인 개선안을 주지 말라고 안내합니다. 학교에 낼 글은 쓰거나 고쳐 주지 않습니다. 수업에서는 모의 설문 응답에서 완곡한 표현을 찾아 분류하고, 그 분류의 한계를 어떻게 설명하는지만 연습합니다.'),
+             ('Sixth Form에서 English Language와 English Literature를 함께 선택할 수 있나요?',
+              '크룽텝 크리타의 Sixth Form 선택 목록에는 두 과목이 각각 있습니다. Language는 표현과 맥락을 자료로 분석하고, Literature는 작품을 세밀하게 읽어 다른 해석을 비교하는 쪽에 무게를 둡니다. 두 과목이 같은 시간대에 '
+              '편성되는지, 과목마다 IGCSE 성적 조건이 있는지는 공개 소개만으로 알 수 없어 Sixth Form 과목 선택표에서 확인해야 합니다.')],
+     'teachers': ['T025', 'T001', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 9 KS3 English (비문학 시험 준비), Year 10 IGCSE English Language (실용 글쓰기), Year 12 A Level English Literature (시와 희곡 비교)',
+     'sources': [{'url': 'https://brightoncollege.ac.th/krungthep-kreetha/sixth-form/academic1',
+                  'label': 'BCB 크룽텝 크리타 Sixth Form Academic Life: A Level 영어 두 과목 (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://issuu.com/brightoncollegebangkok/docs/key_stage_4_curriculum_guide_2023-24_2_',
+                  'label': 'BCB 2023–24 Key Stage 4 Curriculum Guide: 영어 과목·진도·평가 (27~29쪽, 과거 자료)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://issuu.com/brightoncollegebangkok/docs/key_stage_5_curriculum_guide_2023-24_2_',
+                  'label': 'BCB 2023–24 Key Stage 5 Curriculum Guide: OxfordAQA English Language·English Literature (24~25쪽, 과거 자료)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://issuu.com/brightoncollegebangkok/docs/key_stage_3_curriculum_guide_2023-24_4_',
+                  'label': 'BCB 2023–24 Key Stage 3 Curriculum Guide: Year 7~9 English (24~25쪽, 과거 자료)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://brightoncollege.ac.th/krungthep-kreetha/senior/academic1',
+                  'label': 'BCB 크룽텝 크리타 Senior School Academic Life: 영어과 수업 (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://brightoncollege.ac.th/krungthep-kreetha/senior/academic1/years9-1111',
+                  'label': 'BCB 크룽텝 크리타 Years 10 and 11: Year 9 IGCSE 과목 선택 (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://brightoncollege.ac.th/krungthep-kreetha/mandarin',
+                  'label': 'BCB 크룽텝 크리타 중국어 공식 안내: Year 10~11 핵심 과목 English Language·English Literature (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/English%20Language%20A/2016/Specification%20and%20sample%20assessments/9781446954379-int-gcse-englang-a-iss6-02-02-2023.pdf',
+                  'label': 'Pearson Edexcel IGCSE English Language Specification A 4EA1: Component 1~3 (시험기관 일반 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/english-as-a-second-language-2023/unitised-assessment.html',
+                  'label': 'Pearson Edexcel IGCSE English as a Second Language: 2025년부터 단위형 평가 (시험기관 일반 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.oxfordaqa.com/wp-content/uploads/2023/10/oxfordaqa-a-level-english-language-nea-guidance.pdf',
+                  'label': 'OxfordAQA International A-level English Language NEA guidance: 초안 지원 범위 (EN04B, 시험기관 일반 기준)',
+                  'checked': '2026-12-31'}],
+     'photo': True},
+    # ---------------------------------------------------------------- harrow-international-school-bangkok igcse-english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'harrow-international-school-bangkok',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(Shell English First Language and Literature·Academic English, Cambridge IGCSE First Language English 0500·English as a Second '
+                     'Language 0511, Edexcel IGCSE English Literature, English for Academic Progress, Edexcel International A Level English Literature)',
+     'title': '해로우 국제학교 방콕(Harrow Bangkok) 영어 과외 · IGCSE First Language English·English as a Second Language·English Literature·International A Level '
+              'English Literature',
+     'head_title': '해로우 방콕(Harrow Bangkok) 영어 과외 · IGCSE·A Level English Literature',
+     'desc': '해로우 방콕(Harrow Bangkok) 영어 과외. Remove의 IGCSE English as a Second Language에서 First Language English로 옮기는 길과 English Literature 수강 조건을 살펴봅니다. '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['Shell(Year 9) English · Academic English',
+               'Year 10~11 IGCSE 0500 · 0511 · English Literature',
+               'Year 12~13 Edexcel IAL English Literature'],
+     'answer': '해로우 방콕 Remove에서 IGCSE English as a Second Language를 듣는 아이가 Fifth Form에 First Language English와 English Literature까지 갈 수 있을까요? 학교 Remove '
+               'and Fifth Form Handbook(2026년 10월 6일 버전)에는 Remove 재학 중 ESL(Cambridge 0511)에 응시한 뒤 First Language English(Cambridge 0500)로 옮기는 학생이 있다고 '
+               '나옵니다. 0500은 교내 영어 시험과 Cambridge 외부 시험에서 꾸준히 높은 성적을 낸 학생에게 열리고, Edexcel IGCSE English Literature는 0500 수강생만 선택할 수 있습니다. Harrow Bangkok '
+               'IGCSE First Language English 과외에서는 인터튜터 1:1 화상수업 화면에 0511 메모 답안과 0500 언어 분석 답안을 나란히 놓고, 같은 표현도 왜 한쪽에서는 핵심 정보가 되고 다른 쪽에서는 작가의 의도를 보여 주는 '
+               '근거가 되는지 한국어로 짚으며 학생이 영어 분석 연습 답안을 완성합니다.',
+     'curr_line': 'Shell(Year 9)의 English First Language and Literature·Academic English를 바탕으로 Remove·Fifth Form(Year 10~11)에서 Cambridge 0500 또는 0511을 '
+                  '듣습니다. Edexcel IGCSE English Literature는 0500 수강생의 추가 선택으로, Sixth Form(Year 12~13)의 Edexcel International A Level English Literature로 '
+                  '이어집니다. (2026년 10월판 학교 핸드북)',
+     'facts': [('IGCSE 필수 영어의 두 과목',
+                '학교 공식 Remove and Fifth Form Handbook(2026년 10월 6일 버전, 학년도 표기 없음) 24~25쪽은 English 교과의 IGCSE 과목으로 First Language English(시험보드 CIE 0500)와 '
+                'English as a Second Language(CIE 0511)를 싣고, 같은 안내서 10쪽은 English를 Mathematics와 함께 모든 학생의 필수 과목으로 둡니다.',
+                0),
+               ('학생 대다수의 영어 경로',
+                '학교 Shell, Remove and Fifth Form 안내 페이지는 대다수 학생이 English Language와 Literature를 함께 듣고, English as a Second Language를 듣는 학생은 소수라고 적습니다.',
+                3),
+               ('First Language English 배정과 시험',
+                'Handbook 24쪽은 First Language English를 영어가 모국어이거나 매우 강한 제2언어인 학생에게 맞는 과정으로 소개하고, 교내 영어 시험과 Cambridge 외부 시험에서 꾸준히 높은 성적을 낸 학생에게 제공한다고 '
+                '적습니다. 학교는 과정 끝에 읽기와 쓰기 필기시험 두 장으로 평가한다고 안내합니다. 읽기 시험지는 긴 응답·언어 분석·요약을 다루고, Cambridge 2027~2029 요강의 쓰기 시험지에는 자료를 읽고 목적에 맞게 쓰는 문항과 묘사문 또는 '
+                '서사문을 고르는 문항이 있습니다.',
+                0),
+               ('English as a Second Language의 응시 시기',
+                '같은 안내서 25쪽에 따르면 ESL은 영어가 첫 언어가 아닌 학생 누구나 볼 수 있고, 일부는 Remove 학년에 이 시험을 치른 뒤 First Language English로 옮기며, 나머지는 Remove와 Fifth Form 두 해 동안 '
+                'ESL을 이어 갑니다. 평가는 Reading and Writing, Listening, Speaking으로 이뤄집니다. 시험 문항은 학교 안내서의 예시 대신 응시 연도의 Cambridge 0511 요강을 기준으로 확인해야 합니다.',
+                0),
+               ('0511 등급: Core·Extended 구분 없음',
+                '학교 Handbook 25쪽에는 옛 Core·Extended 표기가 남아 있습니다. Cambridge는 2024년 시험부터 0511의 단계 구분을 없앴고, 2027~2029년 요강도 모든 응시자가 세 평가를 치러 A*~G 전 범위 등급을 받을 '
+                '수 있다고 안내합니다.',
+                9),
+               ('Edexcel IGCSE English Literature 수강 조건',
+                'Handbook 26쪽의 English Literature(시험보드 Edexcel)는 First Language English 수강생만 들을 수 있고, 이전 학년에 문학 공부의 적성을 보여야 한다고 적습니다. 학교 안내에는 소설·희곡·시와 '
+                '처음 보는 문학 지문을 읽고 분석하는 활동이 나옵니다. 학교 자료의 시험 수와 등급 표기가 Pearson의 공개 과목 명세와 다르고 응시 코드도 공개돼 있지 않아, 실제 시험지 구성은 학교 시험 담당에게 확인하세요.',
+                0),
+               ('English Literature는 추가 IGCSE',
+                'Handbook 10쪽은 English Literature를 Additional·Further Mathematics와 함께 학교가 감당할 수 있다고 판단한 학생에게 제공하는 추가 IGCSE(Extra IGCSEs)로 분류합니다. 한편 4쪽은 '
+                '대부분의 학생이 English Literature도 공부한다고 적습니다.',
+                0),
+               ('English for Academic Progress',
+                'Handbook 12쪽의 English for Academic Progress는 ESL IGCSE 응시생이 IGCSE 선택 과목 하나 대신 고를 수 있는 과목입니다. 외부 시험 없이 학기마다 읽기·쓰기·말하기·듣기 교내 평가를 보고, 공식 '
+                '발표, 그래프와 통계 읽고 토론하기, 에세이 쓰기, 문법 정확성을 다루며 Sixth Form에서 보는 IELTS 준비와도 이어진다고 소개합니다.',
+                0),
+               ('Shell(Year 9) 영어 단원',
+                'Shell Handbook(2026년 10월 1일 버전) 10쪽의 English First Language and Literature는 신문·방송 보도의 언어를 다루는 비문학 단원 People and Power: The Language of '
+                'the Media로 학년을 시작하고, J B Priestley의 An Inspector Calls, William Golding의 Lord of the Flies 또는 George Orwell의 Animal Farm, 전쟁 시 단원을 '
+                '다룹니다. 유창한 영어와 추론하며 읽는 힘이 필요하다고 적고, 학기말 평가와 학년말 시험, 매주 숙제를 안내하며 독립 독서는 하루 20분 이상을 권장합니다.',
+                2),
+               ('Shell Academic English',
+                'Shell Handbook 11쪽의 Academic English는 ESL 학습자 가운데 Cambridge English Scale 145점 이상(pre-intermediate)인 학생 대상이며 요약, 바꿔 쓰기(paraphrase), 원인과 '
+                '결과 설명, 논증 구조 파악을 거쳐 짜임새 있는 에세이 쓰기까지 다룹니다. 같은 학년의 영어 지원을 학교 웹페이지에서는 English for Academic Success라고 소개합니다.',
+                2),
+               ('A Level English Literature 유닛과 시험',
+                'Sixth Form Handbook(2026년 10월 5일 버전) 22쪽에 따르면 English Literature는 Edexcel International A Level(AS XET01, A Level YET01)입니다. Lower '
+                'Sixth에 Unit 1(Post-2000 poetry and prose)·Unit 2(Pre and post 1900 drama), Upper Sixth에 Unit 3(1900년 이후 처음 보는 시 분석과 주제로 묶인 산문 비교)·Unit '
+                '4(Shakespeare and pre-1900 poetry)를 각각 2시간 시험으로 보고, 코스워크 없이 네 유닛을 모두 외부 필기시험으로 평가합니다. 보통 IGCSE English Literature B 이상이 필요합니다.',
+                1),
+               ('Sixth Form 영어 능력 시험',
+                'Sixth Form Handbook 10쪽과 37쪽은 영어권이 아닌 나라 여권으로 해외 대학에 지원하는 학생은 IELTS나 Duolingo 같은 영어 능력 시험을 마쳐야 하며, 학교가 두 시험 준비 수업을 연다고 적습니다. 38쪽의 '
+                'Extension Curriculum에는 US Essay Writing Skills와 SAT English 지원도 있습니다.',
+                1)],
+     'courses': [('Shell (Year 9)',
+                  'English First Language and Literature',
+                  'People and Power(미디어 비문학) · An Inspector Calls · Lord of the Flies 또는 Animal Farm · War poetry, 학년말 시험'),
+                 ('Shell (Year 9)', 'Academic English', 'ESL 학습자 · Cambridge English Scale 145점 이상'),
+                 ('Remove~Fifth Form (Year 10~11)', 'Cambridge IGCSE First Language English (0500)', '필수 영어 · 교내·Cambridge 외부 시험에서 꾸준히 높은 성적을 낸 학생에게 제공'),
+                 ('Remove~Fifth Form (Year 10~11)',
+                  'Cambridge IGCSE English as a Second Language (0511)',
+                  '필수 영어의 다른 경로 · 일부는 Remove 재학 중 응시하고 First Language English로 이동'),
+                 ('Remove~Fifth Form (Year 10~11)', 'Edexcel IGCSE English Literature', '추가 IGCSE · First Language English 수강과 문학 학습 적성 확인'),
+                 ('Remove~Fifth Form (Year 10~11)', 'English for Academic Progress', 'ESL 응시생이 선택 과목 하나 대신 수강 가능 · 외부 시험 없이 학기별 교내 평가'),
+                 ('Lower Sixth (Year 12)',
+                  'AS English Literature (Edexcel IAL XET01): Unit 1 · Unit 2',
+                  'Sixth Form 공통: IGCSE 6과목 B(또는 6) 이상 · 이 과목은 보통 그중 English Literature B 이상'),
+                 ('Upper Sixth (Year 13)', 'A Level English Literature (YET01): Unit 3 · Unit 4', 'Lower Sixth AS 점수가 최종 A Level에 반영'),
+                 ('Lower·Upper Sixth', 'IELTS · Duolingo 준비 수업', '영어권이 아닌 나라 여권으로 해외 대학 지원 시 영어 능력 시험 필요')],
+     'general': [('Cambridge 0500: Reading과 작문은 어떻게 평가하나',
+                  'Cambridge의 2027–2029 요강에서 0500 응시자는 Paper 1 Reading(2시간, 50%, 읽기 지문 세 편)을 보고, Paper 2 Directed Writing and Composition(2시간, 50%)이나 '
+                  '코스워크 포트폴리오 중 하나를 더 봅니다. 읽기 평가 목표에는 드러나지 않은 뜻과 태도 파악, 작가가 효과를 내고 독자에게 영향을 주는 방식 이해가 들어 있고, Speaking and Listening은 선택 응시로 별도 등급(1~5)이 '
+                  '붙습니다.'),
+                 ('Cambridge 0511: 최종 성적에 들어가는 말하기',
+                  '0511은 말하기 점수가 최종 등급에 들어가는 Count-in Speaking 과목입니다. 2027–2029 요강 기준 Reading and Writing(2시간, 50%, 읽기 네 문항·쓰기 두 문항), Listening(약 50분, '
+                  '25%, 객관식), Speaking(10~15분, 25%, 인터뷰·짧은 발표·토론)으로 구성되며, 말하기를 별도 등급으로 기록하는 0510과는 다릅니다.')],
+     'lesson': ['Shell의 첫 단원 People and Power에서는 같은 사건을 전하는 연습용 기사 두 편에 서로 다른 제목을 붙여 봅니다. 본문에서 정보는 그대로인데 무엇이 더 심각하거나 가볍게 읽히는지, 학생이 제목 속 동사 하나를 골라 설명합니다. '
+                'An Inspector Calls 단원 무렵에는 등장인물이 사회적 책임을 말하는 대사를 골라 태도가 드러나는 단어에 근거를 다는 짧은 단락을 씁니다.',
+                'Harrow Bangkok IGCSE English as a Second Language 과외에서는 Remove에서 0511에 응시할지, Fifth Form까지 이어 갈지에 맞춰 준비 일정을 잡습니다. 2027~2029년 Cambridge '
+                '요강에 맞춰 지문 속 핵심 정보를 짧은 메모로 추리고, 비격식 이메일과 기사·보고서·에세이·리뷰 가운데 주어진 형식에 맞춰 쓰는 연습을 합니다. 말하기는 인터뷰·짧은 발표·토론 순서로 실제 제한 시간 안에 연습합니다.',
+                'First Language English(0500) 읽기에서는 요약에 넣을 정보와 언어 분석에 인용할 표현을 서로 다른 색으로 표시해 두 문항을 구별합니다. Edexcel IGCSE English Literature를 함께 듣는 학생은 처음 '
+                '보는 시를 읽고, 첫 해석과 맞지 않는 시어를 발견했을 때 논지를 바꿔야 할지 설명해 봅니다.',
+                'Remove의 6월 교내 시험과 달리 Fifth Form은 11월 trial을 치른 뒤 5~6월 IGCSE 본시험을 준비합니다. Fifth Form에서는 trial 피드백과 학교 2·3학기 복습 일정표를 함께 놓고, 학교 복습에서 이미 다룬 '
+                '문항보다 아직 점수가 빠지는 유형을 먼저 봅니다. 공개 Behaviour Policy는 AI를 포함한 기기 오용과 평가 중 부정행위를 구분해 열거합니다. 화상수업에서 완성하는 문단은 연습용이며, 학교에 낼 에세이의 작성·수정은 학생 몫입니다.',
+                '해로우 방콕 International A Level English Literature 과외에서 Unit 2는 1900년 전후의 희곡 두 편을 각각 답해야 한다는 데서 시작합니다. 시대에 따라 같은 무대 장치가 관객에게 다르게 읽히는 이유는 '
+                '한국어로 토론하고, 두 시간 안에 각각의 답안에 쓸 영어 논지와 인용을 따로 배치해 봅니다.'],
+     'faq': [('Remove의 English for Academic Progress를 고르면 IGCSE를 한 과목 더 보는 건가요?',
+              '아닙니다. Remove and Fifth Form Handbook 12쪽은 English as a Second Language IGCSE에 응시하는 학생이 선택 IGCSE 한 과목을 대신해 이 수업을 들을 수 있다고 안내합니다. 외부 시험은 없고 '
+              '학기마다 교내 평가를 봅니다. 그래프 설명이나 발표가 어렵다면, 과외에서 그래프 제목과 단위를 확인해 변화를 영어 한 문장으로 설명해 봅니다.'),
+             ('Harrow Bangkok IGCSE English Literature 과외를 알아봐요. 이 성적이 Lower Sixth 과목 선택에도 쓰이나요?',
+              'Sixth Form Handbook 22쪽은 AS English Literature에 보통 IGCSE English Literature B 이상을 요구합니다. IGCSE 단계의 Edexcel English Literature는 First '
+              'Language English 수강생이 선택할 수 있는 추가 과목이므로, 현재 ESL을 듣는다면 0500으로 옮길 수 있는지와 영문학을 추가할 수 있는지 담당 영어 교사에게 함께 확인하세요.'),
+             ('학교 핸드북에 0511 Core는 C가 최고라고 나오는데, 지금도 그런가요?',
+              'Cambridge 0511로 접수한다면 아닙니다. Cambridge는 2024년 시험부터 Core·Extended 구분을 폐지했고, 2027~2029년 요강에서도 모든 응시자에게 A*부터 G까지의 등급을 열어 둡니다. 학교 책자의 옛 표기와 실제 '
+              '등록이 헷갈리면 시험 담당에게 접수 코드와 응시 연도를 확인하세요.'),
+             ('한국 여권이면 해로우 방콕 Sixth Form에서 IELTS를 따로 봐야 하나요?',
+              'Sixth Form Handbook은 영어권이 아닌 나라 여권으로 해외 대학에 지원하는 학생에게 IELTS나 Duolingo 같은 영어 능력 시험을 요구하고, 학교가 두 시험 준비 수업을 연다고 적습니다. Remove and Fifth Form '
+              'Handbook도 ESL과 English for Academic Progress를 Sixth Form에서 보는 IELTS의 기초로 소개합니다. 과외에서는 학교 IGCSE 영어 과목 준비를 우선하고, IELTS 쓰기 과제 유형은 학교 수업과 겹치지 '
+              '않는 범위에서 다룹니다.'),
+             ('기숙사에 있는 아이도 저녁에 온라인 과외를 받을 수 있나요?',
+              '학교 The Knoll 기숙사(Year 6~10) Handbook(2026년 8월 25일 버전)은 개인 온라인 과외를 한 번에 최대 1시간, 16:00~17:00 또는 감독 자습이 끝난 19:30 이후에 잡도록 하고, 18:30~19:30 자습 '
+              '시간과 식사·하우스 미팅·소등 이후에는 금지합니다. 핸드북은 격일 일정, 휴식이 포함된 주말 최대 2시간, 주당 4~5시간 이내를 안내합니다. 16시 수업은 방과 후 활동이 끝났을 때만 가능하며, 수업 장소는 공용 공간이나 The Hub입니다. '
+              '이 기준은 The Knoll 안내이므로, 다른 기숙사라면 해당 하우스에 확인하세요.')],
+     'teachers': ['T001', 'T013', 'T025'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Remove IGCSE English as a Second Language (비격식 이메일과 Speaking), Fifth Form First Language English (읽기 시험지 language analysis)',
+     'sources': [{'url': 'https://heyzine.com/flip-book/e06f1d49d1.html',
+                  'label': '해로우 방콕 공식 Remove and Fifth Form Handbook (version 06.10.2026, 학년도 표기 없음, 학교 Shell Remove and Fifth Form 페이지 연결 · 4·10쪽 필수 '
+                           '과목과 추가 IGCSE, 12쪽 English for Academic Progress, 24~26쪽 First Language English·ESL·English Literature)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://heyzine.com/flip-book/sixthformhandbook-harrowbkk.html',
+                  'label': '해로우 방콕 공식 Sixth Form Handbook (version 05.10.2026, 학년도 표기 없음 · 9쪽 진학 기준, 10·37·38쪽 IELTS·Duolingo와 Extension Curriculum, 22쪽 '
+                           'English Literature)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://heyzine.com/flip-book/8932032481.html',
+                  'label': '해로우 방콕 공식 Shell Handbook (version 01.10.2026, 학년도 표기 없음 · 10쪽 English First Language and Literature, 11쪽 Academic English)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.harrowschool.ac.th/academic/upper-school/shell-remove-and-fifth-form',
+                  'label': '해로우 방콕 공식 Shell, Remove and Fifth Form 페이지 (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.harrowschool.ac.th/faqs',
+                  'label': '해로우 방콕 공식 FAQs: 영어 지원과 IGCSE 과목 (학년도 미표기; 과목 경로는 최신 버전 표기가 있는 핸드북 참조)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://heyzine.com/flip-book/boardinghandbook-theknoll',
+                  'label': '해로우 방콕 공식 The Knoll Boarding Handbook (Year 6~10, version 25.08.2026, 학교 The Knoll 페이지 연결 · Private Tuition)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://heyzine.com/flip-book/harrow-behaviour-policy.html',
+                  'label': '해로우 방콕 공식 Behaviour Policy HS2.2.02 (Next Review Date 15/08/2026 표기 · 행동 단계표의 AI 포함 기기 오용·학업 부정)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/721343-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge IGCSE English as a Second Language (Count-in Speaking) 0511 요강 (2027·2028·2029 시험용)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge IGCSE First Language English 0500 요강 (2027·2028·2029 시험용)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/637163-2024-2026-syllabus.pdf',
+                  'label': 'Cambridge 0511 2024~2026 시험 요강: 31쪽 단계 구분 및 요약 문항 폐지',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/English%20Literature/2016/Specification%20and%20sample%20assessments/international-gcse-english-literature-specification.pdf',
+                  'label': 'Pearson Edexcel International GCSE English Literature 선형 과목 명세(4ET1, Issue 3, 2025년 8월) — 학교 응시 코드 미확인',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/English%20Literature/2023/specification-and-sample-assessments/international-gcse-in-english-literature-modular-specification.pdf',
+                  'label': 'Pearson Edexcel International GCSE English Literature 모듈형 과목 명세(4XET1, Issue 2) — 학교 응시 코드 미확인',
+                  'checked': '2026-12-31'}],
+     'photo': True},
+    # ---------------------------------------------------------------- international-school-bangkok english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'international-school-bangkok',
+     'key': 'english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(English 9·10·11·12, Transitional English 9·10, AP English Language and Composition·AP English Literature and Composition, IB '
+                     'English A Language and Literature·IB English A Literature·IB English B)',
+     'title': '방콕 국제학교(ISB) 영어 과외 · English 9·10·AP English Language and Composition·AP English Literature and Composition·IB English A Language and '
+              'Literature·IB English A Literature',
+     'head_title': '방콕 국제학교(ISB) 영어 과외 · English 9·10·AP Lang·AP Lit·IB English A',
+     'desc': '방콕 국제학교(ISB) 영어 과외. English 9 팟캐스트·English 10 Ten Talk 발표, AP English Language and Composition·IB English A Language and Literature 대비. '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['니차다타니 고등부 · 졸업 영어 4학점', 'English 9 팟캐스트 · English 10 Ten Talk', 'AP 영어 작문·문학 · IB English A/B'],
+     'answer': 'ISB English 10 과외를 알아보는데, Ten Talk 발표 연습이 Grade 11 AP 영어 준비에도 도움이 될까요? ISB가 2026년 12월에 낸 2027–28 과목 안내서에서 English 10은 한 해의 읽기·쓰기·말하기를 '
+               '종합하는 Ten Talk 발표로 끝나고, Grade 11·12의 AP 영어 두 과목은 English 10 성적 B+ 이상과 현재 영어 담당 교사의 추천을 함께 요구합니다. 발표에서 익힌 근거 설명은 AP 작문으로 이어지므로, 인터튜터 1:1 '
+               '화상수업에서는 English 10 Ten Talk에 필요한 주장과 근거의 연결을 한국어로 풀어 보고, 연습용 연설문에 밑줄 친 표현이 청중을 어떻게 설득하는지 영어로 말한 뒤 분석 문단으로 써 봅니다.',
+     'curr_line': 'ISB 미국식 고등부(2027–28 과목 안내서 기준): Grade 9·10 English 9·10 필수 → Grade 11·12 English 11·12, AP 영어, IB DP 영어 또는 SUPA 과목 선택',
+     'facts': [('매 학년 영어, 졸업 영어 4학점', 'ISB 고등부 졸업 요건에서 영어는 4학점이며 학생은 해마다 영어를 듣습니다. Grade 9와 Grade 10에는 각각 English 9와 English 10을 들어야 합니다.', 0),
+               ('팟캐스트에서 Ten Talk로',
+                'English 9는 분석 에세이·광고 만들기·팟캐스트를 다루며 교사와의 정기 면담으로 초고를 다듬고, 화자의 목소리·관점·청중을 고려하는 팟캐스트로 마무리합니다. English 10은 소설·회고록·희곡·연설문·뉴스를 읽고 분석·설득 에세이와 '
+                '회고문을 쓴 뒤 Ten Talk 발표로 끝납니다.',
+                0),
+               ('AP 영어 두 과목의 공통 입구',
+                'AP English Language and Composition과 AP English Literature and Composition은 모두 Grade 11·12의 1년 과목입니다. 2027–28 안내서는 두 과목 모두 English 10 '
+                '성적 B+ 이상과 현재 영어 담당 교사 추천을 요구합니다.',
+                0),
+               ('IB English A SL·HL의 조건 차이',
+                'IB English A의 Language and Literature와 Literature는 둘 다 2년 과정입니다. 두 과목 모두 SL은 English 10 성적 B+ 이상, HL은 여기에 현재 영어 담당 교사의 추천까지 필요합니다. '
+                'English A Literature는 SL 7작품, HL 10작품을 읽습니다.',
+                0),
+               ('IB Diploma와 AP 영어를 함께 신청할 수 있는지', 'ISB 고등부 프로필은 전체 IB Diploma를 밟는 학생은 AP 과목을 들을 수 없다고 명시합니다. 프로필의 혼합 과정은 개별 과목을 조합하는 별도 경로입니다.', 1),
+               ('안내서는 개설 가능 목록입니다', 'ISB는 고등부 과목 안내서를 매년 12월에 내고, 이를 보장된 시간표가 아닌 개설 가능 목록으로 설명합니다. 대부분의 과목은 최소 10명이 신청해야 열립니다.', 2)],
+     'courses': [('Grade 9', 'English 9', '1년 필수. Grade 8 English·Humanities 또는 동등 과정이 선수 조건입니다.'),
+                 ('Grade 10', 'English 10', '1년 필수. English 9가 선수 과목이며, Grade 11의 IB·AP·ISB 영어 과목 진입을 준비합니다.'),
+                 ('Grade 9·10',
+                  'Transitional English 9·10',
+                  'EAL 배치가 필요한 영어 학점 과목으로 각각 해당 학년의 영어 요건을 충족합니다. Transitional English 10은 Grade 11 영어 과목 진입을 준비합니다.'),
+                 ('Grade 11 → 12',
+                  'English 11 → English 12',
+                  'English 11의 선수 과목은 English 10, English 12의 선수 과목은 English 11입니다. English 12에는 진로 준비 문서 쓰기가 포함됩니다.'),
+                 ('Grade 10~12',
+                  'AP Seminar',
+                  '2027–28 안내서의 Grade 10 수강 가능 AP 목록에 있습니다. AP 과목은 신청서를 내야 하며, Grade 10은 연간 AP 최대 3과목, Grade 11·12는 최대 4과목입니다.'),
+                 ('Grade 11·12',
+                  'AP English Language and Composition / AP English Literature and Composition',
+                  '각 1년. English 10 성적 B+ 이상과 현재 영어 담당 교사 추천이 두 과목의 공통 조건입니다.'),
+                 ('Grade 11·12',
+                  'SUPA: Writing Culture: Introduction to Creative Nonfiction',
+                  'Syracuse University 이중 등록 1년 과목. English 10 또는 English 11 최종 성적 B+ 이상과 현재 영어 담당 교사 추천이 필요합니다.'),
+                 ('Grade 11~12', 'IB English A Language and Literature SL·HL', '2년. English 10 성적 B+ 이상이 필요하며, HL에는 현재 영어 담당 교사 추천과 문학 에세이 평가가 추가됩니다.'),
+                 ('Grade 11~12', 'IB English A Literature SL·HL', '2년. SL 7작품·HL 10작품. English 10 성적 B+ 이상이 필요하며, HL에는 현재 영어 담당 교사 추천이 추가됩니다.'),
+                 ('Grade 11~12', 'IB English B SL·HL', '2년, 영어 학점. EAL 배치가 선수 조건이며 이 과목으로 Grade 11·12 영어 요건을 충족합니다.')],
+     'general': [('College Board AP 영어: AP Lang과 AP Lit',
+                  'AP English Language and Composition(언어와 작문)은 비문학의 설득 방식을 분석하고 근거를 들어 논증하는 과목입니다. AP English Literature and Composition(문학과 작문)은 '
+                  '소설·시·희곡을 읽고 작품에 대한 해석을 글로 뒷받침합니다.'),
+                 ('IB English A의 개별 구술(Individual Oral)',
+                  'Language and Literature(언어와 문학)는 문학 작품과 비문학 자료를 하나의 글로벌 이슈에 연결해 분석합니다. Literature(문학)의 구술은 번역 문학 작품과 해당 언어로 쓰인 문학 작품을 다룹니다.')],
+     'lesson': ['ISB English 9 과외에서 팟캐스트 준비를 한다면, 30초짜리 연습 녹음을 듣고 청중이 화자와 상황을 알아차리는 지점을 표시한 뒤 학생이 도입부를 다시 말해 봅니다.',
+                'English 10 Ten Talk 연습에서는 슬라이드를 넘겨도 주장이 이어지는지 확인하고, 학생이 연습용 회고문에서 고른 장면이 발표의 요점을 왜 뒷받침하는지 자기 말로 설명하게 합니다.',
+                'ISB 안내서는 AP English Language and Composition 수강생이 AP Language 시험을 준비한다고 적고 있으므로, AP English Language and Composition 과외는 교내 에세이 마감과 5월 '
+                'AP 시험을 달력에 따로 놓고 비문학 수사 분석과 자료 종합형 글쓰기를 어떤 순서로 연습할지 정합니다.',
+                'ISB IB English A Language and Literature 과외는 Paper 1처럼 낯선 광고·기사 지문을 골라, 표현이 독자의 해석을 어떻게 이끄는지 한국어로 먼저 정리하고 학생이 근거 두 개를 영어로 설명한 뒤 글로 '
+                '옮깁니다.',
+                'ISB 핸드북은 학생 본인의 과제 작성과 과제별 AI 지침 준수를 요구합니다. 그래서 Ten Talk 대본이나 IB 구술 원고에는 손대지 않고, 따로 만든 연습 자료로 학생이 주장과 근거를 직접 연결하도록 돕습니다.'],
+     'faq': [('ISB에서 AP English Literature and Composition 과외를 알아보는데, AP Lang을 먼저 들어야 하나요?',
+              '2027–28 ISB 과목 안내서는 AP English Language and Composition 선이수를 요구하지 않습니다. 두 과목에 적힌 선수 조건은 똑같이 English 10 성적 B+ 이상과 현재 영어 담당 교사의 추천입니다.'),
+             ('ISB Grade 10에서 English 10과 AP Seminar를 같은 해에 들을 수 있나요?',
+              '2027–28 안내서에서 AP Seminar는 Grade 10이 들을 수 있는 AP 과목 목록에 있습니다. Grade 10은 한 해 AP를 최대 3과목까지 들을 수 있고, AP 과목마다 신청서를 내야 하며 대부분 교사 추천이 필요합니다. '
+              'Grade 10 AP Seminar의 세부 성적 조건은 신청 시기 학교 안내로 확인하세요.'),
+             ('ISB IB English A에서 Lang & Lit와 Literature의 읽기 시험은 어떻게 다른가요?',
+              'ISB 안내서에서 Language and Literature 시험지 하나는 낯선 비문학 텍스트의 안내형 분석이고, IB 공식 설명상 Literature의 Paper 1은 낯선 문학 지문을 분석합니다. 두 과목 모두 개별 구술 평가가 있고, '
+              'HL에는 문학 에세이가 더해집니다.'),
+             ('ISB 시간표에 Transitional English 10이 있으면 영어 졸업 학점에 들어가나요?',
+              '네. EAL 배치 과목인 Transitional English 10은 영어 학점으로 Grade 10 영어 요건을 충족합니다. Grade 11·12의 IB English B도 EAL 배치가 선수 조건인 영어 학점 과목으로, Grade 11·12 '
+              '영어 요건을 충족합니다.'),
+             ('ISB에 내는 Ten Talk 대본을 과외에서 고치거나 AI로 써도 되나요?',
+              'ISB의 2026–27 학생 핸드북은 과외 교사 등이 대신 과제를 작성하지 않도록 하고, AI 허용 여부와 범위는 과제별 담당 교사 지침을 따르도록 안내합니다. 허용된 생성형 AI 사용도 출처를 밝혀야 합니다. 인터튜터 수업에서는 학교에 낼 '
+              '대본에 손대지 않고, 따로 만든 연습 원고로 말하기와 고쳐 쓰기 과정을 익힙니다.')],
+     'teachers': ['T025', 'T201', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Grade 9 English 9 (팟캐스트 도입에서 청중에게 상황 설명하기), Grade 10 English 10 (Ten Talk에서 근거를 말로 이어 가기), Grade 11 AP English Language and '
+                     'Composition (자료 종합 에세이에서 출처 연결하기)',
+     'sources': [{'url': 'https://resources.finalsite.net/images/v1797568272/isbacth/vxd1anzg3tfyyly25mwa/2027-28HSProgramofStudies.pdf',
+                  'label': 'ISB High School Program of Studies 2027–2028(2026년 12월 발행) 14·17·30~35·108~109쪽: 졸업 요건, AP 목록, English·EAL 과목과 선수 조건',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://resources.finalsite.net/images/v1789459327/isbacth/eqxhwn7juqudk6t00jq3/SchoolProfile.pdf',
+                  'label': 'ISB 2026–27 High School Profile 1·3쪽: 영어 졸업 학점, AP·IB 과목과 수강 제한',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.isb.ac.th/curriculum-academics-learning/high-school/high-school-program',
+                  'label': 'ISB 공식 High School Program: 과목 안내서 매년 12월 발행, 개설 가능 목록과 최소 인원 원칙',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://docs.google.com/document/d/110BTnd-v2lINUbcpApeLjPj7vlSig21Uu7bW9V7m9Io/pub#h.jwmennq4sf3d',
+                  'label': 'ISB 2026–27 High School Student Handbook 30쪽: Academic Integrity·과외·AI 사용',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://apcentral.collegeboard.org/media/pdf/ap-english-literature-and-composition-course-overview.pdf',
+                  'label': 'College Board AP English Program: AP 영어 언어와 문학의 범위',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://ibpublishing.ibo.org/exinst/apps/exinst/pdf.html?chapter=1&doc=EX_instructions_2026_e&part=8',
+                  'label': 'IB Language A Examiner Instructions 2026: 두 Language A 과목의 구술 근거 자료',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://apcentral.collegeboard.org/courses/ap-english-language-and-composition/exam',
+                  'label': 'College Board AP English Language and Composition 시험 형식: 수사 분석·자료 종합·논증',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature',
+                  'label': 'IB Language A: literature: 미공개 문학 지문 분석과 개별 구술 평가',
+                  'checked': '2026-12-31'}]},
+    # ---------------------------------------------------------------- nist-international-school ib-english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'nist-international-school',
+     'key': 'ib-english',
+     'hub': 'english',
+     'subject': 'IB 영어',
+     'subject_full': 'IB 영어(MYP Language & Literature·English Language Acquisition·DP English A Literature·English A Language & Literature·English B, '
+                     'English (NIST Course))',
+     'title': 'NIST 국제학교(NIST 방콕) IB 영어 과외 · MYP Language & Literature·English A Literature·English A Language & Literature·English B',
+     'head_title': 'NIST 방콕 국제학교 IB 영어 과외 · English A Lit·Lang & Lit·English B',
+     'desc': '방콕 NIST 국제학교 IB 영어 과외. Year 11 MYP 영어 수업의 맥베스 영화 비교부터 DP English A Literature·Lang & Lit, English B의 작문·구술까지. 1:1 화상수업과 20분 무료 테스트.',
+     'chips': ['Year 7~11 MYP · Year 12~13 DP', 'English A Literature·Lang & Lit SL/HL', 'English B SL/HL · English (NIST Course)'],
+     'answer': 'NIST Year 11에서 『맥베스(Macbeth)』 영화 비교를 배우면, Year 12 English A에서도 같은 방식으로 분석하게 될까요? 2026–27 MYP 안내서에는 『맥베스』 영화 비교 분석이 나오지만, 2026–2028 Year '
+               '12·13 안내서는 English A를 영문학(Literature)과 영어 언어와 문학(Language & Literature)으로 나눕니다. 두 과목 모두 비교 에세이를 쓰지만 Paper 1에서 Literature는 문학 지문을, '
+               'Language & Literature는 비문학 자료를 분석합니다. 인터튜터의 NIST English A Language & Literature 과외는 1:1 화상수업에서 『맥베스』의 두 연출을 견주던 방식이 Paper 2의 작품 두 편 비교로 '
+               '어떻게 이어지는지 한국어로 정리하고, Paper 1 대비로는 처음 보는 대중교통 개편 인포그래픽이 어떤 수치를 크게 보여 주는지 영어로 분석합니다.',
+     'curr_line': 'Year 7~11 MYP 영어(2026–27 MYP Programme Overview) → Year 12~13 DP English A·English B 또는 English (NIST Course)(2026–2028 Years 12 & 13 '
+                  'Programme Guide)',
+     'facts': [('MYP 영어 두 과목군',
+                'NIST의 MYP는 Year 7~11입니다. 2026–27 안내서는 영어를 Language & Literature(언어와 문학)와 Language Acquisition(언어 습득) 두 과목군에 각각 올려 두고, Year 11 영어 활동으로 '
+                '셰익스피어의 『맥베스』 영화 비교 분석을 소개합니다.',
+                1),
+               ('영어 습득반의 교과 지원',
+                'Year 7~11 English Language Acquisition(ELA) 학생은 영어 수업 외에도 Individuals and Societies(개인과 사회)와 Science(과학) 수업에서 ELA 교사의 지원을 받습니다. Year '
+                '12~13에 IB English B를 선택할 기회도 있습니다.',
+                2),
+               ('Year 10·11 시험과 성적표',
+                'NIST MYP는 다른 학생과의 순위가 아니라 사전 평가 기준으로 성취를 봅니다. 학교 안내서는 Year 10·11의 2학기 말에 정식 학교 시험을 치른다고 안내합니다. Veracross 성적표와 학년 중간 및 학년 말 리포트에서 진도를 '
+                '확인할 수 있고, 리포트에는 교과 기준별 평가와 개선 목표가 실립니다.',
+                1),
+               ('영어는 두 English A가 모두 있는 언어',
+                '2026–2028 안내서의 Group 1 목록에서 Literature 과목이 있는 언어는 English·Korean·Hindi이고, English는 Language & Literature 목록에도 올라 있습니다. 다만 IB Diploma '
+                '과목은 수요와 시간표에 따라 개설이 달라지고, 과목별로 최소 5명이 등록해야 열린다고 밝힙니다.',
+                0),
+               ('English A: 영문학과 영어 언어와 문학',
+                'English A Literature와 English A Language & Literature는 모두 SL·HL로 안내됩니다. Literature는 HL 13편·SL 9편의 문학 작품을 공부합니다. Language & Literature는 '
+                'HL 6편·SL 4편의 문학 작품과 비문학 자료를 함께 다룹니다. 둘 다 Paper 2에서 수업에서 읽은 문학 작품 두 편을 비교하고, HL에서는 별도 에세이(HL Essay)를 제출합니다.',
+                0),
+               ('English B: SL 권장과 HL 요건',
+                'English B는 영어를 추가 언어로 배우는 SL·HL 과목입니다. 학교 안내서의 Language B 요건은 SL에 MYP Phase 3을 성공적으로 마칠 것을 권장하고, HL에는 Phase 4를 최소 1년 이수할 것을 요구합니다. 두 레벨 '
+                '모두 작문 25%, 듣기·읽기 50%, 개인 구술 25%로 평가하고, HL은 문학 작품 두 편도 공부합니다.',
+                0),
+               ('English (NIST Course): 포트폴리오 발표',
+                'IB Courses와 NIST Courses를 섞는 경로와 NIST Courses만 듣는 경로에는 English (NIST Course)가 있습니다. Reading the news에서는 인쇄·디지털 저널리즘, Graphic novels에서는 '
+                '그림과 글로 이야기를 전달하는 방식을 다룹니다. 프로젝트와 발표를 포함한 내부평가로만 채점하며, Year 12·13 각 학년 말에 포트폴리오를 발표합니다.',
+                0)],
+     'courses': [('Year 7~11 (MYP)', 'Language & Literature (English)', '학교 안내서의 Year 11 영어 활동: Macbeth 영화 비교 분석.'),
+                 ('Year 7~11 (MYP)', 'English Language Acquisition (ELA)', '개인과 사회·과학 수업에도 ELA 교사가 지원하며, Year 12~13에 English B 선택 가능.'),
+                 ('Year 12~13 (DP)', 'English A Literature (SL / HL)', '높은 독해력·독립적 비평 능력·문학 읽기와 토론에 대한 흥미. Paper 1 문학 지문 분석.'),
+                 ('Year 12~13 (DP)', 'English A Language & Literature (SL / HL)', '높은 언어 유창성·다양한 텍스트를 읽고 토론하는 능력. Paper 1 비문학 분석.'),
+                 ('Year 12~13 (DP)', 'English B (SL / HL)', 'SL: MYP Phase 3 성취 권장. HL: Phase 4 최소 1년 이수. HL은 문학 작품 2편.'),
+                 ('Year 12~13 (NIST Course)', 'English (NIST Course)', 'IB·NIST 혼합 경로 또는 NIST Courses 경로. 내부평가와 학년 말 포트폴리오 발표.')],
+     'general': [('MYP 언어와 문학: 읽기에서 보기와 발표까지',
+                  'IB의 MYP Language and Literature는 듣기, 말하기, 읽기, 쓰기, 보기, 발표의 여섯 기술을 기릅니다. 문학과 비문학 모두를 다루므로, 글의 줄거리를 아는 것과 제작자가 어떤 독자에게 어떤 효과를 내려 했는지 '
+                  '설명하는 것은 다른 연습입니다.'),
+                 ('DP 언어와 문학: 처음 보는 자료와 수업에서 읽은 작품을 구분합니다',
+                  'IB Language A: Language and Literature의 두 시험지는 다르게 준비합니다. 하나는 처음 보는 비문학 자료를 분석하는 시험이고, 다른 하나는 수업에서 읽은 문학 작품 두 편을 놓고 주어진 질문에 비교로 답하는 '
+                  '시험입니다.')],
+     'lesson': ['NIST MYP Language & Literature 과외는 Year 11 영어 수업의 『맥베스』 영화 비교에 맞춰, 같은 대사를 서로 다르게 연출한 두 장면에서 화면 거리와 대사 사이의 침묵을 살핍니다. 인물에 대한 관객의 판단이 왜 '
+                '달라지는지 영어로 한 문단에 정리하고, Year 10·11은 2학기 말 학교 시험 범위와 교과 기준별 피드백을 보고 다음 연습을 정합니다.',
+                'English A Literature의 개인 구술(IO)을 앞두면, 영어 원작과 번역 문학의 연습 발췌문에서 같은 세계적 쟁점이 각각 어느 문장에 드러나는지 표시합니다. 학교가 공지한 구술 날짜를 기준으로 근거를 골라 말하는 연습과 교사의 '
+                '후속 질문에 답하는 모의 구술을 나눕니다.',
+                'English A Language & Literature에서 Paper 1을 준비할 때는 미술관 벽면 해설(wall text) 한 편의 시각적 위계(visual hierarchy)를 한국어로 풀어 본 다음, 작품명·제작 연도·해설문 가운데 '
+                '관람 목적을 실제로 뒷받침하는 요소를 골라 영어로 분석합니다. Paper 2를 앞둔 주에는 비문학 분석 대신 두 작품을 한 질문에 묶는 데 수업 시간을 씁니다.',
+                'English B의 Paper 2는 듣기와 읽기를 함께 보므로, NIST 안내서의 Sharing the planet 주제로 짧은 안내 방송과 공지문을 각각 풉니다. 학생이 놓친 정보가 소리로 들었을 때의 문제인지, 글에는 있지만 함축된 뜻을 '
+                '놓친 것인지에 따라 다음 연습을 달리합니다.',
+                'English (NIST Course)의 Graphic novels 단원에서는 연습용 만화 한 페이지에서 칸 사이에 생략된 시간을 추론하고, 그 추론을 뒷받침하는 그림을 짚어 영어로 발표합니다. NIST의 학년 말 포트폴리오 발표를 앞두고도 '
+                '연습 자료로만 발표를 점검하며, 제출할 자료는 학생이 직접 만듭니다.'],
+     'faq': [('NIST 중등부 ELA는 영어 시간 밖에서도 지원하나요?',
+              '네. 학교 English Language Support 안내에는 Year 7~11 ELA 교사가 Individuals and Societies와 Science 수업에서도 지원한다고 적혀 있습니다. 과외 상담에서는 영어 지문을 읽는 데 막히는지, '
+              '과학 시간에 변화의 원인을 영어로 설명하는 데 막히는지 구분해 알려 주세요.'),
+             ('NIST English B 과외를 찾는데, MYP Phase 3을 마치면 Year 12에 HL을 고를 수 있나요?',
+              'NIST의 2026–2028 안내서에서 Phase 3 성취는 SL 권장 기준입니다. HL은 Phase 4를 최소 1년 이수하도록 적혀 있습니다. Phase는 학년이 아니라 언어 숙련 단계이므로, Year 11 과목 상담 전에 현재 단계와 이수 '
+              '기간을 영어 담당 교사에게 확인하세요.'),
+             ('English A Literature의 개인 구술에는 영어 원작 두 편을 골라도 되나요?',
+              'NIST 안내서의 Literature 개인 구술은 영어 원작과 번역 문학에서 각각 한 발췌문을 다룹니다. 반면 English A Language & Literature의 개인 구술은 문학과 비문학 자료를 하나의 세계적 쟁점(global '
+              'issue)으로 연결하는 방식입니다.'),
+             ('NIST 자체 영어 과목도 DP 영어처럼 외부 시험을 보나요?',
+              'English (NIST Course)는 프로젝트와 배운 기술을 보여 주는 발표 등을 학교가 내부 평가하며 외부 시험이 없습니다. Year 12와 Year 13이 끝날 때 각각 포트폴리오를 발표하므로, 학교에서 내 준 포트폴리오 일정과 평가 '
+              '기준을 먼저 확인하세요.'),
+             ('NIST English A HL Essay에서 외부 도움이나 AI는 어디까지 쓸 수 있나요?',
+              'NIST 안내서는 IB Diploma 수여 요건에 학업 부정 제재를 받지 않았을 것을 명시합니다. IB는 평가물에 AI 생성 내용을 포함하면 본문과 참고문헌에 출처를 밝혀야 한다고 안내합니다. 과제별 허용 범위는 NIST 교사에게 먼저 '
+              '확인하세요. 인터튜터는 제출할 HL Essay의 논지나 문장을 대신 쓰지 않고, 별도 자료로 인용과 해석을 구분하는 연습만 합니다.')],
+     'teachers': ['T025', 'T201', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 11 MYP English (맥베스 영화 두 편의 연출 차이를 근거로 쓰기), Year 12 English B SL (Paper 2 듣기에서 화자가 암시하는 뜻 찾기)',
+     'sources': [{'url': 'https://drive.google.com/file/d/1CK6oxcwNVzYRHHR9okAL5DmK4zkzOVhC/view',
+                  'label': 'NIST 2026–2028 Years 12 & 13 Programme Guide (인쇄 6·12~14·27·30·57·59~60·84~85쪽)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://drive.google.com/file/d/1IiTD9S1jv_DksHIbMRzXTjEbn-aPucM7/view',
+                  'label': 'NIST 2026–27 MYP Programme Overview (PDF 5·7·21쪽)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nist.ac.th/learning/english-language-support',
+                  'label': 'NIST English Language Support: Secondary ELA (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nist.ac.th/learning/secondary/myp-programme-overview',
+                  'label': 'NIST Middle Years Programme: Year 7~11 (학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/middle-years-programme/curriculum/language-and-literature',
+                  'label': 'IB MYP Language and Literature 공식 과목 설명 (2026-02-19 갱신)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature',
+                  'label': 'IB DP Language A: Language and Literature 공식 과목·평가 설명 (2026-02-19 갱신)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/artificial-intelligence-ai-in-learning-teaching-and-assessment',
+                  'label': 'IB 평가물 AI 출처 표시 공식 안내 (2026-02-19 갱신)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/middle-years-programme/curriculum/language-acquisition',
+                  'label': 'IB MYP Language Acquisition의 Phase 구분 (2026-02-19 갱신)',
+                  'checked': '2026-12-31'}]},
+    # ---------------------------------------------------------------- ruamrudee-international-school english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'ruamrudee-international-school',
+     'key': 'english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(English 9·10, ELD English 9·10, English Literature and Composition·English Language and Research(2026–27판 편성표)·English '
+                     '11·12(2027–28판), AP English Literature and Composition·AP English Language and Composition, IB English A Language & Literature·IB '
+                     'English A Literature·IB English A Literature & Performance·IB English B HL)',
+     'title': '루암루디 국제학교(RIS) 영어 과외 · English 9·10·AP English Literature and Composition·AP English Language and Composition·IB English A·English B',
+     'head_title': '루암루디 국제학교(RIS) 영어 과외 · English 9·10·AP 영어·IB English A·B',
+     'desc': '루암루디 국제학교(RIS) 영어 과외. English 9·10 문학 분석부터 격년 개설 AP English Literature and Composition, IB English A Language & Literature까지 학교 과목에 맞춘 1:1 '
+             '화상수업, 20분 무료 테스트.',
+     'chips': ['방콕 민부리 · 졸업 영어 5학점, 매 학기 영어 수강', 'AP 영어 2과목 격년 개설 · 2026–27은 Literature', 'IB English A 3과목 · IB English B HL'],
+     'answer': 'RIS 2027–28 과목 신청표에 AP English Language and Composition(언어와 작문)을 적으려는데, English 10의 B 성적으로도 지원할 수 있을까요? 새 안내서는 2027–28 개설 예정인 이 과목에 영어 '
+               '교사의 추천을 요구하고, English 10 또는 IB English SL·HL 1년 차에서 B+ 이상을 받거나 AP English Literature and Composition을 통과해야 한다고 적습니다. 인터튜터의 1:1 화상수업인 RIS '
+               'AP English Language and Composition 과외에서는 연설문에 되풀이된 표현이 어떤 청중에게 통할지 한국어로 토론한 뒤, 같은 표현이 다른 청중에게도 설득력 있는지 영어로 논증합니다.',
+     'curr_line': '미국식 고등부 · Grade 9~10 English 9·10 또는 ELD English 9·10 → Grade 11~12 일반 영어, AP 영어(격년) 또는 IB DP English A·B. 일반 영어는 2026–27판과 2027–28판의 '
+                  '과목명이 다릅니다.',
+     'facts': [('졸업 영어 5학점, 매 학기 영어',
+                '2026–27 고등부 과목 안내서는 졸업에 영어 5.0학점을 요구하고, RIS 입학 전에 딴 영어 학점과 관계없이 모든 학생이 매 학기 영어를 듣도록 합니다. English 9와 English 10은 각각 1.5학점이며 4일 중 3일 '
+                '수업합니다.',
+                0),
+               ('English 9·10에서 하는 일',
+                'English 9는 셰익스피어를 포함한 희곡·소설·시·비문학·미디어 텍스트를 읽고, 셰익스피어 공연 활동과 독립 읽기 프로그램을 둡니다. English 10은 주제·인물 변화·문학 기법에 대한 문학 분석 글을 자신 있게 쓰는 것을 목표로 '
+                '하고, IB 영어 과목을 준비하도록 IB 개념을 소개합니다.',
+                0),
+               ('AP 영어는 해마다 번갈아 개설',
+                '2026–27 안내서에는 AP English Literature and Composition이 2026–27에, AP English Language and Composition이 2027–28에 열린다고 적혀 있습니다. 이 판에는 두 과목 '
+                '모두 Grade 10 성적, 영어 교사 추천, English 10 또는 IB English SL·HL 1년 차의 A 또는 B가 신청 기준으로 나옵니다.',
+                0),
+               ('2027–28 공개본의 AP 영어 기준',
+                '2027–28 안내서는 AP English Language and Composition을 2027–28에, AP English Literature and Composition을 2028–29에 개설한다고 적습니다. 두 과목 모두 영어 교사 '
+                '추천을 요구하며 English 10 또는 IB English SL·HL 1년 차 B+ 이상을 받거나 다른 AP 영어 과목을 통과해야 합니다.',
+                1),
+               ('AP 시험을 보지 않으면',
+                '2026–27 안내서에 따르면 AP 수강생은 5월 외부 시험에 응시하는 것이 원칙입니다. 미응시자는 학교 내부 시험을 치르며, 이 시험은 최종 성적의 30%를 차지합니다. 성적표에는 AP 표시와 GPA 가중치가 적용되지 않습니다. Grade '
+                '9는 AP를 들을 수 없고 Grade 10은 최대 두 과목까지 들을 수 있습니다.',
+                0),
+               ('IB English A 세 과목',
+                '2026–27 IB 과목표의 Group 1 영어는 English A Language & Literature SL·HL, English A Literature SL·HL, English A Literature & Performance '
+                'SL입니다. 공부하는 문학 작품은 Language & Literature SL 4편·HL 6편, Literature SL 9편·HL 13편이며, 두 HL 과목은 Grade 10 B 이상이 조건입니다.',
+                0),
+               ('IB English B HL',
+                'IB English B는 HL만 있고 2년 동안 매일 수업하며, ELD 교사나 고등부 카운슬러의 추천이 조건입니다. 정체성·경험·인간의 창의성·사회 조직·지구 공유 다섯 주제를 다루고 문학 요소도 포함합니다.',
+                0),
+               ('같은 언어로 두 과목은 불가',
+                '2027–28 공개본은 IB Group 1과 Group 2 과목을 서로 다른 언어로 들어야 하며 같은 언어를 공부하는 과목을 여러 개 들을 수 없다고 적습니다. Group 1 과목을 두 개 들으면 Group 2는 필수가 아닙니다.',
+                1),
+               ('ELD 배치와 종료',
+                '신입생은 WIDA Screener 결과로 ELD 프로그램 배치가 정해지고, 종료는 학업 성취·ELD 성취·WIDA MODEL 점수·MAP Reading과 MAP Language 백분위 다섯 기준으로 판단합니다. 고등부 ELD 프로그램은 '
+                'Grade 10 말에 끝나며, ELD English 9·10은 정규반과 대체로 같은 교재를 쓰되 수준에 맞춰 지도하고 평가합니다. 영어 수준에 따라 수정 교재나 대체 교재를 쓰기도 합니다.',
+                0),
+               ('Grade 11~12 일반 영어 과목명',
+                '2026–27판의 일반 영어는 English Literature and Composition(2026–27)과 English Language and Research(2027–28 예정)를 번갈아 여는 구조였지만, 2027–28 공개본의 영어 '
+                '과목표에는 English 11과 English 12가 실려 있습니다.',
+                1),
+               ('올해 열리지 않는 영어 과목 표시',
+                '2026–27 High School Profile의 영어 과목 목록은 AP Language and Composition과 English Language and Research에 2026–27학년도 미개설 표시(*)를 붙였습니다.',
+                2),
+               ('College Board 승인 기록',
+                'College Board AP Course Ledger의 RIS 화면에는 2025–26과 2026–27 모두 English Language and Composition과 English Literature and Composition이 각 1건 '
+                '승인 과목으로 나옵니다. 승인 기록과 그해 실제 개설은 학교 과목 안내로 따로 확인해야 합니다.',
+                3),
+               ('IBO 등록 영어 과목',
+                'IBO의 RIS 학교 항목(001044)에는 English A LAL, English A Lit, English B, Lit and Perf가 학생 등록 과목으로 표시됩니다. 이 목록에는 학년도와 SL·HL 구분이 없습니다.',
+                4),
+               ('AI 사용 기준 초안',
+                'RIS 고등부의 2025–26학년도 말 소식은 AI 정책·가이드 초안이 과제 목적에 따라 AI 사용을 Encouraged·Allowed·Limited·Not Permitted로 나눠 교사가 과제 기준을 알리도록 한다고 소개합니다.',
+                5)],
+     'courses': [('Grade 9', 'English 9 / ELD English 9', '각 1.5학점·4일 중 3일. ELD English 9는 영어 학점으로 인정되며 WIDA Screener 등으로 배치'),
+                 ('Grade 9~10 ELD', 'ELD Language Acquisition 9·10 / ELD Academic Support 9·10', '각 1.0학점·격일. 고등부 ELD 프로그램은 Grade 10 말 종료'),
+                 ('Grade 10', 'English 10 / ELD English 10', '각 1.5학점·4일 중 3일. English 10은 English 9 통과가 조건. ELD English 10도 영어 학점으로 인정'),
+                 ('Grade 10~12 선택', 'Creative Writing · Film Studies', '각 한 학기 0.5학점·격일. Creative Writing은 초고와 수정본을 담은 포트폴리오로 평가'),
+                 ('Grade 11~12 (2026–27)',
+                  'English Literature and Composition',
+                  '1학점·격일. 이전 영어 과목 통과(ELD English 10은 ELD 교사 추천 필요), MAP Reading 220 초과 권장'),
+                 ('Grade 11 → 12 (2027–28 공개본)',
+                  'English 11 → English 12',
+                  'English 11: English 10 또는 ELD English 10(ELD 교사 추천) 통과. English 12: English 11·IB Year 1 English·AP English 중 하나 통과'),
+                 ('Grade 11~12 · 격년', 'AP English Literature and Composition', '2026–27 개설. 2027–28 안내서에 적힌 다음 개설은 2028–29(1.5학점·매일)'),
+                 ('Grade 11~12 · 격년',
+                  'AP English Language and Composition',
+                  '2027–28 개설 예정. 영어 교사 추천 필수. English 10·IB English SL/HL 1년 차 B+ 이상 또는 AP English Literature and Composition 통과'),
+                 ('Grade 11~12 (2년)', 'IB English A Language & Literature SL / HL', 'SL: English 10 또는 ELD English 10(ELD 교사 추천) 통과 · HL: Grade 10 B 이상'),
+                 ('Grade 11~12 (2년)', 'IB English A Literature SL / HL', 'SL: English 10 통과 · HL: Grade 10 B 이상'),
+                 ('Grade 11~12 (2년)',
+                  'IB English A Literature & Performance SL',
+                  'English 10 또는 ELD English 10(ELD 교사 추천) 통과 · SL만 개설, 작품을 바탕으로 한 공연 제작 포함'),
+                 ('Grade 11~12 (2년)', 'IB English B HL', 'ELD 교사 및/또는 고등부 카운슬러 추천 · 매일 수업')],
+     'general': [('AP English Literature and Composition 시험의 세 에세이',
+                  'College Board 시험 안내에 따르면 서술형 2시간 동안 주어진 시 분석, 산문 소설(희곡 포함) 지문 분석, 학생이 고른 소설 작품으로 특정 개념이나 쟁점을 논하는 글까지 세 편을 씁니다. 객관식 55문항(1시간)은 지문 다섯 '
+                  '세트로 구성되고 시와 산문 소설 지문이 각각 두 개 이상 들어갑니다.'),
+                 ('IB English A Language and Literature의 평가 구성',
+                  'IBO 과목 안내 기준 정식 시험은 처음 보는 비문학 텍스트를 분석하는 글과, 공부한 문학 작품 두 편을 비교하는 글 두 가지입니다. 문학 작품 하나와 비문학 묶음(body of work)을 함께 분석해 발표하는 구술이 있고, HL은 '
+                  '1,200~1,500단어 에세이를 추가로 씁니다.')],
+     'lesson': ['RIS English 10 과외 첫 시간에는 학생이 최근 받은 문학 분석 에세이 피드백을 함께 읽고, 주제·인물 변화·문학 기법 중 어디에서 근거가 약했는지 고릅니다. 그 항목 하나를 연습용 단편 장면에 적용해 인용할 문장을 고르고 해석을 '
+                '붙이는 순서로 다시 씁니다.',
+                'AP English Literature and Composition(AP 영어 문학과 작문)을 듣는 학생과는 연습용 시 한 편에서 화자의 어조가 바뀌는 지점을 먼저 한국어로 짚고, 그 판단을 영어 주제문(thesis)과 근거 문단으로 '
+                '옮깁니다. 시 분석·산문 분석·자유 선택 작품 논술을 돌아가며 써서 약한 유형을 찾습니다.',
+                'RIS ELD English 9·10은 정규반과 대체로 같은 교재를 쓰지만 영어 수준에 따라 다른 교재를 쓰기도 합니다. 학생에게 배정된 교재에서 한 문장을 골라, 문장이 길어져도 누가 무엇을 했는지 놓치지 않도록 주어와 동사부터 찾습니다. '
+                '학교에서 다루는 글과 비슷한 난이도의 새 문장으로 같은 읽기 기술을 확인합니다.',
+                'IB English A Language & Literature와 English A Literature 사이에서 고민하는 Grade 10 학생에게는 처음 보는 연습용 광고 지면을 분석하는 연습과, English 10에서 읽은 두 작품을 비교하는 '
+                '개요 짜기를 번갈아 해 봅니다. HL 조건인 Grade 10 B 이상과 함께 학생에게 맞는 과목을 영어 선생님과 상의할 자료가 됩니다.',
+                'RIS High School Profile에 나온 Flex Block과 Extended Learning Block은 학교 교사에게 1:1로 질문할 수 있는 시간입니다. English 10 피드백에서 근거가 부족하다고 읽었다면, 과외에서는 새 '
+                '지문으로 인용문을 고르는 기준을 연습하고 제출본에 관한 질문은 학교 교사에게 가져갈 수 있도록 정리합니다.'],
+     'faq': [('College Board 목록과 RIS 시간표가 다른데, RIS AP English Language and Composition 과외는 어느 학년도를 기준으로 잡나요?',
+              'College Board의 AP Course Ledger는 학교가 승인을 받은 과목을 표시합니다. RIS의 2026–27 High School Profile에서 AP Language and Composition 옆 별표는 그 학년도에 열리지 '
+              '않는다는 뜻입니다. 영문학 AP가 열리는 2026–27과 달리, 2027–28 안내서는 언어와 작문 AP의 개설을 예고합니다.'),
+             ('RIS의 IB 과목 신청표에서 영어를 Group 1과 Group 2에 각각 적어도 되나요?',
+              '2027–28 안내서의 IB 디플로마 규정은 Group 1과 Group 2에 서로 다른 언어를 쓰도록 합니다. 따라서 영어 A와 영어 B를 함께 적을 수 없습니다. English B HL은 ELD 교사나 고등부 카운슬러 추천이 필요한 '
+              '과목입니다.'),
+             ('RIS ELD English 10 다음에 고를 수 있는 IB English A의 SL 과목은 무엇인가요?',
+              '2026–27 안내서 기준 IB English A Language & Literature SL과 IB English A Literature & Performance SL은 ELD English 10 이수에 ELD 교사 추천이 있으면 신청할 수 '
+              '있습니다. IB English A Literature SL은 English 10 통과로 적혀 있고, 두 HL 과목은 Grade 10 B 이상이 조건입니다. 고등부 ELD 프로그램은 Grade 10 말에 끝납니다.'),
+             ('RIS 고등부 과목 신청은 언제 정해지나요? 영어 과목을 바꾸고 싶으면요?',
+              '고등부 카운슬링 오피스는 11월부터 2월 사이 과목 선택 설명과 일정 조정 시간을 마련합니다. AP와 IB HL의 추천은 현재 교사가 해당 과정 교사와 상의해 내고, 최종 결정은 학교가 합니다. 봄에 전체 시간표가 짜이면 변경이 크게 제한되므로, '
+              'AP 영어는 열리는 학년도와 대체 과목을 함께 확인하세요.'),
+             ('RIS의 AI 안내 초안에서 Limited라고 하면 English 10 에세이를 어디까지 도와받아도 되나요?',
+              '2025–26학년도 말 고등부 소식에 소개된 AI 기준은 초안입니다. 같은 Limited라도 어느 단계에서 AI를 쓸 수 있는지는 과제 안내에서 확인해야 합니다. 학교 자체 튜터링은 교사가 자기 학생을 지도하지 못하게 하는 별도 제도입니다. '
+              '인터튜터는 학교 튜터링과 별개이며, English 10 에세이의 주제문이나 인용을 대신 작성·수정하지 않습니다.')],
+     'teachers': ['T025', 'T201', 'T001'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'RIS Grade 10 English 10 (문학 기법 분석에서 근거 문장 고르기), 2027–28 AP English Language and Composition 신청 고민',
+     'sources': [{'url': 'https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf',
+                  'label': 'RIS 민부리 공식 2026–27 High School Program of Studies, 인쇄면 2·4·9~11·14~15·16~20·70~71·76쪽 (졸업 학점·AP/IB 규정·과목 신청·영어·ELD)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.rism.ac.th/wp-content/uploads/2026/11/HS-Program-of-Studies-2027-2028.pdf',
+                  'label': 'RIS 민부리 공식 2027–28 High School Program of Studies 공개본, 인쇄면 10~11·16~20·70쪽 (IB 언어 규정·English 11·12·AP 영어 개설 연도와 조건)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.rism.ac.th/wp-content/uploads/2026/09/RIS-High-School-Profile-2026-2027-Counseling-Office.pdf',
+                  'label': 'RIS 2026–27 High School Profile, 1쪽(캠퍼스·교사 1:1)·3쪽(과목별 개설 표시)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://apcourseaudit.inflexion.org/ledger/school/ai/695300',
+                  'label': 'College Board AP Course Ledger: Ruamrudee International School 2025–26·2026–27 승인 과목',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/en/school/001044',
+                  'label': 'IB World School 001044: Ruamrudee International School 학생 등록 과목(학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.rism.ac.th/high-school-update-2025-2026',
+                  'label': 'RIS 고등부 2025–26학년도 말 소식: AI 정책·가이드 초안',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://apcentral.collegeboard.org/courses/ap-english-literature-and-composition/exam',
+                  'label': 'College Board AP English Literature and Composition: 시험 구성(학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-language-and-literature/',
+                  'label': 'IB DP Language A: language and literature 공식 과정·평가 설명(2026-02-19 갱신)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://sites.google.com/rism.ac.th/tutoringprogram/tutoring-policy',
+                  'label': 'RIS 공식 Tutoring Policy(학년도 미표기 · 학교 자체 튜터링의 담당 교사 제한)',
+                  'checked': '2026-12-31'}],
+     'photo': True},
+    # ---------------------------------------------------------------- shrewsbury-international-school-bangkok igcse-english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'shrewsbury-international-school-bangkok',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(IGCSE First Language English·English as a Second Language·English Literature·A Level English Literature)',
+     'title': '슈루즈베리 국제학교 방콕(SHR) 영어 과외 · IGCSE First Language English·English as a Second Language·English Literature·A Level English Literature',
+     'head_title': '슈루즈베리 방콕(SHR) 영어 과외 · IGCSE English·ESL·A Level English Lit',
+     'desc': '슈루즈베리 국제학교 방콕(SHR) 리버사이드 영어 과외. IGCSE First Language English·English as a Second Language·English Literature, A Level English Literature '
+             '1:1 화상수업, 20분 무료 테스트.',
+     'chips': ['리버사이드 Year 7~9 English 두 그룹 · 해당 학생은 English Plus',
+               'Year 10~11 IGCSE Language 필수 · Literature는 별개',
+               'Year 12~13 A Level English Literature'],
+     'answer': '슈루즈베리 방콕 리버사이드에서 Year 9 말까지 English Plus를 들으면 Year 10 영어 시간표에는 어떤 과목이 들어갈까요? 학교는 해당 학생을 Academic Literacy Programme(ALP)에 자동 등록합니다. 이와 '
+               '별도로 모든 학생은 First Language English나 English as a Second Language 중 하나를 듣고, 대다수는 English Literature도 이수하지만 ALP 등록이 곧 ESL 배정을 뜻하는지는 공개 안내에 '
+               '명시돼 있지 않습니다. 인터튜터 1:1 화상수업인 SHR English as a Second Language 과외에서는 같은 영어 기사에서 주장·수치·사례를 한국어로 구별한 뒤, 필요한 정보만 영어 메모로 남깁니다.',
+     'curr_line': '리버사이드 · Year 7~9 English(두 그룹) 및 해당 학생 English Plus → Year 10~11 Cambridge IGCSE First Language English 또는 English as a Second '
+                  'Language, English Literature는 별개 → Year 12~13 A Level English Literature 선택 (2025년 10월 정책·2026년 12월 학교 자료)',
+     'facts': [('Year 7~9 English 반 편성', '2025년 10월자 교육과정 정책은 Year 7~9 English를 학업 영어에 대한 자신감과 유창성에 따라 두 그룹(stream)으로 나눈다고 적고 있습니다.', 1),
+               ('Year 10~11 영어 응시 경로', '같은 정책은 Year 10~11 필수 과목 반을 응시 경로별로 묶으며, 영어는 First Language와 Second Language 두 경로입니다.', 1),
+               ('IGCSE 영어 과목 구성',
+                '학교가 2026년 12월 게시한 과목 경로 안내에 따르면 영어 과정은 Cambridge IGCSE First Language English, English as a Second Language, English Literature로 이뤄집니다. '
+                'English Language와 English Literature는 별개 자격이라 두 IGCSE 자격에 각각 응시할 수 있습니다.',
+                0),
+               ('Language와 Literature의 학습 내용',
+                '같은 안내는 English Literature에서 시·희곡·소설과 처음 보는 글(unseen)을 읽고, English Language에서 설득문·묘사문 등의 글쓰기와 독해·요약을 다룬다고 설명합니다. 경로 배치는 성취도, 향상 정도, 과목 '
+                '준비도를 보고 정기적으로 다시 검토합니다.',
+                0),
+               ('English Plus와 ALP',
+                '학교 EAL 안내에서 English Plus는 선택 외국어 수업 대신 시간표에 들어가는 영어 수업입니다. Year 9 말까지 English Plus에 남은 학생은 Year 10에 Academic Literacy Programme(ALP)으로 '
+                '자동 등록되며, ALP에는 영어가 모국어인 학생도 등록할 수 있습니다.',
+                3),
+               ('Sixth Form A Level English Literature',
+                '학교는 2026년 12월 Sixth Form A Level English Literature의 학습 내용을 소개하며, 학생들이 강연에서 Othello, Hamlet, Frankenstein, A Streetcar Named Desire와 '
+                '낭만주의를 다뤘다고 밝혔습니다. 이 목록이 모든 학생의 전체 시험 작품 목록이라는 뜻은 아닙니다.',
+                7),
+               ('A Level English Literature 시험기관 이력',
+                '2023–24 School Profile의 2022–23 과목표에는 English Literature가 Edexcel YET01로 적혀 있습니다. 과거 자료이므로 현재 응시 코드와 작품 목록은 학교 안내로 확인하는 게 정확합니다.',
+                6),
+               ('Sixth Form의 영어 관련 과정', '교육과정 정책은 Year 12~13에 A Level 외에 EPQ와 IELTS 등 어학 자격 과정을 두고, 시험이 없는 Reading the World를 영어와 태국어로 운영한다고 밝힙니다.', 1),
+               ('Reading the World 전원 참여', 'Sixth Form 안내는 모든 학생이 학교 고유의 Reading the World 프로그램에 참여하며, 이 과정이 조사·분석·토론·발표를 결합한다고 설명합니다.', 5),
+               ('최종 결과물은 영어로', '2026년 5월자 영어·다언어 정책은 이해를 돕기 위한 모국어 활용(translanguaging)을 인정하면서도, 대부분의 교과에서 최종 학업 결과물은 영어로 완성하는 게 원칙이라고 안내합니다.', 2),
+               ('편입 시 영어 평가',
+                '2024년 1월자 입학 정책상 Year 10~11 지원자는 영어 읽기·쓰기 시험을 볼 수 있고, Year 12~13 지원자에게는 영어가 모국어가 아닐 때 선택적 영어 능력 평가가 있습니다. Year 11과 Year 13 지원은 예외적인 '
+                '경우에만 받습니다.',
+                8)],
+     'courses': [('Year 7~9', 'English', '학업 영어에 대한 자신감·유창성에 따라 두 그룹'),
+                 ('Year 7~9', 'English Plus (EAL)', 'EAL 등록 학생 · 선택 외국어 수업 대신 편성'),
+                 ('Year 10~11', 'Cambridge IGCSE First Language English', '필수 영어 두 경로 중 하나 · 경로별 반 편성'),
+                 ('Year 10~11', 'Cambridge IGCSE English as a Second Language', '필수 영어 두 경로 중 하나 · 응시 코드(말하기 반영 방식)는 학교 확인'),
+                 ('Year 10~11', 'IGCSE English Literature', 'English Language와 별개 자격 · 대다수 학생 이수'),
+                 ('Year 10~11', 'Academic Literacy Programme (ALP)', 'Year 9 말 English Plus 학생 자동 등록 · 모국어 영어 학생도 등록 가능'),
+                 ('Year 12~13', 'A Level English Literature', '2026년 12월 학교 소식에서 운영 확인. 현행 시험기관·응시 코드는 학생 안내에서 확인'),
+                 ('Year 12~13', 'Reading the World · IELTS', 'Reading the World는 전원 참여(시험 없음) · IELTS는 어학 자격 과정')],
+     'general': [('Cambridge IGCSE First Language English와 English as a Second Language의 시험 구성',
+                  'Cambridge 0500(2027~2029년 시험) First Language English는 지문 세 편을 바탕으로 한 Paper 1 Reading(50%)에, Paper 2 Directed Writing and Composition '
+                  '또는 Component 3 Coursework Portfolio 중 하나를 더합니다. English as a Second Language 0510(2027~2029년 시험)은 Reading and Writing 70%와 Listening '
+                  '30%로 등급을 내고, Speaking은 별도 인증으로 기록합니다. Cambridge에는 말하기를 등급에 넣는 0511(같은 2027~2029년 시험 기준) 같은 별도 ESL 코드도 있어, 응시 코드를 알아야 준비 범위가 정해집니다.'),
+                 ('Pearson Edexcel IAL English Literature의 네 단위',
+                  'Pearson IAL English Literature는 외부 시험 네 단위로 구성되고 지정 텍스트의 필기 없는 사본을 쓰는 오픈북 시험입니다. Unit 1은 2000년 이후 시와 소설, Unit 2는 1900년 이전·이후 희곡, Unit '
+                  '3은 처음 보는 1900년 이후 시와 같은 주제의 소설 두 편 비교, Unit 4는 셰익스피어와 1900년 이전 시를 다루며, 1월과 6월 시험 회차가 있습니다.')],
+     'lesson': ['리버사이드 Year 7~9는 학업 영어의 유창성과 자신감을 보고 영어 그룹을 나눕니다. 학생이 속한 그룹에서 다루는 수준에 맞춰 사진 한 장을 정확히 묘사한 뒤, 같은 사진으로 학교 전시회를 소개하는 설득문 첫 문장을 써서 독자에 따라 표현이 '
+                '어떻게 달라지는지 비교합니다.',
+                'SHR First Language English 과외에서는 설득문 두 편에서 독자에게 요구하는 행동을 한국어로 비교합니다. 그다음 같은 정보를 학부모용 안내문과 학생용 게시문으로 각각 써 보고 표현을 고른 이유를 영어로 설명합니다. 리버사이드 '
+                '정책이 허용하는 이해 단계의 모국어 사용과 최종 결과물의 언어를 구분한 연습입니다.',
+                'SHR IGCSE English Literature 과외에서는 학교가 다루는 시·희곡·소설·unseen(처음 보는 지문)에 대비해, 연습용 짧은 시에서 행이 바뀌거나 연이 끊기는 자리가 의미를 어떻게 바꾸는지 찾아 영어 분석 문단 하나로 '
+                '정리합니다.',
+                '2026년 12월 학교가 소개한 A Level English Literature 강연의 작품 중 Hamlet을 연습 예시로 삼아, 대사만 인용했을 때와 무대 상황까지 설명했을 때 논지가 어떻게 달라지는지 비교합니다. 실제 시험 대비는 학생의 '
+                '응시 안내와 지정 작품 목록을 기준으로 합니다.',
+                '리버사이드의 2026–27 학사일정에서 Term 2는 2027년 1월 11일, Term 3는 4월 26일에 시작합니다. 4월 학기 사이에는 Term 2 피드백에서 독해와 글쓰기 중 손볼 부분을 골라 연습하고, Term 3에는 학교에서 알린 '
+                'Year 11 평가 일정에 맞춰 시간을 재며 풉니다.'],
+     'faq': [('리버사이드 과목 안내에서 English Language와 English Literature가 왜 각각 IGCSE로 계산되나요?',
+              '학교의 2026년 12월 안내는 둘을 별개 자격으로 설명합니다. English Language는 First Language English 또는 English as a Second Language 중 하나가 필수이고, English '
+              'Literature도 이수하는 학생은 두 자격에 따로 응시할 수 있습니다. 공개 안내는 ESL 학생의 문학 수강 조건까지 밝히지 않습니다.'),
+             ('Year 9 마지막 학기까지 English Plus를 듣는다면 ALP는 언제 시작하나요?',
+              '학교 EAL 안내에 따르면 Year 10에 올라갈 때 자동 등록됩니다. English Plus는 선택 외국어 수업 대신 듣는 영어 지원이고, ALP는 Year 10~11에 세계 이슈를 놓고 글을 분석·토론·발표하는 학업 문해 수업입니다. 영어가 '
+              '모국어인 학생도 ALP에 등록할 수 있습니다.'),
+             ('SHR A Level English Literature 과외에서 학교가 공개한 Hamlet이 곧 우리 아이 시험 작품인가요?',
+              '2026년 12월 학교 소식의 Hamlet은 Sixth Form 학생들이 강연에서 다룬 작품입니다. 학교가 학생별 시험 작품이나 최신 시험 코드를 공개한 자료는 찾지 못했습니다. 정해진 작품과 응시 단위는 학생의 시험 안내를 먼저 보고, '
+              'Hamlet 같은 희곡은 대사와 무대 상황을 함께 읽는 연습에 활용합니다.'),
+             ('리버사이드 입학 평가표에서 Year 10의 영어 읽기·쓰기와 Year 12의 영어 능력 평가는 어떻게 다른가요?',
+              '2024년 1월자 입학 정책상 Year 10~11은 읽기·쓰기 시험이 포함될 수 있으며 인지능력 검사 결과에 따라 영어 평가가 추가될 수 있습니다. Year 12~13은 공인시험 성적 증빙을 받고, 영어가 모국어가 아닌 지원자에게는 선택 평가로 '
+              '영어 능력 평가를 명시합니다.'),
+             ('Reading the World 발표에서는 자료를 고른 뒤 어떤 연습을 하나요?',
+              '리버사이드 Reading the World가 다루는 조사·토론·발표 기술을 학교 주제와 다른 자료로 익힙니다. 학교의 학업 정직성 안내처럼 제출하는 글과 발표는 학생 자신의 작업이어야 하므로, 과외에서 발표 대본이나 학교 영어 코스워크를 대신 '
+              '쓰거나 고치지 않습니다. 대학 지원에 관한 외부 업체·AI 규정은 별도의 Higher Education 안내를 확인하세요.')],
+     'teachers': ['T001', 'T025', 'T013'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 10 English as a Second Language (긴 기사에서 핵심만 영어로 메모하기), Year 12 A Level English Literature (희곡 인용과 무대 상황 연결하기)',
+     'sources': [{'url': 'https://www.shrewsbury.ac.th/article/core-subjects-language-pathways/',
+                  'label': '리버사이드 공식 Core Subjects and World Languages Pathways (2026년 12월 9일 게시 · 영어 과목 경로)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://drive.google.com/file/d/1gA6RPZPQSKaVx53g4nkJGB_9Oe34TX1N/view?usp=drive_link',
+                  'label': 'Shrewsbury Bangkok 공식 C1 Curriculum (2025년 10월 1일자 · 5~6쪽, 학교 정책 페이지 연결)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://drive.google.com/file/d/19IpFPPs9CoJxf2NHZzH7qnWaPeFrPLnC/view?usp=drive_link',
+                  'label': 'Shrewsbury Bangkok 공식 C2 English Language and Multilingualism (2026년 5월 18일자 · 6~7쪽, 학교 정책 페이지 연결)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/academic/pastoral/english-support/',
+                  'label': '리버사이드 공식 English Support (학년도 표기 없음 · English Plus·ALP)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/riverside-campus/senior/our-approach/',
+                  'label': '리버사이드 공식 Senior Our Approach (학년도 표기 없음 · Year 10~11 필수 English Language)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/riverside-campus/sixth-form/',
+                  'label': '리버사이드 공식 Sixth Form (학년도 표기 없음 · Reading the World)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/wp-content/uploads/2024/08/School-Profile2023-24-1.pdf',
+                  'label': '리버사이드 공식 School Profile 2023–24 (2022–23 A Level 과목·시험기관 표)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/article/a-level-english-literature-lectures-neilson-hays-library/',
+                  'label': '리버사이드 공식 Sixth Form A-Level English Literature 강연·작품 안내(2026년 12월 15일 게시)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://drive.google.com/file/d/1d6qlQWE6hRFvcffRjD5uCjY5NnzqruHX/view?usp=drive_link',
+                  'label': 'Shrewsbury Bangkok 공식 D1 Admissions (2024년 1월 15일자 · 2·6~7쪽, 학교 정책 페이지 연결)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/wp-content/uploads/2025/06/Copy-of-E11_-Higher-Education.pdf',
+                  'label': 'Shrewsbury Bangkok 공식 E11 Higher Education and Careers (2024년 1월 15일자 · 4~5쪽 Academic Integrity Statement 발췌)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.shrewsbury.ac.th/our-school/term-dates/2026-2027/', 'label': '학교 공식 Term Dates 2026–2027', 'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/718783-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge IGCSE First Language English 0500 Syllabus (2027·2028·2029년 시험 · 8쪽, 시험기관 공통 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/721337-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge IGCSE English as a Second Language 0510 Syllabus (2027·2028·2029년 시험 · 시험기관 공통 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/General/ial-english-guide.pdf',
+                  'label': 'Pearson Edexcel International AS/A Level English Language and English Literature 안내서 (10~11쪽 · 시험기관 공통 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.cambridgeinternational.org/Images/721343-2027-2029-syllabus.pdf',
+                  'label': 'Cambridge IGCSE English as a Second Language 0511 Syllabus (2027~2029년 시험 · 시험기관 공통 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/english-literature/2015/specification-and-sample-assessments/9781446954058-ial-englit-iss6-9-spec-240521pm.pdf',
+                  'label': 'Pearson Edexcel IAL English Literature 공식 명세 Issue 7(오픈북 시험 · 시험기관 공통 기준)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/English-Literature/2015/Exam-materials/wet04-01-que-20250605.pdf',
+                  'label': 'Pearson Edexcel English Literature WET04/01 공식 시험지(2025년 6월 · 지정 텍스트 반입 조건 예시)',
+                  'checked': '2026-12-31'}]},
+    # ---------------------------------------------------------------- st-andrews-international-school-bangkok igcse-english (해외 태국 방콕, 2026-12-31 확장 루틴 08:30)
+    {'school': 'st-andrews-international-school-bangkok',
+     'key': 'igcse-english',
+     'hub': 'english',
+     'subject': '영어',
+     'subject_full': '영어(IGCSE First Language English·English Literature·English as a Second Language, IB English A: Language and Literature·English A: '
+                     'Literature·English B HL)',
+     'title': '세인트 앤드류스 국제학교 방콕(STA) 영어 과외 · IGCSE First Language English·English Literature·IB English A·B',
+     'head_title': '세인트 앤드류스 국제학교 방콕(STA) 영어 과외 · IGCSE 영어·IB English A·B',
+     'desc': '세인트 앤드류스 국제학교 방콕(STA) 영어 과외. IGCSE First Language English·English Literature부터 IB English A 비문학 분석과 English B HL 구술까지. 1:1 화상수업, 20분 무료 '
+             '테스트.',
+     'chips': ['노드 앵글리아 · 프라카농 고등부', 'Year 10~11 IGCSE 영어·영문학·ESL', 'IB English A 두 과목 · English B HL'],
+     'answer': 'STA에서는 IB English A: Language and Literature SL 시험을 Year 12에 볼 수도 있나요? 학교 High School Profile에 따르면 이 과목에는 영어 언어와 문학을 150시간, 1년에 이수하고 '
+               '응시하는 가속반이 있으며 성적표에는 Year 12 과목으로 기록됩니다. 인터튜터의 STA IB English A: Language and Literature 과외에서는 1:1 화상수업 첫 시간에 학교 평가 일정부터 확인합니다. SL Paper '
+               '1은 비문학 지문 두 편 가운데 하나를 골라 쓰는 형식이라, 두 지문을 훑고 어느 쪽을 고를지 근거를 한국어로 말한 뒤 고른 지문의 표현 하나가 독자에게 주는 효과를 영어 한 문단으로 씁니다.',
+     'curr_line': 'Year 7~9 English·Literacy Support → Year 10~11 IGCSE 영어 → Year 12~13 Senior Studies IB English A·B',
+     'facts': [('Year 9에서 Year 10으로',
+                'STA의 School Transitions 안내는 Year 10~11 IGCSE의 핵심 과목으로 English Language and Literature를 수학·과학과 함께 꼽습니다. Year 9 Term 1 설명회에서 이 2년 과정을 '
+                '소개하고, 학생의 선택은 Term 2 면담에서 고칠 기회를 거쳐 확정된 뒤 Year 10 시간표에 반영됩니다.',
+                1),
+               ('IGCSE 영어와 영문학', '학교 High School Profile은 Year 10~11의 공통 과정에 영어와 영문학을 넣고, 영어 과목표에 Literature와 English - First Language를 따로 싣습니다.', 0),
+               ('프라카농 고등부 Literacy Support',
+                '학교 팸플릿에 따르면 Year 7~9 Literacy Support Level 1은 주 1회로 읽기 이해와 읽기·쓰기 유창성에 초점을 둡니다. Level 2는 말하기 기초가 있지만 읽기와 쓰기가 초급인 학생을 대상으로 주 4회 운영합니다.',
+                3),
+               ('입학 시 영어 평가와 ESL',
+                'STA는 학생이 처음 학교에 올 때 영어 능력을 평가합니다. 학교 EAL 안내는 필요한 수준에 아직 이르지 못한 학생이 Key Stage 4에서 English as a Second Language(ESL, 제2언어 영어)를 듣는다고 '
+                '설명합니다.',
+                2),
+               ('IB English A와 English B의 레벨',
+                '학교의 IB 연계 안내는 Group 1의 English A: Language and Literature와 English A: Literature를 모두 SL·HL로, Group 2의 English B는 HL로 안내합니다. 학교는 IGCSE '
+                'First Language 과정을 IB Language A와 연결해 설명합니다.',
+                4),
+               ('Year 12 SL 가속반',
+                '학교의 Class of 2026 실적 수록 High School Profile에는 IB English Language & Literature SL 가속반이 실려 있습니다. 표준 2년 대신 1년 150시간으로 수업과 시험을 마치고 Year 12 '
+                '성적표에 기록됩니다.',
+                0),
+               ('ESL에서 English B로 이어지는 길',
+                'STA 고등부 영어 지원 팸플릿은 Year 10~13 학생이 진로에 맞춰 IGCSE와 IB 과목을 고른다고 설명합니다. 영어를 더 키우려는 학생에게는 IGCSE 단계의 English as a Second Language를, 그 진전을 IB에서 '
+                '이어 갈 과목으로 English B를 안내합니다.',
+                3)],
+     'courses': [('Year 7~9', 'English / Literacy Support', 'Literacy Support는 학교 영어 지원 프로그램 · Level 1 주 1회, Level 2·3 주 4회'),
+                 ('Year 10~11', 'IGCSE First Language English / English Literature', '학교 프로필은 영어와 영문학을 공통 과정에 포함하고 과목표에 각각 표기'),
+                 ('Year 10~11', 'IGCSE English as a Second Language (ESL)', '입학 때 영어 능력을 평가하며, 학교 EAL 안내는 필요한 영어 수준에 못 미치는 학생의 Key Stage 4 과정으로 설명'),
+                 ('Year 12~13', 'IB English A: Language and Literature SL / HL', 'Group 1 · 문학 작품과 비문학 텍스트 분석 · 학교 프로필에 Year 12 이수·응시 SL 가속반 별도 안내'),
+                 ('Year 12~13', 'IB English A: Literature SL / HL', 'Group 1 · 문학 작품 분석'),
+                 ('Year 12~13', 'IB English B HL', 'Group 2 · 영어 학습 경험이 있는 학생 대상 언어 습득 과정')],
+     'general': [('IB 언어와 문학 첫 시험지: SL은 고르고 HL은 둘 다',
+                  'IB Language A: Language and Literature 첫 시험지에는 비문학 지문 두 편이 나옵니다. SL은 그중 한 편을 골라 분석하고 HL은 두 편을 모두 분석하므로, SL은 지문을 고르는 판단이, HL은 두 편에 시간을 '
+                  '나누는 계획이 준비의 일부가 됩니다.'),
+                 ('IB Literature Paper 2의 비교',
+                  'IB Language A: Literature의 두 번째 시험지는 수업에서 읽은 두 작품을 바탕으로 질문에 답하는 비교 에세이입니다. 작품마다 줄거리를 정리하는 대신, 같은 질문에 두 작품이 어떤 방식으로 다르게 답하는지 비교합니다.')],
+     'lesson': ['STA의 Year 7~9 Literacy Support Level 2가 읽기·쓰기와 말하기를 함께 다루는 점에 맞춰, 글을 읽고 말로 요약할 때 잡은 순서를 영어 글에서도 유지하는지 봅니다. 한 문단을 쓴 뒤 대명사가 가리키는 인물이 분명한지 '
+                '학생이 확인합니다.',
+                'STA IGCSE First Language English 과외는 학교가 영어와 영문학을 별도 과목으로 다루는 데 맞춰 연습을 나눕니다. 영어 연습에서는 같은 사건을 다룬 기사 제목 두 개가 독자의 판단을 어떻게 다르게 이끄는지 비교하고, '
+                '영문학 연습에서는 희곡 한 장면의 무대 지시문이 두 인물의 관계를 어떻게 드러내는지 씁니다.',
+                'STA의 IB English A: Language and Literature SL 가속반은 보통 2년에 걸친 과목을 1년 150시간에 마치므로, 학교가 알려 준 평가 일정표를 받아 비문학 분석 주간과 작품 비교 주간을 나눠 잡습니다. 비문학 '
+                '연습에서는 예시 광고 영상의 자막과 장면 순서가 시청자에게 남기는 인상을 한국어로 토론한 뒤 영어로 설명합니다.',
+                'STA English B HL 학생의 구술을 연습할 때는 모의 발췌문으로 인물의 판단을 짧게 발표하고 바로 이어지는 질문에 대답해 봅니다. 대본을 외우기보다 제시된 대목을 가리켜 방금 한 말을 보충하는 데 시간을 씁니다.',
+                'STA AI 핸드북의 문학 분석 지침에 맞춰 학교 과제에는 학생이 직접 논지와 문장을 완성하도록 둡니다. 제출 마감을 앞두고는 다른 연습 지문에서 해석을 뒷받침할 근거인지 되묻고, 제출용 초안이나 구술 대본은 대신 작성하지 않습니다.'],
+     'faq': [('STA Year 9 면담에서 IGCSE 영어 과목을 언제 다시 확인하나요?',
+              'Year 9 Term 1 설명회 뒤에도 Term 2 면담에서 선택 과목을 고칠 기회가 한 번 더 있고, 그다음 확정됩니다. 학교 EAL 안내는 입학 시 영어 능력을 평가한다고 하므로, ESL 배정 대상인지 궁금하다면 면담에서 자녀의 영어 평가와 '
+              'Year 10 시간표를 함께 확인하세요.'),
+             ('STA에서 English A: Language and Literature SL 가속반을 들으면 성적표에는 언제 나오나요?',
+              '학교 프로필은 가속반 수업 150시간과 시험을 1년에 마치고 Year 12 성적표에 기록한다고 안내합니다. 자녀에게 맞는 반인지 판단하려면 일반 SL과 가속반의 평가 일정을 학교에 확인하고, 현재 비문학 지문 한 편을 읽고 분석하는 데 걸리는 '
+              '시간도 살펴보세요.'),
+             ('STA English B HL 과외를 알아보는데, 이 과목도 문학 작품으로 구술을 하나요?',
+              '네. STA가 Group 2에 안내한 English B HL의 개인 구술은 IB 기준으로 수업에서 읽은 문학 작품 중 한 발췌문에서 시작합니다. 학생 발표에 이어 교사가 발췌문에 관해 질문하고, 이후 과정의 주제를 놓고 대화합니다.'),
+             ('STA에서 모의 지문이 아닌 학교 문학 에세이에 AI를 써도 되나요?',
+              'STA AI 핸드북은 문학 분석과 학업 에세이에서 아이디어나 논거를 점검하는 Mode B를 설명하되, 최종 초고와 글은 사람이 작성해야 한다고 명시합니다. 과제별 적용 모드를 확인하고, 허용된 도구를 썼다면 무엇을 어디에 썼는지 밝히라고 '
+              '안내합니다. 인터튜터 수업에서는 학생이 제출할 문장을 대신 쓰지 않습니다.')],
+     'teachers': ['T001', 'T025', 'T201'],
+     'columns': [],
+     'teacher_note': '',
+     'reviews': [],
+     'form_example': 'Year 11 First Language English (시간 내에 필요한 정보를 골라 작문하기), Year 12 English A: Language and Literature SL 가속반 (비문학 제목·배치의 효과 설명하기)',
+     'sources': [{'url': 'https://www.canva.com/design/DAGQ-dgYP0A/rgLfoZLcacQo5_m_LJuOKw/view',
+                  'label': 'STA 공식 High School Profile, 1~3쪽 (Class of 2026 수록, 파일명 MAIN31OCT26, 학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nordangliaeducation.com/sta-bangkok/news/2026/05/29/school-transitions',
+                  'label': 'STA 공식 School Transitions 안내 (2026-05-29, 학년도 미표기 · Year 9 상담·Year 11 외부시험)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nordangliaeducation.com/sta-bangkok/academic-excellence/eal',
+                  'label': 'STA 공식 EAL 프로그램 안내 (학년도 미표기 · 입학 평가·KS4 ESL)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nordangliaeducation.com/sta-bangkok/-/media/sta-bangkok/academic-excellence/eal/sta-high-school-english-support-pamphlet.pdf?rev=5510424f9f28479bafe29522d26c8c83&hash=54B1F99A07920250A55985BA2A74B4A8',
+                  'label': 'STA 공식 High School English Support PDF, 1쪽 (학년도 미표기 · Literacy Support 및 ESL·English B)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nordangliaeducation.com/sta-bangkok/news/2025/10/15/from-igcse-to-ibdp',
+                  'label': 'STA 공식 From IGCSE to IBDP (2025-10-15, 학년도 미표기 · Group 1·2 영어 레벨)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nordangliaeducation.com/sta-bangkok/academic-excellence/key-stage-5-curriculum-handbook',
+                  'label': 'STA 공식 Key Stage 5 Curriculum Handbook (웹판, 학년도 미표기 · Year 12 재학생 진학 상담)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.canva.com/design/DAG7Bh_Gu3M/rtl-0364n0ooYVk3_WNuvw/view',
+                  'label': 'STA 공식 Artificial Intelligence Framework, Canva 뷰어 4~5쪽 (학교 공개 AI Handbook, 표지 뒤판 버전 V230126, 학년도 미표기)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/language-a-language-and-literature-first-assessment-2026.pdf',
+                  'label': 'IBO Language A: Language and Literature Guide (첫 평가 2026, Paper 1)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/programmes/diploma-programme/curriculum/language-and-literature/language-a-literature',
+                  'label': 'IBO Language A: Literature 공식 과정 안내 (2026-10-20 갱신)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/language-b-guide.pdf',
+                  'label': 'IBO Language B Guide (첫 평가 2020판, HL 개인 구술)',
+                  'checked': '2026-12-31'},
+                 {'url': 'https://www.nordangliaeducation.com/sta-bangkok/parent-essentials/important-documents',
+                  'label': 'STA 공식 Important Documents (학년도 미표기 · High School Profile 및 AI Handbook 공개 링크)',
+                  'checked': '2026-12-31'}]},
 ]
