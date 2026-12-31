@@ -362,7 +362,18 @@
   "credit": "Own work",
   "file": "img/schools/yew-chung-international-school-of-beijing.jpg"
  },
- "canadian-international-school-of-beijing": null,
+ "canadian-international-school-of-beijing": {
+  "title": "File:Canadian International School of Beijing (20210410144706).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Canadian_International_School_of_Beijing_(20210410144706).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "N509FZ",
+  "credit": "Own work",
+  "file": "img/schools/canadian-international-school-of-beijing.jpg",
+  "modified": true,
+  "alt": "유리 캐노피 아래 유리벽 건물 앞에 'CIS 加拿大国际学校' 간판과 금색 용 조각이 있는 검은 철문, 앞쪽 횡단보도가 보이는 캐나디안 인터내셔널 스쿨 오브 베이징(CISB) 정문",
+  "caption": "캐나디안 인터내셔널 스쿨 오브 베이징(CISB) 정문과 건물(2021년 4월 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "beijing-world-youth-academy": {
   "score": 11,
   "title": "File:Beijing World Youth Academy, east campus (20220412160247).jpg",
@@ -2123,7 +2134,18 @@
  },
  "australian-international-school-singapore": null,
  "iss-international-school": null,
- "canadian-international-school-singapore": null,
+ "canadian-international-school-singapore": {
+  "title": "File:Canadian International School at Singapore.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Canadian_International_School_at_Singapore.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joelminjungkim",
+  "credit": "Own work",
+  "file": "img/schools/canadian-international-school-singapore.jpg",
+  "modified": false,
+  "alt": "여러 나라 국기가 층마다 걸린 원형 아트리움과 1층 사진 전시 패널이 보이는 캐나다 국제학교 싱가포르(CIS) 교내",
+  "caption": "캐나다 국제학교 싱가포르(CIS) 교내 원형 아트리움의 국기 전시(2020년 2월 촬영, 촬영 캠퍼스 표기 없음, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "nexus-international-school-singapore": {
   "score": 10,
   "title": "File:Nexus International School Singapore Campus.jpg",
