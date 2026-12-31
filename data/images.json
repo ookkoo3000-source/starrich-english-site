@@ -181,7 +181,18 @@
   "credit": "Own work",
   "file": "img/schools/concordia-international-school-shanghai.jpg"
  },
- "dulwich-college-shanghai-pudong": null,
+ "dulwich-college-shanghai-pudong": {
+  "title": "File:Dulwich College Shanghai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dulwich_College_Shanghai.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "JosephineCTY",
+  "credit": "Own work",
+  "file": "img/schools/dulwich-college-shanghai-pudong.jpg",
+  "modified": false,
+  "alt": "넓은 잔디 운동장 너머로 가운데 시계탑이 솟은 붉은 벽돌 2층 교사 건물이 보이는 덜위치 칼리지 상하이 푸동 캠퍼스",
+  "caption": "덜위치 칼리지 상하이 푸동 캠퍼스의 시계탑 교사 건물과 운동장(2011년 12월 촬영, 당시 학교 이름은 Dulwich College Shanghai, 현재 모습과 다를 수 있음)."
+ },
  "dulwich-college-shanghai-puxi": null,
  "wellington-college-international-shanghai": {
   "score": 8,
@@ -194,7 +205,18 @@
   "credit": "Own work",
   "file": "img/schools/wellington-college-international-shanghai.jpg"
  },
- "shanghai-community-international-school": null,
+ "shanghai-community-international-school": {
+  "title": "File:Scis pudong upper school.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scis_pudong_upper_school.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Samson5724",
+  "credit": "Own work",
+  "file": "img/schools/shanghai-community-international-school.jpg",
+  "modified": false,
+  "alt": "붉은 경사 지붕과 아치형 유리 현관이 있는 4층 베이지색 건물이 도로변에 서 있는 상하이 커뮤니티 인터내셔널 스쿨(SCIS) 푸둥 캠퍼스 Upper School 본관",
+  "caption": "상하이 커뮤니티 인터내셔널 스쿨(SCIS) 푸둥 캠퍼스 Upper School 본관(2009년 9월 촬영, 현재 모습과 다를 수 있음)."
+ },
  "western-international-school-of-shanghai": null,
  "yew-chung-international-school-of-shanghai": null,
  "the-british-international-school-shanghai-puxi": null,
