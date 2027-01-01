@@ -22,6 +22,9 @@ KAKAO = "https://open.kakao.com/o/sX9no5Ki"
 LEAD_EMAIL = "ookkoo12@naver.com"
 CHANNEL_KEY = "35873858-3bd8-4943-a38a-cb837a0eedfb"   # 채널톡 플러그인 키 (실시간 상담하기)
 TODAY = datetime.date.today().isoformat()
+# 푸터 © 연도: 날짜로 바꾸면 해가 바뀔 때 전 페이지 해시·sitemap lastmod가 한꺼번에 바뀐다.
+# 연도 변경은 page_updates 날짜를 보존하는 별도 일괄 PR로만 한다(PLAYBOOK 2027-01-01).
+COPYRIGHT_YEAR = 2026
 GRADES = ["초등(G1~5)", "G6", "G7", "G8", "G9 / Year 10", "G10 / Year 11", "G11 / Year 12", "G12 / Year 13", "입학 준비 중"]
 
 COUNTRY_SLUG = {
@@ -235,7 +238,7 @@ def footer(rel, countries):
     <div><h4>국가별 안내</h4>{region_links}<a href="{rel}regions.html">전체 국가·도시 →</a></div>
     <div><h4>과목별 과외</h4>{subj_links}<a href="{rel}schools.html">전체 학교 목록 →</a></div>
   </div>
-  <div class="copy">© {datetime.date.today().year} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다. 학교와의 제휴·협약은 없습니다.</div>
+  <div class="copy">© {COPYRIGHT_YEAR} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다. 학교와의 제휴·협약은 없습니다.</div>
 </div></footer>
 <div class="m-bar">
   <button type="button" class="btn btn-p ch-open">실시간 상담하기</button>
@@ -574,7 +577,7 @@ def home_footer(countries):
     subj_links = "".join(f'<a href="index.html#subjects">국제학교 {x["name"]} 과외</a>' for x in SUBJECTS)
     return f"""<footer class="footer"><div class="wrap"><a class="brand" href="index.html"><span class="brand-main">INTERTUTOR<span>.</span></span><small>{BRAND} | 국제학교 전문교육</small></a>
 <p>국제학교·외국인학교 학생을 위한 1:1 화상과외 상담 안내. 학교와의 제휴·협약은 없습니다.<br><span class="footer-contact">상담 전화 <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> · <a href="{KAKAO}" target="_blank" rel="noopener">카카오톡 오픈채팅</a></span></p>
-<p>© {datetime.date.today().year} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다.</p></div>
+<p>© {COPYRIGHT_YEAR} {BRAND}. 학교명·소재지는 공개 정보 기준이며, 교육과정·입학 전형은 각 학교 공식 홈페이지에서 확인한 내용만 출처·확인일과 함께 표기합니다.</p></div>
 <div class="wrap footer-links"><div><h4>국가별 안내</h4>{region_links}<a href="regions.html">전체 국가·도시 →</a></div>
 <div><h4>과목별 과외</h4>{subj_links}<a href="schools.html">전체 학교 목록 →</a></div>
 <div><h4>바로가기</h4><a href="schools.html">학교 찾기</a><a href="column.html">교육 칼럼</a><a href="index.html#tuition">수업료</a><a href="price.html">수강료 안내</a><a href="index.html#faq">자주 묻는 질문</a><a href="about.html">인터튜터 소개·작성 기준</a></div></div></footer>
