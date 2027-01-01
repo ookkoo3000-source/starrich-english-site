@@ -2155,7 +2155,9 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "artist": "Nexusmarcom.",
   "credit": "Own work",
-  "file": "img/schools/nexus-international-school-singapore.jpg"
+  "file": "img/schools/nexus-international-school-singapore.jpg",
+  "alt": "넥서스 국제학교 싱가포르(Nexus International School Singapore)의 옛 울루 판단(Ulu Pandan) 캠퍼스 건물",
+  "caption": "넥서스 국제학교 싱가포르의 옛 울루 판단 캠퍼스(2013년 2월 촬영). 학교는 2020년 1월 알주니드(Aljunied) 새 캠퍼스로 옮겨 현재 캠퍼스와 다릅니다(웹용으로 크기 줄임)."
  },
  "chatsworth-international-school": {
   "score": 6,
@@ -2166,7 +2168,8 @@
   "license_url": "https://creativecommons.org/licenses/by/2.5",
   "artist": "Terence Ong",
   "credit": "Own work",
-  "file": "img/schools/chatsworth-international-school.jpg"
+  "file": "img/schools/chatsworth-international-school.jpg",
+  "caption": "채츠워스 국제학교 싱가포르 건물(2006년 3월 촬영, 촬영 캠퍼스 표기 없음, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
  },
  "st-joseph-s-institution-international-school": null,
  "hwa-chong-international-school": {
@@ -2207,7 +2210,18 @@
  },
  "etonhouse-international-school-orchard": null,
  "nps-international-school": null,
- "the-international-school-of-kuala-lumpur": null,
+ "the-international-school-of-kuala-lumpur": {
+  "title": "File:Entrance to ISKL's Ampang Hilir Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_ISKL%27s_Ampang_Hilir_Campus.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mushamir",
+  "credit": "Own work",
+  "file": "img/schools/the-international-school-of-kuala-lumpur.jpg",
+  "modified": false,
+  "alt": "'THE INTERNATIONAL SCHOOL OF KUALA LUMPUR' 글자와 학교 문장이 달린 캐노피, 붉은 벽돌 기둥과 차량 차단기가 있는 쿠알라룸푸르 국제학교(ISKL) 암팡 힐리르 캠퍼스 정문",
+  "caption": "쿠알라룸푸르 국제학교(ISKL) 암팡 힐리르 캠퍼스 정문(2020년 7월 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "the-alice-smith-school": null,
  "garden-international-school": {
   "score": 6,
