@@ -521,6 +521,170 @@
       "quote": "Application Period * Wednesday, January 13, 2027, 9:00 AM – Wednesday, February 17, 2027, 4:00 PM … Grades 6-12: Sunday, April 25, 2027 … Final Decision Announcement Wednesday, May 12, 2027, 4:00 PM"
      }
     ]
+   },
+   {
+    "q": "DIS에서 AP는 몇 학년부터 어떤 과목을 듣나요?",
+    "a": "DIS의 2026–27 고등부 프로필은 AP를 10학년 최대 2과목, 11·12학년 각 최대 4과목, 3년 합계 최대 10과목으로 안내하고, AP Seminar·AP Research(Capstone)부터 Calculus AB·BC, Statistics, Computer Science A까지 15개 AP 과목명을 싣고 있습니다. 학년도 표기가 없는 학교 과목 안내에서는 AP Seminar가 10·11학년, AP Research와 AP 영어 두 과목, AP Calculus AB·BC, AP Statistics, AP Computer Science가 11·12학년 과목으로 나옵니다. 수학은 9학년 Algebra II, 10학년 Pre-Calculus 순서이고, 안내문은 Pre-Calculus를 AP Calculus AB 또는 BC를 준비하는 과목으로 설명합니다. 인터튜터의 DIS AP Calculus AB 과외는 1:1 화상으로, 10학년 Pre-Calculus에서 다룬 다항·유리·지수·삼각함수를 극한과 도함수 계산에 다시 써 보고, 손으로 푼 답을 그래핑 계산기로 확인하는 순서까지 연습합니다.",
+    "src": [
+     {
+      "url": "https://www.dis.sc.kr/fs/resource-manager/view/d4691d31-c906-4bc4-a7f0-d49998739990",
+      "label": "DIS 공식 · 2026–27 High School Profile p.1 (AP 수강 상한)",
+      "checked": "2027-01-01",
+      "quote": "Grade 10 ▶ 2 Grade 11 ▶ 4 Grade 12 ▶ 4"
+     },
+     {
+      "url": "https://www.dis.sc.kr/fs/resource-manager/view/d4691d31-c906-4bc4-a7f0-d49998739990",
+      "label": "DIS 공식 · 2026–27 High School Profile p.1 (3년 합계 상한)",
+      "checked": "2027-01-01",
+      "quote": "Students may take a maximum of 10 AP courses over three years."
+     },
+     {
+      "url": "https://www.dis.sc.kr/fs/resource-manager/view/d4691d31-c906-4bc4-a7f0-d49998739990",
+      "label": "DIS 공식 · 2026–27 High School Profile p.2 (과목표)",
+      "checked": "2027-01-01",
+      "quote": "AP English Language & Composition"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/elementary-school",
+      "label": "DIS 공식 · Elementary School Curriculum (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "Kindergarten - 5th grade program"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/middle-school",
+      "label": "DIS 공식 · Middle School Curriculum (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "Grade 6 students are offered Pre-Algebra."
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/english",
+      "label": "DIS 공식 · High School English (학년도 미표기, AP Seminar)",
+      "checked": "2027-01-01",
+      "quote": "10/11th Grade - AP Seminar (Part 1 of AP Capstone)"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/english",
+      "label": "DIS 공식 · High School English (학년도 미표기, AP Research)",
+      "checked": "2027-01-01",
+      "quote": "11/12th Grade - AP Research (Part 2 of AP Capstone)"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/mathmatics",
+      "label": "DIS 공식 · High School Mathematics (학년도 미표기, Pre-Calculus)",
+      "checked": "2027-01-01",
+      "quote": "This course prepares students for AP Calculus AB or BC."
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/mathmatics",
+      "label": "DIS 공식 · High School Mathematics (학년도 미표기, AP Calculus 계산기 사용)",
+      "checked": "2027-01-01",
+      "quote": "also to confirm written work"
+     }
+    ],
+    "table": {
+     "caption": "DIS 초·중·고 영어·수학과 학년이 명시된 AP 예시(학년도 미표기 학교 과목 안내 기준, 2026–27 프로필은 고등부 영어를 English 1/2/3·ELU로 표기, 전체 AP 목록 아님, —는 확인하지 못한 칸)",
+     "head": [
+      "학년(Grade)",
+      "과정",
+      "영어 과목(AP 제외)",
+      "수학 과목(AP 제외)",
+      "AP 과목 예시"
+     ],
+     "rows": [
+      [
+       "K–5",
+       "Elementary School",
+       "Language Arts",
+       "Mathematics",
+       "—"
+      ],
+      [
+       "6",
+       "Middle School",
+       "English Language Arts 6",
+       "Pre-Algebra",
+       "—"
+      ],
+      [
+       "7",
+       "Middle School",
+       "English Language Arts 7",
+       "Algebra 1",
+       "—"
+      ],
+      [
+       "8",
+       "Middle School",
+       "English Language Arts 8",
+       "Geometry",
+       "—"
+      ],
+      [
+       "9",
+       "High School",
+       "English 9",
+       "Algebra II",
+       "—"
+      ],
+      [
+       "10",
+       "High School",
+       "English 10",
+       "Pre-Calculus",
+       "AP Seminar (Capstone), 최대 2과목"
+      ],
+      [
+       "11",
+       "High School",
+       "English 11",
+       "Problem Solving",
+       "AP Seminar, AP Research, AP English Language & Composition, AP English Literature & Composition, AP Calculus AB, AP Calculus BC, AP Statistics, AP Computer Science A (최대 4과목)"
+      ],
+      [
+       "12",
+       "High School",
+       "— (Creative Writing은 2026–27 미개설)",
+       "Problem Solving",
+       "AP Research, AP English Language & Composition, AP English Literature & Composition, AP Calculus AB, AP Calculus BC, AP Statistics, AP Computer Science A (최대 4과목)"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "DIS 영어(ELA)와 수학은 수준별 반으로 나뉘나요, 아니면 선수 과목 순서로 듣나요?",
+    "a": "DIS가 공개한 과목 안내(학년도 미표기)에는 같은 학년 안에서 영어·수학을 상·하 반으로 나눈다는 설명은 없고, 대신 과목마다 선수 과목을 적어 수강 순서를 정합니다. 수학은 고등부 Algebra II가 Algebra I과 Geometry를, Pre-Calculus가 Algebra II와 Geometry를 선수 과목으로 두고, 영어는 AP Language and Composition과 AP Literature and Composition 모두 English Language Arts 10을 선수 과목으로 둡니다. 2026–27 핸드북은 영어를 배우는 중이라 과제·평가가 조정된 중·고등부 학생의 과목명 뒤에 E를 붙인다고 밝히며, 같은 English 9 수업을 들어도 성적표에는 English 9E로 적힐 수 있다는 예를 듭니다. 인터튜터의 DIS English 10 과외는 1:1 화상으로, 과목 안내가 목표로 적은 '논지를 세우고 지키는 3단 에세이'를 제출 과제와 다른 지문으로 학생이 직접 쓰고 고쳐 보는 연습을 합니다.",
+    "src": [
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/mathmatics",
+      "label": "DIS 공식 · High School Mathematics (학년도 미표기, Algebra II 선수 과목)",
+      "checked": "2027-01-01",
+      "quote": "Pre-requisites: Algebra I and Geometry"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/mathmatics",
+      "label": "DIS 공식 · High School Mathematics (학년도 미표기, Pre-Calculus 선수 과목)",
+      "checked": "2027-01-01",
+      "quote": "Pre-requisites: Algebra II and Geometry"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/english",
+      "label": "DIS 공식 · High School English (학년도 미표기, AP 영어 선수 과목)",
+      "checked": "2027-01-01",
+      "quote": "Pre-requisite: English Language Arts 10"
+     },
+     {
+      "url": "https://www.dis.sc.kr/academics/high-school/~board/academics-hs/post/english",
+      "label": "DIS 공식 · High School English (학년도 미표기, English 10)",
+      "checked": "2027-01-01",
+      "quote": "write and revise a three part essay that presents and defends a thesis"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1784192014/dissckr/djb3ysl73jjuqsmmqk7y/DISStudent_ParentHandbook2026-27.pdf",
+      "label": "DIS 공식 · 2026–27 Student/Parent Handbook p.14 (ELL 과목명 표기)",
+      "checked": "2027-01-01",
+      "quote": "read English 9E instead of English 9"
+     }
+    ]
    }
   ],
   "columns": [
@@ -528,7 +692,7 @@
    "foreign-international-school-admission-eligibility-korea-2026-27",
    "international-school-grade-placement-age-chart-2027-28"
   ],
-  "scope": "추가한 출처는 DIS 공식 학비·입학 FAQ·입학 절차·2027–28 입학 일정 페이지와 외국인학교 규정 제10조를 2026-12-26에 확인한 범위이며, 수도권 외국인학교와의 환율 비교 문장은 일반 설명입니다."
+  "scope": "추가한 출처는 DIS 공식 학비·입학 FAQ·입학 절차·2027–28 입학 일정 페이지와 외국인학교 규정 제10조를 2026-12-26에 확인한 범위이며, 수도권 외국인학교와의 환율 비교 문장은 일반 설명입니다. DIS 공식 2026–27 고등부 프로필·학생 및 학부모 핸드북과 학년도 미표기 초·중·고 교과 안내에서 학년, 과목 및 수강 조건이 확인되는 범위입니다."
  },
  "school/korea-international-school-pangyo.html": {
   "qa": [
@@ -1007,14 +1171,104 @@
       "quote": "“대통령령으로 정하는 사람”이란 외국에서 거주한 기간이 총 3년 이상인 내국인을 말한다."
      }
     ]
+   },
+   {
+    "q": "SIS 고등부 영어·수학 과목과 AP는 어떤 순서로 듣나요?",
+    "a": "SIS 고등부 과목 안내(학년도 미표기)에서 수학은 9학년 Geometry, 10학년 Algebra II 다음 11학년에 두 갈래로 나뉘며, 2026–27 핸드북의 일반 졸업장 요건도 수학으로 Geometry와 Algebra II를 적고 있습니다. 11학년 Pre-Calculus는 12학년 AP Calculus AB 또는 BC로 이어지고(교사 추천 필요, 둘 다 수강 불가), 속도를 늦춘 College Algebra & Trigonometry는 12학년 AP Precalculus로 이어지는 2년 과정입니다. 영어는 English 9·10 뒤 11·12학년에 English 10 또는 11 교사의 추천으로 AP Language & Composition을 들을 수 있고, 12학년 AP Literature and Composition은 English 11이나 AP Language를 선수 과목으로 둡니다. AP Capstone은 11학년 AP Seminar 다음 12학년 AP Research 순서입니다. 인터튜터의 SIS AP Calculus AB 과외는 1:1 화상으로, 학교 안내대로 같은 문제를 식·말·그래프·표·수치로 바꿔 풀어 보며 Pre-Calculus에서 배운 극한과 변화율 개념을 미분으로 잇는 연습을 합니다.",
+    "src": [
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, Pre-Calculus 상세)",
+      "checked": "2027-01-01",
+      "quote": "Leads to: AP Calculus AB, AP Calculus BC"
+     },
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, AP Calculus AB 상세)",
+      "checked": "2027-01-01",
+      "quote": "Students cannot take both AP Calculus AB & AP Calculus BC."
+     },
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, College Algebra & Trigonometry 상세)",
+      "checked": "2027-01-01",
+      "quote": "It is part of a two-year progression that leads to AP Precalculus during the student’s senior year."
+     },
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, AP Language & Composition 상세)",
+      "checked": "2027-01-01",
+      "quote": "Prerequisite: English 10 or English 11"
+     },
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, AP Literature and Composition 상세)",
+      "checked": "2027-01-01",
+      "quote": "Prerequisite: English 11 or AP English Language and Composition"
+     },
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, AP Capstone)",
+      "checked": "2027-01-01",
+      "quote": "will enter AP Seminar course in the 11th grade"
+     },
+     {
+      "url": "https://www.siskorea.org/our-schools/high-school/high-school-academics",
+      "label": "SIS 공식 · High School Academics (학년도 미표기, AP Calculus AB 풀이 방식)",
+      "checked": "2027-01-01",
+      "quote": "Problems are approached algebraically, verbally, graphically, tabularly and numerically."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1731368836/siskoreaorg/iyfpbpsjsruf3mbrbsqp/202425Handbook.pdf",
+      "label": "SIS 공식 · 2026–27 Parent–Student Handbook p.60 (일반 졸업장 과정, 파일명은 202425지만 표지·개정일 2026–27)",
+      "checked": "2027-01-01",
+      "quote": "2 Geometry and Algebra II"
+     }
+    ],
+    "table": {
+     "caption": "SIS 학년별 주요 영어·수학 과목과 AP 예시(과목 안내의 Open to 학년 기준, 학년도 미표기, 선수 과목·교사 추천 적용, 전체 목록 아님)",
+     "head": [
+      "Grade",
+      "영어 과목(AP 제외)",
+      "수학 과목(AP 제외)",
+      "AP 과목 예시"
+     ],
+     "rows": [
+      [
+       "9",
+       "English 9, Seminar in Practical Ethics",
+       "Geometry",
+       "—"
+      ],
+      [
+       "10",
+       "English 10, Advanced Grammar & Composition",
+       "Algebra II",
+       "AP Biology, AP World History(과학·사회)"
+      ],
+      [
+       "11",
+       "English 11, Advanced Grammar & Composition",
+       "Pre-Calculus 또는 College Algebra & Trigonometry, Statistics",
+       "AP Seminar, AP Language & Composition, AP Statistics, AP Computer Science A"
+      ],
+      [
+       "12",
+       "English 12",
+       "Statistics",
+       "AP Research, AP Language & Composition, AP Literature and Composition, AP Precalculus, AP Calculus AB 또는 BC, AP Statistics, AP Computer Science A"
+      ]
+     ]
+    }
    }
   ],
   "columns": [
    "korea-international-schools-tuition-ranking-2026-27",
    "foreign-international-school-admission-eligibility-korea-2026-27",
-   "international-school-grade-placement-age-chart-2027-28"
+   "international-school-grade-placement-age-chart-2027-28",
+   "seoul-international-schools-tuition-comparison-2026-27"
   ],
-  "scope": "SIS 공식 2026–27학년도 학비·납부 안내와 지원 절차의 자격 항목, 외국인학교 규정 제10조를 2026-12-27에 확인했습니다."
+  "scope": "SIS 공식 2026–27학년도 학비·납부 안내와 지원 절차의 자격 항목, 외국인학교 규정 제10조를 2026-12-27에 확인했습니다. SIS가 학년도 표시 없이 공개한 고등부 과목 안내와 과목별 상세(선수 과목·연결 과목)를 2026–27 학생 및 학부모 핸드북의 졸업 요건과 함께 확인한 범위입니다."
  },
  "school/chadwick-international.html": {
   "qa": [
@@ -1487,17 +1741,115 @@
       "quote": "The table below is designed to assist students in planning their courses for the upcoming academic year. Some courses require student choice."
      }
     ]
+   },
+   {
+    "q": "청라달튼의 Dalton Plan(House·Assignment·Lab)은 과목 공부에 어떻게 쓰이고, AP는 어떤 과목이 있나요?",
+    "a": "청라달튼 2026–27 중·고등부 핸드북은 Dalton Plan을 House·Assignment·Laboratory 세 축으로 설명하는데, 과목별 학습 목표를 담은 Assignment는 전 학년 공통이고 학년에 따라 달라지는 것은 House와 Lab 운영입니다. 중등부(6~8학년)는 House를 해마다 학년별로 다시 편성하고 주 1회 Long House를 두는 반면, 고등부(9~12학년)는 4년 동안 같은 House 교사와 지내며 Lab 시간에는 교사 예약이 확인될 때만 House 교실을 떠날 수 있습니다. AP는 10~12학년이 들으며, 2026–27 고등부 카탈로그의 AP 개설 목록은 17과목이고 10학년은 최대 2과목, 11·12학년은 최대 4과목(AP 외국어 1과목 추가 가능)입니다. AP Human Geography·AP Psychology·AP Computer Science A는 10~12학년, AP Biology·AP Chemistry·AP US History 등은 11~12학년 권장 과목이며, 배정은 해당 선수 과목의 1·2학기 성적으로 정하고 일부 과목은 해마다 번갈아 개설될 수 있습니다. 인터튜터의 CDS AP Chemistry 과외는 1:1 화상으로, 배정 근거가 되는 10학년 Chemistry(H3020) 단계부터 원자 구조와 화학 결합 개념을 학생이 직접 말로 설명하고 연습 문제로 확인하게 합니다.",
+    "src": [
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "청라달튼 공식 · 2026–27 Secondary School Community Handbook p.7 (중·고등 학년 구분)",
+      "checked": "2027-01-01",
+      "quote": "Middle School (Grades 6-8) and High School"
+     },
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "청라달튼 공식 · 2026–27 Secondary School Community Handbook p.7 (중등부 House)",
+      "checked": "2027-01-01",
+      "quote": "Groups are reassigned yearly by grade level"
+     },
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "청라달튼 공식 · 2026–27 Secondary School Community Handbook p.7 (고등부 House)",
+      "checked": "2027-01-01",
+      "quote": "Students remain with the same House teacher for all four years"
+     },
+     {
+      "url": "https://daltonschool.kr/school_life/data/SS_Handbook_26-27.pdf",
+      "label": "청라달튼 공식 · 2026–27 Secondary School Community Handbook p.7 (고등부 Lab)",
+      "checked": "2027-01-01",
+      "quote": "remain in their House room unless an appointment is verified"
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "청라달튼 공식 · 2026–27 High School Course Catalog PDF p.12 (AP 개설 목록)",
+      "checked": "2027-01-01",
+      "quote": "AP Course Offerings for 2026-2027"
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "청라달튼 공식 · 2026–27 High School Course Catalog PDF p.12 (선별·격년 개설·배정)",
+      "checked": "2027-01-01",
+      "quote": "some courses may be offered on a rotating basis"
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "청라달튼 공식 · 2026–27 High School Course Catalog PDF p.14 (10학년 상한)",
+      "checked": "2027-01-01",
+      "quote": "Grade 10 students may enroll in up to 2 AP courses."
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "청라달튼 공식 · 2026–27 High School Course Catalog PDF p.14 (11학년 상한)",
+      "checked": "2027-01-01",
+      "quote": "Grade 11 students may enroll in up to 4 AP courses, plus an AP World Language course."
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "청라달튼 공식 · 2026–27 High School Course Catalog PDF p.25 (AP Human Geography 권장 학년)",
+      "checked": "2027-01-01",
+      "quote": "Suggested for: Grade 10 - 12"
+     },
+     {
+      "url": "https://daltonschool.kr/academics/files/26-27_Course_Catalog.pdf",
+      "label": "청라달튼 공식 · 2026–27 High School Course Catalog PDF p.22 (AP Chemistry 선수 과목)",
+      "checked": "2027-01-01",
+      "quote": "students must have completed Chemistry (H3020)"
+     }
+    ],
+    "table": {
+     "caption": "청라달튼 Dalton Plan의 학년별 운영과 2026–27 AP 예시(Assignment는 전 학년 공통의 과목 syllabus, 전체 AP 목록 아님)",
+     "head": [
+      "학년·과정",
+      "House",
+      "Lab",
+      "AP 예시(권장 학년·상한)"
+     ],
+     "rows": [
+      [
+       "6–8 · Middle School",
+       "학년별로 해마다 재편성, 주 1회 Long House(SEL)",
+       "교사 상담·또래 활동·묵독(SSR) 블록",
+       "AP 대상 아님(AP는 10~12학년)"
+      ],
+      [
+       "9 · High School",
+       "고등부 4년간 같은 House 교사",
+       "Google Calendar 예약이 확인될 때만 House 교실 밖으로 이동",
+       "AP 대상 아님"
+      ],
+      [
+       "10 · High School",
+       "같은 House 교사 유지",
+       "9학년과 같음",
+       "최대 2과목: AP Human Geography, AP Psychology, AP Computer Science A 등"
+      ],
+      [
+       "11–12 · High School",
+       "같은 House 교사 유지",
+       "9학년과 같음",
+       "최대 4과목(+AP 외국어 1): AP Biology, AP Chemistry, AP Physics C: Mechanics, AP US History 등"
+      ]
+     ]
+    }
    }
   ],
   "columns": [
    "map-test-international-school-admission-rit-2027-28",
    "foreign-international-school-admission-eligibility-korea-2026-27",
-   "songdo-incheon-international-schools-comparison-2026-27",
-   "concordia-shanghai-ap-english-essay",
-   "sis-ap-calculus-ab-bc-roadmap",
-   "kis-pangyo-ap-load-planning"
+   "songdo-incheon-international-schools-comparison-2026-27"
   ],
-  "scope": "청라달튼 공식 2026–27 High School Course Catalog의 영어·수학 계획표와 졸업 학점을 2026-12-29에 확인했으며, 마지막 두 문장에 나오는 연습 방식과 과목별 안내는 인터튜터의 일반 설명입니다."
+  "scope": "청라달튼 공식 2026–27 High School Course Catalog의 영어·수학 계획표와 졸업 학점을 2026-12-29에 확인했으며, 마지막 두 문장에 나오는 연습 방식과 과목별 안내는 인터튜터의 일반 설명입니다. 청라달튼 공식 2026–27 중·고등부 핸드북과 고등부 카탈로그에서 Dalton Plan 운영, AP 개설 목록·수강 상한과 권장 학년을 확인한 범위입니다."
  },
  "school/dulwich-college-seoul.html": {
   "qa": [
@@ -1852,5 +2204,332 @@
    "unis-hanoi-myp-math-to-dp-aa-ai-choice"
   ],
   "scope": "2026-12-31에 하노이 7개 학교의 공식 과목 안내와 영어 배정·지원 문구를 확인했으며, 학년도가 적힌 자료는 해당 안내 범위에 한해 인용했습니다."
+ },
+ "city/thailand-1.html": {
+  "qa": [
+   {
+    "q": "방콕 국제학교별로 어떤 영어·수학 과목 과외를 하나요?",
+    "a": "해로우 방콕에서는 IGCSE 영어를 왜 0500과 0511로 구분할까요? 해로우 안내서에서 0500은 First Language English, 0511은 English as a Second Language이고, RIS의 2026–27 안내서에는 AP English Literature and Composition은 그 학년도, AP English Language and Composition은 2027–28 개설 예정으로 적혀 있습니다. 학교별 과정도 다릅니다: ISB·RIS는 AP와 IB를, NIST는 IB MYP와 DP를, 파타나·STA는 IGCSE 이후 IB를, 해로우·슈루즈베리·브라이튼은 IGCSE 이후 A Level을 안내합니다. 방콕 시각으로 오후 5시면 한국은 저녁 7시입니다. 인터튜터 1:1 화상수업의 ISB AP English Language & Composition 과외에서는 학생이 연습 지문에 나온 주장을 뒷받침하는 근거를 골라 글로 설명하고, AP Calculus AB 수업에서는 미분값이 문제 상황에서 뜻하는 바를 풀이에 직접 적어 봅니다.",
+    "src": [
+     {
+      "url": "https://resources.finalsite.net/images/v1789459327/isbacth/eqxhwn7juqudk6t00jq3/SchoolProfile.pdf",
+      "label": "ISB 공식 High School Profile 2026–27 p.3 (영어·수학 AP·IB 과목 목록)",
+      "checked": "2027-01-01",
+      "quote": "IB English A Lang. & Lit. SL, HL"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1789459327/isbacth/eqxhwn7juqudk6t00jq3/SchoolProfile.pdf",
+      "label": "ISB 공식 High School Profile 2026–27 p.3 (수학 목록)",
+      "checked": "2027-01-01",
+      "quote": "IB Math Analysis (AA) SL, HL"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1797568272/isbacth/vxd1anzg3tfyyly25mwa/2027-28HSProgramofStudies.pdf",
+      "label": "ISB 공식 High School Program of Studies 2027–28 p.14 (졸업 요건: Grade 9·10 영어)",
+      "checked": "2027-01-01",
+      "quote": "English 9 and English 10 must be taken in Grade 9 & 10."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1797568272/isbacth/vxd1anzg3tfyyly25mwa/2027-28HSProgramofStudies.pdf",
+      "label": "ISB 공식 High School Program of Studies 2027–28 pp.73–74 (Grade 9 수학)",
+      "checked": "2027-01-01",
+      "quote": "Math Extended 1 is typically taken in Grade 9"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1IiTD9S1jv_DksHIbMRzXTjEbn-aPucM7/view",
+      "label": "NIST 공식 MYP Programme Overview 2026–27 p.5 (과목군)",
+      "checked": "2027-01-01",
+      "quote": "Mathematics (Extended, Standard)"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1CK6oxcwNVzYRHHR9okAL5DmK4zkzOVhC/view",
+      "label": "NIST 공식 Years 12 & 13 Programme Guide 2026–2028 p.16 (Group 1 Language A)",
+      "checked": "2027-01-01",
+      "quote": "The Language A programme offers two courses: Literature and Language & Literature. Both are available at HL and SL."
+     },
+     {
+      "url": "https://drive.google.com/file/d/1CK6oxcwNVzYRHHR9okAL5DmK4zkzOVhC/view",
+      "label": "NIST 공식 Years 12 & 13 Programme Guide 2026–2028 p.15 (Group 5 과목)",
+      "checked": "2027-01-01",
+      "quote": "Analysis & Approaches, Applications & Interpretation"
+     },
+     {
+      "url": "https://www.patana.ac.th/wp-content/uploads/2026/11/BPS-School-Profile-2026-2027.pdf",
+      "label": "Bangkok Patana 공식 School Profile 2026/27 pp.1–2 (IGCSE·IB 과목표)",
+      "checked": "2027-01-01",
+      "quote": "Students study IGCSE Mathematics, English, English Literature and at least one lab Science."
+     },
+     {
+      "url": "https://www.patana.ac.th/wp-content/uploads/2026/11/BPS-School-Profile-2026-2027.pdf",
+      "label": "Bangkok Patana 공식 School Profile 2026/27 pp.1–2 (IB Group 5)",
+      "checked": "2027-01-01",
+      "quote": "Mathematics Applications and Interpretations HL & SL"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/e06f1d49d1.html",
+      "label": "해로우 방콕 공식 Remove and Fifth Form Handbook (version 06.10.2026, 학년도 표기 없음) pp.24–25 First Language English·ESL",
+      "checked": "2027-01-01",
+      "quote": "Examination Board: CIE 0511"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/e06f1d49d1.html",
+      "label": "해로우 방콕 공식 Remove and Fifth Form Handbook (2026-10-06판, 학년도 미표기) PDF p.30 IGCSE Mathematics",
+      "checked": "2027-01-01",
+      "quote": "Examination Board: CIE 0580"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/sixthformhandbook-harrowbkk.html",
+      "label": "해로우 방콕 공식 Sixth Form Handbook (version 05.10.2026, 학년도 표기 없음) p.27 Mathematics·Further Mathematics",
+      "checked": "2027-01-01",
+      "quote": "Course code: A Level Mathematics (YMA01)"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/sixthformhandbook-harrowbkk.html",
+      "label": "해로우 방콕 공식 Sixth Form Handbook (version 05.10.2026, 학년도 표기 없음) English Literature",
+      "checked": "2027-01-01",
+      "quote": "Course code: XET01 (AS Level), YET01 (A Level)"
+     },
+     {
+      "url": "https://www.shrewsbury.ac.th/article/core-subjects-language-pathways/",
+      "label": "슈루즈베리 방콕 리버사이드 공식 Core Subjects and World Languages Pathways (2026년 12월 게시, 학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "Our English curriculum includes Cambridge IGCSE First Language English, English as a Second Language and English Literature."
+     },
+     {
+      "url": "https://www.shrewsbury.ac.th/article/core-subjects-language-pathways/",
+      "label": "슈루즈베리 방콕 리버사이드 공식 Core Subjects and World Languages Pathways (수학 경로)",
+      "checked": "2027-01-01",
+      "quote": "IGCSE Mathematics and IGCSE Further Mathematics are taught in parallel"
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 PDF p.21 (AP 영어 격년 개설)",
+      "checked": "2027-01-01",
+      "quote": "AP English Literature and Composition (offered on alternating years with AP Language and Composition)"
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 PDF p.13 (IB Group 5)",
+      "checked": "2027-01-01",
+      "quote": "Mathematics Analysis and Approaches SL & HL"
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 PDF p.30 (Grade 9 수학)",
+      "checked": "2027-01-01",
+      "quote": "Mathematics in Grade 9: Math 9 Paced, Math 9, Math 9 Accelerated"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/sta-bangkok/news/2025/10/15/from-igcse-to-ibdp",
+      "label": "STA 공식 From IGCSE to IBDP (2025-10-15, 학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "English Language and Literature SL / HL"
+     },
+     {
+      "url": "https://brightoncollege.ac.th/krungthep-kreetha/sixth-form/academic1",
+      "label": "브라이튼 칼리지 방콕(크룽텝 크리타) 공식 Sixth Form Academic Life (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "English Language, English Literature, French, Geography, History, Mandarin, Mathematics, Further Mathematics"
+     },
+     {
+      "url": "https://brightoncollege.ac.th/krungthep-kreetha/mandarin",
+      "label": "브라이튼 칼리지 방콕(크룽텝 크리타) 공식 중국어 안내 (Year 10~11 핵심 과목, 학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "在十年级和十一年级，学生将重点学习英语语言（English Language）、英国文学（English Literature）、数学"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1789459327/isbacth/eqxhwn7juqudk6t00jq3/SchoolProfile.pdf",
+      "label": "ISB 공식 High School Profile 2026–27 PDF p.1 (IB Diploma 학생의 과목 제한)",
+      "checked": "2027-01-01",
+      "quote": "IB Diploma Students: maximum of 3 HL courses; cannot take AP courses"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1797568272/isbacth/vxd1anzg3tfyyly25mwa/2027-28HSProgramofStudies.pdf",
+      "label": "ISB 공식 High School Program of Studies 2027–28 PDF p.75 (AP 수학)",
+      "checked": "2027-01-01",
+      "quote": "AP PRECALCULUS"
+     },
+     {
+      "url": "https://drive.google.com/file/d/1CK6oxcwNVzYRHHR9okAL5DmK4zkzOVhC/view",
+      "label": "NIST 공식 Years 12 & 13 Programme Guide 2026–2028 PDF p.17 (Group 2)",
+      "checked": "2027-01-01",
+      "quote": "English, French, Mandarin and Spanish are offered."
+     },
+     {
+      "url": "https://heyzine.com/flip-book/e06f1d49d1.html",
+      "label": "해로우 방콕 공식 Remove and Fifth Form Handbook (2026-10-06판, 학년도 미표기) PDF p.24",
+      "checked": "2027-01-01",
+      "quote": "Examination Board: CIE 0500"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/e06f1d49d1.html",
+      "label": "해로우 방콕 공식 Remove and Fifth Form Handbook (2026-10-06판, 학년도 미표기) PDF p.30 (상위 반 수학)",
+      "checked": "2027-01-01",
+      "quote": "Certificate in Further Mathematics"
+     },
+     {
+      "url": "https://www.shrewsbury.ac.th/article/core-subjects-language-pathways/",
+      "label": "슈루즈베리 방콕 리버사이드 공식 Core Subjects and World Languages Pathways (2026-12-09 게시, 학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "both A Level Mathematics and A Level Further Mathematics if they choose"
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 PDF p.21 (AP English Language and Composition 일정)",
+      "checked": "2027-01-01",
+      "quote": "Will run in 2027-28"
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 PDF p.12 (IB Group 1)",
+      "checked": "2027-01-01",
+      "quote": "English A Literature & Performance SL"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/sta-bangkok/news/2025/10/15/from-igcse-to-ibdp",
+      "label": "STA 공식 From IGCSE to IBDP (2025-10-15 게시, 학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "IGCSE Mathematics builds a strong conceptual base"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/sta-bangkok/academic-excellence/eal",
+      "label": "STA 공식 English as an Additional Language 안내 (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "English as a Second Language IGCSE course at Key Stage 4"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/sta-bangkok/academic-excellence/key-stage-5-curriculum-handbook",
+      "label": "STA 공식 Key Stage 5 Curriculum Handbook (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "The Senior Studies programme is an inclusive one, with a wide range of courses designed to meet the needs of all students. At the heart of the programme is the IB Diploma and the IB Career-related programme"
+     },
+     {
+      "url": "https://brightoncollege.ac.th/krungthep-kreetha/korean",
+      "label": "브라이튼 칼리지 방콕 크룽텝 크리타 공식 한국어 교육과정 안내 (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "수학(Mathematics)"
+     },
+     {
+      "url": "https://www.shrewsbury.ac.th/riverside-campus/senior/our-approach",
+      "label": "슈루즈베리 방콕 리버사이드 공식 Senior Our Approach (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "Some students may also complete English Literature and Further Mathematics."
+     }
+    ],
+    "table": {
+     "caption": "방콕 8개 학교의 영어·수학 과목 예시: 2027–28 표기는 다음 학년도 안내이며, 표의 과목 목록이 학생 개인의 수강 자격을 뜻하지는 않습니다.",
+     "head": [
+      "학교",
+      "과정",
+      "영어 공식 과목명",
+      "수학 공식 과목명"
+     ],
+     "rows": [
+      [
+       "ISB (International School Bangkok)",
+       "미국식 고등부 · AP·IB DP(2026–27 프로필상 IB Diploma 학생은 AP 수강 불가)",
+       "2026–27 프로필: AP English Language & Composition, AP English Literature & Composition / IB English A Language and Literature·Literature, IB English B(각 SL·HL) / 2027–28 안내: Grade 9·10 필수 English 9·English 10",
+       "2026–27 프로필: AP Calculus AB·BC, AP Statistics / IB Math Analysis (AA)·IB Math Applications (AI)(각 SL·HL) / 2027–28 안내: Grade 9 Integrated Math 1·Math Extended 1, Grade 10 Math Essentials 2·Math Core 2·Math Extended 2, AP Precalculus"
+      ],
+      [
+       "NIST",
+       "IB MYP(Year 7–11) → Year 12–13의 IB Diploma 경로",
+       "MYP(2026–27): Language & Literature(영어 포함), Language Acquisition(영어 포함) / DP(2026–28): English A Literature, English A Language & Literature, English B(각 SL·HL)",
+       "MYP(2026–27): Mathematics (Extended, Standard) / DP(2026–28): Mathematics: Analysis & Approaches, Mathematics: Applications & Interpretation(각 SL·HL)"
+      ],
+      [
+       "방콕 파타나 (Bangkok Patana)",
+       "IGCSE(Year 10–11) → IB DP·IBCP(Year 12–13)",
+       "2026/27 프로필: English Lang IGCSE, English Literature IGCSE, ESL IGCSE / IB English A Language and Literature, English A Literature(각 SL·HL)",
+       "2026/27 프로필: Mathematics IGCSE, Mathematics Core IGCSE / IB Mathematics Analysis and Approaches, Mathematics Applications and Interpretations(각 SL·HL)"
+      ],
+      [
+       "해로우 방콕 (Harrow Bangkok)",
+       "IGCSE(Remove·Fifth Form, Year 10–11) → International A Level(Sixth Form)",
+       "IGCSE First Language English(0500), English as a Second Language(0511), English Literature / Pearson Edexcel International A Level English Literature(YET01)",
+       "IGCSE Mathematics(0580, Core·Extended) / 반에 따라 IGCSE Additional Mathematics 또는 Level 2 Certificate in Further Mathematics / Pearson Edexcel International A Level Mathematics(YMA01)·Further Mathematics(YFM01)"
+      ],
+      [
+       "슈루즈베리 방콕 (리버사이드)",
+       "IGCSE(Year 10–11) → A Level",
+       "Cambridge IGCSE First Language English, English as a Second Language, English Literature",
+       "IGCSE Mathematics, IGCSE Further Mathematics(일부 학생) / A Level Mathematics, A Level Further Mathematics"
+      ],
+      [
+       "RIS (Ruamrudee International School)",
+       "미국식 고등부 · AP·IB DP",
+       "English 9·10, ELD English 9·10 / AP English Literature and Composition(2026–27), AP English Language and Composition(2027–28 예정) / IB English A Language & Literature·Literature(각 SL·HL), English A Literature & Performance(SL), English B(HL)",
+       "Grade 9·10의 Math 9·Math 10(Paced·기본·Accelerated) / AP Precalculus, AP Calculus AB·BC, AP Statistics / IB Mathematics Analysis and Approaches, Mathematics Applications & Interpretation(각 SL·HL)"
+      ],
+      [
+       "STA (St Andrews Bangkok)",
+       "IGCSE(Year 10–11) → Year 12–13의 IB DP 경로(IBCP 등 별도 경로도 운영)",
+       "IGCSE First Language English, English as a Second Language / IB English Language and Literature·English Literature(각 SL·HL), English B(HL)",
+       "IGCSE Mathematics / IB Mathematics: Analysis and Approaches, Mathematics: Applications and Interpretation(각 SL·HL)"
+      ],
+      [
+       "브라이튼 칼리지 방콕 (크룽텝 크리타)",
+       "IGCSE(Year 10–11) → A Level",
+       "IGCSE English Language, English Literature / A Level English Language, English Literature",
+       "IGCSE Mathematics(Year 10–11 핵심) / A Level Mathematics, Further Mathematics"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "방콕 국제학교의 영어 지원(EAL·ESL·ELD)은 학교마다 어떻게 다른가요?",
+    "a": "학년이 바뀔 때 영어 지원은 어떻게 이어질까요? 슈루즈베리 리버사이드의 English Plus는 선택 외국어 수업 대신 시간표에 들어가며, Year 9 말까지 참여한 학생은 Year 10에 Academic Literacy Programme(ALP)으로 자동 등록됩니다. RIS의 2026–27 안내서는 신입 고등부 학생의 ELD 배치에 WIDA Screener 결과를 사용하고 고등부 ELD 프로그램은 Grade 10 말에 끝난다고 설명합니다. 해로우 방콕 안내서는 Shell(Year 9) Academic English의 대상으로 Cambridge English Scale 145점 이상인 초중급 ESL 학습자를 제시하고, Year 10–11에는 IGCSE 수업을 따라가는 데 도움을 주는 English for Academic Progress를 선택할 수 있다고 안내합니다. NIST는 Year 7–11 ELA 학생을 개인과 사회 및 과학 수업 중에도 지원하고 Year 12–13에는 IB English B 선택 기회를 안내하며, 인터튜터 1:1 화상수업의 NIST English B 과외에서는 학생이 같은 주장을 청자에 따라 다르게 설명하고 말한 내용을 다시 듣고 고쳐 봅니다.",
+    "src": [
+     {
+      "url": "https://www.nist.ac.th/learning/english-language-support",
+      "label": "NIST 공식 English Language Support (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "In addition, students receive support from their ELA teachers during Individuals and Societies, and Science lessons."
+     },
+     {
+      "url": "https://www.nist.ac.th/learning/english-language-support",
+      "label": "NIST 공식 English Language Support (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "In Years 12 and 13, ELA students have the opportunity to select English B in the IB Diploma as their course of study."
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 인쇄면 70쪽 (HS ELD Program)",
+      "checked": "2027-01-01",
+      "quote": "new HS students are placed in the ELD program based on the results of the WIDA Screener language proficiency test"
+     },
+     {
+      "url": "https://www.rism.ac.th/wp-content/uploads/2026/07/HS-Program-of-Studies-2026-2027.pdf",
+      "label": "RIS 공식 HS Program of Studies 2026–27 인쇄면 70쪽 (HS ELD Program)",
+      "checked": "2027-01-01",
+      "quote": "The HS ELD Program ends at the end of grade 10."
+     },
+     {
+      "url": "https://www.shrewsbury.ac.th/academic/pastoral/english-support/",
+      "label": "슈루즈베리 방콕 공식 English Support (학년도 미표기)",
+      "checked": "2027-01-01",
+      "quote": "students who remain in English Plus at the end of Year 9 are automatically enrolled into the ALP programme as they enter Year 10"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/8932032481.html",
+      "label": "해로우 방콕 공식 Shell Handbook (version 01.10.2026, 학년도 표기 없음) p.11 Academic English",
+      "checked": "2027-01-01",
+      "quote": "possess a pre-intermediate level of English with a minimum Cambridge English Scale score of 145"
+     },
+     {
+      "url": "https://heyzine.com/flip-book/e06f1d49d1.html",
+      "label": "해로우 방콕 공식 Remove and Fifth Form Handbook (version 06.10.2026, 학년도 표기 없음) p.4",
+      "checked": "2027-01-01",
+      "quote": "English for Academic Progress course which improves students’ ability to access the IGCSE curriculum"
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "ris-bangkok-ap-lang-vs-ib-english-a",
+   "shrewsbury-bangkok-igcse-english-literature",
+   "harrow-bangkok-igcse-additional-mathematics"
+  ],
+  "scope": "2027-01-01에 방콕 8개 학교의 공식 프로필·과목 안내서·영어 지원 안내를 대조했으며, 학년도가 적힌 과목은 해당 판본에 한해, 학년도 표기가 없는 과목은 공개 안내에 명시된 범위에서만 정리했습니다."
  }
 }
