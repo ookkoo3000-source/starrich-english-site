@@ -2122,15 +2122,16 @@
   "modified": true
  },
  "global-indian-international-school": {
-  "score": 10,
-  "title": "File:Globalindianschooltokyo.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Globalindianschooltokyo.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Globalindianschooltokyo.jpg/1280px-Globalindianschooltokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "WhisperToMe",
+  "title": "File:GIIS (Punggol Campus).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GIIS_(Punggol_Campus).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Pgllrt",
   "credit": "Own work",
-  "file": "img/schools/global-indian-international-school.jpg"
+  "file": "img/schools/global-indian-international-school.jpg",
+  "modified": true,
+  "alt": "높은 곳 창문에서 내려다본 베이지·갈색 줄무늬 외벽의 GIIS 풍골 캠퍼스 건물과 흰 천막 지붕 통로, 주변 나무",
+  "caption": "워터우즈(Waterwoods) 쪽에서 내려다본 글로벌 인디언 국제학교(GIIS) 풍골 캠퍼스 건물(창틀·커튼 부분을 자르고 웹용으로 크기 줄임)."
  },
  "australian-international-school-singapore": null,
  "iss-international-school": null,
@@ -2181,10 +2182,24 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "artist": "Tayx81992",
   "credit": "Own work",
-  "file": "img/schools/hwa-chong-international-school.jpg"
+  "file": "img/schools/hwa-chong-international-school.jpg",
+  "modified": false,
+  "alt": "건물 외벽에 빨간 'Hwa Chong' 글자와 'INTERNATIONAL SCHOOL' 글자, 학교 로고가 붙은 화충 국제학교 본관 윗부분",
+  "caption": "화충 인스티튜션(Hwa Chong Institution) 캠퍼스 안에 있는 화충 국제학교 본관(2017년 12월 촬영, 현재 모습과 다를 수 있음)."
  },
  "north-london-collegiate-school-singapore": null,
- "xcl-world-academy": null,
+ "xcl-world-academy": {
+  "title": "File:Exterior shot of GEMS World Academy (Singapore).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_shot_of_GEMS_World_Academy_(Singapore).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Linjunxian",
+  "credit": "Own work",
+  "file": "img/schools/xcl-world-academy.jpg",
+  "modified": false,
+  "alt": "입구 표지석에 'GEMS World Academy (Singapore)' 글자가 있고 국기 게양대와 회색·적갈색 외벽 건물이 보이는 이슌의 XCL 월드 아카데미(옛 GEMS 월드 아카데미 싱가포르) 캠퍼스",
+  "caption": "이슌(2 Yishun Street 42)의 XCL 월드 아카데미 캠퍼스, 옛 이름 GEMS World Academy (Singapore) 시절인 2015년 촬영(현재 간판·모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "one-world-international-school": null,
  "dover-court-international-school": {
   "score": 10,
@@ -2198,15 +2213,16 @@
   "file": "img/schools/dover-court-international-school.jpg"
  },
  "german-european-school-singapore": {
-  "score": 14,
-  "title": "File:German European School Singapore - Junior School Campus.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:German_European_School_Singapore_-_Junior_School_Campus.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/German_European_School_Singapore_-_Junior_School_Campus.jpg/1280px-German_European_School_Singapore_-_Junior_School_Campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:GESS International School Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GESS_International_School_Campus.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "LittleT889",
+  "artist": "KiMoench",
   "credit": "Own work",
-  "file": "img/schools/german-european-school-singapore.jpg"
+  "file": "img/schools/german-european-school-singapore.jpg",
+  "modified": false,
+  "alt": "건물 정면에 'GERMAN EUROPEAN SCHOOL SINGAPORE' 글자와 GESS 로고가 붙은 갈색 세로 루버·유리창 건물과 국기 게양대가 있는 데어리 팜 레인의 GESS 캠퍼스",
+  "caption": "2018년 8월 문을 연 데어리 팜 레인(Dairy Farm Lane)의 독일 유럽 학교 싱가포르(GESS) 캠퍼스(2019년 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
  },
  "etonhouse-international-school-orchard": null,
  "nps-international-school": null,
