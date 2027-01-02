@@ -11301,4 +11301,2493 @@ GUIDES = {'city/korea-16.html': {'intro': '광주 북구에서는 이름이 비�
                         'columns': ['frankfurt-international-school-2027-ib-math-choice',
                                     'twelve-year-overseas-special-admission-2028-requirements'],
                         'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
-                                 '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'}}
+                                 '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-1.html': {'intro': '제네바에서 에콜린을 알아볼 때는 학교 이름만으로 교육과정을 고르기 어렵습니다. 라 그랑드 부아시에르는 학교 자체 교육과정을 '
+                                      '운영하고, 캉퓌스 데 나시옹은 IB 초등 과정부터 진로 관련 과정까지 운영합니다. 베르수아의 콜레주 뒤 레망은 같은 학교 '
+                                      '안에서 미국식 고교 졸업장, IB, 프랑스 및 스위스 과정으로 나뉩니다.',
+                             'schools': [{'name': '제네바 국제학교(에콜린)',
+                                          'name_en': 'International School of Geneva (Ecolint)',
+                                          'kind': '사립 국제 통학학교',
+                                          'curriculum': '캉퓌스 데 나시옹: IB PYP·MYP·DP·CP / 라 그랑드 부아시에르: ULP·IB '
+                                                        'DP / 라 샤테네레: PYP·MYP·IGCSE·IB DP·스위스 마튀리테',
+                                          'grades': '3~18세(Pre-Reception~Year 13)',
+                                          'url': 'https://www.ecolint.ch/en/our-3-campuses',
+                                          'src': {'url': 'https://www.ecolint.ch/en/our-3-campuses',
+                                                  'label': '에콜린: 세 캠퍼스 및 연령',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'Each campus welcomes students from 3 to 18 years '
+                                                           'old.'},
+                                          'page': 'school/international-school-of-geneva-ecolint.html'},
+                                         {'name': '콜레주 뒤 레망',
+                                          'name_en': 'Collège du Léman',
+                                          'kind': '사립 국제 통학·기숙학교',
+                                          'curriculum': 'Cambridge IGCSE, IB DP·CP, 미국식 고교 졸업장·AP, 프랑스 '
+                                                        '바칼로레아, 스위스 마튀리테',
+                                          'grades': '2~18세',
+                                          'url': 'https://www.nordangliaeducation.com/college-du-leman/about-us',
+                                          'src': {'url': 'https://www.nordangliaeducation.com/college-du-leman/about-us',
+                                                  'label': '콜레주 뒤 레망: 학교 유형과 연령',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'education for children aged from 2 to 18.'},
+                                          'page': 'school/coll-ge-du-l-man.html'},
+                                         {'name': '랭시 국제학교',
+                                          'name_en': 'Institut International de Lancy',
+                                          'kind': '사립 국제 통학학교',
+                                          'curriculum': '프랑스어·영어 계열, 영어 중등 과정은 영국식 교육과정·Cambridge IGCSE·IB '
+                                                        'DP',
+                                          'grades': '3~19세(유아~중등 종료)',
+                                          'url': 'https://www.iil.ch/en',
+                                          'src': {'url': 'https://www.iil.ch/en',
+                                                  'label': '랭시 국제학교: 운영 연령',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'From 3 to 19 years old'}},
+                                         {'name': '제네바 영국학교',
+                                          'name_en': 'British School of Geneva',
+                                          'kind': '영국식 국제학교',
+                                          'curriculum': '잉글랜드 국가교육과정(Early Years Foundation Stage 포함), '
+                                                        'IGCSE, A Level',
+                                          'grades': '3~18세(Early Years~A Level College)',
+                                          'url': 'https://www.britishschoolgeneva.ch/',
+                                          'src': {'url': 'https://www.britishschoolgeneva.ch/faq',
+                                                  'label': '제네바 영국학교: 연령별 과정',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'English National Curriculum from Early Years '
+                                                           'through to A Levels.'}},
+                                         {'name': '제네바 잉글리시 스쿨',
+                                          'name_en': 'Geneva English School',
+                                          'kind': '영국식 국제학교',
+                                          'curriculum': '잉글랜드 국가교육과정, GCSE, A Level',
+                                          'grades': '3~18세(유아~A Level)',
+                                          'url': 'https://www2.geschool.ch/',
+                                          'src': {'url': 'https://www2.geschool.ch/',
+                                                  'label': '제네바 잉글리시 스쿨: 교육과정과 연령',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'English National Curriculum from ages 3 to 18, '
+                                                           'through to GCSEs and A Levels.'}},
+                                         {'name': '플로리몽 학교',
+                                          'name_en': 'Institut Florimont',
+                                          'kind': '사립 프랑스어·이중언어 학교',
+                                          'curriculum': '프랑스어 또는 프랑스어·영어 과정, IB DP·프랑스 바칼로레아·스위스 마튀리테',
+                                          'grades': '3~18세(유치부~중등 II)',
+                                          'url': 'https://www.florimont.ch/',
+                                          'src': {'url': 'https://www.florimont.ch/en/who-is-florimont-for',
+                                                  'label': '플로리몽: 운영 연령과 세 졸업 과정',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'Swiss Maturité, French Baccalauréat and IB'}}],
+                             'facts': [{'h': '에콜린의 세 캠퍼스와 IB의 출발',
+                                        'p': '1968년 에콜린 교사들은 영어·프랑스어 IB 디플로마 과정 개발에 주도적으로 참여했습니다. 지금은 제네바 '
+                                             '칸톤에 라 그랑드 부아시에르와 캉퓌스 데 나시옹, 보 칸톤 푸네에 라 샤테네레를 두고 있습니다. 세 캠퍼스 모두 '
+                                             'IB DP를 운영하지만, 라 그랑드 부아시에르는 자체 ULP를, 나시옹은 PYP·MYP·DP·CP를, 라 '
+                                             '샤테네레는 IGCSE와 스위스 마튀리테 선택지도 운영합니다. 라 샤테네레 학생은 Year 9까지 '
+                                             '영어·프랑스어·이중언어 중 하나로 배우다가 Year 10에 영어권(IGCSE/IB Diploma)과 '
+                                             '프랑스어권(스위스 마튀리테) 경로로 나뉘므로, 영어권 경로로 옮기는 학생의 1:1 수업은 IGCSE 과목 시험 '
+                                             '문항에 영어로 답을 쓰는 연습부터 시작합니다.',
+                                        'src': [{'url': 'https://www.ecolint.ch/en/our-history',
+                                                 'label': '에콜린 연혁: 1968년 IB 개발',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'largely created by Robert J. Leach and other '
+                                                          'teachers'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 캉퓌스 데 나시옹의 IB 네 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Diploma Programme (DP), and Career-related '
+                                                          'Programme (CP).'},
+                                                {'url': 'https://www.ecolint.ch/en/our-3-campuses',
+                                                 'label': '에콜린 캠퍼스 주소: 라 샤테네레',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'CH-1297 Founex'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 제네바의 두 캠퍼스',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'La Grande Boissière and Campus des Nations in '
+                                                          'Geneva'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 캠퍼스별 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'they can choose between the IGCSE, the IB Diploma '
+                                                          'pathway or the Swiss Maturité'},
+                                                {'url': 'https://www.ecolint.ch/en/diplomas',
+                                                 'label': '에콜린: 공통 IB DP 운영',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The IBDP is offered at all three campuses.'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 라 그랑드 부아시에르의 자체 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': "students follow the school's unique Universal "
+                                                          'Learning Programme (ULP)'},
+                                                {'url': 'https://www.ecolint.ch/en/campus-des-nations',
+                                                 'label': '에콜린: 프레리셉션~Year 13',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Saconnex, which accommodates Year 4 to Year 13 '
+                                                          '(ages 8 to 18).'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 라 샤테네레 Year 10 경로 선택',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'From Year 10, they choose between an anglophone '
+                                                          'pathway (IGCSE/IB Diploma)'}]},
+                                       {'h': '콜레주 뒤 레망: AP와 IB의 준비 방식',
+                                        'p': '베르수아의 콜레주 뒤 레망에서 미국식 고교 졸업장은 9~12학년 과정이며, 11~12학년에는 AP 과목을 선택할 '
+                                             '수 있습니다. 학교가 소개하는 또 다른 경로는 2년짜리 Cambridge IGCSE를 거쳐 IB DP 또는 IB '
+                                             'CP로 이어지는 과정이며, 프랑스 바칼로레아와 스위스 마튀리테도 별도로 운영합니다. IB DP를 택하면 여섯 '
+                                             '교과군과 함께 지식론(TOK), 에세이(Extended Essay), CAS를 이수합니다. 1:1 보충에서는 '
+                                             'AP 학생은 선택한 과목의 문제 풀이를, IB DP 학생은 과목 학습과 별도로 Extended Essay의 연구 '
+                                             '질문과 개요를 스스로 다듬는 연습을 합니다.',
+                                        'src': [{'url': 'https://www.nordangliaeducation.com/college-du-leman/academic-excellence/high-school',
+                                                 'label': '콜레주 뒤 레망: 미국식 졸업장 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'progress from Grade 9 through to Grade 12.'},
+                                                {'url': 'https://www.nordangliaeducation.com/college-du-leman/academic-excellence/high-school',
+                                                 'label': '콜레주 뒤 레망: AP 선택 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'follow Advanced Placement courses and IBDP '
+                                                          'courses in Grades 11 and 12.'},
+                                                {'url': 'https://www.nordangliaeducation.com/college-du-leman/academic-excellence/high-school',
+                                                 'label': '콜레주 뒤 레망: IGCSE 이후 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Diploma Programme or International Baccalaureate '
+                                                          'Career-related Programme.'},
+                                                {'url': 'https://www.nordangliaeducation.com/college-du-leman/academic-excellence/high-school',
+                                                 'label': '콜레주 뒤 레망: IB DP 필수 요소',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'a Theory of Knowledge course, an Extended '
+                                                          'Essay'}]},
+                                       {'h': '에콜린의 제네바·보 칸톤 휴일 차이와 나시옹 일과',
+                                        'p': '2026~27학년도 에콜린 수업은 8월 31일 시작했는데, 제네바 지역 휴일(Jeûne genevois)인 9월 '
+                                             '10일에는 라 그랑드 부아시에르와 캉퓌스 데 나시옹만 쉬고, 보 칸톤의 라 샤테네레는 연방 금식일(Jeûne '
+                                             'fédéral) 휴일인 9월 21일에 쉬었습니다. 나시옹 중등부는 8시 10분에 시작해 15시 30분에 '
+                                             '끝나지만, 12~13학년 수업은 16시 15분까지 이어져 한국 시각으로 겨울에는 0시 15분, 서머타임 기간에는 '
+                                             '23시 15분입니다. 나시옹 초등부는 수요일이 12시에 끝나는 반일 수업이라, 초등 자녀의 화상수업은 수요일 '
+                                             '오후를 따로 두고 상담에서 정합니다.',
+                                        'src': [{'url': 'https://www.ecolint.ch/en/school-calendar',
+                                                 'label': '에콜린 2026~27 학사력: 1학기 수업 시작',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Monday 31 August'},
+                                                {'url': 'https://www.ecolint.ch/en/school-calendar',
+                                                 'label': '에콜린 2026~27 학사력: 제네바 캠퍼스 휴교',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Thursday 10 September (no classes at La Grande '
+                                                          'Boissière and Campus des Nations)'},
+                                                {'url': 'https://www.ecolint.ch/en/school-calendar',
+                                                 'label': '에콜린 2026~27 학사력: 라 샤테네레 휴교',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Jeûne fédéral Monday 21 September (no classes at '
+                                                          'La Châtaigneraie)'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 나시옹 중등부 정규 일과',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Secondary runs from 8:10 to 15:30 (until 16:15 '
+                                                          'for Years 12-13)'},
+                                                {'url': 'https://www.ecolint.ch/en/admissions/faqs',
+                                                 'label': '에콜린: 나시옹 초등부 수요일 반일',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Wednesdays are half-days ending at 12:00'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de',
+                                                 'label': '스위스 연방 계량법 제15조: 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'entspricht der koordinierten Weltzeit plus eine '
+                                                          'Stunde.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de',
+                                                 'label': '스위스 연방 계량법 제15조: 서머타임',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Die Sommerzeit entspricht der mitteleuropäischen '
+                                                          'Zeit plus eine Stunde.'},
+                                                {'url': 'https://www.kriss.re.kr/board.es?bid=0031&mid=a10603000000',
+                                                 'label': '한국표준과학연구원: 대한민국표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '대한민국표준시(KST)는 UTC(KRIS)에 9시간을 더한 시간이다.'}]},
+                                       {'h': '제네바의 사립학교 인가와 졸업 과정',
+                                        'p': '제네바 칸톤에서는 공교육·교육훈련·청소년국(DIP) 산하 사립학교 인가·감독 부서가 사립학교의 감독 기관입니다. '
+                                             '칸톤 규정은 사립학교 운영 인가가 교육의 가치를 칸톤이 인정한다는 뜻이 아니라고 적고 있으며(공인 학위로 '
+                                             '이어지는 과정은 따로 둠), 인가 범위도 신청한 교육 단계나 분야에 한정됩니다. 같은 랑시 지역에서도 프티랑시의 '
+                                             '플로리몽은 프랑스어·영어 이중언어 수업을 하며 중등 II에서 스위스 마튀리테·프랑스 바칼로레아·IB 세 가지 '
+                                             '졸업 과정을 안내하고, 그랑랑시의 랭시 국제학교 영어 중등부는 Year 10~11에 Cambridge '
+                                             'IGCSE, Year 12~13에 IB DP로 이어집니다. 랭시 중등생과는 지금 듣는 과정에 맞춰 IGCSE의 '
+                                             '단원별 문제 풀이와 IB의 과목별 서술 연습을 구분합니다.',
+                                        'src': [{'url': 'https://silgeneve.ch/legis/data/rsg_c1_10p83.htm',
+                                                 'label': '제네바 칸톤 사교육 규정 제4조: 감독 부서',
+                                                 'checked': '2027-01-02',
+                                                 'quote': "service d'autorisation et de surveillance de "
+                                                          "l'enseignement privé"},
+                                                {'url': 'https://silgeneve.ch/legis/data/rsg_c1_10p83.htm',
+                                                 'label': '제네바 칸톤 사교육 규정 제13조: 인가의 의미',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'ne constitue pas une reconnaissance du '
+                                                          "département quant à la valeur de l'enseignement"},
+                                                {'url': 'https://silgeneve.ch/legis/data/rsg_c1_10p83.htm',
+                                                 'label': '제네바 칸톤 사교육 규정 제13조: 인가 범위',
+                                                 'checked': '2027-01-02',
+                                                 'quote': "au degré ou au domaine d'enseignement présenté "
+                                                          'dans la demande'},
+                                                {'url': 'https://www.florimont.ch/',
+                                                 'label': '플로리몽: 프티랑시 소재와 교육 언어',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'sur le site du Petit-Lancy, l’établissement '
+                                                          'propose un enseignement bilingue'},
+                                                {'url': 'https://www.florimont.ch/',
+                                                 'label': '플로리몽: 중등 II 졸업 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Maturité gymnasiale, Baccalauréat français ou '
+                                                          'Baccalauréat International (IB).'},
+                                                {'url': 'https://www.iil.ch/en/programmes/english-secondary/',
+                                                 'label': '랭시 국제학교: 영어 중등부 IGCSE와 IB',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Students in years 10 and 11 follow the Cambridge '
+                                                          'IGCSE programme'},
+                                                {'url': 'https://www.iil.ch/en/programmes/english-secondary/',
+                                                 'label': '랭시 국제학교: IB 과정 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'those in years 12 and 13 prepare the '
+                                                          'International Baccalaureate (IB) Diploma'},
+                                                {'url': 'https://www.iil.ch/en',
+                                                 'label': '랭시 국제학교: 그랑랑시 주소',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '24, avenue Eugène-Lance 1212 Grand-Lancy'}]},
+                                       {'h': '메랭의 제네바한글학교',
+                                        'p': '제네바한글학교는 1983년 5월 문을 열었으며, 재외동포청 스터디코리안 자료에 나온 수업 장소는 제네바 칸톤 '
+                                             '메랭의 콜레주 드 라 골레트입니다. 학교 상세의 요일별 수업 현황 표는 비어 있어, 정규학교 수업이나 화상과외 '
+                                             '일정을 함께 잡을 때는 한글학교에 수업 요일과 시간을 따로 문의해야 합니다.',
+                                        'src': [{'url': 'https://study.korean.net/servlet/action.kei.HsiAction?p_menuCd=m40261&p_year_id=2026',
+                                                 'label': '재외동포청 스터디코리안: 제네바한글학교 설립일',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '1983-05-22'},
+                                                {'url': 'https://study.korean.net/servlet/action.kei.HsiAction?p_menuCd=m40261&p_year_id=2026',
+                                                 'label': '재외동포청 스터디코리안: 제네바한글학교 상세의 수업 장소',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'COLLEGE DE LA GOLETTE Rue de Golette 17, 1217 '
+                                                          'Meyrin'},
+                                                {'url': 'https://study.korean.net/servlet/action.kei.HsiAction?p_menuCd=m40261&p_year_id=2026',
+                                                 'label': '재외동포청 스터디코리안: 제네바한글학교 상세의 요일 표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '요일 별 수업 현황'}]}],
+                             'faq': [{'q': '에콜린이 요구하는 손글씨 자기소개는 아직 글을 못 쓰는 아이도 준비하나요?',
+                                      'a': '학교는 아이가 자신의 관심사를 짧게 손으로 쓰되, 다른 사람의 도움 없이 작성하도록 안내합니다. 아직 글을 못 쓰면 '
+                                           '최근에 그린 자화상 아래 이름을 적어 제출합니다. 이미 학교에 다닌 학생에게는 최근 두 학년의 학년 말 성적표를 '
+                                           '영어 또는 프랑스어로 요청하므로, 한국 학교에서 발급한 서류는 언어 요건을 먼저 살핍니다.',
+                                      'src': [{'url': 'https://www.ecolint.ch/en/admissions-process',
+                                               'label': '에콜린: 아동 자기소개와 대체 서류',
+                                               'checked': '2027-01-02',
+                                               'quote': 'without assistance, or a recent drawing '
+                                                        '(self-portrait)'},
+                                              {'url': 'https://www.ecolint.ch/en/admissions-process',
+                                               'label': '에콜린: 성적표 언어와 제출 범위',
+                                               'checked': '2027-01-02',
+                                               'quote': 'end of year school reports for the last 2 years (in '
+                                                        'English or French)'}]},
+                                     {'q': '콜레주 뒤 레망의 온라인 영어 배치시험과 기숙 지원자 영상 질문지는 같은 절차인가요?',
+                                      'a': '서로 다른 절차입니다. 학교는 국적에 관계없이 지원자를 받으며, 지원서 수락 전에 과정 배치를 위해 온라인 영어 '
+                                           '시험을 요청할 수 있고 영어 보충이 필요한 학생에게는 EAL을 운영합니다. 모든 지원자는 재학 중인 학교가 비공개 '
+                                           '보고서(Confidential Report) 양식을 제출하고, 8~18세 대상 기숙을 지원하면 여기에 더해 영상 '
+                                           '질문지를 작성합니다. 한국에서 학기 중에 옮기는 경우에도 해당 학년에 자리가 있어야 합류할 수 있습니다.',
+                                      'src': [{'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions/entry-requirements',
+                                               'label': '콜레주 뒤 레망: 영어 배치',
+                                               'checked': '2027-01-02',
+                                               'quote': 'take an online English placement test'},
+                                              {'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions/entry-requirements',
+                                               'label': '콜레주 뒤 레망: 기숙 지원 추가 서류',
+                                               'checked': '2027-01-02',
+                                               'quote': 'need to complete a video questionnaire.'},
+                                              {'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions/entry-requirements',
+                                               'label': '콜레주 뒤 레망: 학기 중 합류',
+                                               'checked': '2027-01-02',
+                                               'quote': 'at any time in the academic year, so long as we '
+                                                        'have places available.'},
+                                              {'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions',
+                                               'label': '콜레주 뒤 레망: 국적과 기숙 대상 연령',
+                                               'checked': '2027-01-02',
+                                               'quote': 'welcomes children of all backgrounds, '
+                                                        'nationalities, and abilities.'},
+                                              {'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions',
+                                               'label': '콜레주 뒤 레망: 기숙 대상 연령',
+                                               'checked': '2027-01-02',
+                                               'quote': 'we offer boarding for 8 to 18-year-olds.'},
+                                              {'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions/entry-requirements',
+                                               'label': '콜레주 뒤 레망: 영어 보충과 전적 학교 보고서',
+                                               'checked': '2027-01-02',
+                                               'quote': 'We offer an English as an Additional Language (EAL) '
+                                                        'programme'},
+                                              {'url': 'https://www.nordangliaeducation.com/college-du-leman/admissions/entry-requirements',
+                                               'label': '콜레주 뒤 레망: 전적 학교 보고서',
+                                               'checked': '2027-01-02',
+                                               'quote': 'your child’s current school will need to fill in '
+                                                        'our Confidential Report form.'}]},
+                                     {'q': '제네바 영국학교의 Sixth Form에서는 A Level 과목을 몇 개 고르나요?',
+                                      'a': '제네바 영국학교는 A Level College(Sixth Form)에서 보통 세 과목 또는 네 과목을 골라 2년간 '
+                                           '깊게 공부한다고 안내합니다. 학교는 이 단계를 잉글랜드 국가교육과정뿐 아니라 IB나 IGCSE를 거친 학생도 이어서 '
+                                           '들어오는 단계로 소개하고, 같은 학교 중등부(11~16세)는 IGCSE로 이어집니다. 고교 후반에 옮긴다면 '
+                                           'IGCSE에서 공부한 과목 가운데 A Level로 이어갈 서너 과목을 먼저 정해야 수업 준비 범위가 정해집니다.',
+                                      'src': [{'url': 'https://www.britishschoolgeneva.ch/learning-journey/a-level-college',
+                                               'label': '제네바 영국학교: A Level 선택 과목 수',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Students usually choose three or four subjects to '
+                                                        'study in depth over two years'},
+                                              {'url': 'https://www.britishschoolgeneva.ch/learning-journey/a-level-college',
+                                               'label': '제네바 영국학교: A Level College의 진입 경로',
+                                               'checked': '2027-01-02',
+                                               'quote': 'stepping-stone for students following the English '
+                                                        'National curriculum, IB or IGCSE'},
+                                              {'url': 'https://www.britishschoolgeneva.ch/faq',
+                                               'label': '제네바 영국학교: 중등부 IGCSE',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Secondary School (ages 11–16): English National '
+                                                        'Curriculum - leading to IGCSEs'}]}],
+                             'links': [('school/international-school-of-geneva-ecolint.html',
+                                        'International School of Geneva(Ecolint) 과외'),
+                                       ('school/coll-ge-du-l-man.html', 'Collège du Léman(CDL) 과외'),
+                                       ('city/switzerland-4.html', '로잔 국제학교 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외')],
+                             'columns': ['frankfurt-international-school-2027-ib-math-choice',
+                                         'uwcsea-ib-language-a-b-korean'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-2.html': {'intro': '스위스 롤에 본교를 둔 르 로제는 가을과 봄에는 롤에서, 겨울에는 그슈타드에서 생활하고 공부하는 전원 기숙학교입니다. '
+                                      '영어·프랑스어로 공부하는 과정은 마지막 두 학년에 IB 디플로마와 프랑스 바칼로레아 두 갈래로 나뉩니다. 학교를 알아볼 때는 '
+                                      '자녀가 어느 학년에 합류하는지와 함께, 그 학년에 어느 언어로 교과를 배우는지를 살펴야 합니다.',
+                             'schools': [{'name': '르 로제',
+                                          'name_en': 'Institut Le Rosey',
+                                          'kind': '사립 국제 기숙학교(전원 기숙)',
+                                          'curriculum': '영어·프랑스어 이중언어 과정, Pre-Bac, IB 디플로마 또는 프랑스 바칼로레아',
+                                          'grades': 'Class 9~Class T(미국식 학년 환산 Grade 3~12, 8~18세)',
+                                          'url': 'https://rosey.ch/',
+                                          'src': {'url': 'https://rosey.ch/',
+                                                  'label': '르 로제 공식 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'A 100% boarding school, all Roseans are '
+                                                           'boarders'},
+                                          'page': 'school/institut-le-rosey.html'}],
+                             'facts': [{'h': '겨울 모의시험은 롤이 아닌 그슈타드에서',
+                                        'p': '2026~2027학년도는 9월 2일 롤에서 가을학기 수업을 시작합니다. 1월 10일에는 학생들이 그슈타드 '
+                                             '캠퍼스로 돌아오고, 이튿날 겨울학기 수업과 최종 학년 모의시험이 시작됩니다. 봄에는 4월 4일 롤로 돌아와 4월 '
+                                             '5일에 수업을 재개합니다. 최종 학년 개인 수업은 캠퍼스를 옮긴 뒤에 시험 준비를 시작하기보다, 겨울 방학 전에 '
+                                             '약한 단원을 짚고 모의시험 뒤에는 오답 원인을 나눠 복습하는 방식으로 설계합니다.',
+                                        'src': [{'url': 'https://www.rosey.ch/files/calendrier-en.pdf',
+                                                 'label': '르 로제 2026~2027 공식 학사력: 가을학기',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Wednesday 2 September at 8am Start of autumn term '
+                                                          'classes'},
+                                                {'url': 'https://www.rosey.ch/files/calendrier-en.pdf',
+                                                 'label': '르 로제 2026~2027 공식 학사력: 겨울학기',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Monday 11 January Start of winter term classes '
+                                                          'and mock exams T/t'},
+                                                {'url': 'https://www.rosey.ch/files/calendrier-en.pdf',
+                                                 'label': '르 로제 2026~2027 공식 학사력: 겨울 복귀',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Students return to Gstaad campus'},
+                                                {'url': 'https://www.rosey.ch/files/calendrier-en.pdf',
+                                                 'label': '르 로제 2026~2027 공식 학사력: 봄학기',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Sunday 4 April, before 5pm Students return to '
+                                                          'Rolle campus'},
+                                                {'url': 'https://www.rosey.ch/files/calendrier-en.pdf',
+                                                 'label': '르 로제 2026~2027 공식 학사력: 봄학기 수업',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Monday 5 April Start of spring term classes'}]},
+                                       {'h': '학년이 올라가며 달라지는 수업 언어',
+                                        'p': '르 로제의 Class 9·8은 프랑스어에 비중을 두고, Class 7부터 주 수업 언어를 고를 수 있습니다. '
+                                             '중등 첫해인 Class 6에서는 과목별로 수업 언어를 정하되 제2언어로 듣는 과목이 적어도 하나 있어야 합니다. '
+                                             '미국식 9~10학년에 해당하는 Class 3·2의 Pre-Bac은 프랑스어 과목은 프랑스 교육과정, 영어 과목은 '
+                                             '케임브리지 IGCSE 교과 내용에 바탕을 둡니다. 학교 교과표에서 수학은 영어나 프랑스어 가운데 하나로 듣는 '
+                                             '필수 과목이므로, 영어로 수학을 듣는 학생은 IGCSE 실러버스 단원 순서에, 프랑스어로 듣는 학생은 프랑스 '
+                                             '교육과정 순서에 맞춰 1:1 복습 범위를 잡습니다.',
+                                        'src': [{'url': 'https://www.rosey.ch/academics/the-juniors/',
+                                                 'label': '르 로제 주니어 과정: 초기 언어',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'with priority given to French in classes 8 and 9'},
+                                                {'url': 'https://www.rosey.ch/academics/the-juniors/',
+                                                 'label': '르 로제 주니어 과정: 주 언어 선택',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In class 7, students may choose their first or '
+                                                          'main language.'},
+                                                {'url': 'https://www.rosey.ch/academics/the-juniors/',
+                                                 'label': '르 로제 주니어 과정: 제2언어',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'They must take at least one class in their second '
+                                                          'language.'},
+                                                {'url': 'https://www.rosey.ch/academics/the-jeunes-seniors/',
+                                                 'label': '르 로제 Pre-Bac: 학년·영어 교과',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'syllabuses of the University of Cambridge (IGCSE '
+                                                          'examinations)'},
+                                                {'url': 'https://www.rosey.ch/academics/the-jeunes-seniors/',
+                                                 'label': '르 로제 Pre-Bac: 프랑스어 교과',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Subjects taught in French are based on the '
+                                                          'programmes'},
+                                                {'url': 'https://www.rosey.ch/files/academique/programmes-scolaires-en.pdf',
+                                                 'label': '르 로제 공식 과정 안내: Pre-Bac 교과표(수학)',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Obligatory subject in either English or French'}]},
+                                       {'h': 'Class 2를 마칠 때 고르는 두 졸업 과정',
+                                        'p': '르 로제에서는 Class 2를 마칠 때 졸업 과정을 고르고, Class 1과 T에서 선택한 과정을 이수합니다. '
+                                             'IB 디플로마는 여섯 과목 가운데 세 과목씩을 상위 수준(HL)과 표준 수준(SL)으로 공부하며, 과목을 영어와 '
+                                             '프랑스어로 나눠 들을 수 있습니다. 프랑스 바칼로레아는 첫해 심화 선택과목 세 개 가운데 두 개를 최종 학년까지 '
+                                             '이어가고, 그 두 과목을 구술시험인 그랑 오랄(le grand oral)에서 발표합니다. 그래서 IB 학생과는 '
+                                             '수강 과목에서 배운 지식을 지식이론(TOK) 관점으로 따져 보는 글쓰기를, 프랑스 바칼로레아 학생과는 심화 과목 '
+                                             '내용으로 그랑 오랄 발표문을 짜고 소리 내어 말하는 연습을 합니다.',
+                                        'src': [{'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 졸업 과정: 선택 시점',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'It is selected at the end of class 2'},
+                                                {'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 졸업 과정: 마지막 두 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The Seniors (classes 1 and T)'},
+                                                {'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 IB 과목 수준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'three of the six subjects are freely chosen at '
+                                                          'Higher Level (HL)'},
+                                                {'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 IB 과목별 수업 언어',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'may distribute them among the two languages'},
+                                                {'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 IB 지식이론',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Theory of Knowledge, in French or in English, is '
+                                                          'obligatory.'},
+                                                {'url': 'https://www.rosey.ch/files/academique/programmes-scolaires-en.pdf',
+                                                 'label': '르 로제 프랑스 바칼로레아 심화 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Three subjects are studied as specialities in '
+                                                          'Class 1'},
+                                                {'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 프랑스 바칼로레아 최종 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'students reinforce two of these'},
+                                                {'url': 'https://rosey.ch/academics/the-seniors/',
+                                                 'label': '르 로제 프랑스 바칼로레아 구술',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'an oral presentation, le grand oral'},
+                                                {'url': 'https://www.rosey.ch/files/academique/programmes-scolaires-en.pdf',
+                                                 'label': '르 로제 그랑 오랄의 목적',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'clear and convincing public speaking'}]},
+                                       {'h': '입학시험은 수학·수업 언어·모국어를 봅니다',
+                                        'p': 'Class 9~4 지원자는 서류를 낸 뒤 캠퍼스 방문에 초대되며, 수학과 영어 또는 프랑스어, 그리고 모국어 '
+                                             '시험을 치르고 학업 담당자와 면담합니다. 학교는 주니어 지원자에게 영어·프랑스어 사전 지식을 필수로 보지 '
+                                             '않지만, 12세부터는 두 언어 중 하나를 이해하는 것이 중요하고 15세부터는 하나를 능숙하게 써야 한다고 '
+                                             '안내합니다. 한국어가 모국어인 학생의 입학 준비는 수학 자체에서 막히는지, 시험에 쓰는 영어 또는 프랑스어로 '
+                                             '문제를 해석할 때 막히는지 먼저 나눠서 진행합니다.',
+                                        'src': [{'url': 'https://www.rosey.ch/admissions/how-to',
+                                                 'label': '르 로제 지원 안내: 시험',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Mathematics, English or French, and their mother '
+                                                          'tongue'},
+                                                {'url': 'https://www.rosey.ch/admissions/how-to',
+                                                 'label': '르 로제 지원 안내: 면담',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'They are interviewed by an academic advisor'},
+                                                {'url': 'https://www.rosey.ch/admissions/how-to',
+                                                 'label': '르 로제 지원 안내: 주니어 언어 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'knowledge of Rosey’s working languages is not '
+                                                          'vital'},
+                                                {'url': 'https://www.rosey.ch/admissions/how-to',
+                                                 'label': '르 로제 지원 안내: 12세 이상 언어 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'it is important to understand one of the two '
+                                                          'languages'},
+                                                {'url': 'https://www.rosey.ch/admissions/how-to',
+                                                 'label': '르 로제 지원 안내: 15세 이상 언어 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'from 15 years on, students must master one of the '
+                                                          'two languages.'}]},
+                                       {'h': '롤 주니어 레슨 시간은 점심 뒤 13시',
+                                        'p': '르 로제의 2026~2027년 생활 규정은 과외나 온라인 학업 일정을 학업 책임자에게 미리 알리게 하고, 예외가 '
+                                             '없다면 학생의 자유시간에만 잡으며 식사나 학교 활동과 겹치지 않도록 합니다. 주니어 규정은 롤 캠퍼스의 개인 '
+                                             '레슨·튜터링 시간을 보통 13시~13시 40분 또는 17시 20분~18시로 두고, 학부모 동의를 받아 해당 '
+                                             '학과장을 통해 잡도록 안내합니다. 점심 직후 13시 레슨 칸은 서울 기준 저녁 9시이고, 서머타임 중이면 저녁 '
+                                             '8시로 당겨집니다. 그슈타드 겨울학기에는 주니어 레슨 시간대가 17시 45분~18시 30분으로 바뀌므로, 외부 '
+                                             '온라인 수업 시간은 학교가 승인한 자유시간 안에서 학기마다 다시 정합니다.',
+                                        'src': [{'url': 'https://www.rosey.ch/files/codes-en.pdf',
+                                                 'label': '르 로제 2026~2027 생활 규정: 외부 과외',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'any tutoring or online academic or medical '
+                                                          'appointments must be announced'},
+                                                {'url': 'https://www.rosey.ch/files/codes-en.pdf',
+                                                 'label': '르 로제 2026~2027 생활 규정: 자유시간',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'these appointments must be scheduled during the '
+                                                          'student’s free time'},
+                                                {'url': 'https://www.rosey.ch/files/codes-en.pdf',
+                                                 'label': '르 로제 2026~2027 생활 규정: 식사·학교 활동',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Under no circumstances may they be scheduled '
+                                                          'during a meal, or a Rosey activity'},
+                                                {'url': 'https://www.rosey.ch/files/codes-juniors-en.pdf',
+                                                 'label': '르 로제 주니어 생활 규정: 롤 레슨 시간',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'usually from 13:00 to 13:40 or from 17:20 to '
+                                                          '18:00 in Rolle'},
+                                                {'url': 'https://www.rosey.ch/files/codes-juniors-en.pdf',
+                                                 'label': '르 로제 주니어 생활 규정: 그슈타드 레슨 시간',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'from 17:45 to 18:30 in Gstaad'},
+                                                {'url': 'https://www.rosey.ch/files/codes-juniors-en.pdf',
+                                                 'label': '르 로제 주니어 생활 규정: 학부모 동의',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'on receipt of parental agreement'},
+                                                {'url': 'https://www.kriss.re.kr/board.es?bid=0031&mid=a10603000000',
+                                                 'label': '한국표준과학연구원: 대한민국 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '대한민국표준시(KST)는 UTC(KRIS)에 9시간을 더한 시간이다.'},
+                                                {'url': 'https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2012/734/fr/pdf-a/fedlex-data-admin-ch-eli-oc-2012-734-fr-pdf-a.pdf',
+                                                 'label': '스위스 연방 계측법 제15조: 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'l’heure universelle coordonnée augmentée d’une '
+                                                          'heure'},
+                                                {'url': 'https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/oc/2012/734/fr/pdf-a/fedlex-data-admin-ch-eli-oc-2012-734-fr-pdf-a.pdf',
+                                                 'label': '스위스 연방 계측법 제15조: 서머타임',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'l’heure de l’Europe centrale augmentée d’une '
+                                                          'heure'}]}],
+                             'faq': [{'q': '르 로제 Class 3의 세 번째 심사 마감 뒤에 서류가 완성되면 어떻게 됩니까?',
+                                      'a': '공식 안내에서 2027~2028학년도 Class 3·2·1의 세 번째 심사는 2027년 2월 11일까지 완성된 '
+                                           '서류를 대상으로 하며, 결과는 3월 초에 알립니다. 이후에도 입학위원회는 완성된 서류를 보지만, 공지에 나온 결과는 '
+                                           '대기 명단 등록 또는 불합격입니다. Class 9~4에 적용되는 수시 심사와 같은 방식이 아닙니다.',
+                                      'src': [{'url': 'https://www.rosey.ch/admissions/how-to',
+                                               'label': '르 로제 입학: 상급 학년 3차 심사',
+                                               'checked': '2027-01-02',
+                                               'quote': 'session for dossiers completed by February 11, '
+                                                        '2027'},
+                                              {'url': 'https://www.rosey.ch/admissions/how-to',
+                                               'label': '르 로제 입학: 3차 심사 결과 시점',
+                                               'checked': '2027-01-02',
+                                               'quote': 'the Committee announces one of three decisions '
+                                                        'early March'},
+                                              {'url': 'https://www.rosey.ch/admissions/how-to',
+                                               'label': '르 로제 입학: 3차 이후 심사',
+                                               'checked': '2027-01-02',
+                                               'quote': 'place candidates on the Waiting List or to refuse '
+                                                        'admission'},
+                                              {'url': 'https://www.rosey.ch/admissions/how-to',
+                                               'label': '르 로제 입학: 하위 학년 심사',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Rolling Admissions system:'}]},
+                                     {'q': '겨울에 그슈타드로 옮기는 시기가 중도 편입 시점이 되기도 합니까?',
+                                      'a': '학교는 재학생이 학년 도중에 떠나 자리가 생기는 드문 경우 중도 입학이 가능하다고 안내합니다. 학교가 예로 든 '
+                                           '시기는 1월 초의 겨울학기 또는 4월 초의 봄학기 시작 무렵입니다. 1월이 입학 시점이라면 롤 본교에서 새 학기를 '
+                                           '시작하는 것이 아니라 겨울학기가 열리는 그슈타드 일정에 맞추게 됩니다.',
+                                      'src': [{'url': 'https://www.rosey.ch/admissions/how-to',
+                                               'label': '르 로제 입학: 학년 도중 시작',
+                                               'checked': '2027-01-02',
+                                               'quote': 'a place may open up in the course of the year '
+                                                        'following an early departure'},
+                                              {'url': 'https://www.rosey.ch/admissions/how-to',
+                                               'label': '르 로제 입학: 중도 편입 가능 시점',
+                                               'checked': '2027-01-02',
+                                               'quote': 'at the start of the second or third term (the '
+                                                        'beginning of January and April)'},
+                                              {'url': 'https://www.rosey.ch/files/calendrier-en.pdf',
+                                               'label': '르 로제 공식 학사력: 그슈타드',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Students return to Gstaad campus'}]},
+                                     {'q': '르 로제 IB 과목표에 표시된 한국어는 어떤 과목입니까?',
+                                      'a': 'IB 공식 등록 페이지의 르 로제 과목 목록에는 현재 학생이 등록한 과목으로 KOREAN B가 표시됩니다. 이 '
+                                           '목록은 현재 등록 현황이지 다음 학년도 과목 개설이나 학생별 시간표를 확정하는 공지는 아닙니다. 한국어를 IB '
+                                           '과목에 넣을 계획이라면 학교 IB 담당자와 희망 과목 조합 및 시간표를 의논하는 편이 정확합니다.',
+                                      'src': [{'url': 'https://www.ibo.org/school/001212/',
+                                               'label': 'IB 공식 등록부: 르 로제 현재 등록 과목',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Students are currently registered for the following '
+                                                        'subjects:'},
+                                              {'url': 'https://www.ibo.org/school/001212/',
+                                               'label': 'IB 공식 등록부: 한국어 과목',
+                                               'checked': '2027-01-02',
+                                               'quote': 'KOREAN B'},
+                                              {'url': 'https://www.rosey.ch/files/academique/programmes-scolaires-en.pdf',
+                                               'label': '르 로제 IB 과목 선택: 시간표',
+                                               'checked': '2027-01-02',
+                                               'quote': 'availability may be limited by timetable '
+                                                        'restrictions'}]}],
+                             'links': [('school/institut-le-rosey.html', 'Institut Le Rosey 과외'),
+                                       ('city/switzerland-1.html', '제네바 국제학교 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외'),
+                                       ('subject/math.html', '국제학교 수학과외')],
+                             'columns': ['woodstock-boarding-online-tutoring-time-management',
+                                         'dulwich-seoul-ib-core-ee-tok'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-3.html': {'intro': '취리히 국제학교를 고를 때는 학교 이름만큼 실제 캠퍼스 위치가 중요합니다. 취리히 인터내셔널 스쿨(ZIS)은 베덴스빌과 '
+                                      '아들리스빌에 캠퍼스가 있고, 인터커뮤니티 스쿨 취리히(ICS)는 추미콘에서 유아반부터 12학년까지 IB 연속과정을 '
+                                      '운영합니다. 발리젤렌의 인터내셔널 스쿨 취리히 노스(ISZN)는 9~10학년 IGCSE와 11~12학년 A-Level로 '
+                                      '이어지는 영국식 선택지입니다.',
+                             'schools': [{'name': '취리히 인터내셔널 스쿨(ZIS)',
+                                          'name_en': 'Zurich International School',
+                                          'kind': '사립 국제학교',
+                                          'curriculum': '국제 교육과정, 11~12학년 IB Diploma Programme 또는 AP·ZIS 자체 '
+                                                        '과목 이수 경로',
+                                          'grades': '유아 과정(만 3세)~12학년',
+                                          'url': 'https://www.zis.ch/our-school/welcome',
+                                          'src': {'url': 'https://www.zis.ch/our-school/welcome',
+                                                  'label': 'ZIS 학교 소개 및 캠퍼스',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'Options from International Baccalaureate and '
+                                                           'Advanced Placement courses'},
+                                          'page': 'school/zurich-international-school.html'},
+                                         {'name': '인터커뮤니티 스쿨 취리히(ICS)',
+                                          'name_en': 'Inter-Community School Zurich',
+                                          'kind': '사립 국제학교',
+                                          'curriculum': 'IB PYP·MYP·DP 연속과정',
+                                          'grades': '유아반(Nursery)~12학년',
+                                          'url': 'https://www.icsz.ch/admissions',
+                                          'src': {'url': 'https://www.icsz.ch/admissions',
+                                                  'label': 'ICS 공식 입학 안내',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'full IB continuum (PYP, MYP, DP), educating '
+                                                           'students from Nursery to Grade 12'},
+                                          'page': 'school/inter-community-school-zurich.html'},
+                                         {'name': '인터내셔널 스쿨 취리히 노스(ISZN)',
+                                          'name_en': 'International School Zurich North',
+                                          'kind': '영국식 국제학교',
+                                          'curriculum': '영국식 교육과정, IGCSE·A-Level',
+                                          'grades': '유아반(Nursery, 생후 3개월부터)~12학년',
+                                          'url': 'https://www.iszn.ch/',
+                                          'src': {'url': 'https://www.iszn.ch/',
+                                                  'label': 'ISZN 공식 학교 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'From our dual-language Early Years foundation '
+                                                           'through to IGCSEs and A-Levels'}}],
+                             'facts': [{'h': '아들리스빌에서 갈리는 ZIS의 졸업 경로',
+                                        'p': 'ZIS 9~10학년은 학교가 설계한 과정에서 영어·수학·과학 등을 공부하고, 11~12학년에는 ZIS 졸업장과 '
+                                             'IB Diploma를 함께 준비하거나 AP와 ZIS 자체 과목을 조합해 ZIS 졸업장을 준비합니다. AP 과목을 '
+                                             '듣는 것 자체가 IB Diploma 취득을 뜻하지 않으므로, 성적표에 담길 과목과 졸업 자격을 나누어 비교할 '
+                                             '필요가 있습니다. IB Mathematics: Analysis & Approaches HL은 10학년 '
+                                             'Integrated Mathematics 2A에서 B- 이상(또는 교사 추천)을 선수 조건으로 두기 때문에, '
+                                             '수학 1:1은 2A의 약한 단원을 먼저 메우고 이후 학생이 고른 AA HL이나 AP Calculus AB 범위로 '
+                                             '넘어갑니다.',
+                                        'src': [{'url': 'https://www.zis.ch/our-school/adliswil-campus/curriculum-gr-9-12',
+                                                 'label': 'ZIS 고등부 졸업 경로',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the ZIS and IB Diploma pathway, and the ZIS '
+                                                          'Diploma with AP and ZIS courses'},
+                                                {'url': 'https://www.zis.ch/news-read-more/~board/us-curriculum/post/integrated-mathematics-2a',
+                                                 'label': 'ZIS Integrated Mathematics 2A 과목 안내(10학년)',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Integrated Mathematics 2A Grade: Grade 10'},
+                                                {'url': 'https://www.zis.ch/news-read-more/~board/us-curriculum/post/ib-mathematics-hl-analysis-and-approaches',
+                                                 'label': 'ZIS IB Mathematics: Analysis & Approaches HL 선수 '
+                                                          '조건',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'B- or above in Integrated Mathematics 2A or '
+                                                          'teacher recommendation'},
+                                                {'url': 'https://www.zis.ch/our-school/adliswil-campus/curriculum-gr-9-12',
+                                                 'label': 'ZIS 고등부 수학 과목 목록',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'AP Calculus AB'}]},
+                                       {'h': '추미콘 ICS에서 MYP를 마치는 시점',
+                                        'p': 'ICS의 Senior School은 9~12학년이지만, 네 학년이 모두 DP인 것은 아닙니다. 9~10학년에는 '
+                                             'MYP를 마무리하고 11~12학년에 DP 과정으로 이어지며, 2027~28학년도 학사력은 2027년 8월 16일 '
+                                             '개학과 2028년 6월 15일 종업을 안내합니다. 입학 핸드북은 DP의 언어 수준이 높아 11~12학년 수업에는 '
+                                             '능숙한 학업 영어가 필요하다고 적고 있어, 10학년에 옮기는 학생은 DP 과목 선택 전 남은 MYP 한 해 동안 '
+                                             '과목별 과제 글쓰기를 영어로 다지는 데 1:1 시간을 씁니다.',
+                                        'src': [{'url': 'https://www.icsz.ch/learning/senior-school',
+                                                 'label': 'ICS Senior School',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the final years of the Middle Years Programme '
+                                                          '(MYP)'},
+                                                {'url': 'https://www.icsz.ch/our-school/school-calendar-key-dates',
+                                                 'label': 'ICS 2027~28학년도 학사력',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'School begins Monday 16 August 2027'},
+                                                {'url': 'https://www.icsz.ch/our-school/school-calendar-key-dates',
+                                                 'label': 'ICS 2027~28학년도 종업일',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'School ends Thursday 15 June 2028'},
+                                                {'url': 'https://resources.finalsite.net/images/v1772781646/icszurich/q9nsq1jerxickmqi3kor/AdmissionsHandbook2026-2027.pdf',
+                                                 'label': 'ICS 입학 핸드북 9쪽 DP 언어 수준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the language level of the Diploma Programme is '
+                                                          'advanced'}]},
+                                       {'h': '취리히 칸톤의 외국어 사립학교 입학 조건',
+                                        'p': '의무교육 단계에서 취리히 칸톤 교육국(Bildungsdirektion)은 주로 외국어로 가르치고 칸톤 교육과정을 '
+                                             '일부만 따르는 사립학교도 인가할 수 있으며, 인가와 감독 실무는 Volksschulamt가 맡습니다. 칸톤이 '
+                                             '제시하는 외국어 사립학교 취학 사유는 부모의 일시 체류, 외국어권 국가로 이주할 계획을 설득력 있게 제시하는 '
+                                             '경우, 또는 비독일어권 칸톤이나 국가에서 이미 시작한 학업을 마치려는 경우입니다. 한국에서 취리히로 옮길 때는 '
+                                             '여권 국적만으로 판단하지 말고 가족의 체류 형태와 학생의 이전 학업이 어느 사유에 해당하는지 학교에 먼저 '
+                                             '문의하는 편이 정확합니다.',
+                                        'src': [{'url': 'https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-privatschulen.html',
+                                                 'label': '취리히 칸톤 사립학교 인가·감독',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In der Bildungsdirektion ist das Volksschulamt '
+                                                          'sowohl für Bewilligungen'},
+                                                {'url': 'https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-privatschulen.html',
+                                                 'label': '취리히 칸톤 외국어 사립학교 인가',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'wenn dort vorwiegend in einer Fremdsprache '
+                                                          'unterrichtet wird.'},
+                                                {'url': 'https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-privatschulen.html',
+                                                 'label': '취리히 칸톤 일시 체류 사유',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'die Eltern lediglich vorübergehend im Kanton '
+                                                          'Zürich wohnen'},
+                                                {'url': 'https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-privatschulen.html',
+                                                 'label': '취리히 칸톤 외국어권 이주 사유',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'ihren Wohnsitz in ein fremdsprachiges Land zu '
+                                                          'verlegen'},
+                                                {'url': 'https://www.zh.ch/de/bildung/informationen-fuer-schulen/informationen-privatschulen.html',
+                                                 'label': '취리히 칸톤 기존 학업 계속 사유',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'die in einem nicht deutschsprachigen Kanton oder '
+                                                          'Land begonnene Schullaufbahn'}]},
+                                       {'h': 'ETH 취리히를 본다면 IB 과목표부터',
+                                        'p': 'ETH 취리히의 2027~28학년도 요강에서 IB Diploma로 입학시험을 면제받으려면 보너스를 뺀 42점 중 '
+                                             '38점과 지정 과목 조합을 모두 충족해야 합니다. HL은 수학의 두 과정(analysis and '
+                                             'approaches 또는 applications and interpretation) 중 하나, 물리·화학·생물 '
+                                             '중 하나, Language A 한 과목이며 SL도 요강에서 정한 목록 중 세 과목을 이수해야 합니다. 학사과정의 '
+                                             '주 수업 언어는 독일어라 IB 성적과 별도로 언어 요건이 적용되고, ETH는 2028년 가을학기 입학부터 요건 '
+                                             '변경을 계획 중이며 세부 내용은 아직 확정되지 않았다고 밝혔습니다. ZIS나 ICS 11학년이 DP 과목을 고를 '
+                                             '때는 목표 입학 연도의 요강과 HL·SL 조합을 먼저 맞춰 보고, 고른 수학 HL 과정의 약한 단원에 1:1 '
+                                             '시간을 배정합니다.',
+                                        'src': [{'url': 'https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH_ZulassungsbedingungenHS_EN.pdf',
+                                                 'label': 'ETH 2027~28학년도 학사 입학 요강 1쪽',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '38 out of 42 points (without bonus points)'},
+                                                {'url': 'https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH_ZulassungsbedingungenHS_EN.pdf',
+                                                 'label': 'ETH 2027~28학년도 IB HL 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'b) physics or chemistry or biology, c) 1 language '
+                                                          'A;'},
+                                                {'url': 'https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH_ZulassungsbedingungenHS_EN.pdf',
+                                                 'label': 'ETH 2027~28학년도 IB SL 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'At Standard Level (SL): three additional subjects '
+                                                          'of the following'},
+                                                {'url': 'https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html',
+                                                 'label': 'ETH 학사과정 언어 요건',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The main teaching language in all Bachelor’s '
+                                                          'degree programmes is German.'},
+                                                {'url': 'https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html',
+                                                 'label': 'ETH 2028년 가을학기 입학 요건 변경 계획',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The relevant changes have not yet been '
+                                                          'finalised.'}]},
+                                       {'h': '아들리스빌 수요일 늦은 시작과 토요 한글 수업',
+                                        'p': 'ZIS 아들리스빌의 6~10학년 수업은 수요일만 9시 30분에 시작하고 하교는 15시 45분이라, 하교 시각은 '
+                                             '한국 기준 겨울 23시 45분, 서머타임 기간 22시 45분입니다. 취리히 한글학교는 시내 호에 프로메나데 '
+                                             '칸톤학교(Kantonsschule Hohe Promenade)에서 토요일 11시부터 13시 30분까지 세 교시 '
+                                             '수업을 합니다. 평일 하교 뒤가 한국 심야라 수학 화상수업을 주말로 옮긴다면, 토요일 한글학교 세 교시와 겹치지 '
+                                             '않는 시간대로 잡습니다.',
+                                        'src': [{'url': 'https://www.zis.ch/our-school/adliswil-campus',
+                                                 'label': 'ZIS 아들리스빌 공식 일과표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'For Grades 6-10, Classes start at 08:40 and end '
+                                                          'at 15:45 (Wednesdays classes start at 09:30)'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de',
+                                                 'label': '스위스 연방 측정법 제15조',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'der koordinierten Weltzeit plus eine Stunde'},
+                                                {'url': 'https://www.metas.admin.ch/de/newnsb/-2L1HwGjBhUw',
+                                                 'label': '스위스 연방계량원 서머타임 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Uhren auf Sommerzeit vorgestellt'},
+                                                {'url': 'https://www.koreanischeschulezh.ch/%EC%98%A4%EC%8B%9C%EB%8A%94%EA%B8%B8standort/',
+                                                 'label': '취리히 한글학교 공식 수업 장소',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Unterrichtsort Kantonsschule Hohe Promenade '
+                                                          'Promenadengasse 11 8001 Zürich'},
+                                                {'url': 'https://www.koreanischeschulezh.ch/%EC%88%98%EC%97%85-%EC%9D%BC%EC%A0%95stundenplan/',
+                                                 'label': '취리히 한글학교 공식 시간표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '3교시 토 12:50 - 13:30'}]}],
+                             'faq': [{'q': '2027년 8월에 ZIS 6학년이 되면 어느 캠퍼스로 통학하나요?',
+                                      'a': 'ZIS는 2027년 8월부터 6학년을 베덴스빌 캠퍼스에 배치한다고 안내합니다. 해당 학년은 베덴스빌에서 한 해 더 '
+                                           '공부한 뒤 7학년에 아들리스빌로 옮기므로, 6학년 전입을 앞두고 집이나 통학편을 고를 때는 두 해의 목적지를 구분해 '
+                                           '보아야 합니다.',
+                                      'src': [{'url': 'https://www.zis.ch/our-school/adliswil-campus/grade-6',
+                                               'label': 'ZIS 6학년 캠퍼스 변경 공지',
+                                               'checked': '2027-01-02',
+                                               'quote': 'From August 2027, Grade 6 will be based at the '
+                                                        'Wädenswil campus'},
+                                              {'url': 'https://www.zis.ch/our-school/adliswil-campus/grade-6',
+                                               'label': 'ZIS 7학년 이동 공지',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Students will move to the Adliswil campus in Grade '
+                                                        '7'}]},
+                                     {'q': 'ICS의 9~10학년 EAP는 영어를 처음 배우는 학생을 위한 반인가요?',
+                                      'a': 'ICS 입학 핸드북은 9~10학년의 EAP(English for Academic Purposes)를 학업 영어가 '
+                                           '발달 중이지만 이미 초급 단계를 지난 학생에게 제공한다고 설명합니다. 이 학년에서는 영어 초급 학습자를 지원하기 '
+                                           '어렵고, 입학 검토에는 학업 영어뿐 아니라 모국어 문해력과 학업 성취도도 반영합니다. Senior School '
+                                           '지원자의 영어 수준은 IDAT(International Diagnostic and Admissions Test) '
+                                           '온라인 평가로 확인하므로, 한국 학교 성적표와 함께 IDAT 전 영어 독해·작문 수준을 점검해 두면 배정될 지원 '
+                                           '단계를 가늠할 수 있습니다.',
+                                      'src': [{'url': 'https://resources.finalsite.net/images/v1772781646/icszurich/q9nsq1jerxickmqi3kor/AdmissionsHandbook2026-2027.pdf',
+                                               'label': 'ICS 입학 핸드북 9쪽 EAP',
+                                               'checked': '2027-01-02',
+                                               'quote': 'students who are developing their academic English '
+                                                        'but are no longer beginners'},
+                                              {'url': 'https://resources.finalsite.net/images/v1772781646/icszurich/q9nsq1jerxickmqi3kor/AdmissionsHandbook2026-2027.pdf',
+                                               'label': 'ICS 입학 핸드북 9쪽 초급 지원 범위',
+                                               'checked': '2027-01-02',
+                                               'quote': 'we are not able to support English beginners in '
+                                                        'Grades 9 or 10.'},
+                                              {'url': 'https://resources.finalsite.net/images/v1772781646/icszurich/q9nsq1jerxickmqi3kor/AdmissionsHandbook2026-2027.pdf',
+                                               'label': 'ICS 입학 핸드북 9쪽 모국어 평가',
+                                               'checked': '2027-01-02',
+                                               'quote': 'academic achievement in a students’ home language '
+                                                        'are taken into consideration'},
+                                              {'url': 'https://resources.finalsite.net/images/v1772781646/icszurich/q9nsq1jerxickmqi3kor/AdmissionsHandbook2026-2027.pdf',
+                                               'label': 'ICS 입학 핸드북 8쪽 IDAT',
+                                               'checked': '2027-01-02',
+                                               'quote': 'International Diagnostic and Admissions Test (IDAT) '
+                                                        'online assessment'}]},
+                                     {'q': 'IGCSE를 따로 준비하지 못하고 ISZN 10학년으로 옮길 때, Bridge Year 다음에는 무엇을 공부하나요?',
+                                      'a': 'ISZN은 10학년 편입생을 위한 3년 Accelerated Pathway를 별도로 안내합니다. 첫해에 IGCSE '
+                                           '여섯 과목을 목표로 하는 Bridge Year를 밟고, 그다음 두 해에는 독일어를 포함한 A-Level 세 과목을 '
+                                           '준비하는 구조로, 진입 조건은 따로 적용됩니다. IGCSE 진도 보완이 필요하다면 학교가 안내한 '
+                                           'Mathematics와 Sciences 중 이전 학교에서 배우지 않은 단원을 골라 먼저 맞출 수 있습니다.',
+                                      'src': [{'url': 'https://www.iszn.ch/upper-secondary',
+                                               'label': 'ISZN 10학년 Accelerated Pathway',
+                                               'checked': '2027-01-02',
+                                               'quote': 'IGCSE Bridge Year & two years A-Levels, including '
+                                                        'German A-Level.'},
+                                              {'url': 'https://www.iszn.ch/upper-secondary',
+                                               'label': 'ISZN 10학년 진입 및 취득 목표',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Six IGCSEs (Grade 10) + three A-Levels, including '
+                                                        'German (Grade 12).'},
+                                              {'url': 'https://www.iszn.ch/upper-secondary',
+                                               'label': 'ISZN 별도 진입 조건',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Entry conditions apply.'},
+                                              {'url': 'https://www.iszn.ch/igcses',
+                                               'label': 'ISZN IGCSE 공통 교과',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Core subject areas include:'}]}],
+                             'links': [('school/zurich-international-school.html',
+                                        'Zurich International School(ZIS) 과외'),
+                                       ('school/inter-community-school-zurich.html',
+                                        'Inter-Community School Zurich(ICS) 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외'),
+                                       ('subject/math.html', '국제학교 수학과외')],
+                             'columns': ['sfs-ib-math-aa-ai',
+                                         'international-school-grade-placement-age-chart-2027-28'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-4.html': {'intro': '로잔 시내에서는 브리앙몽의 영국식 IGCSE·A Level과 레마니아의 9학년부터 이어지는 IB 준비과정을 비교할 수 '
+                                      '있습니다. 르몽쉬르로잔의 로잔 국제학교(ISL)는 유아부터 고교까지 운영하고, 인근 퓔리의 콜레주 샹피테는 고교 단계에서 '
+                                      'IB, 프랑스 바칼로레아, 스위스 마튀리테로 나뉩니다. 형제자매가 함께 옮긴다면 시작 학년부터, 고교생이라면 졸업 과정과 '
+                                      '가져갈 과목부터 비교합니다.',
+                             'schools': [{'name': '브리앙몽 국제학교',
+                                          'name_en': 'Brillantmont International School',
+                                          'kind': '1882년부터 한 가족이 운영하는 사립 보딩스쿨(기숙·통학, 로잔)',
+                                          'curriculum': '영국식 IGCSE·A Level 또는 미국식 High School Diploma',
+                                          'grades': 'Grade 8~12 정규 과정, 별도 Grade 13 갭이어',
+                                          'url': 'https://www.brillantmont.ch/',
+                                          'src': {'url': 'https://www.brillantmont.ch/',
+                                                  'label': '브리앙몽 학교 공식 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'we offer a truly bespoke education for students '
+                                                           'in Grades 8 to 12'},
+                                          'page': 'school/brillantmont-international-school.html'},
+                                         {'name': '로잔 국제학교',
+                                          'name_en': 'International School of Lausanne',
+                                          'kind': '비영리 사립 국제학교(통학, 르몽쉬르로잔)',
+                                          'curriculum': 'IB PYP·MYP·DP, 별도 미국식 High School Diploma',
+                                          'grades': '만 3~18세(유아반부터 Year 13까지)',
+                                          'url': 'https://www.isl.ch/',
+                                          'src': {'url': 'https://www.isl.ch/',
+                                                  'label': 'ISL 학교 공식 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'We welcome students from 3 to 18 years of age.'},
+                                          'page': 'school/international-school-of-lausanne.html'},
+                                         {'name': '레마니아 학교',
+                                          'name_en': 'École Lémania (Lemania College Lausanne)',
+                                          'kind': '사립학교(통학·기숙, 로잔)',
+                                          'curriculum': '영어 IB 준비과정과 IB Diploma Programme, 별도 프랑스어 스위스 '
+                                                        '마튀리테·프랑스 바칼로레아',
+                                          'grades': 'IB 트랙 Grade 9~10 준비과정, Grade 11~12 DP',
+                                          'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                          'src': {'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                                  'label': '레마니아 IB 과정 안내',
+                                                  'checked': '2027-01-02',
+                                                  'quote': '(grades 9 and 10), followed by the two-year IBDP '
+                                                           '(grades 11 and 12)'}},
+                                         {'name': '콜레주 샹피테',
+                                          'name_en': 'Collège Champittet',
+                                          'kind': '사립 국제학교(통학·기숙, 퓔리)',
+                                          'curriculum': '유아·초등 자체 이중언어 과정, 고교(만 14~18세) IB DP·프랑스 바칼로레아·스위스 '
+                                                        '마튀리테',
+                                          'grades': '통학 만 3~18세(유아~고교)',
+                                          'url': 'https://www.nordangliaeducation.com/champittet',
+                                          'src': {'url': 'https://www.nordangliaeducation.com/champittet/admissions/entry-requirements',
+                                                  'label': '샹피테 입학 요건',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'Our day school is open to children aged from 3 '
+                                                           'to 18'}}],
+                             'facts': [{'h': '보 칸톤의 사립학교 감독과 졸업 과정',
+                                        'p': '보 칸톤 교육·직업훈련부(DEF)는 의무교육 연령 학생을 받는 사립학교를 감독하며, 필요하면 시험으로 공립학교와 '
+                                             '동등 이상의 교육인지 확인할 수 있습니다. 다만 칸톤은 이 감독이 학교의 교수법이나 교육 품질을 보증하는 것은 '
+                                             '아니라고 명시하고, 칸톤 공개 명단에는 로잔의 브리앙몽과 레마니아, 르몽쉬르로잔의 ISL, 퓔리의 샹피테가 올라 '
+                                             '있습니다. 샹피테는 모든 국적의 지원자를 받으며 고교 단계에서 영어 IB Diploma, 프랑스어 바칼로레아, '
+                                             '이중언어 스위스 마튀리테로 나뉘므로, 같은 학교 안에서도 자녀가 이수할 과정과 수업 언어를 따로 정해야 합니다.',
+                                        'src': [{'url': 'https://www.vd.ch/formation/enseignement-obligatoire-et-pedagogie-specialisee/lieux-et-modalites-de-scolarisation',
+                                                 'label': '보 칸톤 교육 당국 사립학교 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Il exerce une surveillance générale sur les '
+                                                          'écoles privées'},
+                                                {'url': 'https://www.vd.ch/formation/enseignement-obligatoire-et-pedagogie-specialisee/lieux-et-modalites-de-scolarisation',
+                                                 'label': '보 칸톤 교육 당국 감독 권한',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'au moins équivalente à celle dispensée par les '
+                                                          'écoles publiques'},
+                                                {'url': 'https://www.vd.ch/formation/enseignement-obligatoire-et-pedagogie-specialisee/lieux-et-modalites-de-scolarisation',
+                                                 'label': '보 칸톤 교육 당국 감독 범위',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'il ne se porte garant ni des méthodes ni de la '
+                                                          "qualité d'enseignement"},
+                                                {'url': 'https://www.vd.ch/fileadmin/user_upload/organisation/dfj/dgeo/fichiers_pdf/DRHAJ/DRHAJ_2026-08-28_ECOLES_PRIVEES.pdf',
+                                                 'label': '보 칸톤 사립학교 공개 명단',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'ISL International School of Lausanne Chemin de la '
+                                                          'Grangette 2'},
+                                                {'url': 'https://www.nordangliaeducation.com/champittet/faqs',
+                                                 'label': '샹피테 국적 및 교육과정 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'At Collège Champittet, we welcome all '
+                                                          'nationalities.'},
+                                                {'url': 'https://www.nordangliaeducation.com/champittet/faqs',
+                                                 'label': '샹피테 고교 졸업 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the francophone French Baccalaureate, or the '
+                                                          'bilingual Swiss Maturité.'},
+                                                {'url': 'https://www.ibo.org/school/004417/',
+                                                 'label': 'IBO 샹피테 등록',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '02 April 2009'}]},
+                                       {'h': 'ISL의 가을학기와 Year 12 전환',
+                                        'p': 'ISL의 2026–27학년도는 8월 24~25일 신입생·가족 오리엔테이션과 26일 가을학기 수업으로 시작하고, '
+                                             '겨울학기는 1월 11일, 봄학기는 4월 12일에 시작합니다. 고교 프로필에서 Year 10·11은 MYP의 '
+                                             '마지막 두 해, Year 12·13은 IB Diploma 단계이며, IB Diploma 이수자는 별개 자격인 '
+                                             'ISL High School Diploma도 함께 받습니다. ISL은 SAT·ACT 시험장이 아니어서 미국 '
+                                             '대학을 준비하는 학생은 교외 응시를 따로 잡아야 합니다. Year 12로 넘어가는 학생의 1:1 수업은 '
+                                             '4,000단어 Extended Essay의 연구 질문을 좁히고, 읽은 자료와 자신의 해석을 구분하는 연습부터 '
+                                             '잡을 수 있습니다.',
+                                        'src': [{'url': 'https://www.isl.ch/hubfs/2026%20-%202027%20School%20calendar.pdf',
+                                                 'label': 'ISL 2026–27 학사력',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Start of school for students - first day of the '
+                                                          'Autumn Term'},
+                                                {'url': 'https://www.isl.ch/hubfs/2026%20-%202027%20School%20calendar.pdf',
+                                                 'label': 'ISL 2026–27 학사력',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'First day of the Winter Term'},
+                                                {'url': 'https://www.isl.ch/hubfs/2026%20-%202027%20School%20calendar.pdf',
+                                                 'label': 'ISL 2026–27 학사력',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'First day of Spring Term'},
+                                                {'url': 'https://www.isl.ch/hubfs/High-School-Profile.pdf',
+                                                 'label': 'ISL 고교 프로필',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'MYP in Year 10 and Year 11 (Grade 9 and Grade '
+                                                          '10)'},
+                                                {'url': 'https://www.isl.ch/hubfs/High-School-Profile.pdf',
+                                                 'label': 'ISL 고교 프로필',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Year 13 (Grade 11 and Grade 12).'},
+                                                {'url': 'https://www.isl.ch/learn/ib-diploma-programme',
+                                                 'label': 'ISL 학위 구분과 IB 과제',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'students who complete the IB Diploma also gain '
+                                                          'the ISL High School Diploma'},
+                                                {'url': 'https://www.isl.ch/learn/ib-diploma-programme',
+                                                 'label': 'ISL Extended Essay 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The extended essay (EE), an academic research '
+                                                          'project'},
+                                                {'url': 'https://www.isl.ch/hubfs/High-School-Profile.pdf',
+                                                 'label': 'ISL 고교 프로필 표준시험 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'ISL is not a test centre for the SAT nor the '
+                                                          'ACT.'},
+                                                {'url': 'https://www.isl.ch/hubfs/High-School-Profile.pdf',
+                                                 'label': 'ISL 고교 프로필 EE 분량',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'A piece of original research of 4000 words'}]},
+                                       {'h': '브리앙몽 Grade 11: 시험과 학점의 차이',
+                                        'p': '브리앙몽은 Grade 11부터 영국 A Level과 미국 High School Diploma 과정 중 하나를 '
+                                             '선택할 수 있게 합니다. A Level 과정은 보통 Grade 11 말에 AS, Grade 12 말에 A2 '
+                                             '시험을 치르는 반면, 미국식 졸업 과정은 Grade 9~12의 지속 평가로 과목 학점을 쌓고 졸업 요건인 '
+                                             'PSAT·SAT를 학교 시험장에서 치릅니다. 그래서 A Level Maths를 고른 Grade 11 학생의 '
+                                             '1:1 수업은 학년 말 AS 시험 범위에 맞추고, High School Diploma 과정 학생은 학년 단위 '
+                                             '학점 관리와 교내 PSAT·SAT 준비를 나눠 짭니다.',
+                                        'src': [{'url': 'https://www.brillantmont.ch/',
+                                                 'label': '브리앙몽 영국식·미국식 교육과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'British IGCSE and A Level programmes and a US '
+                                                          'High School Diploma'},
+                                                {'url': 'https://www.brillantmont.ch/learning/a-levels',
+                                                 'label': '브리앙몽 Grade 11·12 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'take the AS exams at the end of Grade 11'},
+                                                {'url': 'https://www.brillantmont.ch/learning/a-levels',
+                                                 'label': '브리앙몽 Grade 11·12 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'take the A2 exams at the end of Grade 12'},
+                                                {'url': 'https://www.brillantmont.ch/learning/a-levels',
+                                                 'label': '브리앙몽 미국식 졸업 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The High School Diploma works on continual '
+                                                          'assessment'},
+                                                {'url': 'https://www.brillantmont.ch/learning/a-levels',
+                                                 'label': '브리앙몽 미국식 졸업 시험',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'They are required in order to graduate from High '
+                                                          'School'},
+                                                {'url': 'https://www.brillantmont.ch/learning/a-levels',
+                                                 'label': '브리앙몽 SAT 교내 시험장',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'which are taken in school, because we are a test '
+                                                          'centre'}]},
+                                       {'h': '브리앙몽 기숙사 시간표로 잡는 화상수업',
+                                        'p': '브리앙몽 기숙생 일과표에서 수업은 16시에 끝나고 18시 30분까지 방과후 활동이 이어지며, 활동이 없는 학생은 '
+                                             '17시 15분~18시 30분, Grade 10~12는 20시~21시 30분에 자습을 합니다. 브리앙몽 학생이 '
+                                             '마지막 수업을 마치는 16시에 서울 시계는 겨울이면 0시를, 서머타임이 적용되는 달이면 밤 11시를 가리킵니다. '
+                                             '그래서 A Level Maths를 듣는 기숙생의 1:1 수업은 일과에서 실제로 비는 시간에 맞추고, 그 회차에 '
+                                             '풀 AS 범위 문제를 미리 정해 둡니다.',
+                                        'src': [{'url': 'https://www.brillantmont.ch/boarding/the-school-day',
+                                                 'label': '브리앙몽 기숙생 공식 일과표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '16h00: Classes finish'},
+                                                {'url': 'https://www.brillantmont.ch/boarding/the-school-day',
+                                                 'label': '브리앙몽 기숙생 공식 일과표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '17h15-18h30: Study time for all students not in '
+                                                          'activities'},
+                                                {'url': 'https://www.brillantmont.ch/boarding/the-school-day',
+                                                 'label': '브리앙몽 기숙생 공식 일과표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '20h00-21h30: Study for Grades 10, 11 and 12'},
+                                                {'url': 'https://www.brillantmont.ch/boarding/the-school-day',
+                                                 'label': '브리앙몽 기숙생 공식 일과표',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '16h00-18h30: After school: Extra-curricular '
+                                                          'activities'},
+                                                {'url': 'https://www.brillantmont.ch/learning/a-levels',
+                                                 'label': '브리앙몽 A Level 개설 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Maths, Chemistry, Physics, Biology'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de?print=true',
+                                                 'label': '스위스 연방 계량법 제15조',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'der koordinierten Weltzeit plus eine Stunde.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de?print=true',
+                                                 'label': '스위스 연방 계량법 제15조',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Die Sommerzeit entspricht der mitteleuropäischen '
+                                                          'Zeit plus eine Stunde.'},
+                                                {'url': 'https://www.kriss.re.kr/board.es?bid=0031&mid=a10603000000',
+                                                 'label': '한국표준과학연구원 한국 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '대한민국표준시(KST)는 UTC(KRIS)에 9시간을 더한 시간이다.'}]},
+                                       {'h': 'EPFL을 목표로 할 때 고르는 IB 과목',
+                                        'p': '로잔연방공과대학(EPFL)의 IB 학사 입학 기준은 수학과 물리, 그리고 화학·생물·컴퓨터과학 중 한 과목을 '
+                                             '모두 상위 수준(HL)에서 이수하고 시험을 치르도록 요구합니다. 일반 기준은 가산점 제외 42점 만점에 38점 '
+                                             '이상, 수학·물리 각각 7점 만점에 6점 이상이고, 부모의 스위스 근무로 현지에 살며 재학하는 지원자는 36점 '
+                                             '이상, 수학·물리 5점 이상이며, 학사 과정 수강에는 프랑스어 B2 수준이 필요하다고 안내합니다. 레마니아는 '
+                                             'Grade 10의 과목 선택부터 IBDP 책임자가 지도하므로, Mathematics: Analysis and '
+                                             'Approaches와 Physics를 HL로 택하려는 학생의 1:1 수업은 총점보다 두 과목 각각의 점수 기준에 '
+                                             '맞춰 목표를 따로 잡습니다.',
+                                        'src': [{'url': 'https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/',
+                                                 'label': 'EPFL 학사 입학 IB 과목 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '1) mathematics, 2) physics, and 3) chemistry, '
+                                                          'biology, or computer science'},
+                                                {'url': 'https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/',
+                                                 'label': 'EPFL 학사 입학 일반 IB 점수 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'at least 38 out of 42 (excluding bonus points)'},
+                                                {'url': 'https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/',
+                                                 'label': 'EPFL 학사 입학 일반 IB 점수 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the grades in mathematics and physics are at '
+                                                          'least 6 out of 7'},
+                                                {'url': 'https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/',
+                                                 'label': 'EPFL 학사 입학 근무 목적 거주 예외',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'because they live with their parents, who work in '
+                                                          'Switzerland'},
+                                                {'url': 'https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/',
+                                                 'label': 'EPFL 근무 목적 거주자 IB 기준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'grades in mathematics and physics of at least 5 '
+                                                          'out of 7'},
+                                                {'url': 'https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/',
+                                                 'label': 'EPFL 프랑스어 요건',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'EPFL considers that level B2 in French'},
+                                                {'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                                 'label': '레마니아 과목 선택 지도',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'from subject choices in Grade 10 to the '
+                                                          'application file'},
+                                                {'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                                 'label': '레마니아 IB 개설 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Mathematics: Analysis and Approaches'},
+                                                {'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                                 'label': '레마니아 IB 개설 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Biology – Chemistry – Physics'}]}],
+                             'faq': [{'q': 'ISL에 8월 입학을 신청하면 대기 명단에서 언제 추천서를 요청하나요?',
+                                      'a': '아직 해당 학년 입학 절차가 시작되지 않았다면 학교는 먼저 학생을 대기 명단에 올립니다. 8월 입학의 경우 그해 '
+                                           '1월에 절차를 시작하면서 현재 학교에 추천서 작성을 요청하도록 가족에게 안내하고, 추천서를 받은 뒤 학교장이 지원 '
+                                           '서류를 심사합니다. 자리는 완성된 지원서가 접수된 날짜 순으로 배정되며, 서류에는 최근 두 학년도 성적표의 영어 '
+                                           '번역본이 포함됩니다.',
+                                      'src': [{'url': 'https://www.isl.ch/admissions/admissions-faq',
+                                               'label': 'ISL 차년도 지원 FAQ',
+                                               'checked': '2027-01-02',
+                                               'quote': 'during the January preceding the August entry date'},
+                                              {'url': 'https://www.isl.ch/admissions/admissions-faq',
+                                               'label': 'ISL 차년도 지원 FAQ',
+                                               'checked': '2027-01-02',
+                                               'quote': 'forward your child’s application to our School '
+                                                        'Principals for assessment'},
+                                              {'url': 'https://www.isl.ch/admissions/admissions-faq',
+                                               'label': 'ISL 지원 서류 FAQ',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Your child’s school reports for the last two '
+                                                        'academic years.'},
+                                              {'url': 'https://www.isl.ch/admissions/admissions-faq',
+                                               'label': 'ISL 대기 명단 배정 기준',
+                                               'checked': '2027-01-02',
+                                               'quote': 'allocated based on the date we receive a completed '
+                                                        'application'}]},
+                                     {'q': '브리앙몽 Grade 11은 수학·영어 공통 입학 시험만 치르나요?',
+                                      'a': '브리앙몽은 전 학년에 수학과 영어 입학 시험을 보내고 Grade 11이나 Grade 13으로 들어가는 학생에게는 '
+                                           '추가 시험도 보냅니다. 이어 입학팀이 줌 또는 교내 대면 면접 날짜를 조율합니다. 추가 시험의 과목이나 범위는 공식 '
+                                           '지원 절차에 적혀 있지 않으므로, 수학·영어 공통 시험과 분리해 학교가 보내는 안내를 기준으로 준비합니다.',
+                                      'src': [{'url': 'https://www.brillantmont.ch/admissions/how-to-apply',
+                                               'label': '브리앙몽 입학 시험',
+                                               'checked': '2027-01-02',
+                                               'quote': 'an Admissions test in Maths and English (all '
+                                                        'grades)'},
+                                              {'url': 'https://www.brillantmont.ch/admissions/how-to-apply',
+                                               'label': '브리앙몽 학년별 추가 시험',
+                                               'checked': '2027-01-02',
+                                               'quote': 'additional tests if you plan to enter Grade 11 or '
+                                                        'Grade 13'},
+                                              {'url': 'https://www.brillantmont.ch/admissions/how-to-apply',
+                                               'label': '브리앙몽 면접',
+                                               'checked': '2027-01-02',
+                                               'quote': 'a Zoom interview or an interview on campus in '
+                                                        'person'}]},
+                                     {'q': '다른 IB 학교에서 레마니아 IB2로 옮길 때 EE와 내부평가는 어떻게 보나요?',
+                                      'a': '레마니아는 첫해에 들은 과목을 학교에서도 개설하고 학생이 아직 배우지 않은 부분을 따라잡는 조건으로 IB2 편입을 '
+                                           '검토합니다. IBDP 책임자가 과목과 성적표뿐 아니라 Extended Essay, 내부평가(IA), CAS 진행 '
+                                           '상태를 함께 살핀 뒤 학생·가족과 개별 계획을 세웁니다. 준비과정(Grade 9~10)은 학기 중 언제든 자리와 '
+                                           '수준에 따라 합류할 수 있지만, IB Diploma 과정은 늦어도 10월까지 합류해야 한다고 학교는 안내합니다.',
+                                      'src': [{'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                               'label': '레마니아 IB2 편입 FAQ',
+                                               'checked': '2027-01-02',
+                                               'quote': 'provided their subjects are offered at Lemania'},
+                                              {'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                               'label': '레마니아 IB2 편입 FAQ',
+                                               'checked': '2027-01-02',
+                                               'quote': 'progress on the Extended Essay, Internal '
+                                                        'Assessments and CAS'},
+                                              {'url': 'https://www.lemania.ch/en/international-baccalaureate',
+                                               'label': '레마니아 학기 중 합류 FAQ',
+                                               'checked': '2027-01-02',
+                                               'quote': 'students can join until October at the latest'}]}],
+                             'links': [('school/international-school-of-lausanne.html',
+                                        'International School of Lausanne(ISL) 과외'),
+                                       ('school/brillantmont-international-school.html',
+                                        'Brillantmont International School 과외'),
+                                       ('city/switzerland-1.html', '제네바 국제학교 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외')],
+                             'columns': ['twelve-year-overseas-special-admission-2028-requirements',
+                                         'dulwich-seoul-ib-core-ee-tok'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-5.html': {'intro': '빌라르쉬르올롱의 셰지에르에 있는 에글롱 칼리지는 주니어와 시니어 학생 모두가 산악 원정 프로그램에 정기적으로 참여합니다. '
+                                      '같은 마을의 보 솔레이는 Grade 6부터 IB 중등과정을 운영하므로, 비슷한 나이에 옮겨도 에글롱과는 밟는 과정이 '
+                                      '다릅니다.',
+                             'schools': [{'name': '에글롱 칼리지',
+                                          'name_en': 'Aiglon College',
+                                          'kind': '사립 국제학교(기숙·통학)',
+                                          'curriculum': 'IGCSE 또는 Pre-IB, IB Diploma Programme, Aiglon High '
+                                                        'Diploma',
+                                          'grades': 'Year 2~13',
+                                          'url': 'https://www.aiglon.ch/',
+                                          'src': {'url': 'https://www.aiglon.ch/learning/seniorschool',
+                                                  'label': '에글롱 시니어 교육과정',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'In Years 10 and 11, students follow the IGCSE or '
+                                                           'the Pre-IB.'},
+                                          'page': 'school/aiglon-college.html'},
+                                         {'name': '콜레주 알팽 보 솔레이',
+                                          'name_en': 'Collège Alpin Beau Soleil',
+                                          'kind': '사립 국제 기숙학교',
+                                          'curriculum': 'IB MYP, IB Diploma Programme 또는 US High School '
+                                                        'Diploma',
+                                          'grades': 'Grade 6~12',
+                                          'url': 'https://www.beausoleil.ch/',
+                                          'src': {'url': 'https://www.beausoleil.ch/frequently-asked-questions',
+                                                  'label': '보 솔레이 공식 FAQ',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'for students aged 11–18 in Grades 6–12.'}},
+                                         {'name': '라가렌 국제학교',
+                                          'name_en': 'La Garenne International School',
+                                          'kind': '사립 국제학교(기숙·통학)',
+                                          'curriculum': 'EYFS, 영국 국가교육과정·IPC, IB MYP, IGCSE, IB Diploma 또는 '
+                                                        '학교 고교 디플로마',
+                                          'grades': 'Pre-Reception~Year 13(만 3~18세)',
+                                          'url': 'https://la-garenne.ch/',
+                                          'src': {'url': 'https://la-garenne.ch/',
+                                                  'label': '라가렌 학교 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'family-run boarding and day school'}},
+                                         {'name': '프레플뢰리 국제 알파인 학교',
+                                          'name_en': 'Préfleuri International Alpine School',
+                                          'kind': '국제 초등 중심 기숙학교',
+                                          'curriculum': '영국·프랑스 국가교육과정, 영어·프랑스어 이중언어 수업',
+                                          'grades': '유아반부터 만 13세까지',
+                                          'url': 'https://prefleuri.ch/',
+                                          'src': {'url': 'https://prefleuri.ch/',
+                                                  'label': '프레플뢰리 학교 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'welcoming boys and girls aged 3 to 13 from '
+                                                           'around the world.'}}],
+                             'facts': [{'h': '에글롱 Year 11에 옮길 때 달라지는 과정',
+                                        'p': '에글롱은 Year 2~8을 주니어, Year 9~13을 시니어로 운영합니다. 시니어의 Year 10~11은 '
+                                             'IGCSE 또는 Pre-IB 과정이고, Year 11에 새로 들어오는 학생은 Pre-IB를 밟으며, Year '
+                                             '12~13에는 IB Diploma를 이수하면서 모든 학생이 Aiglon High Diploma도 함께 '
+                                             '준비합니다. IGCSE 학생은 Year 11 겨울학기 초에 모의시험을 보고 여름에 최종 IGCSE 시험을 '
+                                             '치르므로, 수학 1:1 수업은 모의시험에서 틀린 단원을 여름 시험 전까지 다시 푸는 순서로 잡습니다. IB '
+                                             'Diploma 수학은 IB 공식 정보에 에글롱 학생의 Math Analysis와 Math Apps 등록이 모두 '
+                                             '나오므로, 학생이 어느 과정인지와 최종 성적의 약 20%를 차지하는 Internal Assessment 일정을 '
+                                             '먼저 맞춥니다.',
+                                        'src': [{'url': 'https://www.aiglon.ch/learning',
+                                                 'label': '에글롱 교육과정·주니어 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Years 2 - 8'},
+                                                {'url': 'https://www.aiglon.ch/learning/seniorschool',
+                                                 'label': '에글롱 시니어·편입 교육과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Students who join in Year 11 follow the Pre-IB.'},
+                                                {'url': 'https://www.aiglon.ch/learning/seniorschool',
+                                                 'label': '에글롱의 학교 디플로마',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Every student also works towards the Aiglon High '
+                                                          'Diploma.'},
+                                                {'url': 'https://www.aiglon.ch/learning/seniorschool',
+                                                 'label': '에글롱 시니어·IB 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In Years 12 and 13, students complete the IB '
+                                                          'Diploma.'},
+                                                {'url': 'https://www.aiglon.ch/learning/seniorschool',
+                                                 'label': '에글롱 IGCSE 시험 일정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Year 11 students sit practice exams at the start '
+                                                          'of the winter term'},
+                                                {'url': 'https://www.aiglon.ch/learning/seniorschool',
+                                                 'label': '에글롱 IB Internal Assessment 비중',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The IA is typically 20% of the final IB grade.'},
+                                                {'url': 'https://www.ibo.org/school/006328/',
+                                                 'label': 'IB 공식 학교 정보·에글롱 수학 과목(Analysis)',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'MATH ANALYSIS'},
+                                                {'url': 'https://www.ibo.org/school/006328/',
+                                                 'label': 'IB 공식 학교 정보·에글롱 수학 과목(Applications)',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'MATH APPS'}]},
+                                       {'h': '8월 가을학기와 산악 원정',
+                                        'p': '빌라르 리조트의 셰지에르에 있는 에글롱에서는 주니어부터 시니어까지 산악 원정에 정기적으로 참여합니다. '
+                                             '2027–2028학년도에는 8월 27일 신입생 도착 뒤 주말 환영 일정을 거쳐 8월 30일 수업을 시작하고, '
+                                             '10월 15일부터 31일까지 가을학기 중간방학을 둡니다. 원정 일정이 잡힌 주에는 주말 수업을 고정하기보다, '
+                                             '출발 전에 학교 수학 진도에서 막힌 문제를 추리고 복귀 뒤 이어서 풀도록 1:1 수업을 배치할 수 있습니다.',
+                                        'src': [{'url': 'https://www.aiglon.ch/admissions',
+                                                 'label': '에글롱 캠퍼스 주소',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Aiglon College is located in Chesières'},
+                                                {'url': 'https://www.aiglon.ch/learning/expeditions',
+                                                 'label': '에글롱 원정 프로그램',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'in which all students participate regularly'},
+                                                {'url': 'https://www.aiglon.ch/community/term-dates',
+                                                 'label': '에글롱 2027–2028 학사력·신입생 도착',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Fri 27 Aug New Student Arrival Day'},
+                                                {'url': 'https://www.aiglon.ch/community/term-dates',
+                                                 'label': '에글롱 2027–2028 학사력·환영 일정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Sun 29 Aug Student Welcome & Activities'},
+                                                {'url': 'https://www.aiglon.ch/community/term-dates',
+                                                 'label': '에글롱 2027–2028 학사력·수업 시작',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Mon 30 Aug Autumn Term Lessons Commence'},
+                                                {'url': 'https://www.aiglon.ch/community/term-dates',
+                                                 'label': '에글롱 2027–2028 학사력·중간방학',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Fri 15 Oct Half Term Break Begins'},
+                                                {'url': 'https://www.aiglon.ch/community/term-dates',
+                                                 'label': '에글롱 2027–2028 학사력·중간방학 종료',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Sun 31 Oct Half Term Break Ends'}]},
+                                       {'h': '7교시 뒤에도 활동 세션과 Prep이 이어집니다',
+                                        'p': '에글롱의 정규 수업은 7교시가 끝나는 현지 16시 05분에 마치지만, 15시 30분부터 17시 30분까지 활동 '
+                                             '세션이 겹쳐 잡히고 저녁에는 식사·하우스 모임 뒤 학생·튜터 면담을 겸한 Prep Sessions가 이어집니다. '
+                                             '7교시가 끝나는 16시 05분이면 서울은 겨울에는 자정을 5분 넘긴 때이고, 서머타임 중에는 밤 11시 '
+                                             '5분입니다. 겨울학기에는 저녁·취침 일과가 30분 앞당겨지므로, 1:1 수업은 학생이 고른 활동 세션과 하우스 '
+                                             '일정 사이의 빈 시간을 학기별로 따로 잡습니다.',
+                                        'src': [{'url': 'https://www.aiglon.ch/student-life/daily-life',
+                                                 'label': '에글롱 공식 일과표·마지막 교시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '15h15 - 16h05 Period Seven'},
+                                                {'url': 'https://www.aiglon.ch/student-life/daily-life',
+                                                 'label': '에글롱 공식 일과표·활동 세션',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '15h30 - 17h30 Activity Sessions'},
+                                                {'url': 'https://www.aiglon.ch/student-life/daily-life',
+                                                 'label': '에글롱 공식 일과표·기숙사 모임',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Dinner & House Meetings'},
+                                                {'url': 'https://www.aiglon.ch/student-life/daily-life',
+                                                 'label': '에글롱 공식 일과표·자습',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Prep Sessions (Student / Tutor Meetings)'},
+                                                {'url': 'https://www.aiglon.ch/student-life/daily-life',
+                                                 'label': '에글롱 공식 일과표·겨울학기 일과',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Winter term evening and bedtime routines are 30 '
+                                                          'minutes earlier.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de#art_15',
+                                                 'label': '스위스 연방 측정법 제15조·표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'entspricht der koordinierten Weltzeit plus eine '
+                                                          'Stunde.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de#art_15',
+                                                 'label': '스위스 연방 측정법 제15조·서머타임',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Die Sommerzeit entspricht der mitteleuropäischen '
+                                                          'Zeit plus eine Stunde.'},
+                                                {'url': 'https://www.kriss.re.kr/board.es?bid=0031&mid=a10603000000',
+                                                 'label': '한국표준과학연구원·한국 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '대한민국표준시(KST)는 UTC(KRIS)에 9시간을 더한 시간이다.'}]},
+                                       {'h': '보 솔레이는 Grade 10까지 MYP',
+                                        'p': '빌라르 마을 중심의 보 솔레이는 Grade 6~10에서 IB MYP를 운영합니다. Grade 11~12에서는 '
+                                             '영어·프랑스어 또는 두 언어를 조합해 공부할 수 있는 IB Diploma와 미국식 US High School '
+                                             'Diploma 중에서 선택합니다. IB 공식 정보에는 보 솔레이 MYP가 2024년 3월 인가되어 영어·프랑스어 '
+                                             '수업으로 올라 있고 Mathematics·Integrated Sciences와 Personal Project가 '
+                                             '등록 과목으로 나오므로, MYP 학생의 1:1 수업은 Mathematics 단원 과제와 Personal '
+                                             'Project 보고서 작성을 나눠 잡습니다.',
+                                        'src': [{'url': 'https://www.beausoleil.ch/frequently-asked-questions',
+                                                 'label': '보 솔레이 공식 FAQ·캠퍼스 위치',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Our campus is in the centre of Villars-sur-Ollon'},
+                                                {'url': 'https://www.beausoleil.ch/academic-introduction',
+                                                 'label': '보 솔레이 교육과정·중등 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In Grades 6 to 10'},
+                                                {'url': 'https://www.beausoleil.ch/academic-introduction',
+                                                 'label': '보 솔레이 교육과정·IB 언어',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'which they can take in English, French, or a '
+                                                          'combination of the two'},
+                                                {'url': 'https://www.beausoleil.ch/academic-introduction',
+                                                 'label': '보 솔레이 교육과정·고교 디플로마',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the career-focused US High School Diploma (HSD).'},
+                                                {'url': 'https://www.ibo.org/school/001522/',
+                                                 'label': 'IB 공식 학교 정보·보 솔레이 MYP 인가일',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Authorised: 18 March 2024'},
+                                                {'url': 'https://www.ibo.org/school/001522/',
+                                                 'label': 'IB 공식 학교 정보·보 솔레이 MYP 수업 언어',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Language of instruction: ENGLISH, FRENCH'},
+                                                {'url': 'https://www.ibo.org/school/001522/',
+                                                 'label': 'IB 공식 학교 정보·보 솔레이 MYP 과목',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'PERS PROJECT | MATHEMATICS | INT HUMANIT | '
+                                                          'ENGLISH LAL | INT SCIENCES'}]},
+                                       {'h': '만 13세 이후까지 이어지는 학교인지 비교합니다',
+                                        'p': '프레플뢰리는 만 3~13세를 대상으로 영국과 프랑스 국가교육과정을 운영하므로, 그 이후까지 빌라르에서 공부할 '
+                                             '계획이라면 다음 학교를 따로 골라야 합니다. 라가렌은 같은 마을에 유아반부터 고교까지 있고, Year '
+                                             '10~11에서 IGCSE를 거쳐 Year 12~13에서 IB Diploma 또는 학교 자체 고교 디플로마로 '
+                                             '이어집니다. 학교를 옮기기 전에는 프레플뢰리에서 영어로 배운 Science 개념을 학생이 새 학교에서도 영어로 '
+                                             '설명할 수 있도록 1:1 수업에서 연습할 수 있습니다.',
+                                        'src': [{'url': 'https://prefleuri.ch/academics',
+                                                 'label': '프레플뢰리 교육과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'based on the French and British national '
+                                                          'curricula'},
+                                                {'url': 'https://prefleuri.ch/',
+                                                 'label': '프레플뢰리 대상 연령',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'welcoming boys and girls aged 3 to 13 from around '
+                                                          'the world.'},
+                                                {'url': 'https://la-garenne.ch/',
+                                                 'label': '라가렌의 학제',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'from Pre-Reception and Reception through Primary '
+                                                          'and Secondary School'},
+                                                {'url': 'https://la-garenne.ch/academic-excellence/',
+                                                 'label': '라가렌 학년별 교육과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the IB Diploma Programme (IB DP) or La Garenne '
+                                                          'High School Diploma (HSD)'},
+                                                {'url': 'https://la-garenne.ch/academic-excellence/',
+                                                 'label': '라가렌 IGCSE 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In Years 10 and 11 (ages 14-16)'},
+                                                {'url': 'https://www.ibo.org/school/050024/',
+                                                 'label': 'IB 공식 학교 정보·라가렌',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'DIPLOMA'},
+                                                {'url': 'https://prefleuri.ch/academics/english-section/',
+                                                 'label': '프레플뢰리 영어반 공통 수업',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Science and Computing are taught in English'}]}],
+                             'faq': [{'q': '한국에서 에글롱 Year 12를 준비하면 Full Admissions Visit도 온라인으로 하나요?',
+                                      'a': '에글롱은 전 세계 학생의 지원을 받지만, Year 12 지원자는 학교를 직접 방문해 Full Admissions '
+                                           'Visit을 해야 합니다. 방문 중 면접과 온라인 평가를 진행하며, 문제 해결력과 수리·논리 추론, 문해력을 '
+                                           '살핍니다. 이와 별도로 일반 주제의 수학 시험을 치르며 학교가 공학용 계산기를 제공합니다.',
+                                      'src': [{'url': 'https://www.aiglon.ch/admissions',
+                                               'label': '에글롱 입학 안내·지원 대상',
+                                               'checked': '2027-01-02',
+                                               'quote': 'we welcome applications from students around the '
+                                                        'world.'},
+                                              {'url': 'https://www.aiglon.ch/admissions',
+                                               'label': '에글롱 Year 12 대면 전형',
+                                               'checked': '2027-01-02',
+                                               'quote': 'must attend an in-person Full Admissions Visit at '
+                                                        'Aiglon.'},
+                                              {'url': 'https://www.aiglon.ch/admissions',
+                                               'label': '에글롱 Year 12 면접·평가',
+                                               'checked': '2027-01-02',
+                                               'quote': 'a campus tour, an interview and online '
+                                                        'assessments.'},
+                                              {'url': 'https://www.aiglon.ch/admissions',
+                                               'label': '에글롱 평가 영역',
+                                               'checked': '2027-01-02',
+                                               'quote': 'problem solving, mathematical reasoning, logical '
+                                                        'thinking, and literacy.'},
+                                              {'url': 'https://www.aiglon.ch/admissions',
+                                               'label': '에글롱 별도 수학 시험',
+                                               'checked': '2027-01-02',
+                                               'quote': 'a mathematics test covering general topics'},
+                                              {'url': 'https://www.aiglon.ch/admissions',
+                                               'label': '에글롱 수학 시험 계산기',
+                                               'checked': '2027-01-02',
+                                               'quote': 'a scientific calculator will be provided for this '
+                                                        'assessment.'}]},
+                                     {'q': '보 솔레이에서 Grade 11 편입 서류를 낼 때 자녀가 직접 써야 하는 것은 무엇인가요?',
+                                      'a': '최근 2년의 학교 성적표와 함께 학생 본인이 손으로 쓴 지원 동기서를 냅니다. 학교는 보호자의 동의를 받아 재학 '
+                                           '학교에 추천서를 요청하며, 전형에는 수학·영어 배치 평가가 포함됩니다. Grade 11에 들어가면 고교 과정을 '
+                                           '마치기 위해 2년 재학을 기대하고, Grade 12에는 신입생을 받지 않습니다.',
+                                      'src': [{'url': 'https://www.beausoleil.ch/application-process',
+                                               'label': '보 솔레이 입학 전형·성적표',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Copies of school reports from the past two years.'},
+                                              {'url': 'https://www.beausoleil.ch/application-process',
+                                               'label': '보 솔레이 입학 전형·자필 동기서',
+                                               'checked': '2027-01-02',
+                                               'quote': 'A handwritten letter of motivation, completed by '
+                                                        'the prospective student.'},
+                                              {'url': 'https://www.beausoleil.ch/application-process',
+                                               'label': '보 솔레이 입학 전형·학교 추천',
+                                               'checked': '2027-01-02',
+                                               'quote': 'we’ll ask your current school to complete our '
+                                                        'reference form.'},
+                                              {'url': 'https://www.beausoleil.ch/application-process',
+                                               'label': '보 솔레이 입학 전형·배치 평가',
+                                               'checked': '2027-01-02',
+                                               'quote': 'placement tests in Maths and English.'},
+                                              {'url': 'https://www.beausoleil.ch/frequently-asked-questions',
+                                               'label': '보 솔레이 공식 FAQ·Grade 11 재학 기간',
+                                               'checked': '2027-01-02',
+                                               'quote': 'we expect them to stay for two years'},
+                                              {'url': 'https://www.beausoleil.ch/frequently-asked-questions',
+                                               'label': '보 솔레이 공식 FAQ·Grade 12 신규 입학',
+                                               'checked': '2027-01-02',
+                                               'quote': 'we do not accept new students into this grade.'}]},
+                                     {'q': '프레플뢰리 영어반에 들어가면 역사와 지리도 영어로 배우나요?',
+                                      'a': '프레플뢰리의 영어반 안내에 따르면 오후 이중언어 수업에서 Geography와 History는 프랑스어로, '
+                                           'Science와 Computing은 영어로 진행합니다. 이 시간에는 두 언어 과정의 학생을 나이별로 합쳐 '
+                                           '수업합니다. 집에서 과제나 수업 복습을 도울 때는 과목 이름뿐 아니라 실제로 어느 언어로 답을 써야 하는지도 나누어 '
+                                           '보는 편이 실용적입니다.',
+                                      'src': [{'url': 'https://prefleuri.ch/academics/english-section/',
+                                               'label': '프레플뢰리 영어반·역사와 지리',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Geography and History are taught in French'},
+                                              {'url': 'https://prefleuri.ch/academics/english-section/',
+                                               'label': '프레플뢰리 영어반·과학과 컴퓨팅',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Science and Computing are taught in English'},
+                                              {'url': 'https://prefleuri.ch/academics/english-section/',
+                                               'label': '프레플뢰리 영어반·합반 방식',
+                                               'checked': '2027-01-02',
+                                               'quote': 'children from both sections are in class together '
+                                                        'according to age.'}]}],
+                             'links': [('school/aiglon-college.html', 'Aiglon College 과외'),
+                                       ('city/switzerland-6.html', '레장 국제학교 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외'),
+                                       ('subject/english.html', '국제학교 영어과외')],
+                             'columns': ['woodstock-boarding-online-tutoring-time-management',
+                                         'uwcsea-ib-language-a-b-korean'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-6.html': {'intro': '레장에서는 같은 알프스 마을의 기숙학교라도 졸업 과정과 새 학년을 시작하는 달이 다릅니다. 레장 아메리칸 스쿨(LAS)은 '
+                                      '8월 말에 학년을 시작해 IB 디플로마와 미국식 고교 졸업장 경로를 운영하고, 스위스 구몬학원 고등부(KLAS)는 7월 초에 '
+                                      '시작하는 일본 고교 과정을 운영합니다.',
+                             'schools': [{'name': '레장 아메리칸 스쿨 (LAS)',
+                                          'name_en': 'Leysin American School',
+                                          'kind': '사립 남녀공학 기숙 국제학교',
+                                          'curriculum': '미국식 고교 졸업장(LAS Diploma), IB Diploma Programme, AP '
+                                                        '과목, ELA',
+                                          'grades': '7~12학년 및 졸업 후 과정 1년',
+                                          'url': 'https://www.las.ch/',
+                                          'src': {'url': 'https://resources.finalsite.net/images/v1789393126/lasch/u0jvxb2s24vouwpa76cx/AcademicProfile2026-2027.pdf',
+                                                  'label': 'LAS 2026–2027 학업 프로필 1쪽',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'grades 7-12 and a post-graduate year'},
+                                          'page': 'school/leysin-american-school.html'},
+                                         {'name': '스위스 구몬학원 고등부 (KLAS)',
+                                          'name_en': 'Kumon Leysin Academy of Switzerland',
+                                          'kind': '일본 문부과학성 인정 사립 재외교육시설, 남녀공학 기숙 고교',
+                                          'curriculum': '일본 고교 교육과정, 영어·일본어·프랑스어, 일부 AP 과목',
+                                          'grades': '10~12학년',
+                                          'url': 'https://www.klas.ch/',
+                                          'src': {'url': 'https://www.klas.ch/_files/ugd/0be4b0_763bdf9f6ae54c1b8829670d916bbee8.pdf',
+                                                  'label': 'KLAS 공식 학교 프로필(Class of 2024)',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'The three-year high school (10th-12th grades)'}}],
+                             'facts': [{'h': 'LAS 11~12학년에는 두 졸업 경로가 있습니다',
+                                        'p': 'LAS는 7~8학년 중등 과정과 9~10학년 준비 과정을 거쳐, 11~12학년 Diploma Years에서 IB '
+                                             '디플로마와 미국식 LAS Diploma 경로 중 하나를 선택하도록 안내합니다. 국제바칼로레아 기구(IBO)는 '
+                                             'LAS의 영어 수업 IB 디플로마 과정을 1991년에 인가한 것으로 등재합니다. 학교는 학생의 관심과 희망 '
+                                             '대학의 요건을 함께 보고 과목 조합을 상담하므로, 1:1 학습도 졸업 경로 이름만이 아니라 실제로 선택한 과목을 '
+                                             '기준으로 설계합니다.',
+                                        'src': [{'url': 'https://www.las.ch/learning/diploma-years',
+                                                 'label': 'LAS Diploma Years',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Diploma Years (grades 11 and 12) when students '
+                                                          'choose to pursue the'},
+                                                {'url': 'https://www.las.ch/learning/diploma-years',
+                                                 'label': 'LAS Diploma Years 학년별 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Prep Years (G9-10)'},
+                                                {'url': 'https://resources.finalsite.net/images/v1789393126/lasch/u0jvxb2s24vouwpa76cx/AcademicProfile2026-2027.pdf',
+                                                 'label': 'LAS 2026–2027 학업 프로필 1쪽',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'LAS offers a four-year LAS diploma (US high '
+                                                          'school credential), AP courses'},
+                                                {'url': 'https://www.ibo.org/school/000642/',
+                                                 'label': 'IBO 학교 등록 정보',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '11 December 1991'},
+                                                {'url': 'https://www.las.ch/learning/diploma-years',
+                                                 'label': 'LAS 과목 선택 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'requirements for entry into the universities of '
+                                                          'his or her choice.'}]},
+                                       {'h': 'IB 수학과 AP 미적분은 평가 방식부터 다릅니다',
+                                        'p': 'LAS의 2026~2027년 과목표에는 IB Mathematics Analysis & Approaches '
+                                             'HL·SL과 AP Calculus AB가 나란히 실려 있습니다. 학교 핸드북은 IB 과목의 내부평가(IA)를 '
+                                             '교사가 채점한 뒤 외부 조정을 거치고 IA 마감은 IB 코디네이터가 정한다고 설명하며, AP 시험은 학년 말에 '
+                                             '객관식과 서술형 문항으로 치른다고 구분합니다. IB Math AA 수강생은 코디네이터가 정한 IA 마감에 맞춰 '
+                                             '과제의 풀이 전개를 점검하고, AP Calculus AB 수강생은 5월 시험의 객관식과 '
+                                             '서술형(free-response) 풀이를 나눠 연습합니다.',
+                                        'src': [{'url': 'https://resources.finalsite.net/images/v1789393126/lasch/u0jvxb2s24vouwpa76cx/AcademicProfile2026-2027.pdf',
+                                                 'label': 'LAS 2026–2027 학업 프로필 2쪽',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'IB Mathematics Analysis & Approaches'},
+                                                {'url': 'https://resources.finalsite.net/images/v1789393126/lasch/u0jvxb2s24vouwpa76cx/AcademicProfile2026-2027.pdf',
+                                                 'label': 'LAS 2026–2027 학업 프로필 2쪽',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'AP Calculus AB'},
+                                                {'url': 'https://alpine-navigator.las.ch/academics',
+                                                 'label': 'LAS 학생·가족 핸드북: 11~12학년 평가',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Assessments (IAs) graded by the teacher and sent '
+                                                          'for external moderation'},
+                                                {'url': 'https://alpine-navigator.las.ch/academics',
+                                                 'label': 'LAS 학생·가족 핸드북: IB·AP 평가 비교',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'multiple-choice and free-response questions'},
+                                                {'url': 'https://alpine-navigator.las.ch/academics',
+                                                 'label': 'LAS 학생·가족 핸드북: IA 마감',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'IA deadlines are set by the IB Coordinator.'}]},
+                                       {'h': 'LAS의 8월 입사와 겨울 산악 일정',
+                                        'p': 'LAS 학년은 8월 말에 시작하는 두 학기제이며, 2026~2027년 학사력은 신입생이 오리엔테이션 시작일에 '
+                                             '도착해 기숙사에 머물도록 안내합니다. 학생 핸드북이 안내하는 1~3월의 8주 겨울 기간에는 화·목 수업이 점심 '
+                                             '후 끝나고 스키·스노보드 활동으로 이어집니다. 그 기간 화상 보충 수업은 교과 수업 종료만 보고 잡지 않고, '
+                                             '학생이 받는 활동표와 기숙 일정에 맞춰 상담 때 정합니다.',
+                                        'src': [{'url': 'https://resources.finalsite.net/images/v1789393126/lasch/u0jvxb2s24vouwpa76cx/AcademicProfile2026-2027.pdf',
+                                                 'label': 'LAS 2026–2027 학업 프로필 2쪽',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The school year consists of two semesters, begins '
+                                                          'in late August'},
+                                                {'url': 'https://www.las.ch/about/calendar',
+                                                 'label': 'LAS 2026–2027 학사력: 신입생 입사',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'New students arrive and must stay in the dorms'},
+                                                {'url': 'https://alpine-navigator.las.ch/student-life',
+                                                 'label': 'LAS 학생·가족 핸드북: 겨울 일정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'LAS offers an 8-week winter term (January to '
+                                                          'March).'},
+                                                {'url': 'https://alpine-navigator.las.ch/student-life',
+                                                 'label': 'LAS 학생·가족 핸드북: 스키·스노보드 일정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'On Tuesdays and Thursdays students are dismissed '
+                                                          'after lunch'}]},
+                                       {'h': 'KLAS는 일본 고교 과정을 운영합니다',
+                                        'p': 'KLAS는 일본 문부과학성이 인정한 사립 재외교육시설로, 고등부 졸업자는 일본 대학 입학 자격을 갖습니다. 일본 '
+                                             '문부과학성 요건을 따르는 교육과정 안에서 영어와 프랑스어, 일본어를 가르치고 일부 AP 과목도 두지만, 학교의 '
+                                             'IB 안내는 디플로마 과정 후보 단계라고 밝힙니다. 영어 수업이 부담인 학생은 KLAS ESL이 나누는 '
+                                             '말하기·듣기·읽기·쓰기 네 영역을 따로 연습하고, 수학에서 미국 대학 학점용 AP Calculus를 고른 학생은 '
+                                             '영어 지문의 미적분 문제를 함께 풉니다.',
+                                        'src': [{'url': 'https://www.mext.go.jp/a_menu/shotou/clarinet/002/002/001.htm',
+                                                 'label': '일본 문부과학성의 인가 재외교육시설 목록',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '【スイス】スイス公文学園'},
+                                                {'url': 'https://www.mext.go.jp/a_menu/shotou/clarinet/002/002/001.htm',
+                                                 'label': '일본 문부과학성의 고등부 졸업 자격 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '高等部卒業者は、国内の大学の入学資格をそれぞれ有します。'},
+                                                {'url': 'https://www.klas.ch/curriculum',
+                                                 'label': 'KLAS 일본 교육과정 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'develop skills in English and in French and '
+                                                          'Japanese'},
+                                                {'url': 'https://www.klas.ch/curriculum',
+                                                 'label': 'KLAS 일본 교육과정 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'some Advanced Placement courses available'},
+                                                {'url': 'https://www.klas.ch/copy-of-curriculum',
+                                                 'label': 'KLAS IB 디플로마 과정 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'a Candidate School* for the Diploma Programme'},
+                                                {'url': 'https://www.klas.ch/curriculum',
+                                                 'label': 'KLAS ESL 과목 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'four skills (speaking, listening, reading, and '
+                                                          'writing)'},
+                                                {'url': 'https://www.klas.ch/curriculum',
+                                                 'label': 'KLAS 수학 과목 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Courses for U.S. university credit (AP Calculus) '
+                                                          'are also offered.'}]},
+                                       {'h': 'KLAS는 7월에 첫 학기, 저녁에는 기숙 자습',
+                                        'p': 'KLAS는 7월 초부터 한 해를 다섯 학기로 나누며, 첫 학기가 끝나는 8월 중순 뒤에 일주일가량의 짧은 '
+                                             '여름방학이 있습니다. 표준 일과표에서는 G교시(14:35~15:25) 뒤로 16:00~17:30 방과 후 활동과 '
+                                             '19:00~21:00 기숙 자습(Study Hall)이 이어지고, 금요일과 토요일에는 자습이 없습니다. 한국 '
+                                             '시각으로는 밤 11시 25분(서머타임 기간 10시 25분)에 G교시가 끝나므로, 화상 수업 시간은 이 활동표와 '
+                                             '주말 일정을 놓고 상담 때 정합니다.',
+                                        'src': [{'url': 'https://www.klas.ch/life',
+                                                 'label': 'KLAS 5학기 학교생활 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The KLAS school year is divided into five terms'},
+                                                {'url': 'https://www.klas.ch/life',
+                                                 'label': 'KLAS 5학기 학교생활 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the school year starts in early July'},
+                                                {'url': 'https://www.klas.ch/life',
+                                                 'label': 'KLAS 5학기 학교생활 안내',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Short Summer Break one week'},
+                                                {'url': 'https://www.klas.ch/dailyschedule',
+                                                 'label': 'KLAS 공식 표준 일과표의 마지막 교시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '14:35-15:25 Period G'},
+                                                {'url': 'https://www.klas.ch/dailyschedule',
+                                                 'label': 'KLAS 공식 표준 일과표의 저녁 자습',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '19:00-21:00 Study Hall'},
+                                                {'url': 'https://www.klas.ch/dailyschedule',
+                                                 'label': 'KLAS 공식 표준 일과표의 방과 후 활동',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '16:00-17:30 Activities'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de#art_15',
+                                                 'label': '스위스 연방 계량법 제15조 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'der koordinierten Weltzeit plus eine Stunde.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de#art_15',
+                                                 'label': '스위스 연방 계량법 제15조 서머타임',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Die Sommerzeit entspricht der mitteleuropäischen '
+                                                          'Zeit plus eine Stunde.'},
+                                                {'url': 'https://www.klas.ch/dailyschedule',
+                                                 'label': 'KLAS 공식 표준 일과표의 자습 없는 요일',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'No study hall on Fridays and Saturdays.'}]}],
+                             'faq': [{'q': 'LAS에서 한 학기만 보내거나 중간에 옮기면 학점은 어떻게 처리하나요?',
+                                      'a': 'LAS는 한 학기 체류 과정(Semester Abroad)을 별도로 안내하고 시작 시기는 입학팀에 문의하도록 '
+                                           '합니다. 9~12학년의 학기 과목은 0.5학점씩 부여하되, 첫 성적 산정 기간이 지난 뒤 들어온 학생의 학점 인정은 '
+                                           '학교 행정부가 판단합니다. 학점이 필요한 편입이라면 체류 가능 여부와 별도로 과목별 학점 처리부터 학교에 문의할 수 '
+                                           '있습니다.',
+                                      'src': [{'url': 'https://www.las.ch/admissions/apply-now',
+                                               'label': 'LAS 입학 안내: Semester Abroad',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Semester Abroad at LAS'},
+                                              {'url': 'https://www.las.ch/admissions/apply-now',
+                                               'label': 'LAS 입학 안내: 한 학기 과정 시작 시기',
+                                               'checked': '2027-01-02',
+                                               'quote': 'to learn more about fall and spring start dates.'},
+                                              {'url': 'https://alpine-navigator.las.ch/academics',
+                                               'label': 'LAS 학생·가족 핸드북: 편입과 학점',
+                                               'checked': '2027-01-02',
+                                               'quote': 'LAS awards 0.5 credit per semester.'},
+                                              {'url': 'https://alpine-navigator.las.ch/academics',
+                                               'label': 'LAS 학생·가족 핸드북: 학점 인정',
+                                               'checked': '2027-01-02',
+                                               'quote': 'credit eligibility for students entering after the '
+                                                        'first marking period'}]},
+                                     {'q': '한국 중학교 같은 현지교 재학생은 KLAS 해외 거주자 전형에 어떤 서류와 면접을 준비하나요?',
+                                      'a': 'KLAS의 2027학년도 1학년 해외 거주자 전형(일본인학교 또는 현지교 재학생 대상)은 국적을 제한하지 않지만, '
+                                           '수업 언어가 일본어와 영어라는 점을 명시합니다. 일본 밖 외국 교육제도 학교를 다닌 학생은 그 과정이 재외교육시설 '
+                                           '중등부 수료에 상당한다고 학교장이 인정해야 합니다. 이 경우 지원서와 함께 출결을 포함한 최근 3년 스쿨 리포트 '
+                                           '사본과 가족이 아닌 사람의 추천서를 내고, 서류심사 뒤 학생 본인만 참여하는 약 30분 온라인 면접을 봅니다. '
+                                           '2027학년도 출원 기간은 2026년 11월 16~26일로 이미 지났고, 다음 학년도 일정은 새 모집요강에 '
+                                           '따릅니다.',
+                                      'src': [{'url': 'https://www.klas-ac.jp/wp/wp-content/uploads/2026/04/abroad2027.pdf',
+                                               'label': 'KLAS 2027학년도 해외 거주자 전형 모집요강: 국적·수업 언어',
+                                               'checked': '2027-01-02',
+                                               'quote': '志願者の国籍は問いませんが、 授業での使用言語が日本語と英語であることに留意してください。'},
+                                              {'url': 'https://www.klas-ac.jp/wp/wp-content/uploads/2026/04/abroad2027.pdf',
+                                               'label': 'KLAS 2027학년도 해외 거주자 전형 모집요강: 동등 학력',
+                                               'checked': '2027-01-02',
+                                               'quote': '本校の校長が上記の（1）に相当すると認める'},
+                                              {'url': 'https://www.klas-ac.jp/wp/wp-content/uploads/2026/04/abroad2027.pdf',
+                                               'label': 'KLAS 2027학년도 해외 거주자 전형 모집요강: 학업 기록',
+                                               'checked': '2027-01-02',
+                                               'quote': '過去三年間のスクールレポート'},
+                                              {'url': 'https://www.klas-ac.jp/wp/wp-content/uploads/2026/04/abroad2027.pdf',
+                                               'label': 'KLAS 2027학년도 해외 거주자 전형 모집요강: 추천서',
+                                               'checked': '2027-01-02',
+                                               'quote': '家族以外で志願者を知る方からの紹介文'},
+                                              {'url': 'https://www.klas-ac.jp/wp/wp-content/uploads/2026/04/abroad2027.pdf',
+                                               'label': 'KLAS 2027학년도 해외 거주자 전형 모집요강: 면접',
+                                               'checked': '2027-01-02',
+                                               'quote': 'オンライン面接 （志願者本人のみ、 約 30 分）'},
+                                              {'url': 'https://www.klas-ac.jp/wp/wp-content/uploads/2026/04/abroad2027.pdf',
+                                               'label': 'KLAS 2027학년도 해외 거주자 전형 모집요강: 출원 기간',
+                                               'checked': '2027-01-02',
+                                               'quote': '2026 年 11 月 16 日(月)～11 月 26 日（木）必着'}]},
+                                     {'q': 'LAS 11학년은 AP 시험을 보면 5월 말 학교 기말고사도 따로 보나요?',
+                                      'a': '2026~2027년 LAS 학사력에서 AP 시험(2027년 5월 4~14일)은 AP 수강생 대상이고, 학교 '
+                                           '기말고사는 7~11학년 대상의 별도 일정입니다. 학교 기말고사가 2027년 5월 24~26일로 잡혀 있고 '
+                                           '7~11학년 필수 문화 체험 여행은 5월 28일에 시작합니다. 11학년 AP 수강생은 5월 초 AP 시험 대비와 '
+                                           '5월 말 학교 기말고사 복습을 나눠 계획합니다.',
+                                      'src': [{'url': 'https://www.las.ch/about/calendar',
+                                               'label': 'LAS 2026–2027 학사력: AP 시험 대상',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Only for students enrolled in AP classes'},
+                                              {'url': 'https://www.las.ch/about/calendar',
+                                               'label': 'LAS 2026–2027 학사력: 7~11학년 기말고사',
+                                               'checked': '2027-01-02',
+                                               'quote': 'LAS Final Exams (G7-11)'},
+                                              {'url': 'https://www.las.ch/about/calendar',
+                                               'label': 'LAS 2026–2027 학사력: 7~11학년 기말고사 날짜',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Monday 24 May to Wednesday 26 May 2027'},
+                                              {'url': 'https://www.las.ch/about/calendar',
+                                               'label': 'LAS 2026–2027 학사력: 7~11학년 필수 여행',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Required for all students in grades 7-11'},
+                                              {'url': 'https://www.las.ch/about/calendar',
+                                               'label': 'LAS 2026–2027 학사력: AP 시험 날짜',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Monday 4 May to Friday 14 May 2027'}]}],
+                             'links': [('school/leysin-american-school.html',
+                                        'Leysin American School(LAS) 과외'),
+                                       ('city/switzerland-5.html', '빌라르 국제학교 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외'),
+                                       ('subject/science.html', '국제학교 과학과외')],
+                             'columns': ['asd-doha-ap-vs-ib-pathway-grade11',
+                                         'woodstock-boarding-online-tutoring-time-management'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/switzerland-7.html': {'intro': 'TASIS 캠퍼스는 루가노 시내가 아니라 몬타뇰라에 있고, 칸톤 요건에 따라 1~9학년은 영어와 이탈리아어로 배웁니다. '
+                                      '루가노 도심의 ISS는 11~12학년에 IB 디플로마와 A-Levels 중 하나를 고르게 하고, 카데피노의 IST는 학교 '
+                                      '표기상 12~13학년에 IB 디플로마와 직업연계 과정(CP)을 나누어 운영합니다.',
+                             'schools': [{'name': '스위스 아메리칸 스쿨(TASIS)',
+                                          'name_en': 'TASIS The American School in Switzerland',
+                                          'kind': '사립 국제학교(통학·기숙)',
+                                          'curriculum': '미국 고교 졸업장, AP, IB 디플로마; 1~9학년 영어·이탈리아어 이중언어 수업',
+                                          'grades': 'Pre-K~12학년 및 고교 졸업 후 과정(Postgraduate); 기숙 '
+                                                    '6학년~Postgraduate',
+                                          'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                          'src': {'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                                  'label': 'TASIS 학교 개요',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'Pre-K through 12 & Postgraduate'},
+                                          'page': 'school/tasis-the-american-school-in-switzerland.html'},
+                                         {'name': '스위스 국제학교(ISS)',
+                                          'name_en': 'International School of Switzerland',
+                                          'kind': '사립 국제학교(통학)',
+                                          'curriculum': 'IB 디플로마 또는 Pearson Edexcel A-Levels; IB PYP·MYP는 후보 '
+                                                        '단계',
+                                          'grades': '1~12학년',
+                                          'url': 'https://isswitzerland.ch/admissions',
+                                          'src': {'url': 'https://isswitzerland.ch/admissions',
+                                                  'label': 'ISS 입학 안내',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'We offer classes from Grade 1 through Grade '
+                                                           '12.'}},
+                                         {'name': '티치노 국제학교(IST)',
+                                          'name_en': 'International School of Ticino',
+                                          'kind': '사립 국제학교(통학)',
+                                          'curriculum': 'IB PYP·MYP·DP·CP',
+                                          'grades': '유아과정~13학년(학교 안내 만 3~18세)',
+                                          'url': 'https://www.isticino.com/en',
+                                          'src': {'url': 'https://www.isticino.com/en',
+                                                  'label': 'IST 학교 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'offering all 4 International Baccalaureate '
+                                                           'programmes from ages 3 to 18'}},
+                                         {'name': 'GIS 루가노 국제학교',
+                                          'name_en': 'GIS The International School of Lugano',
+                                          'kind': '사립 국제학교',
+                                          'curriculum': '영어·이탈리아어 이중언어 과정; IB PYP·MYP 후보 단계',
+                                          'grades': '유아과정~중등(Middle School), 만 3~14세; 고등과정은 개설 계획으로 안내',
+                                          'url': 'https://gisschoollugano.ch/',
+                                          'src': {'url': 'https://gisschoollugano.ch/',
+                                                  'label': 'GIS 루가노 학교 소개',
+                                                  'checked': '2027-01-02',
+                                                  'quote': 'GIS International School of Lugano is a '
+                                                           'candidate school for the PYP/MYP.'}}],
+                             'facts': [{'h': '몬타뇰라에서는 9학년까지 두 언어로 배웁니다',
+                                        'p': '티치노 학교법은 의무교육 연령의 수업 언어를 원칙적으로 이탈리아어로 두되, 칸톤 정부(Consiglio di '
+                                             'Stato)가 일부 교과를 다른 언어로 가르치는 과정을 허가할 수 있게 합니다. 같은 법은 사립 '
+                                             '유치원·초등·중학교의 개설과 운영에도 칸톤 정부의 허가를 요구합니다. TASIS는 칸톤 요건에 따른 1~9학년 '
+                                             '영어·이탈리아어 이중언어 수업과 10~12학년 영어 중심 수업을 구분해 안내합니다. 10학년부터는 졸업 요건인 '
+                                             '실험 과학 3학점과 Modern History를 영어로 이수하므로, 1:1 수업에서는 '
+                                             'Biology·Chemistry·Physics 실험 보고서와 Modern History 에세이를 과제 단위로 '
+                                             '함께 준비합니다.',
+                                        'src': [{'url': 'https://www.lexfind.ch/tolv/259263/it',
+                                                 'label': '티치노 학교법(Legge della scuola) 제80조 제2항, LexFind',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'l’insegnamento dev’essere impartito in lingua '
+                                                          'italiana'},
+                                                {'url': 'https://www.lexfind.ch/tolv/259263/it',
+                                                 'label': '티치노 학교법(Legge della scuola) 제82조 제2항, LexFind',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'subordinati all’autorizzazione del Consiglio di '
+                                                          'Stato'},
+                                                {'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                                 'label': 'TASIS 학교 개요: 1~9학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Bilingual instruction in English and Italian for '
+                                                          'students in grades 1–9'},
+                                                {'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                                 'label': 'TASIS 학교 개요: 10~12학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'English is the primary language of instruction '
+                                                          'for grades 10–12'},
+                                                {'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                                 'label': 'TASIS 학교 개요: 캠퍼스',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Montagnola, Ticino, Switzerland'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/PDF_Academics/2026_2027_Academic_Profile.pdf',
+                                                 'label': 'TASIS 2026–2027 학업 프로필: 과학 졸업요건',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Three credits of Laboratory Science'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/PDF_Academics/2026_2027_Academic_Profile.pdf',
+                                                 'label': 'TASIS 2026–2027 학업 프로필: 역사 졸업요건',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Three credits of History, including Modern '
+                                                          'History'}]},
+                                       {'h': 'TASIS의 미국 졸업장과 IB는 별개의 요건입니다',
+                                        'p': 'TASIS 고교생은 모두 미국 고교 졸업장을 목표로 하며, 학교는 9~12학년의 영어 이수를 졸업 요건으로 '
+                                             '둡니다. AP는 AP Calculus AB처럼 과목 단위로 고르는 반면, 전체 IB 디플로마는 상위 수준(HL) '
+                                             '3과목과 표준 수준(SL) 3과목에 더해 소논문(Extended Essay), 지식론(TOK), '
+                                             '창의·활동·봉사(CAS)를 요구합니다. TASIS는 전체 IB 디플로마 대신 개별 IB 과목과 시험을 택하는 '
+                                             '길도 안내합니다. 수학 1:1에서는 학생의 실제 선택에 맞춰 AP Calculus AB의 미적분 문제 풀이와 '
+                                             'IB Mathematics Analysis and Approaches의 풀이 서술을 구분해 지도합니다.',
+                                        'src': [{'url': 'https://www.tasis.ch/admissions/applying-to-tasis',
+                                                 'label': 'TASIS 입학 안내: 미국 고교 졸업장',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'All students work toward receiving an American '
+                                                          'high school diploma'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/PDF_Academics/2026_2027_Academic_Profile.pdf',
+                                                 'label': 'TASIS 2026–2027 학업 프로필: 영어 졸업요건',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Four years of English in Grades 9-12.'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/PDF_Academics/2026_2027_Academic_Profile.pdf',
+                                                 'label': 'TASIS 2026–2027 학업 프로필: AP 수학',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'AP Calculus AB'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/PDF_Academics/2026_2027_Academic_Profile.pdf',
+                                                 'label': 'TASIS 2026–2027 학업 프로필: IB 수학',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'IB Mathematics Analysis and Approaches (SL/HL)'},
+                                                {'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                                 'label': 'TASIS IB 안내: 과목 수준',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'three of which must be at Higher Level and three '
+                                                          'at Standard Level.'},
+                                                {'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                                 'label': 'TASIS IB 안내: 필수 요소',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the Extended Essay or EE'},
+                                                {'url': 'https://www.tasis.ch/academics/ib',
+                                                 'label': 'TASIS IB 안내: 개별 과목 선택',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'achieve the full IB Diploma or take individual '
+                                                          'courses and exams.'},
+                                                {'url': 'https://www.ibo.org/school/000834/',
+                                                 'label': 'IBO TASIS 정식 등록',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '06 June 1995'}]},
+                                       {'h': '루가노 통학권: 도심 ISS와 카데피노 IST',
+                                        'p': '도심 ISS는 1~12학년 통학 학교로, 10학년을 준비 단계(Pre-DP)로 두고 11~12학년에 IB '
+                                             '디플로마와 Pearson Edexcel A-Levels 중 하나를 고르게 합니다. ISS의 PYP와 MYP는 '
+                                             '학교가 안내하는 후보 과정이며, IBO에서 확인되는 정식 인가는 디플로마 과정입니다. 카데피노의 IST는 '
+                                             'PYP부터 MYP까지 이어지고, 학교 표기상 12~13학년에 IB 디플로마와 직업연계 과정(CP) 중 하나를 '
+                                             '고릅니다. 같은 디플로마 첫해가 ISS에서는 11학년, IST에서는 12학년으로 표기되므로 두 학교 사이를 옮길 '
+                                             '때는 학년 숫자보다 디플로마 시작 시점을 기준으로 맞춥니다.',
+                                        'src': [{'url': 'https://isswitzerland.ch/admissions',
+                                                 'label': 'ISS 입학 안내: 운영 학년',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'We offer classes from Grade 1 through Grade 12.'},
+                                                {'url': 'https://isswitzerland.ch/ib',
+                                                 'label': 'ISS IB 안내: A-Levels 시험기관',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'A-Levels, examined by Pearson Edexcel.'},
+                                                {'url': 'https://isswitzerland.ch/admissions',
+                                                 'label': 'ISS 입학 안내: 고교 과정 선택',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'A-Levels and the IB Diploma Programme for Grades '
+                                                          '11 and 12.'},
+                                                {'url': 'https://isswitzerland.ch/ib',
+                                                 'label': 'ISS IB 안내: PYP·MYP 지위',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the school is a candidate school'},
+                                                {'url': 'https://www.ibo.org/school/063322/',
+                                                 'label': 'IBO ISS 등록: 디플로마 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '26 August 2026'},
+                                                {'url': 'https://www.isticino.com/en',
+                                                 'label': 'IST 학교 소개: 카데피노 캠퍼스',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Explore Our Purpose-Built School Campus in '
+                                                          'Cadempino, Switzerland'},
+                                                {'url': 'https://www.ibo.org/school/060003/',
+                                                 'label': 'IBO IST 등록: 초등 과정 코디네이터',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Primary Years Programme'},
+                                                {'url': 'https://www.isticino.com/en/education/high-school',
+                                                 'label': 'IST 고교 안내: 졸업 과정 선택',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'either the IB Diploma Programme or the IB '
+                                                          'Career-related Programme.'},
+                                                {'url': 'https://isswitzerland.ch/ib',
+                                                 'label': 'ISS IB 안내: 10학년 Pre-DP',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In Grade 10, the Pre-DP year'},
+                                                {'url': 'https://www.isticino.com/en/education/high-school',
+                                                 'label': 'IST 고교 안내: 학년 구성',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Grades 10 to 13 | Ages 14 to 18'}]},
+                                       {'h': '9월 수업 시작과 TASIS의 저녁 자습',
+                                        'p': 'TASIS의 2026~2027학년도는 중·고등 기숙생 오리엔테이션을 8월 31일~9월 2일에 진행하고, 정규 '
+                                             '수업은 9월 3일에 시작하는 일정입니다. 고교 주간표에서 마지막 정규 교시는 16시에 끝나고 방과 후 '
+                                             '활동(ASA)은 16시 15분에 시작하며, 기숙생 자습(Study Hall)은 19시 30분부터 9학년은 '
+                                             '21시, 10학년부터 졸업 후 과정 학생은 21시 30분까지입니다. 몬타뇰라에서 방과 후 활동을 앞둔 16시가 '
+                                             '서울에서는 겨울 자정, 서머타임 중에는 밤 11시에 해당합니다. 그래서 화상 수업은 정규 교시 직후로 고정하지 '
+                                             '않고 방과 후 활동·저녁 식사(17시 45분)·자습 일정을 학생과 함께 맞춥니다.',
+                                        'src': [{'url': 'https://www.tasis.ch/uploaded/documents/Parent_Portal/26_27/26_27_Academic_Year_Calendar.pdf',
+                                                 'label': 'TASIS 2026–2027 학사력: 기숙생 오리엔테이션',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'August 31–September 2 HS/MS Boarding Student '
+                                                          'Orientation and Activities'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/Parent_Portal/26_27/26_27_Academic_Year_Calendar.pdf',
+                                                 'label': 'TASIS 2026–2027 학사력: 개학',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'September 3 First Day of Classes'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/Student_Portal/HS_Schedule.pdf',
+                                                 'label': 'TASIS 고교 주간표: 마지막 정규 교시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': '15:00 - 16:00'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/Student_Portal/HS_Schedule.pdf',
+                                                 'label': 'TASIS 고교 주간표: 9학년 자습',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Grade 9 19:30-21:00'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/Student_Portal/HS_Schedule.pdf',
+                                                 'label': 'TASIS 고교 주간표: 10학년 이상 자습',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Grade 10 - PG 19:30-21:30'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de#art_15',
+                                                 'label': '스위스 연방 계량법 제15조: 표준시',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'der koordinierten Weltzeit plus eine Stunde.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/2012/734/de#art_15',
+                                                 'label': '스위스 연방 계량법 제15조: 여름 시각',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Die Sommerzeit entspricht der mitteleuropäischen '
+                                                          'Zeit plus eine Stunde.'},
+                                                {'url': 'https://www.fedlex.admin.ch/eli/cc/1984/1105_1105_1105/de#art_2',
+                                                 'label': '스위스 서머타임 규정 제2조',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Die Sommerzeit beginnt am letzten Sonntag des '
+                                                          'Monats März'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/Student_Portal/HS_Schedule.pdf',
+                                                 'label': 'TASIS 고교 주간표: 방과 후 활동',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'After School Activities 16:15'},
+                                                {'url': 'https://www.tasis.ch/uploaded/documents/Student_Portal/HS_Schedule.pdf',
+                                                 'label': 'TASIS 고교 주간표: 저녁 식사',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Monday–Thursday 17:45–19:00'}]},
+                                       {'h': '파찰로 GIS는 중등 이후를 따로 계획합니다',
+                                        'p': '파찰로의 GIS는 유아과정과 초등과정에 이어 만 11~14세 중등과정을 안내하며, 만 15~18세 고등과정은 '
+                                             '후속 단계에 개설할 계획이라고 명시합니다. GIS가 공개한 PYP·MYP 지위는 후보로, 후보 단계 자체를 IB '
+                                             '정식 인가로 보지는 않습니다. 중등과정을 마친 뒤에도 루가노에서 통학하며 IB 디플로마를 밟으려는 가정은, '
+                                             '11~12학년에 디플로마 과정이 있는 ISS와 같은 고교 선택지를 따로 비교할 수 있습니다.',
+                                        'src': [{'url': 'https://gisschoollugano.ch/contact/',
+                                                 'label': 'GIS 연락처: 파찰로 캠퍼스',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Via Senago 42E Pazzallo 6912'},
+                                                {'url': 'https://gisschoollugano.ch/early-years/',
+                                                 'label': 'GIS 유아과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The Early Years section for students aged 3-5'},
+                                                {'url': 'https://gisschoollugano.ch/elementary/',
+                                                 'label': 'GIS 초등과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'In the Elementary School, children aged 6 to 10'},
+                                                {'url': 'https://gisschoollugano.ch/secondary-school',
+                                                 'label': 'GIS 중등 안내: 현재 중등 연령',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'The middle school is open for students aged 11 to '
+                                                          '14.'},
+                                                {'url': 'https://gisschoollugano.ch/secondary-school',
+                                                 'label': 'GIS 중등 안내: 고등과정 개설 계획',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'will be introduced in a second phase of our '
+                                                          'development.'},
+                                                {'url': 'https://gisschoollugano.ch/',
+                                                 'label': 'GIS 학교 소개: PYP·MYP 후보 지위',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'Candidate status gives no guarantee that '
+                                                          'authorization will be granted.'},
+                                                {'url': 'https://isswitzerland.ch/admissions',
+                                                 'label': 'ISS 입학 안내: 고교 IB 과정',
+                                                 'checked': '2027-01-02',
+                                                 'quote': 'the IB Diploma Programme for Grades 11 and '
+                                                          '12.'}]}],
+                             'faq': [{'q': '한국 학기를 마치고 1월에 옮길 때 TASIS는 자리를 어떻게 심사하나요?',
+                                      'a': 'TASIS는 국적 등으로 지원자를 차별하지 않는다는 입학 방침을 밝히고, 일반적인 입학 시점을 9월과 1월 두 '
+                                           '번으로 안내합니다. 1월 입학은 봄학기 시작에 맞춰 해당 학년에 자리가 있을 때 검토하며, 그 외 시점은 개별 '
+                                           '심사합니다. 2026~2027학년도 학사력에서는 기숙사가 1월 9일 12시에 다시 열리고 봄학기 수업은 1월 '
+                                           '11일에 재개됩니다. 입학위원회는 교사 추천서, 성적표, 학생의 관심사를 함께 봅니다.',
+                                      'src': [{'url': 'https://www.tasis.ch/admissions/applying-to-tasis',
+                                               'label': 'TASIS 입학 방침: 국적',
+                                               'checked': '2027-01-02',
+                                               'quote': 'TASIS admits qualified students of any race, color, '
+                                                        'nationality'},
+                                              {'url': 'https://www.tasis.ch/admissions/frequently-asked-questions',
+                                               'label': 'TASIS FAQ: 1월 입학',
+                                               'checked': '2027-01-02',
+                                               'quote': 'January for the beginning of the spring semester on '
+                                                        'a space-available basis.'},
+                                              {'url': 'https://www.tasis.ch/admissions/frequently-asked-questions',
+                                               'label': 'TASIS FAQ: 그 외 입학 시기',
+                                               'checked': '2027-01-02',
+                                               'quote': 'will be reviewed on a case-by-case basis.'},
+                                              {'url': 'https://www.tasis.ch/admissions/frequently-asked-questions',
+                                               'label': 'TASIS FAQ: 입학 심사',
+                                               'checked': '2027-01-02',
+                                               'quote': 'reviews teacher recommendations, academic '
+                                                        'transcripts, and student interests'},
+                                              {'url': 'https://www.tasis.ch/uploaded/documents/Parent_Portal/26_27/26_27_Academic_Year_Calendar.pdf',
+                                               'label': 'TASIS 2026–2027 학사력: 기숙사 재개',
+                                               'checked': '2027-01-02',
+                                               'quote': 'January 9 Dormitories Open • 12:00'},
+                                              {'url': 'https://www.tasis.ch/uploaded/documents/Parent_Portal/26_27/26_27_Academic_Year_Calendar.pdf',
+                                               'label': 'TASIS 2026–2027 학사력: 봄학기 수업 재개',
+                                               'checked': '2027-01-02',
+                                               'quote': 'January 11 Classes Resume'}]},
+                                     {'q': 'TASIS에서 기숙을 시작하는 첫 학년은 언제이며, 더 어린 형제는 어떻게 다니나요?',
+                                      'a': 'TASIS의 기숙은 6학년부터 고교 졸업 후 과정까지입니다. 학교 전체는 Pre-K부터 운영하지만, 6학년보다 어린 '
+                                           '형제는 기숙 범위에 들지 않으므로 합격하더라도 통학을 전제로 계획해야 합니다. 학교는 Pre-K, '
+                                           'Kindergarten, 6학년, 9학년을 대표적인 입학 시점으로 안내하고 그 외 학년은 지원 자격과 여석을 함께 '
+                                           '봅니다.',
+                                      'src': [{'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                               'label': 'TASIS 학교 개요: 기숙 학년',
+                                               'checked': '2027-01-02',
+                                               'quote': 'grades 6–Postgraduate'},
+                                              {'url': 'https://www.tasis.ch/about/tasis-at-a-glance',
+                                               'label': 'TASIS 학교 개요: 전체 운영 학년',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Pre-K through 12 & Postgraduate'},
+                                              {'url': 'https://www.tasis.ch/admissions/frequently-asked-questions',
+                                               'label': 'TASIS FAQ: 대표 입학 학년',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Pre-Kindergarten, Kindergarten, 6th grade, or 9th '
+                                                        'grade.'},
+                                              {'url': 'https://www.tasis.ch/admissions/frequently-asked-questions',
+                                               'label': 'TASIS FAQ: 다른 학년 입학',
+                                               'checked': '2027-01-02',
+                                               'quote': 'the applicant’s qualifications and available space '
+                                                        'in the prospective grade.'}]},
+                                     {'q': 'TASIS IB에서 모국어를 자습형 Language A로 고르면 영어는 무엇을 듣나요?',
+                                      'a': '학교가 지원하는 자습형 Language A Literature는 표준 수준(SL)만 가능하며, 해당 언어의 개인 '
+                                           '지도는 가정이 현지나 화상(Skype), 방학 중 집에서 따로 마련하고 비용도 가정이 부담합니다. 이 과목을 그룹 '
+                                           '1에서 고른 학생도 영어를 이수해야 해서, 영어가 모국어 수준이면 그룹 2에서 English A Literature '
+                                           '또는 English A Language and Literature를, 그 외에는 English B HL을 '
+                                           '선택합니다. 학교가 밝힌 최근 자습형 언어 목록에는 한국어가 없으므로, 한국어 A를 원하면 학교 안내대로 IB '
+                                           '코디네이터에게 개설 가능성을 묻게 됩니다.',
+                                      'src': [{'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                               'label': 'TASIS IB 신청 안내: 자습형 Language A',
+                                               'checked': '2027-01-02',
+                                               'quote': 'School-Supported Self-Taught Language A Literature'},
+                                              {'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                               'label': 'TASIS IB 신청 안내: 자습형 과목 개별 지도',
+                                               'checked': '2027-01-02',
+                                               'quote': 'All students are expected to arrange private '
+                                                        'tutorial assistance locally'},
+                                              {'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                               'label': 'TASIS IB 신청 안내: 영어 선택',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Otherwise you must choose English B HL.'},
+                                              {'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                               'label': 'TASIS IB 신청 안내: 최근 자습형 언어',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Among self-taught languages that students have '
+                                                        'studied in recent years'},
+                                              {'url': 'https://www.tasis.ch/academics/ib/ib-application-guide',
+                                               'label': 'TASIS IB 신청 안내: 코디네이터 문의',
+                                               'checked': '2027-01-02',
+                                               'quote': 'Please ask the IB Coordinator'}]}],
+                             'links': [('school/tasis-the-american-school-in-switzerland.html',
+                                        'TASIS The American School in Switzerland 과외'),
+                                       ('school/tasis-the-american-school-in-england.html',
+                                        'TASIS England 과외'),
+                                       ('region/switzerland.html', '스위스 국제학교 과외'),
+                                       ('subject/english.html', '국제학교 영어과외')],
+                             'columns': ['sas-shanghai-ap-vs-ib-math',
+                                         'three-year-overseas-special-admission-2028-eligibility'],
+                             'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 '
+                                      '자료를 확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'},
+ 'city/austria-1.html': {'intro': '빈시가 영어로 안내하는 국제학교 목록에는 VIS·AIS 빈·다뉴브·아마데우스와 함께 리세 프랑세, 빈 일본인학교, 스웨덴 학교 등 '
+                                  '12곳이 올라 있습니다. VIS는 유엔 본부 가까운 22구에 있어 지하철 U1 카그란역으로 다니고, 1959년 문을 연 AIS 빈은 '
+                                  '유아반부터 12학년까지 미국 고교 졸업장 과정을 운영합니다. 음악이나 비즈니스를 학업과 묶고 싶은 11~12학년이라면 아마데우스의 '
+                                  'IB 진로연계과정(CP)도 비교 대상입니다.',
+                         'schools': [{'name': '빈 미국국제학교',
+                                      'name_en': 'The American International School Vienna',
+                                      'kind': '사립 국제학교(통학)',
+                                      'curriculum': '미국식 교육과정, 미국 고교 졸업장, 11~12학년 IB 디플로마 선택, AP 과정 안내',
+                                      'grades': '유아반(Pre-Kindergarten)~12학년',
+                                      'url': 'https://www.ais.at/',
+                                      'src': {'url': 'https://www.state.gov/the-american-international-school-vienna-fact-sheet',
+                                              'label': '미 국무부 AIS 빈 학교 안내',
+                                              'checked': '2027-01-02',
+                                              'quote': 'from pre-kindergarten through grade 12 for students '
+                                                       'of all nationalities'},
+                                      'page': 'school/american-international-school-vienna.html'},
+                                     {'name': '빈 국제학교',
+                                      'name_en': 'Vienna International School',
+                                      'kind': '사립 국제학교(통학)',
+                                      'curriculum': 'IB PYP·MYP·DP, 학교 자체 VIS Diploma',
+                                      'grades': '유아부(ELC)~12학년',
+                                      'url': 'https://www.vis.ac.at/',
+                                      'src': {'url': 'https://www.vis.ac.at/welcome-guide-2026/2027',
+                                              'label': 'VIS 신입 가정 안내',
+                                              'checked': '2027-01-02',
+                                              'quote': 'spanning from preschool to the IB Diploma'},
+                                      'page': 'school/vienna-international-school.html'},
+                                     {'name': '다뉴브 빈 국제학교',
+                                      'name_en': 'Danube International School Vienna',
+                                      'kind': '사립 국제학교(통학, Öffentlichkeitsrecht 보유)',
+                                      'curriculum': 'IB PYP·MYP·DP',
+                                      'grades': '유아부(Early Years)~12학년',
+                                      'url': 'https://www.danubeschool.com/',
+                                      'src': {'url': 'https://www.danubeschool.com/about-us',
+                                              'label': '다뉴브 학교 소개',
+                                              'checked': '2027-01-02',
+                                              'quote': 'International Baccalaureate (IB) programmes, from '
+                                                       'Early Years to Grade 12'}},
+                                     {'name': '아마데우스 빈 국제학교',
+                                      'name_en': 'AMADEUS International School Vienna',
+                                      'kind': '사립 국제학교(통학·기숙)',
+                                      'curriculum': 'IB PYP·MYP·DP·CP, 학교 자체 고교 졸업장',
+                                      'grades': '유아부(Early Years Centre)~12학년',
+                                      'url': 'https://amadeus-vienna.com/',
+                                      'src': {'url': 'https://amadeus-vienna.com/ib/programme-ib-school-vienna/',
+                                              'label': '아마데우스 IB 과정 안내',
+                                              'checked': '2027-01-02',
+                                              'quote': 'internationally recognised programmes for students '
+                                                       'aged three to 18'}}],
+                         'facts': [{'h': 'UNIDO 이후 세워진 VIS와 학년별 수학 과정',
+                                    'p': 'VIS 연혁은 1967년 빈에 유엔산업개발기구(UNIDO)가 설립되고 1978년 오스트리아 정부가 국제기구를 더 '
+                                         '유치하려고 국제 교육과정 학교의 필요성을 인식한 일을 기록하며, 기존 English International '
+                                         'School을 VIS의 바탕으로 적습니다. 지금 VIS 중등부는 6~10학년 IB MYP, 11~12학년 IB DP로 '
+                                         '나뉩니다. 수학과는 9~10학년에 성적이 높은 학생을 위한 extended mathematics 과정을 따로 두고, '
+                                         '11~12학년에는 IB 수학을 SL·HL로 운영하면서 Introduction to Statistics 같은 비 IB '
+                                         '수학 과목도 엽니다. 9학년부터 TI-Nspire CX II 계산기를 반드시 갖추게 하므로, 10학년 extended '
+                                         '과정에서 IB HL 수학으로 올라갈 학생은 1:1 수업에서 이 계산기로 함수 그래프와 통계 문제를 푸는 순서까지 함께 '
+                                         '익힙니다.',
+                                    'src': [{'url': 'https://www.vis.ac.at/about-us/vis-story',
+                                             'label': 'VIS 학교 연혁·UNIDO',
+                                             'checked': '2027-01-02',
+                                             'quote': 'the United Nations Industrial Development '
+                                                      'Organization (UNIDO) was established'},
+                                            {'url': 'https://www.vis.ac.at/about-us/vis-story',
+                                             'label': 'VIS 학교 연혁·국제기구 유치',
+                                             'checked': '2027-01-02',
+                                             'quote': 'intent on attracting more international organizations '
+                                                      'to Vienna'},
+                                            {'url': 'https://www.vis.ac.at/about-us/vis-story',
+                                             'label': 'VIS 학교 연혁·기존 영어학교',
+                                             'checked': '2027-01-02',
+                                             'quote': 'the English International School should become the '
+                                                      'nucleus'},
+                                            {'url': 'https://www.vis.ac.at/curriculum/secondary-school',
+                                             'label': 'VIS 중등과정 학년 구분',
+                                             'checked': '2027-01-02',
+                                             'quote': 'IB Middle Years Programme in Grades 6–10 and the IB '
+                                                      'Diploma Programme'},
+                                            {'url': 'https://www.vis.ac.at/curriculum/secondary-school',
+                                             'label': 'VIS 9~10학년 심화 수학',
+                                             'checked': '2027-01-02',
+                                             'quote': 'the extended mathematics course in G9-G10'},
+                                            {'url': 'https://www.vis.ac.at/curriculum/secondary-school',
+                                             'label': 'VIS 11~12학년 비 IB 수학',
+                                             'checked': '2027-01-02',
+                                             'quote': 'a high school mathematics course (non IB) such as '
+                                                      'Introduction to Statistics'},
+                                            {'url': 'https://www.vis.ac.at/welcome-guide-2026/2027',
+                                             'label': 'VIS 준비물 안내·계산기',
+                                             'checked': '2027-01-02',
+                                             'quote': 'From Grade 9 onwards students must have a TI-Nspire '
+                                                      'CX II-T'}]},
+                                   {'h': 'AIS의 미국 고교 졸업장과 두 학교의 IB 선택',
+                                    'p': 'AIS 빈은 모든 졸업생에게 미국 고교 졸업장을 주고, 11~12학년 학생은 원하면 IB Diploma 요건도 함께 '
+                                         '채울 수 있으며, 고등부 과정 안내에는 Advanced Placement도 따로 올라 있습니다. 오스트리아 과학부는 '
+                                         '규정에 따라 취득한 IB Diploma를 자국 대학의 일반 입학 자격으로 안내하지만, 전공에 따라 언어 능력 증명 같은 '
+                                         '추가 요건이 붙을 수 있습니다. 아마데우스는 같은 11~12학년에 IB DP와 별도로 음악·비즈니스 경로의 IB '
+                                         '진로연계과정(CP)을 운영합니다. IB 공식 페이지에 AIS 빈 과목으로 Biology가 올라 있으므로, 이 과목을 '
+                                         '고른 학생과는 실험 데이터 표를 읽고 결론을 영어 서술형으로 쓰는 연습을 합니다.',
+                                    'src': [{'url': 'https://www.ais.at/academics/high-school',
+                                             'label': 'AIS 빈 고교 졸업 과정',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Every AIS Vienna graduate receives a U.S. High School '
+                                                      'Diploma'},
+                                            {'url': 'https://www.ais.at/academics/high-school',
+                                             'label': 'AIS 빈 고교 IB 선택',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Students may also choose to fulfill requirements for '
+                                                      'the International Baccalaureate Diploma.'},
+                                            {'url': 'https://www.ais.at/academics/high-school',
+                                             'label': 'AIS 빈 고교 프로그램 목록',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Advanced Placement'},
+                                            {'url': 'https://www.ibo.org/school/000072/',
+                                             'label': 'IB 공식 AIS 빈 등록 과목',
+                                             'checked': '2027-01-02',
+                                             'quote': 'BIOLOGY'},
+                                            {'url': 'https://www.bmfwf.gv.at/en/science/recognition-of-qualifications/access-to-higher-education-in-austria.html',
+                                             'label': '오스트리아 과학부 대학 입학 안내',
+                                             'checked': '2027-01-02',
+                                             'quote': 'also fulfill the general university entrance '
+                                                      'requirement'},
+                                            {'url': 'https://www.bmfwf.gv.at/en/science/recognition-of-qualifications/access-to-higher-education-in-austria.html',
+                                             'label': '오스트리아 과학부 전공별 추가 요건',
+                                             'checked': '2027-01-02',
+                                             'quote': 'such as proof of language skills'},
+                                            {'url': 'https://amadeus-vienna.com/ib/secondary/',
+                                             'label': '아마데우스 중등부 진로연계과정',
+                                             'checked': '2027-01-02',
+                                             'quote': 'professional interests in Music and Business'}]},
+                                   {'h': '다뉴브 성적표에서 확인하는 공법상 지위',
+                                    'p': '빈시 국제학교 목록에 오른 다뉴브는 학교 공식 고지에 공법상 지위(Öffentlichkeitsrecht)를 가진 IB '
+                                         '학교라고 밝힙니다. 오스트리아 교육부 안내에 따르면 이 지위는 성적표에 표시되고, 해외 제출용 성적표에 교육부가 추가 '
+                                         '인증(Überbeglaubigung)을 해 줄 수 있는 사립학교도 이 지위를 가진 곳으로 한정됩니다. 다뉴브는 모든 '
+                                         '국적의 학생을 받되 국제기구·외교 공관 관련 가정에 입학 우선순위를 두고, 학생 기록은 영어나 독일어로 내야 해 한국 '
+                                         '성적표는 영어 번역본이 필요합니다. 번역한 한국 성적표로 MYP 학년에 들어오는 학생과는 한국 교과서에서 배운 단원을 '
+                                         'MYP 수학 주제(Number, Algebra 등) 이름에 맞춰 다시 정리하는 것부터 시작합니다.',
+                                    'src': [{'url': 'https://www.wien.gv.at/en/education/international-schools',
+                                             'label': '빈시 국제학교 목록',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Danube International School'},
+                                            {'url': 'https://www.danubeschool.com/imprint',
+                                             'label': '다뉴브 학교 공식 고지',
+                                             'checked': '2027-01-02',
+                                             'quote': 'IB World School with public status '
+                                                      '(„Öffentlichkeitsrecht“)'},
+                                            {'url': 'https://www.bmb.gv.at/Themen/schule/schulrecht/ueberb.html',
+                                             'label': '오스트리아 교육부 성적표 인증 안내',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Dieses ist am Zeugnis vermerkt.'},
+                                            {'url': 'https://www.bmb.gv.at/Themen/schule/schulrecht/ueberb.html',
+                                             'label': '오스트리아 교육부 사립학교 인증 대상',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Privatschulen mit Öffentlichkeitsrecht'},
+                                            {'url': 'https://www.danubeschool.com/admissions/policy',
+                                             'label': '다뉴브 입학 정책·국적',
+                                             'checked': '2027-01-02',
+                                             'quote': 'we welcome students of all nationalities and '
+                                                      'backgrounds'},
+                                            {'url': 'https://www.danubeschool.com/admissions/policy',
+                                             'label': '다뉴브 입학 정책·우선순위',
+                                             'checked': '2027-01-02',
+                                             'quote': 'families connected with international organisations '
+                                                      'and diplomatic missions'},
+                                            {'url': 'https://www.danubeschool.com/admissions/policy',
+                                             'label': '다뉴브 입학 정책·서류 언어',
+                                             'checked': '2027-01-02',
+                                             'quote': 'The school requires student records in English or '
+                                                      'German.'}]},
+                                   {'h': 'VIS의 8월 오리엔테이션과 방과 후 일정',
+                                    'p': 'VIS는 2026~27학년도 신입생 오리엔테이션을 8월 28일 금요일에 열고 8월 31일 첫 수업일부터 종일 '
+                                         '돌봄(Extended Day)을 시작하며, 9월 14~17일 Activity Week에는 6·8·9학년이 월~목 숙박 '
+                                         '여행을 떠납니다. VIS 중등부는 15시 15분에 하교하고 한 시간 뒤인 16시 15분에 방과 후 활동을 엽니다. 빈의 '
+                                         '하교 시각을 서울에 옮기면 겨울 밤 11시 15분, 서머타임 중 밤 10시 15분입니다. 학교가 A주·B주를 번갈아 '
+                                         '운영하므로, 평일 1:1 수업은 두 주의 시간표를 받아 MYP 과학 과제가 몰리는 요일에 맞춰 정합니다.',
+                                    'src': [{'url': 'https://www.vis.ac.at/welcome-guide-2026/2027',
+                                             'label': 'VIS 2026~27 신입 가정 안내·오리엔테이션',
+                                             'checked': '2027-01-02',
+                                             'quote': 'New Student Orientation Day takes place on Friday, 28 '
+                                                      'August 2026'},
+                                            {'url': 'https://www.vis.ac.at/welcome-guide-2026/2027',
+                                             'label': 'VIS 2026~27 신입 가정 안내·첫 수업일',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Starts first day of school August 31'},
+                                            {'url': 'https://www.vis.ac.at/welcome-guide-2026/2027',
+                                             'label': 'VIS 2026~27 신입 가정 안내·Activity Week',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Grades 6, 8, and 9 will be away on residential trips '
+                                                      'from Monday to Thursday.'},
+                                            {'url': 'https://www.vis.ac.at/welcome-guide-2026/2027',
+                                             'label': 'VIS 2026~27 신입 가정 안내·A/B주',
+                                             'checked': '2027-01-02',
+                                             'quote': 'The School follows a cycle with A and B weeks'},
+                                            {'url': 'https://www.vis.ac.at/admissions/faq',
+                                             'label': 'VIS 공식 학교 일과',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Secondary school ends at 15:15.'},
+                                            {'url': 'https://www.bmwet.gv.at/Themen/Technik-und-Vermessung/Sommerzeit.html',
+                                             'label': '오스트리아 정부의 겨울 표준시',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Mitteleuropäische Zeit (MEZ = Weltzeit + 1 Stunde)'},
+                                            {'url': 'https://www.bmwet.gv.at/Themen/Technik-und-Vermessung/Sommerzeit.html',
+                                             'label': '오스트리아 정부의 서머타임',
+                                             'checked': '2027-01-02',
+                                             'quote': 'Mitteleuropäische Sommerzeit MESZ = Weltzeit + 2 '
+                                                      'Stunden'}]},
+                                   {'h': '알테도나우역 근처 비엔나 한글학교',
+                                    'p': '주오스트리아 대한민국 대사관이 2026년 오스트리아 한글학교로 안내하는 비엔나 한글학교는 1980년 10월 1일 '
+                                         '개교했고, 학교 안내에 따르면 지하철 U1 알테도나우역에서 도보 약 5분 거리입니다. 초등 4학년은 국어반과 한국어반을 '
+                                         '나눠 반마다 월별 학습계획을 따로 올립니다. VIS는 11~12학년이 모국어를 IB Diploma 과목으로 택할 수 '
+                                         '있다고 안내하고 IB 공식 페이지에도 Korean A Literature가 올라 있으므로, 이 과목을 고른 학생과는 '
+                                         '한국 작품 한 편을 골라 인용문을 근거로 해석을 전개하는 글쓰기를 연습합니다.',
+                                    'src': [{'url': 'https://overseas.mofa.go.kr/at-ko/brd/m_8487/view.do?seq=1341774',
+                                             'label': '주오스트리아 대사관 한글학교 안내',
+                                             'checked': '2027-01-02',
+                                             'quote': '비엔나 한글학교'},
+                                            {'url': 'http://kswien.at/xe1/page_ZgUz39',
+                                             'label': '비엔나 한글학교 연혁',
+                                             'checked': '2027-01-02',
+                                             'quote': '1980.10.1 개교'},
+                                            {'url': 'http://kswien.at/xe1/page_HCNC51',
+                                             'label': '비엔나 한글학교 오시는 길',
+                                             'checked': '2027-01-02',
+                                             'quote': '도보로 5분정도 걸리는 거리입니다.'},
+                                            {'url': 'http://kswien.at/xe1/board_TCdr89',
+                                             'label': '비엔나 한글학교 초등 4학년 한국어반',
+                                             'checked': '2027-01-02',
+                                             'quote': '4학년 한국어반 26년 4월 학습계획안'},
+                                            {'url': 'http://kswien.at/xe1/board_GHIn00',
+                                             'label': '비엔나 한글학교 초등 4학년 국어반',
+                                             'checked': '2027-01-02',
+                                             'quote': '26년도 4학년 국어반 4월 교육계획안'},
+                                            {'url': 'https://www.vis.ac.at/curriculum/secondary-school',
+                                             'label': 'VIS 모국어 IB 과목',
+                                             'checked': '2027-01-02',
+                                             'quote': 'take their Mother Tongue as one of their '
+                                                      'International Baccalaureate (IB) Diploma subjects'},
+                                            {'url': 'https://www.ibo.org/school/000114/',
+                                             'label': 'IB 공식 VIS 등록 과목',
+                                             'checked': '2027-01-02',
+                                             'quote': 'KOREAN A LIT'}]}],
+                         'faq': [{'q': 'VIS 11학년 지원서가 대기 명단에 오르면 IB 과목은 언제 확정하나요?',
+                                  'a': 'VIS에서 대기 명단 등재는 지원서 심사가 승인됐다는 뜻이며, 합격 제안은 그 학년에 빈자리가 날 때 Open Apply로 '
+                                       '따로 보냅니다. 11학년 지원자는 그 제안을 수락하기 전에 IB DP 과목 선택을 확정해야 합니다. 영어 습득 '
+                                       '지원(ELA)은 9~10학년에 주 최대 4시간까지만 있고 11~12학년에는 없으므로, 한국에서 11학년으로 옮긴다면 과목 '
+                                       '선택과 함께 영어로 교과를 따라갈 준비도 살펴야 합니다.',
+                                  'src': [{'url': 'https://www.vis.ac.at/admissions/application-process',
+                                           'label': 'VIS 입학 절차·대기 명단',
+                                           'checked': '2027-01-02',
+                                           'quote': 'Once the application is approved, we will be able to '
+                                                    'waitlist your child'},
+                                          {'url': 'https://www.vis.ac.at/admissions/application-process',
+                                           'label': 'VIS 입학 절차·자리 제안',
+                                           'checked': '2027-01-02',
+                                           'quote': 'When a place is available, an offer of a place will be '
+                                                    'extended by email'},
+                                          {'url': 'https://www.vis.ac.at/admissions/application-process',
+                                           'label': 'VIS 입학 절차·11학년 과목 선택',
+                                           'checked': '2027-01-02',
+                                           'quote': 'confirm their IBDP course selection before accepting an '
+                                                    'offer of a place'},
+                                          {'url': 'https://www.vis.ac.at/admissions/application-process',
+                                           'label': 'VIS 입학 절차·영어 습득 지원',
+                                           'checked': '2027-01-02',
+                                           'quote': 'no ELA support is available for Grade 11 and 12 '
+                                                    'students'},
+                                          {'url': 'https://www.vis.ac.at/admissions/application-process',
+                                           'label': 'VIS 입학 절차·9~10학년 ELA',
+                                           'checked': '2027-01-02',
+                                           'quote': 'Grades 9 and 10 (up to a maximum of 4 hours per '
+                                                    'week)'}]},
+                                 {'q': 'AIS 빈의 영어 습득 지원은 8학년과 9학년에서 어떻게 달라지나요?',
+                                  'a': 'AIS 빈의 6~8학년 입학 심사에서는 중급 또는 상급 영어 능력을 보며, 중등부에는 추가 언어로서의 영어(EAL) 수업이 '
+                                       '있습니다. 9~12학년 지원자는 고급 수준인 C1 또는 원어민 수준의 영어를 보여야 하고, 고등부는 EAL을 제공하지 '
+                                       '않습니다. 학생과 부모 또는 보호자 중 최소 한 명은 등록 기간 내내 오스트리아에서 합법적으로 거주할 자격을 갖춰야 '
+                                       '합니다.',
+                                  'src': [{'url': 'https://www.ais.at/admissions/criteria-guidelines',
+                                           'label': 'AIS 빈 입학 기준·중등 영어',
+                                           'checked': '2027-01-02',
+                                           'quote': 'Middle School applicants are required to demonstrate '
+                                                    'intermediate or advanced'},
+                                          {'url': 'https://www.ais.at/admissions/criteria-guidelines',
+                                           'label': 'AIS 빈 입학 기준·고등 영어',
+                                           'checked': '2027-01-02',
+                                           'quote': 'High School applicants must demonstrate advanced/native '
+                                                    '(C1) proficiency'},
+                                          {'url': 'https://www.ais.at/admissions/criteria-guidelines',
+                                           'label': 'AIS 빈 입학 기준·고등부 EAL',
+                                           'checked': '2027-01-02',
+                                           'quote': 'The High School does not offer EAL support.'},
+                                          {'url': 'https://www.ais.at/admissions/criteria-guidelines',
+                                           'label': 'AIS 빈 입학 기준·거주 자격',
+                                           'checked': '2027-01-02',
+                                           'quote': 'Students and at least one parent/guardian must be '
+                                                    'legally authorized to reside'}]},
+                                 {'q': '다뉴브의 인지능력검사는 중등부 입학시험인가요, 반 배정에 쓰이나요?',
+                                  'a': '다뉴브는 별도의 입학시험은 없다고 안내합니다. 다만 중등부는 인지능력검사(Cognitive Aptitude Test) '
+                                       '결과를 수학과 영어 반 배정에 활용합니다. 배정된 학년에서는 6주간의 임시 배정 기간을 반드시 거칩니다.',
+                                  'src': [{'url': 'https://www.danubeschool.com/admissions/policy',
+                                           'label': '다뉴브 입학 정책·입학시험',
+                                           'checked': '2027-01-02',
+                                           'quote': 'There is no entrance test.'},
+                                          {'url': 'https://www.danubeschool.com/admissions/policy',
+                                           'label': '다뉴브 입학 정책·중등 반 배정',
+                                           'checked': '2027-01-02',
+                                           'quote': 'a Cognitive Aptitude Test to help place students in '
+                                                    'mathematics and English'},
+                                          {'url': 'https://www.danubeschool.com/admissions/policy',
+                                           'label': '다뉴브 입학 정책·학년 배정',
+                                           'checked': '2027-01-02',
+                                           'quote': 'A six week trial period in the grade'}]}],
+                         'links': [('school/vienna-international-school.html',
+                                    'Vienna International School(VIS) 과외'),
+                                   ('school/american-international-school-vienna.html',
+                                    'American International School Vienna(AIS) 과외'),
+                                   ('region/austria.html', '오스트리아 국제학교 과외'),
+                                   ('subject/math.html', '국제학교 수학과외')],
+                         'columns': ['frankfurt-international-school-2027-ib-math-choice',
+                                     'wida-test-international-school-screener-access-levels-2026-27'],
+                         'scope': '이 도시 안내는 학교 공식 사이트, 국제 바칼로레아 기구(IBO)·인증기관, 그 나라 교육 당국, 대한민국 교육부·재외공관 자료를 '
+                                  '확인일 기준으로 정리했습니다. 학비·한국인 학생 수는 다루지 않습니다.'}}
