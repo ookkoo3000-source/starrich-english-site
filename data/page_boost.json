@@ -1311,8 +1311,145 @@
       "label": "채드윅 공식 · Grade/Age Eligibility Chart 2027-2028",
       "checked": "2026-12-27",
       "quote": "Sept.1, 2016 - Aug. 31, 2017 Grade 5"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/admission/faq",
+      "label": "채드윅 공식 · Admissions FAQ (IB 과정별 학년, 학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "offering the Primary Years Programme (PYP) in Pre-K–Grade 5, the Middle Years Programme (MYP) in Grades 6–10, and the Diploma Programme (DP) in Grades 11 and 12"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/",
+      "label": "채드윅 공식 홈페이지 · 학교 구분 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "PRE-KINDERGARTEN - GRADE 5 VILLAGE SCHOOL"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/",
+      "label": "채드윅 공식 홈페이지 · Middle School 학년 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "GRADES 6 - 8 MIDDLE SCHOOL"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/",
+      "label": "채드윅 공식 홈페이지 · 학교 구분 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "GRADES 9 - 12 UPPER SCHOOL"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/upper-school/upper-school-curriculum",
+      "label": "채드윅 공식 · Upper School Curriculum (Grade 9~10 MYP, 학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "IB Middle Years Programme for Grades 9 - 10"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/upper-school/upper-school-curriculum",
+      "label": "채드윅 공식 · Upper School Curriculum (Grade 11~12 졸업 경로, 학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "In Chadwick's Upper School Grades 11 and 12, students have two diploma pathway options:"
+     },
+     {
+      "url": "https://www.chadwickinternational.org/admission/apply-2027-28",
+      "label": "채드윅 공식 · Apply 2027-28 · Grade/Age Eligibility Chart 2027–28",
+      "checked": "2027-01-02",
+      "quote": "Sept.1, 2009 - Aug. 31, 2010 Grade 12"
      }
-    ]
+    ],
+    "table": {
+     "caption": "채드윅 송도 Grade별 학교 구분·IB 과정과 2027–28 생년월일표 (2027-01-02 확인). 학교는 특히 Pre-K~Grade 1 지원자에게 생년월일표를 함께 확인하라고 안내합니다.",
+     "head": [
+      "Grade",
+      "채드윅 학교 구분",
+      "IB 과정",
+      "2027–28 공식 생년월일표"
+     ],
+     "rows": [
+      [
+       "Pre-K",
+       "Village School",
+       "PYP",
+       "2022.9.1~2023.8.31"
+      ],
+      [
+       "Kindergarten",
+       "Village School",
+       "PYP",
+       "2021.9.1~2022.8.31"
+      ],
+      [
+       "Grade 1",
+       "Village School",
+       "PYP",
+       "2020.9.1~2021.8.31"
+      ],
+      [
+       "Grade 2",
+       "Village School",
+       "PYP",
+       "2019.9.1~2020.8.31"
+      ],
+      [
+       "Grade 3",
+       "Village School",
+       "PYP",
+       "2018.9.1~2019.8.31"
+      ],
+      [
+       "Grade 4",
+       "Village School",
+       "PYP",
+       "2017.9.1~2018.8.31"
+      ],
+      [
+       "Grade 5",
+       "Village School",
+       "PYP",
+       "2016.9.1~2017.8.31"
+      ],
+      [
+       "Grade 6",
+       "Middle School",
+       "MYP",
+       "2015.9.1~2016.8.31"
+      ],
+      [
+       "Grade 7",
+       "Middle School",
+       "MYP",
+       "2014.9.1~2015.8.31"
+      ],
+      [
+       "Grade 8",
+       "Middle School",
+       "MYP",
+       "2013.9.1~2014.8.31"
+      ],
+      [
+       "Grade 9",
+       "Upper School",
+       "MYP",
+       "2012.9.1~2013.8.31"
+      ],
+      [
+       "Grade 10",
+       "Upper School",
+       "MYP",
+       "2011.9.1~2012.8.31"
+      ],
+      [
+       "Grade 11",
+       "Upper School",
+       "IB DP 또는 Chadwick International Diploma (경로 선택)",
+       "2010.9.1~2011.8.31"
+      ],
+      [
+       "Grade 12",
+       "Upper School",
+       "IB DP 또는 Chadwick International Diploma (경로 선택)",
+       "2009.9.1~2010.8.31"
+      ]
+     ]
+    }
    }
   ],
   "columns": [
@@ -1320,7 +1457,7 @@
    "foreign-international-school-admission-eligibility-korea-2026-27",
    "international-school-grade-placement-age-chart-2027-28"
   ],
-  "scope": "채드윅 공식 2027–28학년도 입학 일정과 지원 안내의 학년 배정 기준·생년월일표를 2026-12-27에 확인했습니다."
+  "scope": "채드윅 공식 2027–28학년도 입학 일정과 지원 안내의 학년 배정 기준·생년월일표를 2026-12-27에 확인했습니다. 채드윅 공식 홈페이지·입학 FAQ·Upper School 교육과정에서 학교 구분과 IB 과정, 2027–28 지원 안내에서 생년월일표를 확인했습니다(2027-01-02)."
  },
  "school/north-london-collegiate-school-jeju.html": {
   "qa": [
@@ -1589,6 +1726,241 @@
       "quote": "Math Analysis & Approaches (HL/SL) Math Applications & Interpretations (SL)"
      }
     ]
+   },
+   {
+    "q": "BHA는 몇 Grade에 PYP·MYP·DP를 하고, 그 단계에서 영어·수학은 무엇을 배우나요?",
+    "a": "BHA는 JK Prep~Grade 5에 PYP, Grade 6~10에 MYP를 운영하고, Grade 11~12에는 DP를 선택할 수 있습니다. Middle School(Grade 6~8)은 Language and Literature, Language Acquisition, Mathematics를 MYP 과목군으로 안내하며, Senior School의 Grade 10은 Personal Project로 MYP를 마무리합니다. Grade 11~12에는 IB Certificate 과목과 BHA 과목을 조합하는 경로도 있고, 2026–27 학교 프로필의 DP 개설 목록에는 English B (HL)가 있습니다. 표의 2027–28 출생연도는 한국 여권 지원자 기준이며, 학교는 외국 국적 지원자나 다른 국제학교에서 옮기는 지원자의 이전 학업 이력을 고려합니다. 인터튜터 1:1 화상수업에서 BHA MYP 수학 과외는 풀이를 영어로 설명하는 연습, MYP 영어는 연습 지문의 주장과 근거를 짝짓는 연습, DP 수학은 선택 과목과 레벨에 맞춰 그래프를 식으로 설명하는 연습으로 진행합니다.",
+    "src": [
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process · Age Chart 2027–28 (한국 여권 지원자)",
+      "checked": "2027-01-02",
+      "quote": "The age chart is applicable for applicants holding a Korean passport. For international applicants or applicants transferring from an international school, we consider the educational history of the applicant."
+     },
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process · Age Chart 2027–28",
+      "checked": "2027-01-02",
+      "quote": "Entry Grade 2027-28 Academic Year Applicant Birth Year Junior Kindergarten Prep 2023 Junior Kindergarten 2022 Senior Kindergarten 2021 Grade 1 2020"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (PYP·MYP·DP 학년)",
+      "checked": "2027-01-02",
+      "quote": "Students in Grades JKP – Grade 5 complete the IB Primary Years Program (PYP), students in Grades 6-10 study the IB Middle Years Program (MYP), and students in Grades 11 and 12 may complete the Diploma Program (DP)."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.1 (학교 구분)",
+      "checked": "2027-01-02",
+      "quote": "Senior School: 9 - 12"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (Grade 11~12 경로)",
+      "checked": "2027-01-02",
+      "quote": "they may choose to complete a combination of IB Certificate courses at either the Higher (HL) or Standard Level (SL) and Branksome Hall Asia courses"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.1 (DP 개설 과목)",
+      "checked": "2027-01-02",
+      "quote": "English B (HL)"
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (Grade 9~10 선택 과목·Personal Project)",
+      "checked": "2027-01-02",
+      "quote": "They also complete the IB Personal Project as a culminating experience of the MYP."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (Grade 9 Arts 선택)",
+      "checked": "2027-01-02",
+      "quote": "In Grade 9, students will select 2 Arts electives in addition to their core academic courses."
+     },
+     {
+      "url": "https://resources.finalsite.net/images/v1786949311/branksome/usngovi6amuqnxey3wqe/SchoolProfile2026-2027.pdf",
+      "label": "BHA 공식 · School Profile 2026–27 p.2 (Grade 10 과목 선택)",
+      "checked": "2027-01-02",
+      "quote": "In Grade 10, students must select 2 Science courses, 2 Individuals and Societies semester courses, and 2 Arts/Design electives, in addition to their other core academic courses."
+     },
+     {
+      "url": "https://www.branksome.asia/academics/middle-school",
+      "label": "BHA 공식 · Middle School (MYP 과목군, 학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Language and Literature, Language Acquisition, Mathematics, Sciences, Individuals & Societies, Design, Arts, and Physical & Health Education"
+     },
+     {
+      "url": "https://www.branksome.asia/academics/junior-school",
+      "label": "BHA 공식 · Junior School (PYP 탐구 수업, 학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "its inquiry-based approach"
+     },
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process (2027–28 JK Prep~SK 평가)",
+      "checked": "2027-01-02",
+      "quote": "Small group activities and observation"
+     },
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process (2027–28 Grade 1~2 평가)",
+      "checked": "2027-01-02",
+      "quote": "BHA Math test English Writing (Grade 2 only) Small group activity / English Interview"
+     },
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process (2027–28 Grade 3~5 평가)",
+      "checked": "2027-01-02",
+      "quote": "MAP Math Test MAP English Reading Test English Writing 1:1 Student English Interview"
+     },
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process · 2027–28 입학 평가",
+      "checked": "2027-01-02",
+      "quote": "Entering Grade 6 - Grade 11 2027-28 Academic Year (Regular Entry: August 2027 start) MAP English Reading Test MAP English Language Test MAP Math Test English Essay Writing 1:1 Student English Interview"
+     },
+     {
+      "url": "https://www.branksome.asia/admissions/admissions-process",
+      "label": "BHA 공식 · Admissions Process (2027–28 Grade 6~11 해외 지원자 평가)",
+      "checked": "2027-01-02",
+      "quote": "Overseas Applicants (Online Assessment)"
+     }
+    ],
+    "table": {
+     "caption": "BHA Grade별 IB 과정과 2027–28 정규 입학 기준 (2027-01-02 확인). 입학 평가 열은 교내 기본 평가이며, Grade 6~11 해외 지원자의 온라인 평가와 필요시 추가되는 기숙사 면접은 별도입니다.",
+     "head": [
+      "Grade",
+      "학교 구분",
+      "IB 과정",
+      "2027–28 지원 출생연도(한국 여권)",
+      "2027–28 정규 입학 교내 평가(기본)",
+      "영어·수학 및 과정 특징"
+     ],
+     "rows": [
+      [
+       "JK Prep",
+       "Junior School",
+       "PYP",
+       "2023",
+       "소그룹 활동·관찰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "JK",
+       "Junior School",
+       "PYP",
+       "2022",
+       "소그룹 활동·관찰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "SK",
+       "Junior School",
+       "PYP",
+       "2021",
+       "소그룹 활동·관찰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "Grade 1",
+       "Junior School",
+       "PYP",
+       "2020",
+       "BHA Math test, 소그룹 활동/영어 인터뷰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "Grade 2",
+       "Junior School",
+       "PYP",
+       "2019",
+       "BHA Math test, English Writing, 소그룹 활동/영어 인터뷰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "Grade 3",
+       "Junior School",
+       "PYP",
+       "2018",
+       "MAP Math, MAP English Reading, English Writing, 1:1 영어 인터뷰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "Grade 4",
+       "Junior School",
+       "PYP",
+       "2017",
+       "MAP Math, MAP English Reading, English Writing, 1:1 영어 인터뷰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "Grade 5",
+       "Junior School",
+       "PYP",
+       "2016",
+       "MAP Math, MAP English Reading, English Writing, 1:1 영어 인터뷰",
+       "탐구 중심 PYP"
+      ],
+      [
+       "Grade 6",
+       "Middle School",
+       "MYP",
+       "2015",
+       "MAP English Reading·Language·Math, English Essay Writing, 1:1 영어 인터뷰",
+       "Language and Literature·Language Acquisition·Mathematics 과목군"
+      ],
+      [
+       "Grade 7",
+       "Middle School",
+       "MYP",
+       "2014",
+       "MAP English Reading·Language·Math, English Essay Writing, 1:1 영어 인터뷰",
+       "Language and Literature·Language Acquisition·Mathematics 과목군"
+      ],
+      [
+       "Grade 8",
+       "Middle School",
+       "MYP",
+       "2013",
+       "MAP English Reading·Language·Math, English Essay Writing, 1:1 영어 인터뷰",
+       "Language and Literature·Language Acquisition·Mathematics 과목군"
+      ],
+      [
+       "Grade 9",
+       "Senior School",
+       "MYP",
+       "2012",
+       "MAP English Reading·Language·Math, English Essay Writing, 1:1 영어 인터뷰",
+       "Arts 선택 2과목"
+      ],
+      [
+       "Grade 10",
+       "Senior School",
+       "MYP",
+       "2011",
+       "MAP English Reading·Language·Math, English Essay Writing, 1:1 영어 인터뷰",
+       "IB Personal Project, 과학 2과목·Individuals and Societies 학기 과목 2개·Arts/Design 선택 2과목"
+      ],
+      [
+       "Grade 11",
+       "Senior School",
+       "DP 선택 가능",
+       "2010",
+       "MAP English Reading·Language·Math, English Essay Writing, 1:1 영어 인터뷰",
+       "DP의 English B (HL) 개설, 대안은 IB Certificate 과목과 BHA 과목 조합"
+      ],
+      [
+       "Grade 12",
+       "Senior School",
+       "DP 선택 가능",
+       "출생연도 표에 없음",
+       "입학 평가 안내에 없음",
+       "DP 또는 IB Certificate 과목과 BHA 과목 조합"
+      ]
+     ]
+    }
    }
   ],
   "columns": [
@@ -1596,7 +1968,7 @@
    "sfs-ib-english-paper1-unseen-analysis",
    "korea-ib-schools-list-international-school-curriculum-2026-27"
   ],
-  "scope": "BHA 공식 2026–27 School Profile과 학교 Grade 10 과목선택서를 2026-12-28에 확인했으며, 마지막 두 문장은 인터튜터 과목 안내와 1:1 수업 방식에 관한 일반 설명입니다."
+  "scope": "BHA 공식 2026–27 School Profile과 학교 Grade 10 과목선택서를 2026-12-28에 확인했으며, 마지막 두 문장은 인터튜터 과목 안내와 1:1 수업 방식에 관한 일반 설명입니다. 2027–28 입학처의 출생연도표·정규 입학 평가와 School Profile 2026–27 및 Junior·Middle School 교육과정을 확인했습니다(2027-01-02)."
  },
  "school/yongsan-international-school-of-seoul.html": {
   "qa": [
@@ -2531,5 +2903,350 @@
    "harrow-bangkok-igcse-additional-mathematics"
   ],
   "scope": "2027-01-01에 방콕 8개 학교의 공식 프로필·과목 안내서·영어 지원 안내를 대조했으며, 학년도가 적힌 과목은 해당 판본에 한해, 학년도 표기가 없는 과목은 공개 안내에 명시된 범위에서만 정리했습니다."
+ },
+ "city/malaysia-1.html": {
+  "qa": [
+   {
+    "q": "쿠알라룸푸르 국제학교별로 어떤 영어·수학 과목 과외를 하나요?",
+    "a": "쿠알라룸푸르에서는 같은 'IB 영어'라도 학교가 어떤 교육과정 위에 DP를 두었는지에 따라 과목 이름이 갈립니다. ISKL은 북미식 고교 졸업장 과정 안에서 2026–27 안내서에 IB English A Language & Literature, IB English A Literature, IB English B HL을 따로 두고 있어, ISKL IB English 과외라면 세 과목 중 어느 반인지부터 정해야 합니다. PYP부터 DP까지 IB를 운영하는 MKIS는 2026–27 과목표에 수학 AA와 AI를 모두 HL·SL로 올렸지만, IGBIS의 공개 DP 과목표에는 AI가 SL로만 적혀 있습니다. IGCSE 뒤 A Level을 하는 영국식 학교끼리도 심화 수학 이름이 달라 앨리스 스미스와 헬프는 Additional Mathematics, BSKL은 Further Pure Mathematics(4PM1, 2025–26 안내서), 엡섬은 AQA Level 2 Certificate in Further Mathematics(8365)로 안내하고, 넥서스 말레이시아는 IGCSE 다음에 IB DP로 이어집니다. 인터튜터 1:1 화상수업은 아래 표의 과목명을 수업 계획의 기준으로 삼아, 예컨대 MKIS IB English A 과외에서는 작품에서 고른 구절 하나로 학생이 분석 문단을 직접 세워 보고, 시간표는 한국 시각에서 1시간을 뺀 쿠알라룸푸르 시각으로 짭니다.",
+    "src": [
+     {
+      "url": "https://www.iskl.edu.my/learning/iskl-curriculum",
+      "label": "ISKL 공식 Curriculum · High School (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "ISKL offers a North American-based curriculum that leads to the ISKL High School Diploma"
+     },
+     {
+      "url": "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit",
+      "label": "ISKL 공식 High School Program Guide 2026–27 · English 및 Mathematics",
+      "checked": "2027-01-02",
+      "quote": "IB English A Language & Literature SL/HL"
+     },
+     {
+      "url": "https://www.alice-smith.edu.my/userfiles/assmvc/Documents/02-Learn/Sixth-Form/KLASS%20School%20Profile%202026-2027%20(3).pdf",
+      "label": "앨리스 스미스 공식 School Profile 2026–27 p. 1 · (I)GCSE·A Level",
+      "checked": "2027-01-02",
+      "quote": "A Level Years 12 & 13"
+     },
+     {
+      "url": "https://www.alice-smith.edu.my/learn/secondary/learning-and-teaching",
+      "label": "앨리스 스미스 공식 Secondary Learning and Teaching · English·Mathematics (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "In Key Stage 4, your child will follow the Edexcel (I)GCSE English Language and Literature taught as a unified course."
+     },
+     {
+      "url": "https://www.alice-smith.edu.my/learn/secondary/secondary-overview",
+      "label": "앨리스 스미스 공식 Secondary Overview · KS4 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "via combined core and Additional Mathematics plus Triple Science"
+     },
+     {
+      "url": "https://www.mkis.edu.my/assets/uploads/20260821085331-M%27KIS-Prospectus-2026-2027---Low-Res.pdf",
+      "label": "M’KIS 공식 Prospectus 2026–27 pp. 9, 26 · IB 전 과정 및 과목표",
+      "checked": "2027-01-02",
+      "quote": "M’KIS 2026–2027 COURSE OFFERINGS"
+     },
+     {
+      "url": "https://www.mkis.edu.my/why-choose-mkis",
+      "label": "M’KIS 공식 Why Choose M’KIS · 과정 개요 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "A Full-continuum International Baccalaureate® (IB) World School"
+     },
+     {
+      "url": "https://www.nexus.edu.my/innovative-learning/igcse/igcse-subjects/",
+      "label": "넥서스 공식 IGCSE Subjects (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "English and English Literature (Academic English for EAL Learners)"
+     },
+     {
+      "url": "https://www.nexus.edu.my/innovative-learning/international-baccalaureate/ib-diploma-subjects/",
+      "label": "넥서스 공식 IB Diploma Subjects (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Standard Level or Higher Level."
+     },
+     {
+      "url": "https://igbis.edu.my/",
+      "label": "IGBIS 공식 홈페이지 · IB 전 과정 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "the Primary Years Programme (PYP), the Middle Years Programme (MYP), the Diploma Programme (DP), and the Career-related Programme (CP)"
+     },
+     {
+      "url": "https://igbis.edu.my/secondary/ib-diploma-programme-g11-12/",
+      "label": "IGBIS 공식 IB Diploma Programme · 과목표 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "English A Language & Literature SL/HL"
+     },
+     {
+      "url": "https://igbis.edu.my/secondary/ib-diploma-programme-g11-12/",
+      "label": "IGBIS 공식 IB Diploma Programme · Mathematics (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Mathematics A & I SL"
+     },
+     {
+      "url": "https://www.tis.edu.my/learning/secondary-school/key-stage-4-subjects/",
+      "label": "테일러스 공식 Key Stage 4 Subjects · KL·푸총 공통 IGCSE (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "The IGCSEs Programme covers Year 10 and Year 11 in Secondary School"
+     },
+     {
+      "url": "https://www.tis.edu.my/learning/secondary-school/",
+      "label": "테일러스 공식 Secondary School · 시험기관 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Cambridge Assessment International Education"
+     },
+     {
+      "url": "https://www.tenby.edu.my/setia-eco-park/learning-journey/international-curriculum/secondary-international-curriculum",
+      "label": "텐비 세티아 에코 파크 공식 International Secondary · KS4 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Starting at age 14, students embark on a two-year program leading to IGCSE examinations"
+     },
+     {
+      "url": "https://www.tenby.edu.my/TenbySchools/_Schools/setiaEcoPark/Download/Tenby%20Prospectus-SEP_Apr%202026_Digital.pdf",
+      "label": "텐비 세티아 에코 파크 공식 Prospectus 2026년 4월판 p. 12 · KS4 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "alongside the core subjects of English, English Literature, Mathematics"
+     },
+     {
+      "url": "https://www.tenby.edu.my/setia-eco-park/learning-journey/sixth-form",
+      "label": "텐비 세티아 에코 파크 공식 Sixth Form · 개설 과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Cambridge International AS & A Level programme"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/-/media/bskl-kuala-lumpur/experience-bskl/bskl---igcse-options-booklet-2025-2026.pdf?rev=4e2af7fb1b784d0d859fc44ccfe9b9ab",
+      "label": "BSKL 공식 IGCSE Options 2025–26 pp. 11, 13, 15, 19–21 · 시험 코드",
+      "checked": "2027-01-02",
+      "quote": "Course Code: 0500"
+     },
+     {
+      "url": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/academic-excellence/a-levels/subjects",
+      "label": "BSKL 공식 A Level Subjects · 개설 과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Further Mathematics."
+     },
+     {
+      "url": "https://www.epsomcollege.edu.my/wp-content/uploads/2026/03/EPSOM-IGCSE-Options-Booklet-2026-27.pdf",
+      "label": "엡섬 공식 IGCSE Options 2026–27 · 인쇄 pp. 6–10",
+      "checked": "2027-01-02",
+      "quote": "ENGLISH LANGUAGE A (4EA1)"
+     },
+     {
+      "url": "https://www.epsomcollege.edu.my/wp-content/uploads/2026/03/EPSOM-Sixth-Form-Information-2026-27.pdf",
+      "label": "엡섬 공식 Sixth Form Information 2026–27 · 인쇄 pp. 11, 19, 22",
+      "checked": "2027-01-02",
+      "quote": "Course Code: 9MA0 (Mathematics), 9FM0 (Further Mathematics)"
+     },
+     {
+      "url": "https://www.sji-international.edu.my/high-school/",
+      "label": "SJIIS 공식 High School (Year 7–11) · IGCSE 과정·과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "English First Language (IGCSE)"
+     },
+     {
+      "url": "https://www.sji-international.edu.my/a-level/",
+      "label": "SJIIS 공식 Sixth Form · Cambridge A Level 개설 과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Further Mathematics"
+     },
+     {
+      "url": "https://srikdu.edu.my/kota-damansara-international/wp-content/uploads/2026/01/IGCSE-Options-Booklet-Nov-2025-04.pdf",
+      "label": "스리 KDU 코타 다만사라 공식 IGCSE Options · 2025년 11월판 pp. 8–10 (2026년 게시)",
+      "checked": "2027-01-02",
+      "quote": "English First Language 0500"
+     },
+     {
+      "url": "https://srikdu.edu.my/kota-damansara-international/secondary-mathematics/",
+      "label": "스리 KDU 코타 다만사라 공식 Secondary Mathematics (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Additional Mathematics is an option for students"
+     },
+     {
+      "url": "https://his.edu.my/secondary/",
+      "label": "헬프 공식 Secondary · KS4 core/optional 과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "English Language"
+     },
+     {
+      "url": "https://his.edu.my/a-level/",
+      "label": "헬프 공식 A-Level · 개설 과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Further Mathematics"
+     },
+     {
+      "url": "https://sites.google.com/gardenschool.edu.my/igcseoptionchoices/core",
+      "label": "가든 공식 IGCSE Option Choices · Core (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "English as a Second Language"
+     },
+     {
+      "url": "https://sites.google.com/gardenschool.edu.my/igcseoptionchoices/core/maths",
+      "label": "가든 공식 IGCSE Option Choices · Maths (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Additional Mathematics is not in the option blocks here at GIS."
+     },
+     {
+      "url": "https://www.gardenschool.edu.my/learning/secondary/year-12-13-curriculum/",
+      "label": "가든 공식 Year 12 & 13 Curriculum · AS·A Level 과목 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "The GIS Sixth Form delivers international AS and A Level qualifications"
+     },
+     {
+      "url": "https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20261%20-%20Malaysian%20Standard%20Time%20Act%201981.pdf",
+      "label": "말레이시아 Malaysian Standard Time Act 1981 제2조 제1항 (학년도 해당 없음)",
+      "checked": "2027-01-02",
+      "quote": "eight hours in advance of Greenwich mean time throughout the year"
+     },
+     {
+      "url": "https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=30788",
+      "label": "대한민국 표준시에 관한 법률 (학년도 해당 없음)",
+      "checked": "2027-01-02",
+      "quote": "표준시(표준시)는 동경 135도의 자오선(자오선)을 표준자오선으로 하여 정한다."
+     }
+    ],
+    "table": {
+     "caption": "ISKL IB English 과외, MKIS IB English A 과외, 앨리스 스미스 IGCSE 영어 과외처럼 학교 이름과 과목명을 함께 찾을 때 참고할 13개 학교의 영어·수학 과목표입니다. 학교가 공개한 대표 과목만 실었으며, ISKL·M’KIS·엡섬은 2026–27 자료, BSKL 시험 코드는 2025–26 안내서 기준입니다.",
+     "head": [
+      "학교",
+      "과정",
+      "영어 공식 과목명",
+      "수학 공식 과목명"
+     ],
+     "rows": [
+      [
+       "ISKL",
+       "북미식 고교 과정 + IB DP",
+       "IB English A Language & Literature SL/HL, IB English A Literature SL/HL, IB English B HL",
+       "Integrated Math 9, Integrated Math 10 / IB Math Analysis & Approaches SL/HL, IB Math Applications & Interpretation SL/HL / AP Calculus AB, AP Statistics"
+      ],
+      [
+       "앨리스 스미스 (KLASS)",
+       "(I)GCSE → A Level",
+       "(I)GCSE English Language, English Literature / A Level English Literature",
+       "(I)GCSE Mathematics, Additional Mathematics / A Level Mathematics, Further Mathematics"
+      ],
+      [
+       "몽키아라 (M’KIS)",
+       "IB 전 과정(PYP·MYP·DP) · DP 과목",
+       "English A HL/SL, English B HL/SL",
+       "IB AA HL/SL, IB AI HL/SL"
+      ],
+      [
+       "넥서스 말레이시아",
+       "IGCSE → IB DP",
+       "IGCSE English, English Literature / IB DP English (SL/HL, 학교 공개 표기)",
+       "IGCSE Mathematics, Additional Mathematics / IB DP Mathematics (SL/HL, 학교 공개 표기)"
+      ],
+      [
+       "IGB 국제학교 (IGBIS)",
+       "IB 전 과정(PYP·MYP·DP·CP) · DP 과목",
+       "English A Language & Literature SL/HL, English B SL/HL",
+       "Mathematics A & A SL/HL, Mathematics A & I SL"
+      ],
+      [
+       "테일러스 (TIS, 쿠알라룸푸르)",
+       "Cambridge IGCSE",
+       "English, English Literature(선택)",
+       "Mathematics, Additional Mathematics(선택)"
+      ],
+      [
+       "텐비 세티아 에코 파크",
+       "IGCSE → Cambridge AS & A Level",
+       "IGCSE English Language, English Literature / AS & A Level English Literature",
+       "IGCSE Mathematics, Additional Mathematics / AS & A Level Mathematics, Further Mathematics"
+      ],
+      [
+       "BSKL (영국 국제학교 쿠알라룸푸르)",
+       "IGCSE → A Level",
+       "IGCSE English First Language (0500), English Literature (4ET1), English as a Second Language (0511) / A Level English Literature",
+       "IGCSE Mathematics (4MA1), Further Pure Mathematics (4PM1) / A Level Mathematics, Further Mathematics"
+      ],
+      [
+       "엡섬 칼리지 말레이시아 (ECM)",
+       "IGCSE → A Level(표의 범위)",
+       "IGCSE English Language A (4EA1), English Literature (4ET1), English as a Second Language (0511) / A Level English Literature",
+       "IGCSE Mathematics (4MA1), AQA Level 2 Certificate in Further Mathematics (8365) / A Level Mathematics (9MA0), Further Mathematics (9FM0)"
+      ],
+      [
+       "SJI 인터내셔널 말레이시아 (SJIIS)",
+       "IGCSE → Cambridge A Level",
+       "IGCSE English First Language, English as a Second Language, English Literature / A Level English Language, English Literature",
+       "IGCSE Mathematics, Additional Mathematics / A Level Mathematics, Further Mathematics"
+      ],
+      [
+       "스리 KDU (코타 다만사라)",
+       "Cambridge IGCSE",
+       "English First Language (0500), English Literature (0475)",
+       "Mathematics (0580), Additional Mathematics(선택)"
+      ],
+      [
+       "헬프 국제학교 (HIS)",
+       "IGCSE → A Level",
+       "IGCSE English Language, English Literature(선택) / A Level English Literature",
+       "IGCSE Mathematics, Additional Mathematics(선택) / A Level Mathematics, Further Mathematics"
+      ],
+      [
+       "가든 국제학교 (GIS)",
+       "IGCSE → AS & A Level",
+       "IGCSE English Language, English as a Second Language, English Literature / A Level English Literature",
+       "IGCSE Mathematics, Additional Mathematics(해당 경로) / A Level Mathematics, Further Mathematics"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "쿠알라룸푸르 국제학교의 영어 지원(EAL·ESL)은 학교마다 어떻게 다른가요?",
+    "a": "ISKL의 2026–27 고교 안내서는 EAL 지원 대상 학생에게 EAP+를 요구하며, 영어 발달에 따라 일부 학생은 EAP도 함께 듣는다고 설명합니다. IGBIS의 ESOL은 Grade 1~8 대상이며 배치는 면담과 영어 능력 평가로 정합니다. 테일러스의 2027년 EAL 적용표에는 Year 10·11 칸에 쿠알라룸푸르 캠퍼스 미적용 표시가 붙어 있어, 이 캠퍼스에서 EAL 과정이 표시된 마지막 학년은 Year 9입니다. SJIIS는 IGCSE English as a Second Language의 성과를 보고 First Language로 옮길지 판단하며, 영어 발달에 시간이 더 필요한 학생은 Second Language를 2년에 걸쳐 들을 수 있다고 안내합니다. 인터튜터 1:1 화상수업의 SJIIS IGCSE English as a Second Language 과외에서는 학생이 지금 듣는 과목에 맞춰 일상 주제로 짧은 글을 써 보고, 어색한 표현을 함께 고쳐 씁니다.",
+    "src": [
+     {
+      "url": "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit",
+      "label": "ISKL 공식 High School Program Guide 2026–27 · EAP+·EAP",
+      "checked": "2027-01-02",
+      "quote": "All students receiving EAL support will be required to take this class."
+     },
+     {
+      "url": "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit",
+      "label": "ISKL 공식 High School Program Guide 2026–27 · EAP 병행",
+      "checked": "2027-01-02",
+      "quote": "Some students receiving EAL support will be required to take this class along with EAP+, as determined by their English language progress."
+     },
+     {
+      "url": "https://igbis.edu.my/student-experience/english-support/",
+      "label": "IGBIS 공식 English Language Support · ESOL (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "We offer support for ESOL between Grades 1 and 8 at varying levels depending upon the grade level and needs of the student."
+     },
+     {
+      "url": "https://igbis.edu.my/student-experience/english-support/",
+      "label": "IGBIS 공식 English Language Support · ESOL 배치 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Placement in ESOL is determined through an interview as well as an assessment of English Language Proficiency."
+     },
+     {
+      "url": "https://www.tis.edu.my/wp-content/uploads/2026/11/TIS-School-Fees-2027-EAL-Update.pdf",
+      "label": "테일러스 공식 2027 EAL 학년별 적용표 p. 1 · Year 10–11 각주",
+      "checked": "2027-01-02",
+      "quote": "* Not applicable to Taylor’s International School Kuala Lumpur"
+     },
+     {
+      "url": "https://www.sji-international.edu.my/high-school/",
+      "label": "SJIIS 공식 High School · EAL의 IGCSE 영어 경로 (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "this will be determined by the outcome of their IGCSE English as a Second Language performance."
+     },
+     {
+      "url": "https://www.sji-international.edu.my/high-school/",
+      "label": "SJIIS 공식 High School · IGCSE E2L (학년도 미표기)",
+      "checked": "2027-01-02",
+      "quote": "Students who need more time to progress in English may take the IGCSE E2L course over two years."
+     }
+    ]
+   }
+  ],
+  "columns": [
+   "alice-smith-kl-gcse-options-choice",
+   "alice-smith-kl-alevel-mathematics-further-maths-choice",
+   "iskl-kl-first-ap-course-grade10"
+  ],
+  "scope": "2027-01-02에 쿠알라룸푸르 광역권 13개 학교의 공개 영어·수학 과목 자료와 4개 학교의 영어 지원 안내를 확인했으며, 학년도가 적힌 근거는 그 자료의 편성 범위로 한정했습니다."
  }
 }
