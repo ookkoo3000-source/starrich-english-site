@@ -415,15 +415,16 @@
   "file": "img/schools/shekou-international-school.jpg"
  },
  "qsi-international-school-of-shenzhen": {
-  "score": 11,
-  "title": "File:QSISchooLShenzhenShekouCampus.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:QSISchooLShenzhenShekouCampus.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/QSISchooLShenzhenShekouCampus.jpg/1280px-QSISchooLShenzhenShekouCampus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "WhisperToMe",
+  "title": "File:QSI-Shenzhen-Secondary-Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:QSI-Shenzhen-Secondary-Campus.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rich-nagle",
   "credit": "Own work",
-  "file": "img/schools/qsi-international-school-of-shenzhen.jpg"
+  "file": "img/schools/qsi-international-school-of-shenzhen.jpg",
+  "modified": false,
+  "alt": "주황·노랑 외벽에 'QSI' 글자가 있는 건물과 벽돌 외벽의 둥근 건물이 광장을 둘러싼 QSI 인터내셔널 스쿨 오브 선전 중등 캠퍼스",
+  "caption": "QSI 인터내셔널 스쿨 오브 선전 중등(Secondary) 캠퍼스(2025년 10월 촬영, 웹용으로 크기 줄임)."
  },
  "international-school-of-nanshan-shenzhen": {
   "score": 10,
@@ -2475,7 +2476,18 @@
   "alt": "정문 위에 'HANOI INTERNATIONAL SCHOOL' 간판과 번지 48이 보이는 하노이 국제학교(HIS) 입구",
   "caption": "하노이 리에우자이(Liễu Giai) 거리 48번지 하노이 국제학교(HIS) 정문(2015년 10월 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
  },
- "british-vietnamese-international-school-hanoi": null,
+ "british-vietnamese-international-school-hanoi": {
+  "title": "File:Trường trung học BVIS, Royal City, Hà Nội 005.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_trung_h%E1%BB%8Dc_BVIS,_Royal_City,_H%C3%A0_N%E1%BB%99i_005.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Phan Minh Tuấn",
+  "credit": "Own work",
+  "file": "img/schools/british-vietnamese-international-school-hanoi.jpg",
+  "modified": false,
+  "alt": "옥상 쪽 벽에 'Trường Trung Học BVIS Secondary' 글자가 붙은 4층 베이지색 건물과 앞쪽 정원 나무가 있는 하노이 로열시티의 BVIS 하노이 중등 건물",
+  "caption": "하노이 로열시티의 BVIS 하노이 중등(Secondary) 건물(2015년 10월 촬영, 현재 모습과 다를 수 있음, 웹용으로 크기 줄임)."
+ },
  "st-paul-american-school-hanoi": null,
  "singapore-international-school-hanoi": null,
  "international-school-ho-chi-minh-city": null,
